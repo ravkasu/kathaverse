@@ -116,7 +116,7 @@ quota:
   # this many units free each day until Kathaverse has spent them (1 episode + 3 Shorts).
   priority:
     channel: kathaverse
-    reserve_units: 6450
+    reserve_units: 9700   # 6 uploads x 1,600 + 2 thumbnails; leaves ~300 units for Itscrazyworldtour
   # Unit costs from the YouTube Data API docs. Check them again before Phase 7.
   costs:
     videos.insert: 1600
@@ -153,6 +153,6 @@ channels:
       # Batch mode: each day's videos all go public together at 9:00 am IST (from 27 Nov 2026).
       # Uploaded the afternoon before (after the 1:30 pm IST quota reset).
       batch_time: "09:00"
-      per_day: {long: 1, short: 3}
+      per_day: {long: 2, short: 4}   # from 3 Dec 2026: 2 episodes + 4 Shorts a day
       short_publish_times: ["09:00"]
       long_publish_times: ["09:00"]
