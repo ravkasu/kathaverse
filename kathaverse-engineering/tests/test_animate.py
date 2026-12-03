@@ -283,3 +283,11 @@ def test_mix_includes_sound_effects():
 def test_narration_can_be_split_into_lines():
     lines = timeline.scene_lines({"narration": ["First.", " ", "Second."], "dialogue": []})
     assert [l["text"] for l in lines] == ["First.", "Second."]
+
+
+def test_c2pa_metadata_is_ignored():
+    from pipeline.animate.assets import rasterize
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" width="10" height="10">'
+           '<metadata><c2pa:manifest c2pa:id="x"><c2pa:claim>AI</c2pa:claim></c2pa:manifest></metadata>'
+           '<rect width="10" height="10" fill="#f00"/></svg>')
+    assert rasterize(svg).getpixel((5, 5))[:3] == (255, 0, 0)

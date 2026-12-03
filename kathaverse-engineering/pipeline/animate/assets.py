@@ -11,8 +11,21 @@ from PIL import Image
 ROOT_TAG = re.compile(r"<svg\b[^>]*>", re.S)
 
 
+# Some tools add C2PA provenance metadata (c2pa:... tags) to SVG files without declaring the
+# namespace, which makes the SVG parser fail. It has no effect on the picture, so drop it.
+C2PA_BLOCK = re.compile(r"<(c2pa:[\w.-]+)\b[^>]*?(?:/>|>.*?</\1\s*>)", re.S)
+C2PA_ATTR = re.compile(r"\s(?:xmlns:)?c2pa:?[\w.-]*=\"[^\"]*\"")
+
+
+def clean(svg_text: str) -> str:
+    if "c2pa" not in svg_text:
+        return svg_text
+    return C2PA_ATTR.sub("", C2PA_BLOCK.sub("", svg_text))
+
+
 def rasterize(svg_text: str, width: int | None = None, height: int | None = None) -> Image.Image:
     import resvg_py
+    svg_text = clean(svg_text)
     kw = {}
     if width:
         kw["width"] = int(width)
