@@ -291,3 +291,11 @@ def test_c2pa_metadata_is_ignored():
            '<metadata><c2pa:manifest c2pa:id="x"><c2pa:claim>AI</c2pa:claim></c2pa:manifest></metadata>'
            '<rect width="10" height="10" fill="#f00"/></svg>')
     assert rasterize(svg).getpixel((5, 5))[:3] == (255, 0, 0)
+
+
+def test_check_catches_short_line_range_past_scene_end():
+    from pipeline.animate.__main__ import check
+    ep = {"voices": {"narrator": {}}, "scenes": [{"id": "s1", "background": "bg", "narration": ["a", "b"]}],
+          "shorts": [{"id": "sh", "parts": [{"scene": "s1", "lines": [1, 2]}]}]}
+    errs = check(ep, {"backgrounds": {"bg": {}}, "characters": {}})
+    assert errs == ["short sh: scene s1 has no lines 1-2"]

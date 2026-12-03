@@ -43,11 +43,15 @@ def check(ep: dict, manifest: dict) -> list[str]:
         for ln in timeline.scene_lines(sc):
             if ln["speaker"] not in voices:
                 errs.append(f"{sid}: no voice for speaker {ln['speaker']}")
-    scene_ids = {sc["id"] for sc in ep["scenes"]}
+    n_lines = {sc["id"]: len(timeline.scene_lines(sc)) for sc in ep["scenes"]}
     for sh in ep.get("shorts", []):
         for part in sh.get("parts") or [{"scene": x} for x in sh.get("from_scenes", [])]:
-            if part["scene"] not in scene_ids:
+            if part["scene"] not in n_lines:
                 errs.append(f"short {sh['id']}: unknown scene {part['scene']}")
+            elif "lines" in part:
+                a, b = part["lines"]
+                if not 0 <= a <= b < n_lines[part["scene"]]:
+                    errs.append(f"short {sh['id']}: scene {part['scene']} has no lines {a}-{b}")
     return errs
 
 
