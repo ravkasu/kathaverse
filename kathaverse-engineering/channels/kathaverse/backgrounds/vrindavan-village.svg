@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Vrindavan: a cowherd village with mud huts, kadamba trees, the Yamuna, and Govardhan hill far away. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cc8f5"/>
+      <stop offset="100%" stop-color="#e8f6ff"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8cf6a"/>
+      <stop offset="100%" stop-color="#7fae48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="150" rx="150" ry="38"/><ellipse cx="380" cy="125" rx="80" ry="40"/><ellipse cx="1500" cy="180" rx="160" ry="40"/></g>
+  <!-- Govardhan hill on the horizon -->
+  <path d="M1100 620 Q1300 470 1560 480 Q1760 500 1900 620 Z" fill="#6aa05a"/>
+  <g fill="#3f7a45"><circle cx="1300" cy="520" r="22"/><circle cx="1450" cy="495" r="26"/><circle cx="1600" cy="510" r="22"/></g>
+  <!-- fields -->
+  <path d="M0 640 Q960 590 1920 640 L1920 1080 L0 1080 Z" fill="url(#field)"/>
+  <!-- Yamuna river -->
+  <path d="M0 720 Q400 690 800 730 Q1100 760 1300 700 L1920 690 L1920 740 Q1300 760 1100 800 Q700 850 0 790 Z" fill="#4fa0d8" opacity="0.85"/>
+  <!-- huts -->
+  <g>
+    <rect x="120" y="560" width="180" height="110" fill="#d9a56a"/><path d="M100 570 L210 480 L320 570 Z" fill="#c8a050"/>
+    <rect x="190" y="605" width="40" height="65" fill="#7a4a2a"/>
+    <rect x="360" y="580" width="150" height="90" fill="#e0b47a"/><path d="M342 590 L435 515 L528 590 Z" fill="#c8a050"/>
+    <path d="M120 580 L300 580" stroke="#fff" stroke-width="4" stroke-dasharray="10 10"/>
+  </g>
+  <!-- kadamba trees -->
+  <g>
+    <rect x="620" y="470" width="30" height="200" fill="#6b4a2a"/><circle cx="635" cy="450" r="90" fill="#3f8a3f"/>
+    <g fill="#ffd447"><circle cx="600" cy="430" r="8"/><circle cx="660" cy="410" r="8"/><circle cx="640" cy="470" r="8"/><circle cx="690" cy="450" r="7"/></g>
+    <rect x="1700" y="480" width="30" height="190" fill="#6b4a2a"/><circle cx="1715" cy="460" r="85" fill="#3f8a3f"/>
+  </g>
+  <!-- feast pots -->
+  <g fill="#b85a2a"><ellipse cx="900" cy="660" rx="40" ry="30"/><ellipse cx="980" cy="670" rx="34" ry="26"/></g>
+  <g fill="#fff3c0"><ellipse cx="900" cy="636" rx="34" ry="8"/><ellipse cx="980" cy="648" rx="28" ry="7"/></g>
+  <!-- grass tufts -->
+  <g fill="#5f9a3a"><path d="M300 980 l10 -40 l10 40 z"/><path d="M1200 1000 l10 -40 l10 40 z"/><path d="M1600 960 l10 -40 l10 40 z"/></g>
+</svg>

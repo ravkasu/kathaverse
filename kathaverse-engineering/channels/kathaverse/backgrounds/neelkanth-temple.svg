@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Illustration inspired by Neelkanth Mahadev temple near Rishikesh: a colourful carved tower among forested Garhwal hills, saffron-clad Kanwar pilgrims. Not a photo. -->
+  <defs>
+    <linearGradient id="nk-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fd0f5"/>
+      <stop offset="100%" stop-color="#e6f6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#nk-sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="140" rx="160" ry="36"/><ellipse cx="1550" cy="120" rx="180" ry="40"/></g>
+  <!-- far hills -->
+  <path d="M0 520 Q250 330 520 420 Q760 300 1000 400 Q1250 290 1500 390 Q1750 320 1920 430 L1920 760 L0 760 Z" fill="#7fae8a"/>
+  <!-- near forested hills -->
+  <path d="M0 620 Q300 470 620 560 Q900 480 1200 560 Q1500 470 1920 580 L1920 800 L0 800 Z" fill="#3f7a45"/>
+  <g fill="#2f6a38">
+    <circle cx="120" cy="590" r="40"/><circle cx="220" cy="560" r="44"/><circle cx="380" cy="545" r="40"/><circle cx="520" cy="560" r="38"/>
+    <circle cx="1300" cy="545" r="40"/><circle cx="1450" cy="520" r="44"/><circle cx="1600" cy="540" r="40"/><circle cx="1760" cy="560" r="42"/>
+  </g>
+  <!-- temple: courtyard wall -->
+  <rect x="660" y="640" width="600" height="110" fill="#f5e6c8"/>
+  <path d="M660 640 L1260 640" stroke="#d7263d" stroke-width="10"/>
+  <!-- tall carved tower, colourful bands -->
+  <path d="M820 640 L860 300 L1060 300 L1100 640 Z" fill="#ffd9a0"/>
+  <g>
+    <rect x="852" y="580" width="216" height="40" fill="#ff8c1a"/>
+    <rect x="860" y="520" width="200" height="40" fill="#3fa0d8"/>
+    <rect x="866" y="460" width="188" height="40" fill="#d7263d"/>
+    <rect x="872" y="400" width="176" height="40" fill="#3f9a4a"/>
+    <rect x="878" y="340" width="164" height="40" fill="#ffb84d"/>
+  </g>
+  <!-- tiny carved figures (the churning) on the bands -->
+  <g fill="#fff6ea">
+    <circle cx="890" cy="540" r="9"/><circle cx="930" cy="540" r="9"/><circle cx="990" cy="540" r="9"/><circle cx="1030" cy="540" r="9"/>
+    <circle cx="900" cy="480" r="8"/><circle cx="960" cy="480" r="10"/><circle cx="1020" cy="480" r="8"/>
+  </g>
+  <path d="M880 600 Q960 570 1040 600" stroke="#3f9a4a" stroke-width="8" fill="none"/>
+  <!-- top: blue Shiva figure motif + kalash + flag -->
+  <path d="M860 300 Q960 230 1060 300 Z" fill="#ff8c1a"/>
+  <circle cx="960" cy="265" r="16" fill="#5a8bcb"/>
+  <path d="M960 238 L960 200" stroke="#7a4520" stroke-width="5"/>
+  <ellipse cx="960" cy="236" rx="14" ry="9" fill="#ffd447"/>
+  <path d="M960 200 L1010 214 L960 228 Z" fill="#ff6a00"/>
+  <!-- entrance -->
+  <path d="M920 750 L920 670 Q960 630 1000 670 L1000 750 Z" fill="#7a3f22"/>
+  <!-- bells along wall -->
+  <g fill="#ffd447" stroke="#b5791a" stroke-width="2">
+    <path d="M700 660 l12 0 l4 20 l-20 0 z"/><path d="M760 660 l12 0 l4 20 l-20 0 z"/><path d="M1150 660 l12 0 l4 20 l-20 0 z"/><path d="M1210 660 l12 0 l4 20 l-20 0 z"/>
+  </g>
+  <!-- path -->
+  <path d="M0 860 Q960 790 1920 860 L1920 1080 L0 1080 Z" fill="#c8b28a"/>
+  <path d="M0 800 L1920 800 L1920 870 Q960 800 0 870 Z" fill="#5f8a3a"/>
+  <!-- Kanwar pilgrims in saffron carrying pots on a pole -->
+  <g>
+    <g transform="translate(360 900)">
+      <circle cy="-70" r="15" fill="#a86f45"/><rect x="-16" y="-55" width="32" height="56" rx="8" fill="#ff8c1a"/>
+      <path d="M-60 -60 L60 -60" stroke="#7a4520" stroke-width="5"/><circle cx="-60" cy="-48" r="12" fill="#d79a1e"/><circle cx="60" cy="-48" r="12" fill="#d79a1e"/>
+    </g>
+    <g transform="translate(1540 910)">
+      <circle cy="-70" r="15" fill="#a86f45"/><rect x="-16" y="-55" width="32" height="56" rx="8" fill="#ff8c1a"/>
+      <path d="M-60 -60 L60 -60" stroke="#7a4520" stroke-width="5"/><circle cx="-60" cy="-48" r="12" fill="#d79a1e"/><circle cx="60" cy="-48" r="12" fill="#d79a1e"/>
+    </g>
+  </g>
+</svg>

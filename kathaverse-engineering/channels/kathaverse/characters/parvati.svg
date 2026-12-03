@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+  <!-- Goddess Parvati, seated on a lotus, red saree with gold border. Drawn with respect. -->
+  <defs>
+    <linearGradient id="p-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+    <linearGradient id="p-saree" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d81e3c"/>
+      <stop offset="100%" stop-color="#a8102a"/>
+    </linearGradient>
+    <linearGradient id="p-lotus" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc2d4"/>
+      <stop offset="100%" stop-color="#f07aa0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- lotus seat -->
+  <g fill="url(#p-lotus)" stroke="#fff0f5" stroke-width="3">
+    <path d="M60 650 Q120 590 210 620 Q150 670 60 650 Z"/>
+    <path d="M640 650 Q580 590 490 620 Q550 670 640 650 Z"/>
+    <path d="M150 660 Q230 580 330 625 Q240 690 150 660 Z"/>
+    <path d="M550 660 Q470 580 370 625 Q460 690 550 660 Z"/>
+    <path d="M260 670 Q350 590 440 670 Q350 700 260 670 Z"/>
+  </g>
+
+  <!-- hair behind -->
+  <path d="M270 190 Q240 320 260 400 L300 380 Q285 300 300 220 Z" fill="#1d1410"/>
+  <path d="M430 190 Q460 320 440 400 L400 380 Q415 300 400 220 Z" fill="#1d1410"/>
+
+  <!-- saree over crossed legs -->
+  <path d="M140 570 Q350 500 560 570 Q590 630 530 650 L170 650 Q110 630 140 570 Z" fill="url(#p-saree)"/>
+  <path d="M150 625 Q350 655 550 625 L540 650 L160 650 Z" fill="url(#p-gold)"/>
+  <path d="M250 560 Q260 600 240 640 M450 560 Q440 600 460 640 M350 540 L350 640" stroke="#8e0c22" stroke-width="5" fill="none"/>
+
+  <!-- torso: green blouse + saree -->
+  <path d="M250 330 Q350 300 450 330 L465 545 Q350 570 235 545 Z" fill="#e0a072"/>
+  <path d="M255 335 Q350 310 445 335 L448 420 Q350 440 252 420 Z" fill="#1f8a5a"/>
+  <!-- pallu across body -->
+  <path d="M410 325 L455 335 L470 550 Q400 560 300 560 Z" fill="url(#p-saree)"/>
+  <path d="M410 325 L425 328 L318 560 L300 560 Z" fill="url(#p-gold)"/>
+  <path d="M230 470 Q350 500 300 560 L236 548 Z" fill="url(#p-saree)"/>
+
+  <!-- necklace -->
+  <path d="M290 340 Q350 400 410 340" stroke="url(#p-gold)" stroke-width="10" fill="none"/>
+  <path d="M300 345 Q350 420 400 345" stroke="url(#p-gold)" stroke-width="5" fill="none"/>
+  <circle cx="350" cy="384" r="10" fill="#1f8a5a" stroke="#ffd447" stroke-width="3"/>
+
+  <!-- arm in blessing (viewer left) -->
+  <path d="M258 345 Q185 430 212 468" stroke="#e0a072" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <path d="M212 468 Q236 440 232 384" stroke="#e0a072" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <rect x="214" y="398" width="36" height="9" rx="4" fill="url(#p-gold)"/>
+  <rect x="214" y="410" width="36" height="7" rx="3" fill="#d81e3c"/>
+  <ellipse cx="232" cy="356" rx="24" ry="30" fill="#e0a072"/>
+  <path d="M217 340 L215 318 M229 334 L229 312 M240 334 L242 314 M251 346 L260 332" stroke="#e0a072" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="232" cy="360" r="6" fill="#d81e3c"/>
+
+  <!-- arm in lap holding a lotus (viewer right) -->
+  <path d="M444 345 Q500 430 460 520" stroke="#e0a072" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="460" y="470" width="36" height="9" rx="4" fill="url(#p-gold)" transform="rotate(25 478 474)"/>
+  <circle cx="455" cy="530" r="22" fill="#d79064"/>
+  <g fill="url(#p-lotus)" stroke="#fff0f5" stroke-width="2">
+    <path d="M455 470 Q475 495 455 515 Q435 495 455 470 Z"/>
+    <path d="M455 515 Q425 505 420 480 Q445 488 455 515 Z"/>
+    <path d="M455 515 Q485 505 490 480 Q465 488 455 515 Z"/>
+  </g>
+
+  <!-- neck -->
+  <rect x="332" y="278" width="36" height="50" rx="12" fill="#d79064"/>
+
+  <!-- head -->
+  <ellipse cx="350" cy="215" rx="82" ry="90" fill="#e0a072"/>
+  <!-- hair -->
+  <path d="M268 210 Q262 128 350 122 Q438 128 432 210 Q420 160 350 152 Q280 160 268 210 Z" fill="#1d1410"/>
+  <!-- crown -->
+  <path d="M285 150 Q350 128 415 150 L402 100 Q350 82 298 100 Z" fill="url(#p-gold)"/>
+  <path d="M350 40 L370 92 Q350 104 330 92 Z" fill="url(#p-gold)"/>
+  <circle cx="350" cy="122" r="10" fill="#d81e3c" stroke="#fff3c0" stroke-width="3"/>
+  <!-- maang tikka -->
+  <path d="M350 152 L350 168" stroke="url(#p-gold)" stroke-width="3"/>
+  <circle cx="350" cy="172" r="6" fill="url(#p-gold)"/>
+  <!-- jhumka earrings -->
+  <path d="M268 240 L268 262" stroke="url(#p-gold)" stroke-width="3"/>
+  <path d="M256 262 Q268 250 280 262 L276 276 L260 276 Z" fill="url(#p-gold)"/>
+  <path d="M432 240 L432 262" stroke="url(#p-gold)" stroke-width="3"/>
+  <path d="M420 262 Q432 250 444 262 L440 276 L424 276 Z" fill="url(#p-gold)"/>
+
+  <!-- bindi -->
+  <circle cx="350" cy="196" r="7" fill="#d81e3c"/>
+
+  <!-- eyebrows -->
+  <path d="M298 206 Q316 197 334 204" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M366 204 Q384 197 402 206" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <g id="eyes-open">
+    <path d="M298 228 Q316 212 336 228 Q316 240 298 228 Z" fill="#fff"/>
+    <path d="M364 228 Q384 212 402 228 Q384 240 364 228 Z" fill="#fff"/>
+    <circle cx="318" cy="228" r="8" fill="#2a1a10"/>
+    <circle cx="383" cy="228" r="8" fill="#2a1a10"/>
+    <circle cx="321" cy="225" r="3" fill="#fff"/>
+    <circle cx="386" cy="225" r="3" fill="#fff"/>
+    <path d="M294 226 Q316 210 338 226 L342 222" stroke="#1d1410" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M362 222 L366 226 Q384 210 406 226" stroke="#1d1410" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M298 230 Q316 240 336 230" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M364 230 Q384 240 402 230" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <path d="M350 238 Q344 254 352 258" stroke="#b0703f" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- nose ring -->
+  <circle cx="340" cy="258" r="7" fill="none" stroke="url(#p-gold)" stroke-width="3"/>
+  <ellipse cx="300" cy="258" rx="14" ry="8" fill="#e07a5f" opacity="0.35"/>
+  <ellipse cx="400" cy="258" rx="14" ry="8" fill="#e07a5f" opacity="0.35"/>
+
+  <g id="mouth-open">
+    <path d="M334 274 Q350 296 366 274 Q350 280 334 274 Z" fill="#8e1a2a"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M334 276 Q350 288 366 276" stroke="#b0263a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

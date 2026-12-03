@@ -1,0 +1,773 @@
+{
+  "id": "ep07-krishna-arjuna-gita",
+  "series": "Kathaverse",
+  "episode": 7,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-28",
+  "topic": "What Krishna told Arjuna on the battlefield of Kurukshetra: the story of the Bhagavad Gita",
+  "angle": "Before the Kurukshetra war, Arjuna sees his grandfather, teacher and cousins on the other side, drops his bow and refuses to fight. His charioteer Krishna teaches him: don't run from your duty, do your best and don't worry about the result. Krishna shows his cosmic form, Arjuna's doubts go, and Krishna's words become the Bhagavad Gita. Ends at Jyotisar, Kurukshetra, for Gita Jayanti. No fighting is shown.",
+  "moral": "When you're confused, talk to someone wise. Do your best, and don't worry so much about the result.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "krishna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-8%"
+    },
+    "arjuna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+6Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "gentle indian flute, calm, devotional",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "arjuna",
+    "arjuna-sad",
+    "krishna-sarathi",
+    "vishvarupa",
+    "bow",
+    "chariot-krishna-arjuna"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "chariot-krishna-arjuna",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "In the middle of a battlefield, the greatest archer in the world put down his bow.",
+        "And what Krishna told him next became the Bhagavad Gita!"
+      ],
+      "on_screen_text": [
+        "What did Krishna tell Arjuna? 🏹"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 7: What Did Krishna Tell Arjuna?"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 18,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! My grandma reads a little book every morning, the Bhagavad Gita. She says Krishna spoke it on a battlefield! Why there?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Let's find out. Diya, take us to Kurukshetra!"
+        }
+      ],
+      "on_screen_text": [
+        "A book from a battlefield? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-kurukshetra",
+      "duration": 26,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "chariot-krishna-arjuna",
+          "x": 0.6,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, two families of cousins, the Pandavas and the Kauravas, both wanted the same kingdom. The Kauravas would not share even five small villages.",
+        "So at last, both armies met on a wide field called Kurukshetra."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Whoa, so many flags! And look, that chariot has Hanuman on its flag!"
+        }
+      ],
+      "on_screen_text": [
+        "📍 Kurukshetra"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "id": "s06-charioteer",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "arjuna",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.64,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "That was the chariot of Arjuna, the best archer of the Pandavas. And driving his chariot was none other than Lord Krishna himself!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "Krishna, take my chariot to the middle, between the two armies. I want to see who I must face."
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Arjuna and his charioteer, Krishna"
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-arjuna-sees",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.38,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "arjuna-sad",
+          "x": 0.38,
+          "motion": "sway"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.66,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "But when Arjuna looked across, he saw his grandfather Bhishma, his teacher Drona, and his own cousins."
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "Krishna, they are my family and my teachers. How can I fight them? I can't do this."
+        }
+      ],
+      "on_screen_text": [
+        "😟 Arjuna's big doubt"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s08-krishna-speaks",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.62,
+        "y": 0.45
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "arjuna-sad",
+          "x": 0.32,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "bow",
+          "x": 0.4,
+          "y": 0.95,
+          "motion": "fade-in",
+          "start": 0.5
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.64,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Arjuna put down his bow. He felt sad and confused. Then Krishna smiled, and began to speak."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Arjuna, doing the right thing is not always easy. But when it is your duty, don't run away from it."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Don't run from what is right"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.5
+        },
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s09-do-your-best",
+      "duration": 22,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.62,
+        "y": 0.42
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        },
+        {
+          "id": "arjuna-sad",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.64,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Do your work with all your heart. But don't worry about the result. That is not in your hands."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So... I should do my best in my exam, and not keep worrying about the marks?"
+        }
+      ],
+      "narration": [
+        "Yes! This is one of the most famous teachings of the Gita."
+      ],
+      "narration_after": false,
+      "on_screen_text": [
+        "✨ Do your best. Don't worry about the result."
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s10-vishvarupa",
+      "duration": 24,
+      "background": "cosmic-sky",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishvarupa",
+          "x": 0.56,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "arjuna-sad",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then Krishna showed Arjuna his Vishvarupa, his cosmic form. Inside him were the sun, the moon, the stars, and the whole universe!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "Now I understand. You are in everything, Krishna!"
+        }
+      ],
+      "on_screen_text": [
+        "🌌 Vishvarupa: the cosmic form"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 0.5
+        },
+        {
+          "name": "sparkle",
+          "at": 3.0
+        },
+        {
+          "name": "bell",
+          "at": 7.0
+        }
+      ]
+    },
+    {
+      "id": "s11-stands-up",
+      "duration": 24,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "arjuna",
+          "x": 0.36,
+          "motion": "hop"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.64,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "My doubts are gone, Krishna. I will do my duty."
+        }
+      ],
+      "narration": [
+        "Arjuna stood up and picked up his bow again. And all of Krishna's words became a book of seven hundred verses: the Bhagavad Gita, the Song of God."
+      ],
+      "narration_after": true,
+      "on_screen_text": [
+        "📖 Bhagavad Gita: 700 verses, 18 chapters"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s12-real-place",
+      "duration": 30,
+      "background": "jyotisar",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can visit the place where people believe this happened! Jyotisar, in Kurukshetra, in Haryana.",
+        "An old banyan tree stands here. People say it grew from the very tree that saw Krishna teach Arjuna.",
+        "And every year on Gita Jayanti, the Gita's birthday, people from all over the world come to Kurukshetra to celebrate."
+      ],
+      "on_screen_text": [
+        "📍 Jyotisar, Kurukshetra, Haryana",
+        "🎉 Gita Jayanti: the Gita's birthday"
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": 2.0
+        },
+        {
+          "name": "birds",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s13-moral",
+      "duration": 24,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "When Arjuna was confused, he didn't run away. He talked to his wise friend, Krishna."
+        },
+        {
+          "speaker": "kavi",
+          "text": "And Krishna's advice works for us too. Do your best, and don't worry so much about the result!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Do your best, don't worry about the result"
+      ]
+    },
+    {
+      "id": "s14-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Krishna! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "What did Krishna tell Arjuna?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-kurukshetra",
+      "title": "Two armies at Kurukshetra"
+    },
+    {
+      "scene": "s07-arjuna-sees",
+      "title": "Arjuna puts down his bow"
+    },
+    {
+      "scene": "s08-krishna-speaks",
+      "title": "Krishna's teaching"
+    },
+    {
+      "scene": "s10-vishvarupa",
+      "title": "The cosmic form"
+    },
+    {
+      "scene": "s11-stands-up",
+      "title": "The Bhagavad Gita"
+    },
+    {
+      "scene": "s12-real-place",
+      "title": "Jyotisar, Kurukshetra"
+    },
+    {
+      "scene": "s13-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep07-short-1-dropped-bow",
+      "parts": [
+        {
+          "scene": "s07-arjuna-sees",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s08-krishna-speaks",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The greatest archer put DOWN his bow 🏹",
+      "title": "Why did Arjuna put down his bow? 🏹 #Shorts",
+      "description": "On the battlefield of Kurukshetra, Arjuna saw his grandfather, his teacher and his cousins on the other side... and put down his bow. Then Krishna began to speak. 🙏\n\n▶ Full story: Kathaverse Episode 7 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Arjuna #BhagavadGita #Shorts",
+      "tags": [
+        "arjuna drops bow",
+        "krishna arjuna story",
+        "bhagavad gita story",
+        "kurukshetra",
+        "mahabharata for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep07-short-2-do-your-best",
+      "parts": [
+        {
+          "scene": "s09-do-your-best",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Krishna's advice for every exam 📝",
+      "title": "Krishna's best advice for exams 📝 Bhagavad Gita #Shorts",
+      "description": "\"Do your work with all your heart, but don't worry about the result.\" One of the most famous teachings of the Bhagavad Gita, and it works for exams too! ✨\n\n▶ Full story: Kathaverse Episode 7 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #BhagavadGita #Krishna #GitaJayanti #Shorts",
+      "tags": [
+        "bhagavad gita teaching",
+        "karma yoga for kids",
+        "krishna advice",
+        "gita jayanti",
+        "exam motivation",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep07-short-3-cosmic-form",
+      "parts": [
+        {
+          "scene": "s10-vishvarupa",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Krishna showed the WHOLE universe 🌌",
+      "title": "Krishna showed Arjuna the WHOLE universe 🌌 Vishvarupa #Shorts",
+      "description": "On the battlefield, Krishna showed Arjuna his Vishvarupa, his cosmic form, with the sun, the moon and the stars inside him! 🌌\n\n▶ Full story: Kathaverse Episode 7 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Vishvarupa #Krishna #BhagavadGita #Shorts",
+      "tags": [
+        "vishvarupa",
+        "krishna cosmic form",
+        "virat roop",
+        "bhagavad gita",
+        "krishna arjuna",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep07-short-4-jyotisar",
+      "parts": [
+        {
+          "scene": "s11-stands-up",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s12-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The tree that heard the Gita 🌳",
+      "title": "The REAL place where Krishna gave the Gita 📍 Jyotisar #Shorts",
+      "description": "Jyotisar in Kurukshetra, Haryana, is where people believe Krishna taught Arjuna the Bhagavad Gita. The old banyan tree there is said to have grown from the very tree that saw it! 🌳\n\n▶ Full story: Kathaverse Episode 7 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Jyotisar #Kurukshetra #GitaJayanti #Shorts",
+      "tags": [
+        "jyotisar kurukshetra",
+        "where gita was spoken",
+        "gita jayanti",
+        "kurukshetra temple",
+        "haryana tourism",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "What Did Krishna Tell Arjuna? 🏹 | The Bhagavad Gita Story | Kathaverse Episode 7",
+  "thumbnail_text": "WHAT DID HE SAY?!",
+  "thumbnail": {
+    "background": "kurukshetra-dawn",
+    "text": "WHAT DID KRISHNA SAY?! 🏹",
+    "characters": [
+      {
+        "id": "arjuna-sad",
+        "x": 0.3,
+        "height": 0.55,
+        "bottom": 1.02
+      },
+      {
+        "id": "krishna-sarathi",
+        "x": 0.68,
+        "height": 0.62,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "What did Krishna tell Arjuna in the middle of a battlefield? 🏹\n\nIn Episode 7 of Kathaverse, Kavi's magic diya takes him to Kurukshetra. Two armies stand ready, and Arjuna, the greatest archer, sees his grandfather, his teacher and his cousins on the other side. He puts down his bow. Then his charioteer, Lord Krishna, teaches him: don't run away from what is right, and do your best without worrying about the result. Krishna shows his cosmic form, Arjuna's doubts disappear, and Krishna's words become the Bhagavad Gita. Then we visit Jyotisar in Kurukshetra, where people believe it all happened.\n\n💛 Today's lesson: when you're confused, talk to someone wise. Do your best, and don't worry so much about the result.\n\n📍 Jyotisar, Kurukshetra, Haryana. Gita Jayanti, the Gita's birthday, is celebrated every year in the month of Margashirsha (November-December).\n\n⏱️ Chapters\n0:00 What did Krishna tell Arjuna?\n\nThis is a simple retelling for children of the Bhagavad Gita, part of the Mahabharata. No fighting is shown.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #BhagavadGita #Krishna #Arjuna #GitaJayanti #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "bhagavad gita story",
+    "krishna arjuna",
+    "what krishna told arjuna",
+    "gita jayanti",
+    "kurukshetra",
+    "jyotisar",
+    "vishvarupa",
+    "mahabharata for kids",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "The Bhagavad Gita: Krishna, as Arjuna's charioteer, teaches him at Kurukshetra when he refuses to fight his relatives and teachers; 700 verses in 18 chapters; part of the Mahabharata (Bhishma Parva); teaching on action without attachment to results (2.47); the Vishvarupa in chapter 11",
+      "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+    },
+    {
+      "claim": "Arjuna's flag bore Hanuman (Kapidhvaja); his chariot was drawn by white horses",
+      "url": "https://en.wikipedia.org/wiki/Arjuna"
+    },
+    {
+      "claim": "The Pandavas asked for only five villages and Duryodhana refused",
+      "url": "https://en.wikipedia.org/wiki/Kurukshetra_War"
+    },
+    {
+      "claim": "Jyotisar, Kurukshetra, Haryana: banyan tree believed to be an offshoot of the tree under which the Gita was delivered",
+      "url": "https://en.wikipedia.org/wiki/Jyotisar"
+    },
+    {
+      "claim": "Gita Jayanti on Shukla Ekadashi of Margashirsha; International Gita Mahotsav at Kurukshetra",
+      "url": "https://en.wikipedia.org/wiki/Gita_Jayanti"
+    }
+  ],
+  "notes_for_reviewer": [
+    "No fighting is shown. The story stops when Arjuna picks up his bow again; the war itself is not described.",
+    "The two lessons are kept simple for children: don't run from what is right, and do your best without worrying about results (Gita 2.47).",
+    "Kavi's exam line links the teaching to children's lives; it is presented as Kavi's own understanding.",
+    "Krishna's cosmic form is drawn as a gentle glowing figure with many arms and stars inside, not frightening."
+  ]
+}

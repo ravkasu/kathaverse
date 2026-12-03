@@ -1,0 +1,208 @@
+{
+  "id": "char-dham-in-60s",
+  "format": "short",
+  "topic": "char dham yatra",
+  "angle": "A complete, factual 60-second guide: route order, what each shrine is, altitude, how you reach it, one surprising fact each, and when to go. Ends with a timely note that all four are closed for winter right now.",
+  "language": "en",
+  "hook": "Char Dham Yatra in 60 seconds",
+  "voice": false,
+  "music_mood": "calm devotional, soft flute or santoor, no vocals",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "Char Dham Yatra",
+        "in 60 seconds 🛕"
+      ],
+      "footage_query": [
+        "kedarnath temple",
+        "himalaya temple snow",
+        "himalayan mountains aerial"
+      ]
+    },
+    {
+      "id": "route",
+      "duration": 6,
+      "heading": "The route",
+      "on_screen_text": [
+        "4 shrines in Uttarakhand",
+        "Yamunotri → Gangotri",
+        "→ Kedarnath → Badrinath",
+        "Done west to east, in this order"
+      ],
+      "footage_query": [
+        "himalayan mountain road",
+        "uttarakhand road mountains",
+        "winding mountain road india"
+      ]
+    },
+    {
+      "id": "yamunotri",
+      "duration": 9,
+      "heading": "1. Yamunotri",
+      "on_screen_text": [
+        "1. YAMUNOTRI · Goddess Yamuna",
+        "3,293 m · 6 km trek from Janki Chatti",
+        "Pilgrims cook rice in the",
+        "Surya Kund hot spring ♨️"
+      ],
+      "footage_query": [
+        "yamunotri",
+        "hot spring mountains",
+        "himalayan river valley"
+      ],
+      "photo_query": {
+        "query": "Yamunotri Temple",
+        "must_contain": "yamunotri"
+      }
+    },
+    {
+      "id": "gangotri",
+      "duration": 9,
+      "heading": "2. Gangotri",
+      "on_screen_text": [
+        "2. GANGOTRI · Goddess Ganga",
+        "3,415 m · reachable by road",
+        "The Ganga actually starts 19 km away",
+        "at the Gaumukh glacier 🧊"
+      ],
+      "footage_query": [
+        "gangotri",
+        "ganga river mountains",
+        "glacier river himalaya"
+      ],
+      "photo_query": {
+        "query": "Gangotri Temple",
+        "must_contain": "gangotri",
+        "pin": "Gangotri temple 2007.jpg"
+      }
+    },
+    {
+      "id": "kedarnath",
+      "duration": 9.5,
+      "heading": "3. Kedarnath",
+      "on_screen_text": [
+        "3. KEDARNATH · Lord Shiva",
+        "One of 12 Jyotirlingas · 3,583 m",
+        "16 km trek from Gaurikund",
+        "In 2013 a giant rock shielded it from the flood"
+      ],
+      "footage_query": [
+        "kedarnath",
+        "shiva temple himalaya",
+        "stone temple snow mountains"
+      ],
+      "photo_query": {
+        "query": "Kedarnath Temple",
+        "must_contain": "kedarnath"
+      }
+    },
+    {
+      "id": "badrinath",
+      "duration": 9,
+      "heading": "4. Badrinath",
+      "on_screen_text": [
+        "4. BADRINATH · Lord Vishnu",
+        "3,300 m · on the Alaknanda river",
+        "The only shrine in BOTH",
+        "Char Dhams of India 🇮🇳"
+      ],
+      "footage_query": [
+        "badrinath temple",
+        "colorful temple mountains",
+        "alaknanda river"
+      ],
+      "photo_query": {
+        "query": "Badrinath Temple",
+        "must_contain": "badrinath",
+        "pin": "Badrinath Temple, Uttarakhand (Photo- Vishwanath Negi).jpg"
+      }
+    },
+    {
+      "id": "when",
+      "duration": 7.5,
+      "heading": "When to go",
+      "on_screen_text": [
+        "Open: April/May → Oct/Nov",
+        "Best: May–June & Sept–Oct",
+        "Avoid July–Aug (landslides)",
+        "Online registration is mandatory"
+      ],
+      "footage_query": [
+        "pilgrims walking mountains",
+        "trekking himalaya",
+        "mountain trail india"
+      ]
+    },
+    {
+      "id": "winter",
+      "duration": 5.5,
+      "heading": "Right now",
+      "on_screen_text": [
+        "Right now all 4 are closed ❄️",
+        "Reopening April–May 2027",
+        "Save this for your yatra 🙏"
+      ],
+      "footage_query": [
+        "snow covered temple",
+        "snowfall himalaya",
+        "snow mountains night"
+      ]
+    }
+  ],
+  "title": "Char Dham Yatra in 60 Seconds 🛕 Yamunotri, Gangotri, Kedarnath, Badrinath",
+  "description": "The complete Char Dham Yatra in 60 seconds: the route, what each shrine is, how high it is, how you reach it, and the best time to go.\n\n🛕 The route (west to east)\n1. Yamunotri: Goddess Yamuna, 3,293 m, 6 km trek from Janki Chatti. Pilgrims cook rice in the Surya Kund hot spring.\n2. Gangotri: Goddess Ganga, 3,415 m, reachable by road. The river's real source is the Gaumukh glacier, 19 km upstream.\n3. Kedarnath: Lord Shiva, one of the 12 Jyotirlingas, 3,583 m, 16 km trek from Gaurikund. In the 2013 flood a huge boulder (Bhim Shila) stopped behind the temple and shielded it.\n4. Badrinath: Lord Vishnu, about 3,300 m on the Alaknanda river. The only shrine that is part of both the Chota Char Dham and India's original Char Dham.\n\n📅 When to go\nThe temples open around April/May and close around Oct/Nov. May–June and September–October are the best months; July–August brings monsoon landslides.\nRegistration is mandatory: https://registrationandtouristcare.uk.gov.in\n\n❄️ All four shrines are closed for winter right now and reopen around April–May 2027. Opening dates are announced in early spring.\n\nSave this for your yatra and tell us in the comments which dham you're visiting first 🙏\n\n#CharDham #CharDhamYatra #Kedarnath #Badrinath #Shorts",
+  "tags": [
+    "char dham yatra",
+    "char dham",
+    "kedarnath",
+    "badrinath",
+    "gangotri",
+    "yamunotri",
+    "uttarakhand",
+    "char dham yatra 2027",
+    "kedarnath yatra",
+    "himalayan temples",
+    "india travel",
+    "pilgrimage india"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Chota Char Dham: Yamunotri, Gangotri, Kedarnath, Badrinath, visited west to east",
+      "url": "https://en.wikipedia.org/wiki/Chota_Char_Dham"
+    },
+    {
+      "claim": "Yamunotri 3,293 m, ~6 km trek from Janki Chatti, Surya Kund hot spring used to cook rice",
+      "url": "https://en.wikipedia.org/wiki/Yamunotri"
+    },
+    {
+      "claim": "Gangotri 3,415 m; Gaumukh glacier source ~19 km away",
+      "url": "https://en.wikipedia.org/wiki/Gangotri"
+    },
+    {
+      "claim": "Kedarnath 3,583 m, Jyotirlinga, 16 km trek from Gaurikund, 2013 flood boulder",
+      "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+    },
+    {
+      "claim": "Badrinath on the Alaknanda; part of both Char Dham circuits",
+      "url": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+    },
+    {
+      "claim": "Mandatory online pilgrim registration",
+      "url": "https://registrationandtouristcare.uk.gov.in"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Altitudes are the commonly cited figures from the sources above; Badrinath is often quoted between 3,100 and 3,300 m.",
+    "The Kedarnath trek is 16-18 km depending on the source after the 2013 route change; 16 km is the most common figure.",
+    "Check that the 2027 reopening window is still right if this goes out after January (dates are announced on Basant Panchami and Maha Shivratri).",
+    "Stock footage of these exact shrines may be scarce on Pexels/Pixabay. If a clip isn't really the named shrine, the text must not say it is; the media step will flag generic clips. Your own clips of any of the four would make this much stronger.",
+    "Yamunotri has no freely licensed real photo (all Commons photos are CC BY-SA), so it uses representative mountain-spring footage."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3"
+}

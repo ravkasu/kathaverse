@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Yama, lord of time: dark green skin, deep red dhoti, gold crown, holding his rope noose and mace. Stern, not scary for kids. -->
+  <defs><linearGradient id="yam-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient></defs>
+  <ellipse cx="300" cy="868" rx="160" ry="16" fill="#000" opacity="0.12"/>
+
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#3f6e5a"/>
+  <path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#3f6e5a"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#335a4a"/><ellipse cx="338" cy="850" rx="30" ry="12" fill="#335a4a"/>
+  <path d="M210 470 Q300 455 390 470 L410 800 Q300 815 190 800 Z" fill="#b0263a"/>
+  <path d="M192 780 Q300 796 408 780 L410 800 Q300 815 190 800 Z" fill="url(#yam-gold)"/>
+  <path d="M225 270 Q300 250 375 270 L388 480 Q300 494 212 480 Z" fill="#3f6e5a"/>
+  <path d="M258 280 Q300 330 342 280" stroke="url(#yam-gold)" stroke-width="12" fill="none"/>
+  <path d="M225 272 L262 266 L390 470 L360 484 Z" fill="#8e1a2a"/>
+  <path d="M208 466 Q300 486 392 466 L392 488 Q300 506 208 488 Z" fill="url(#yam-gold)"/>
+  <path d="M228 285 Q180 360 200 450" stroke="#3f6e5a" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <circle cx="202" cy="462" r="24" fill="#335a4a"/>
+  <path d="M372 285 Q440 320 450 250" stroke="#3f6e5a" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <circle cx="452" cy="240" r="24" fill="#335a4a"/>
+  <!-- the noose (pasha) -->
+  <path d="M452 240 Q500 300 480 380 Q440 450 470 520" stroke="#c9a36a" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <ellipse cx="470" cy="560" rx="44" ry="40" fill="none" stroke="#c9a36a" stroke-width="9"/>
+  <rect x="192" y="300" width="16" height="530" rx="7" fill="#5a3a20"/>
+  <circle cx="200" cy="292" r="30" fill="url(#yam-gold)"/>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#335a4a"/>
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#3f6e5a"/><ellipse cx="374" cy="170" rx="14" ry="20" fill="#3f6e5a"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#3f6e5a"/>
+  <path d="M226 155 Q230 100 300 96 Q370 100 374 155 Q360 120 300 118 Q240 120 226 155 Z" fill="#1d1410"/>
+  <path d="M232 112 Q300 92 368 112 L356 40 Q300 20 244 40 Z" fill="url(#yam-gold)"/>
+  <path d="M300 -10 L322 34 Q300 46 278 34 Z" fill="url(#yam-gold)"/>
+  <circle cx="300" cy="78" r="11" fill="#d7263d" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="262" cy="86" r="6" fill="#2e8b57"/><circle cx="338" cy="86" r="6" fill="#2e8b57"/>
+  <path d="M254 146 Q270 138 286 144" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 144 Q330 138 346 146" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="14" fill="#fff"/>
+    <circle cx="273" cy="167" r="8" fill="#1d1410"/><circle cx="333" cy="167" r="8" fill="#1d1410"/>
+    <circle cx="277" cy="161" r="4" fill="#fff"/><circle cx="337" cy="161" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M252 168 Q270 178 288 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M312 168 Q330 178 348 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 176 Q294 192 302 195" stroke="#335a4a" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M268 206 Q300 194 332 206 Q300 202 268 206 Z" fill="#1d1410"/>
+  <path d="M250 140 L288 150 M350 140 L312 150" stroke="#1d1410" stroke-width="9" stroke-linecap="round"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+
+</svg>

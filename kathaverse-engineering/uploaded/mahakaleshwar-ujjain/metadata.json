@@ -1,0 +1,46 @@
+{
+  "script_id": "mahakaleshwar-ujjain",
+  "format": "short",
+  "title": "Mahakaleshwar Ujjain 🔱 The Only South-Facing Jyotirlinga | Madhya Pradesh #Shorts",
+  "description": "Mahakaleshwar in Ujjain, on the banks of the Shipra river in Madhya Pradesh, is the only one of the 12 Jyotirlingas that faces south (Dakshinamukhi). Lord Shiva is worshipped here as Mahakal, the Lord of Time. Its Bhasma Aarti, offered in the early hours before dawn, is one of the most sought-after rituals in India and should be booked online in advance. Nearest airport: Indore. Ujjain is also one of the four cities that host the Kumbh Mela (Simhastha).\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Mahakaleshwar #HarHarMahadev #MadhyaPradesh #Shorts\n\nCredits:\n• Photo: Gyanendra_Singh_Chau…, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shri_Mahakaleshwar_Temple_Ujjain_-_panoramio.jpg)\n• Photo: Gyanendra_Singh_Chau…, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shri_Mahakaleshwar_Temple_Ujjain_-_panoramio_(2).jpg)\n• Photo: Gyanendra_Singh_Chau…, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shri_Mahakaleshwar_Temple_Ujjain_-_panoramio_(3).jpg)\n• Photo: Gyanendra_Singh_Chau…, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shri_Mahakaleshwar_Temple_Ujjain_-_panoramio_(4).jpg)\n• Photo: Sandeepkr04, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Mandir_in_Ujjain.jpg)\n• Music: Shiva Invocation II by inhaleexhalestudio (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "tags": [
+    "mahakaleshwar",
+    "mahakal",
+    "ujjain",
+    "bhasma aarti",
+    "mahakaleshwar jyotirlinga",
+    "madhya pradesh temple",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "duration": 32.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "music": {
+    "path": "/Users/ravindrakasukurthi/Desktop/freelances/youtube-automation-ch1/assets/music/inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "title": "Shiva Invocation II",
+    "artist": "inhaleexhalestudio",
+    "source": "https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/",
+    "license": "Pixabay Content License (not Content ID registered, checked 2026-11-24)"
+  },
+  "built_at": "2026-11-24T16:05:18+00:00",
+  "warnings": [
+    "No footage provider key set (PEXELS_API_KEY / PIXABAY_API_KEY in .env)",
+    "section 'close': no visual found for ['aarti india', 'diya lamp', 'temple bells india', 'shiva lingam', 'incense temple', 'oil lamp']",
+    "section 'fact': download failed (wikimedia 54786173): 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this messag",
+    "section 'fact': no visual left, reused a real photo from this video",
+    "section 'close': no visual left, reused a real photo from this video"
+  ],
+  "checks": []
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5fa8f0"/>
+      <stop offset="100%" stop-color="#cfe8ff"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dfe8f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- clouds -->
+  <g fill="#fff" opacity="0.9">
+    <ellipse cx="260" cy="170" rx="140" ry="40"/><ellipse cx="340" cy="140" rx="90" ry="45"/><ellipse cx="200" cy="150" rx="70" ry="35"/>
+    <ellipse cx="1560" cy="130" rx="160" ry="42"/><ellipse cx="1650" cy="100" rx="90" ry="45"/><ellipse cx="1480" cy="110" rx="70" ry="35"/>
+    <ellipse cx="1100" cy="230" rx="110" ry="28"/>
+  </g>
+  <!-- far ranges -->
+  <path d="M0 640 L200 470 L380 580 L560 440 L740 600 L880 520 L1040 610 L1180 470 L1360 590 L1540 450 L1720 580 L1920 500 L1920 760 L0 760 Z" fill="#a9c4e8"/>
+  <path d="M200 470 L260 520 L230 530 L200 500 L170 520 Z M560 440 L620 500 L580 505 L560 480 L530 495 Z M1540 450 L1600 505 L1560 510 L1540 485 L1510 500 Z" fill="#fff"/>
+  <!-- Kailash -->
+  <path d="M640 720 L960 230 L1280 720 Z" fill="#8fa9d4"/>
+  <path d="M960 230 L1280 720 L1040 720 Z" fill="#7690c2"/>
+  <path d="M960 230 L1050 360 L1010 380 L990 470 L950 380 L890 370 Z" fill="#fff"/>
+  <!-- snowy plateau (ground) -->
+  <path d="M0 740 Q480 690 960 720 Q1440 750 1920 700 L1920 1080 L0 1080 Z" fill="url(#snow)"/>
+  <path d="M0 860 Q500 820 1000 860 Q1500 900 1920 850" stroke="#c9d6ee" stroke-width="6" fill="none"/>
+  <!-- rocks -->
+  <path d="M60 820 Q90 740 170 750 Q230 760 250 830 Z" fill="#8a8f9e"/>
+  <path d="M90 770 Q130 745 170 752 Q140 770 90 770 Z" fill="#fff"/>
+  <path d="M1720 800 Q1760 740 1830 750 Q1880 770 1890 820 Z" fill="#8a8f9e"/>
+  <!-- small pine trees -->
+  <g fill="#3f7a5a">
+    <path d="M330 760 L360 690 L390 760 Z"/><path d="M335 730 L360 670 L385 730 Z"/>
+    <path d="M1600 750 L1630 680 L1660 750 Z"/><path d="M1605 720 L1630 660 L1655 720 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <!-- A glowing arrow flying right. -->
+  <path d="M20 60 L340 60" stroke="#fff3c0" stroke-width="22" stroke-linecap="round" opacity="0.35"/>
+  <path d="M40 60 L340 60" stroke="#8a5a2a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M330 38 L390 60 L330 82 Q342 60 330 38 Z" fill="#ffd447" stroke="#b5791a" stroke-width="3"/>
+  <path d="M40 60 L14 36 L70 60 L14 84 Z" fill="#d7263d"/>
+</svg>

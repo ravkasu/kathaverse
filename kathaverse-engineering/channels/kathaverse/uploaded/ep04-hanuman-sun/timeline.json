@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.418
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.418,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.418,
+    "duration": 18.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 34.418,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-morning",
+    "start": 41.418,
+    "duration": 22.0
+  },
+  {
+    "scene": "s06-the-mango",
+    "start": 63.418,
+    "duration": 19.072
+  },
+  {
+    "scene": "s07-the-leap",
+    "start": 82.49,
+    "duration": 16.0
+  },
+  {
+    "scene": "s08-surya",
+    "start": 98.49,
+    "duration": 18.0
+  },
+  {
+    "scene": "s09-indra",
+    "start": 116.49,
+    "duration": 22.0
+  },
+  {
+    "scene": "s10-the-fall",
+    "start": 138.49,
+    "duration": 16.0
+  },
+  {
+    "scene": "s11-wind-stops",
+    "start": 154.49,
+    "duration": 18.0
+  },
+  {
+    "scene": "s12-blessings",
+    "start": 172.49,
+    "duration": 24.0
+  },
+  {
+    "scene": "s13-name",
+    "start": 196.49,
+    "duration": 14.0
+  },
+  {
+    "scene": "s14-real-place",
+    "start": 210.49,
+    "duration": 28.0
+  },
+  {
+    "scene": "s15-moral",
+    "start": 238.49,
+    "duration": 24.0
+  },
+  {
+    "scene": "s16-outro",
+    "start": 262.49,
+    "duration": 14.0
+  }
+]

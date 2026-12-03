@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760">
+  <!-- The churning: Mount Mandara on Kurma the turtle's shell, with Vasuki the snake wrapped around it. Tail to the left, head to the right. -->
+  <defs>
+    <linearGradient id="md-rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fb86a"/>
+      <stop offset="60%" stop-color="#8a6a46"/>
+      <stop offset="100%" stop-color="#6e5238"/>
+    </linearGradient>
+    <linearGradient id="md-shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5fae7a"/>
+      <stop offset="100%" stop-color="#3a7a55"/>
+    </linearGradient>
+  </defs>
+  <!-- turtle shell under the mountain -->
+  <ellipse cx="800" cy="700" rx="300" ry="70" fill="url(#md-shell)"/>
+  <g stroke="#2a5a3a" stroke-width="6" fill="none"><path d="M620 690 Q700 650 800 650 Q900 650 980 690"/><path d="M800 650 L800 720"/><path d="M680 680 L700 730"/><path d="M920 680 L900 730"/></g>
+  <!-- mountain -->
+  <path d="M640 690 Q690 300 760 90 Q800 40 840 90 Q910 300 960 690 Z" fill="url(#md-rock)"/>
+  <g fill="#2f7a35"><circle cx="780" cy="120" r="26"/><circle cx="820" cy="140" r="22"/><circle cx="760" cy="200" r="20"/><circle cx="845" cy="230" r="22"/></g>
+  <g fill="#5a422c"><ellipse cx="740" cy="420" rx="30" ry="14"/><ellipse cx="860" cy="520" rx="34" ry="14"/></g>
+  <!-- Vasuki: back coils behind -->
+  <path d="M700 300 Q800 270 900 300" stroke="#2f7a45" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M680 480 Q800 450 920 480" stroke="#2f7a45" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <!-- front coils -->
+  <path d="M700 300 Q800 360 905 330" stroke="#4fa85a" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M680 480 Q800 540 925 510" stroke="#4fa85a" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M705 320 Q800 372 900 345 M685 500 Q800 552 920 525" stroke="#c8e6a0" stroke-width="6" stroke-dasharray="10 14" fill="none"/>
+  <!-- tail to the left (devas' side) -->
+  <path d="M700 300 Q500 360 300 420 Q150 460 40 430" stroke="#4fa85a" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M40 430 Q10 425 0 410" stroke="#4fa85a" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <!-- body to the right (asuras' side) -->
+  <path d="M925 510 Q1150 450 1350 430 Q1480 420 1530 400" stroke="#4fa85a" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M1300 440 Q1420 425 1520 405" stroke="#c8e6a0" stroke-width="6" stroke-dasharray="10 14" fill="none"/>
+  <!-- head (hood) -->
+  <path d="M1500 330 Q1560 300 1595 360 Q1600 420 1540 430 Q1490 420 1500 330 Z" fill="#3f9a4a"/>
+  <path d="M1520 350 Q1555 340 1575 370" stroke="#c8e6a0" stroke-width="5" fill="none"/>
+  <circle cx="1560" cy="385" r="7" fill="#ffd447"/><circle cx="1562" cy="384" r="3" fill="#1d1410"/>
+  <path d="M1592 405 l8 4 l-8 4" stroke="#d7263d" stroke-width="3" fill="none"/>
+</svg>

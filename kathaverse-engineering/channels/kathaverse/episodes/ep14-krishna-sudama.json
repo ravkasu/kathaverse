@@ -1,0 +1,717 @@
+{
+  "id": "ep14-krishna-sudama",
+  "series": "Kathaverse",
+  "episode": 14,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Krishna's best gift was a handful of rice: the friendship of Krishna and Sudama",
+  "angle": "Poor Sudama, Krishna's school friend from Sandipani's ashram, walks to Dwarka with a handful of flattened rice. Krishna runs out to hug him, washes his feet, and eats the rice with joy. Sudama forgets to ask for anything and returns to find his hut replaced by a house. Ends at Sudama Mandir, Porbandar, and Kuchela Dinam at Guruvayur.",
+  "moral": "The size of a gift doesn't matter, the love does. Never forget your true friends, rich or poor.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "krishna-sarathi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+4Hz",
+      "rate": "-3%"
+    },
+    "krishna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+28Hz",
+      "rate": "+0%"
+    },
+    "sudama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "-8%"
+    },
+    "sudama-young": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+22Hz",
+      "rate": "-5%"
+    },
+    "sudama-rich": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "-8%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "krishna",
+    "sudama-young",
+    "krishna-sarathi",
+    "sudama",
+    "sudama-rich",
+    "rice-bundle"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "dwarka-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "rice-bundle",
+          "x": 0.5,
+          "motion": "fade-in",
+          "y": 0.75,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A king with a golden palace, and his best gift ever was a handful of rice!",
+        "Who gave it to him?"
+      ],
+      "on_screen_text": [
+        "The king's BEST gift: some rice? 🍚"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 14: Krishna and Sudama"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! My best friend gave me half of his lunch today. It was only a little bit, but it made me so happy!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Paati says Lord Krishna had a friend who gave him a tiny gift too. Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "A tiny gift for a king? 🎁"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-friends",
+      "duration": 24,
+      "background": "vrindavan-village",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "sudama-young",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, when Krishna was a boy, he studied at the school of the guru Sandipani in Ujjain. His best friend there was a poor, gentle boy named Sudama."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Sudama, we'll always be friends, won't we?"
+        },
+        {
+          "speaker": "sudama-young",
+          "text": "Always, Krishna!"
+        }
+      ],
+      "on_screen_text": [
+        "🤝 Best friends"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-poor-home",
+      "duration": 26,
+      "background": "sudama-hut",
+      "camera_motion": "push-in",
+      "light": "dawn",
+      "characters": [
+        {
+          "id": "sudama",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Years passed. Krishna became the king of Dwarka. But Sudama stayed very, very poor. Some days his family had nothing to eat."
+      ],
+      "dialogue": [
+        {
+          "speaker": "sudama",
+          "text": "Krishna is a king now. Would he even remember me?"
+        }
+      ],
+      "on_screen_text": [
+        "🏚️ Sudama's little hut"
+      ]
+    },
+    {
+      "id": "s07-gift",
+      "duration": 24,
+      "background": "sudama-hut",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "light": "dawn",
+      "characters": [
+        {
+          "id": "sudama",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "rice-bundle",
+          "x": 0.6,
+          "motion": "idle",
+          "y": 0.84
+        }
+      ],
+      "narration": [
+        "His wife said, go and see your friend. But Sudama didn't want to go empty-handed. All they had was a little poha, flattened rice. So she tied a handful in an old cloth."
+      ],
+      "dialogue": [
+        {
+          "speaker": "sudama",
+          "text": "It's so small, for a king. But it's all we have."
+        }
+      ],
+      "on_screen_text": [
+        "🍚 A handful of poha"
+      ]
+    },
+    {
+      "id": "s08-dwarka",
+      "duration": 30,
+      "background": "dwarka-palace",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "sudama",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.66,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Sudama walked all the way to golden Dwarka. When Krishna heard his old friend was at the gate, he jumped up and ran out barefoot!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna-sarathi",
+          "text": "Sudama! My dear friend!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "The king ran to hug him!"
+        }
+      ],
+      "on_screen_text": [
+        "🏰 Golden Dwarka",
+        "🤗 \"My dear friend!\""
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 5.0
+        }
+      ]
+    },
+    {
+      "id": "s09-washing-feet",
+      "duration": 24,
+      "background": "dwarka-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "sudama",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.62,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Krishna sat Sudama on his own throne. He washed his tired feet, and gave him food, and they laughed about their school days."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna-sarathi",
+          "text": "Did you bring something for me, Sudama?"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Treated like a king"
+      ]
+    },
+    {
+      "id": "s10-the-rice",
+      "duration": 30,
+      "background": "dwarka-palace",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "sudama",
+          "x": 0.38,
+          "motion": "idle"
+        },
+        {
+          "id": "rice-bundle",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.78,
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Sudama was shy, and hid the little bundle. But Krishna gently took it, opened it, and ate a handful of the rice."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna-sarathi",
+          "text": "Mmm! This is the tastiest food I've ever eaten, because it was given with love!"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Sudama was so happy, he forgot to ask Krishna for anything at all."
+        }
+      ],
+      "on_screen_text": [
+        "🍚 \"The tastiest food ever!\""
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-home",
+      "duration": 22,
+      "background": "pandalam-palace",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "sudama-rich",
+          "x": 0.4,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.7,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "When Sudama walked home, he couldn't find his little hut! In its place was a beautiful house, and his family had plenty of food. Krishna had quietly given him everything, without being asked."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Krishna knew what his friend needed, without him even saying it!"
+        }
+      ],
+      "on_screen_text": [
+        "🏡 A surprise at home"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "sudama-mandir",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Porbandar, by the sea in Gujarat, is believed to be Sudama's hometown. It has a temple just for him, the Sudama Mandir, where pigeons gather in the courtyard.",
+        "And far away in Kerala, at the Guruvayur temple, there's a special day called Kuchela Dinam, in the month of Dhanu, around December. Devotees bring poha to Krishna, just like Sudama!"
+      ],
+      "on_screen_text": [
+        "📍 Sudama Mandir, Porbandar, Gujarat",
+        "🍚 Kuchela Dinam, Guruvayur"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Sudama only had a little rice to give. But Krishna loved it, because it was given with love."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So a gift's size doesn't matter, love does! And never forget your true friends, rich or poor."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Gifts given with love are the biggest"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Krishna! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "A king's best gift"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-friends",
+      "title": "Best friends at school"
+    },
+    {
+      "scene": "s06-poor-home",
+      "title": "Sudama's little hut"
+    },
+    {
+      "scene": "s08-dwarka",
+      "title": "Golden Dwarka"
+    },
+    {
+      "scene": "s10-the-rice",
+      "title": "The handful of rice"
+    },
+    {
+      "scene": "s10b-home",
+      "title": "A surprise at home"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Porbandar and Guruvayur"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep14-short-1-rice",
+      "parts": [
+        {
+          "scene": "s10-the-rice",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "A king's BEST gift: some rice? 🍚",
+      "title": "Krishna's favourite gift was a handful of rice 🍚 #shorts #viral",
+      "description": "Sudama was too poor to bring a real gift, just a little poha. Krishna said it was the tastiest food he'd ever eaten! 🍚\n\n▶ Full story: Kathaverse Episode 14 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Sudama #Shorts",
+      "tags": [
+        "krishna sudama",
+        "sudama poha",
+        "krishna and sudama story",
+        "friendship story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep14-short-2-ran-barefoot",
+      "parts": [
+        {
+          "scene": "s08-dwarka",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-washing-feet",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "The KING ran out barefoot 🤗",
+      "title": "The king ran out barefoot to hug his poor friend 🤗 #shorts #viral",
+      "description": "When Krishna heard his poor school friend Sudama was at the gate, he ran out barefoot to hug him! 🤗\n\n▶ Full story: Kathaverse Episode 14 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Friendship #Shorts",
+      "tags": [
+        "krishna friendship",
+        "sudama dwarka",
+        "true friendship",
+        "krishna stories for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep14-short-3-porbandar",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "A temple for Krishna's best friend 📍",
+      "title": "There's a temple just for Krishna's best friend 📍 Porbandar #shorts #viral",
+      "description": "In Porbandar, Gujarat, the Sudama Mandir honours Krishna's poor but loving friend. And at Guruvayur, Kuchela Dinam! 📍\n\n▶ Full story: Kathaverse Episode 14 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Porbandar #Sudama #Shorts",
+      "tags": [
+        "sudama mandir",
+        "porbandar",
+        "kuchela dinam",
+        "guruvayur",
+        "gujarat temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Krishna's Best Gift Was a Handful of Rice! 🍚 | Krishna and Sudama | Kathaverse Episode 14",
+  "thumbnail_text": "BEST GIFT EVER?! 🍚",
+  "thumbnail": {
+    "background": "dwarka-palace",
+    "text": "BEST GIFT EVER?! 🍚",
+    "characters": [
+      {
+        "id": "sudama",
+        "x": 0.28,
+        "height": 0.62,
+        "bottom": 1.02
+      },
+      {
+        "id": "krishna-sarathi",
+        "x": 0.72,
+        "height": 0.7,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "A king with a golden palace... and his favourite gift was a handful of rice! 🍚\n\nIn Episode 14 of Kathaverse, Kavi's magic diya takes him to Sudama, Lord Krishna's poor but kind school friend. Sudama walks all the way to golden Dwarka with only a little poha as a gift. Krishna runs out barefoot to hug him, and eats the rice with joy, saying it's the tastiest food ever. Then we visit Sudama Mandir in Porbandar, and learn about Kuchela Dinam at Guruvayur.\n\n💛 Today's lesson: the size of a gift doesn't matter, the love does. Never forget your true friends.\n\n📍 Sudama Mandir, Porbandar, Gujarat. Guruvayur Sri Krishna Temple, Thrissur district, Kerala (Kuchela Dinam).\n\n⏱️ Chapters\n0:00 A king's best gift\n\nThis is a simple retelling for children of the story of Krishna and Sudama (Kuchela) from the Bhagavata Purana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Krishna #Sudama #Friendship #Porbandar #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "krishna and sudama",
+    "sudama story",
+    "kuchela",
+    "krishna friendship",
+    "poha",
+    "porbandar",
+    "sudama mandir",
+    "kuchela dinam",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Sudama (Kuchela): Krishna's childhood friend at Sandipani's ashram; brings flattened rice to Dwarka; Krishna welcomes him and grants him wealth",
+      "url": "https://en.wikipedia.org/wiki/Sudama"
+    },
+    {
+      "claim": "Sandipani's ashram in Ujjain, where Krishna studied",
+      "url": "https://en.wikipedia.org/wiki/Sandipani"
+    },
+    {
+      "claim": "Sudama Mandir in Porbandar, Gujarat",
+      "url": "https://en.wikipedia.org/wiki/Porbandar"
+    },
+    {
+      "claim": "Kuchela Dinam at Guruvayur: devotees offer aval (beaten rice) in the month of Dhanu",
+      "url": "https://en.wikipedia.org/wiki/Kuchela_dinam"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Adult Krishna reuses the krishna-sarathi art from Episode 7; the school scene uses little Krishna from Episode 5 and a new young Sudama. Sudama's new house reuses the Pandalam palace background.",
+    "Check the Kuchela Dinam detail against the Guruvayur source before approving; it is a good December hook if it holds.",
+    "Sudama's hometown as Porbandar is a tradition; the line says 'is believed to be'."
+  ]
+}

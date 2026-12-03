@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <!-- A floating stone with "Rama" written on it (Shri Rama, in Devanagari). -->
+  <ellipse cx="150" cy="190" rx="110" ry="8" fill="#000" opacity="0.10"/>
+  <path d="M30 120 Q24 50 110 34 Q200 20 262 64 Q290 110 250 156 Q180 186 90 176 Q36 166 30 120 Z" fill="#9aa3ad"/>
+  <path d="M60 80 Q120 50 200 56" stroke="#c3cad2" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <text x="150" y="132" font-family="Kohinoor Devanagari, Devanagari Sangam MN, sans-serif" font-size="64" font-weight="700" fill="#d7263d" text-anchor="middle">श्री राम</text>
+</svg>

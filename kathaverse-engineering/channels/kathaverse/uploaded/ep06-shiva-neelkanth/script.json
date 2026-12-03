@@ -1,0 +1,763 @@
+{
+  "id": "ep06-shiva-neelkanth",
+  "series": "Kathaverse",
+  "episode": 6,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-27",
+  "topic": "Why Lord Shiva's throat is blue: the churning of the ocean and the halahala poison",
+  "angle": "The devas and asuras churn the ocean of milk for amrit, using Mount Mandara and Vasuki; Vishnu becomes Kurma the turtle to hold the mountain; deadly halahala poison rises first; Shiva drinks it to save the world and Parvati holds his throat, so it turns blue: Neelkanth. Ends at the real Neelkanth Mahadev temple near Rishikesh. Lesson: true heroes take on hard things to protect others, and good friends help them.",
+  "moral": "Heroes take on the hard job to keep others safe. And a good friend helps at just the right moment.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-12Hz",
+      "rate": "-10%"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+8Hz",
+      "rate": "+0%"
+    },
+    "indra": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-15Hz",
+      "rate": "-5%"
+    },
+    "asura": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-25Hz",
+      "rate": "-8%"
+    }
+  },
+  "music_mood": "calm devotional, Shiva",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "music_credit": "Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "characters": [
+    "kavi",
+    "shiva",
+    "shiva-neelkanth",
+    "parvati",
+    "indra",
+    "asura",
+    "mandara-churn",
+    "poison-cloud"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kailash-night-stars",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "shiva-neelkanth",
+          "x": 0.5,
+          "motion": "idle",
+          "eyes": "closed"
+        }
+      ],
+      "narration": [
+        "Why is Lord Shiva's throat blue?",
+        "Because he drank a poison that could destroy the whole world!"
+      ],
+      "on_screen_text": [
+        "Why is Shiva's throat BLUE? 💙"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 6: Why Is Shiva's Throat Blue?"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 18,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Have you ever seen a picture of Lord Shiva with a blue throat? I always wondered why!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Let's find out. Diya, take us to the ocean of milk!"
+        }
+      ],
+      "on_screen_text": [
+        "Why is it blue? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-the-churning",
+      "duration": 28,
+      "background": "ocean-of-milk",
+      "camera_motion": "pull-out",
+      "characters": [
+        {
+          "id": "mandara-churn",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "indra",
+          "x": 0.1,
+          "motion": "idle"
+        },
+        {
+          "id": "asura",
+          "x": 0.91,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, the devas and the asuras both wanted amrit, a magic nectar that lets you live forever. It was hidden deep inside the ocean of milk.",
+        "So they used Mount Mandara as a giant churning stick, and Vasuki, the king of snakes, as the rope. The devas pulled the tail, and the asuras pulled the head."
+      ],
+      "dialogue": [
+        {
+          "speaker": "indra",
+          "text": "Pull, everyone, pull!"
+        },
+        {
+          "speaker": "asura",
+          "text": "We are pulling harder than you!"
+        }
+      ],
+      "on_screen_text": [
+        "🌊 The ocean of milk"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-kurma",
+      "duration": 18,
+      "background": "ocean-of-milk",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "mandara-churn",
+          "x": 0.55,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "But the heavy mountain started to sink into the ocean! So Lord Vishnu became a giant turtle, Kurma, and held the mountain up on his back."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "A turtle holding up a mountain! Look, its shell is right under it!"
+        }
+      ],
+      "on_screen_text": [
+        "🐢 Vishnu as Kurma the turtle"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 2.0
+        },
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s07-the-poison",
+      "duration": 22,
+      "background": "ocean-of-milk",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "mandara-churn",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "indra",
+          "x": 0.1,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "asura",
+          "x": 0.91,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "poison-cloud",
+          "x": 0.5,
+          "y": 0.3,
+          "motion": "fade-in",
+          "start": 1.5
+        }
+      ],
+      "narration": [
+        "But before any nectar came out, something terrible rose from the ocean. Halahala, a poison so strong that its dark smoke began to spread over the whole world."
+      ],
+      "dialogue": [
+        {
+          "speaker": "indra",
+          "text": "This poison will destroy everything!"
+        },
+        {
+          "speaker": "asura",
+          "text": "Even we are scared! Who can save us?"
+        }
+      ],
+      "on_screen_text": [
+        "☠️ Halahala: the deadliest poison"
+      ],
+      "sfx": [
+        {
+          "name": "drum roll",
+          "at": 1.5
+        },
+        {
+          "name": "wind",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s08-ask-shiva",
+      "duration": 18,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.74,
+          "motion": "idle"
+        },
+        {
+          "id": "indra",
+          "x": 0.18,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Everyone rushed to Mount Kailash, to Lord Shiva."
+      ],
+      "dialogue": [
+        {
+          "speaker": "indra",
+          "text": "Lord Shiva, please help us! Only you can stop this poison."
+        },
+        {
+          "speaker": "shiva",
+          "text": "Do not be afraid. I will take the poison myself."
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ Mount Kailash"
+      ],
+      "sfx": [
+        "temple bell"
+      ]
+    },
+    {
+      "id": "s09-drinks",
+      "duration": 18,
+      "background": "kailash-night-stars",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.5,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "poison-cloud",
+          "x": 0,
+          "motion": "float-down",
+          "attach": {
+            "to": "shiva",
+            "dx": 0.0,
+            "dy": -0.62
+          }
+        }
+      ],
+      "narration": [
+        "Shiva gathered all the poison in his hands, and calmly drank it, every last drop.",
+        "The whole world was saved!"
+      ],
+      "on_screen_text": [
+        "He drank it ALL 😮"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 2.0
+        },
+        {
+          "name": "thump",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10-blue-throat",
+      "duration": 24,
+      "background": "kailash-night-stars",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "shiva-neelkanth",
+          "x": 0.42,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "parvati",
+          "x": 0.7,
+          "motion": "idle"
+        },
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "parvati",
+          "text": "Stay in his throat, poison. Do not go any further!"
+        }
+      ],
+      "narration": [
+        "Parvati gently held Shiva's throat, so the poison stayed right there and could not hurt him. And his throat turned blue."
+      ],
+      "narration_after": true,
+      "on_screen_text": [
+        "💙 Neel = blue · Kanth = throat"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-neelkanth",
+      "duration": 18,
+      "background": "kailash-night-stars",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "hop"
+        },
+        {
+          "id": "shiva-neelkanth",
+          "x": 0.55,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So THAT'S why his throat is blue! And that's why we call him Neelkanth, the one with the blue throat!"
+        }
+      ],
+      "narration": [
+        "After that, the churning went on, and at last the amrit came out. But nobody would have got it if Shiva hadn't swallowed the poison first."
+      ],
+      "on_screen_text": [
+        "Neelkanth 💙 = the blue-throated one"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s12-real-place",
+      "duration": 30,
+      "background": "neelkanth-temple",
+      "camera_motion": "pan-right",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.18,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And there's a real temple for this story! Neelkanth Mahadev temple, in the forest hills about thirty kilometres from Rishikesh, in Uttarakhand.",
+        "People believe this is the place where Shiva drank the poison. The temple's tower is carved with colourful scenes of the churning of the ocean.",
+        "And in the month of Shravan, Kanwar pilgrims walk there on foot, carrying holy Ganga water for Lord Shiva."
+      ],
+      "on_screen_text": [
+        "📍 Neelkanth Mahadev, near Rishikesh",
+        "🚶 Kanwar Yatra in Shravan"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s13-moral",
+      "duration": 24,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Shiva took the hardest job of all, so everyone else could be safe. That's what real heroes do!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "And Parvati helped him at just the right moment. When a friend is doing something hard, be the one who helps."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Be brave for others, and help your friends"
+      ]
+    },
+    {
+      "id": "s14-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Har Har Mahadev! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Why is Shiva's throat blue?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-the-churning",
+      "title": "Churning the ocean of milk"
+    },
+    {
+      "scene": "s06-kurma",
+      "title": "Kurma the turtle"
+    },
+    {
+      "scene": "s07-the-poison",
+      "title": "The halahala poison"
+    },
+    {
+      "scene": "s09-drinks",
+      "title": "Shiva drinks the poison"
+    },
+    {
+      "scene": "s10-blue-throat",
+      "title": "Neelkanth"
+    },
+    {
+      "scene": "s12-real-place",
+      "title": "The real Neelkanth Mahadev temple"
+    },
+    {
+      "scene": "s13-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep06-short-1-blue-throat",
+      "parts": [
+        {
+          "scene": "s07-the-poison",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s09-drinks",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s10-blue-throat",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why is Shiva's throat BLUE? 💙",
+      "title": "Why is Lord Shiva's throat BLUE? 💙 #Shorts",
+      "description": "A poison that could destroy the whole world rose from the ocean... and Lord Shiva drank it all. Parvati held his throat, and it turned blue! 💙\n\n▶ Full story: Kathaverse Episode 6 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Shiva #Neelkanth #HarHarMahadev #Shorts",
+      "tags": [
+        "why shiva throat is blue",
+        "neelkanth story",
+        "shiva drinks poison",
+        "samudra manthan",
+        "har har mahadev",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep06-short-2-kurma",
+      "parts": [
+        {
+          "scene": "s05-the-churning",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s06-kurma",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "A turtle held up a MOUNTAIN 🐢",
+      "title": "Why did Lord Vishnu become a giant turtle? 🐢 Kurma #Shorts",
+      "description": "The devas and asuras were churning the ocean with a whole mountain... but it started to sink! So Lord Vishnu became Kurma, a giant turtle, and held it up. 🐢⛰️\n\n▶ Full story: Kathaverse Episode 6 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Kurma #Vishnu #SamudraManthan #Shorts",
+      "tags": [
+        "kurma avatar",
+        "vishnu turtle avatar",
+        "samudra manthan story",
+        "dashavatar",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep06-short-3-who-can-save",
+      "parts": [
+        {
+          "scene": "s07-the-poison",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s08-ask-shiva",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Even the asuras were scared 😨",
+      "title": "The poison that scared even the asuras 😨 #Shorts",
+      "description": "Halahala, the deadliest poison, rose from the ocean of milk. Devas and asuras were both scared... so they ran to Lord Shiva. 🙏\n\n▶ Full story: Kathaverse Episode 6 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Shiva #Halahala #SamudraManthan #Shorts",
+      "tags": [
+        "halahala poison",
+        "samudra manthan",
+        "shiva story",
+        "devas and asuras",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep06-short-4-temple",
+      "parts": [
+        {
+          "scene": "s11-neelkanth",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s12-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where did Shiva drink the poison? 📍",
+      "title": "The REAL place where Shiva drank the poison 📍 Neelkanth Mahadev #Shorts",
+      "description": "Neelkanth Mahadev temple near Rishikesh is believed to be the place where Lord Shiva drank the halahala poison. 📍💙\n\n▶ Full story: Kathaverse Episode 6 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #NeelkanthMahadev #Rishikesh #Shiva #Shorts",
+      "tags": [
+        "neelkanth mahadev temple",
+        "rishikesh temple",
+        "neelkanth story",
+        "kanwar yatra",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Is Lord Shiva's Throat Blue? 💙 | Neelkanth Story | Kathaverse Episode 6",
+  "thumbnail_text": "WHY BLUE?!",
+  "thumbnail": {
+    "background": "kailash-night-stars",
+    "text": "WHY IS IT BLUE?! 💙",
+    "characters": [
+      {
+        "id": "shiva-neelkanth",
+        "x": 0.5,
+        "height": 0.62,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "Why is Lord Shiva's throat blue? 💙\n\nIn Episode 6 of Kathaverse, Kavi's magic diya takes him to the ocean of milk. The devas and asuras churn it with Mount Mandara and Vasuki the snake, and Lord Vishnu becomes Kurma the turtle to hold the mountain up. But first a deadly poison, halahala, rises from the ocean. Lord Shiva drinks it all to save the world, and Parvati holds his throat so the poison stays there. His throat turns blue, and he becomes Neelkanth! Then we visit the real Neelkanth Mahadev temple near Rishikesh.\n\n💛 Today's lesson: heroes take on the hard job to keep others safe. And a good friend helps at just the right moment.\n\n📍 Neelkanth Mahadev temple, about 30 km from Rishikesh, Uttarakhand. A major stop for Kanwar pilgrims in the month of Shravan.\n\n⏱️ Chapters\n0:00 Why is Shiva's throat blue?\n\nThis is a retelling of a traditional story (Samudra Manthan) from the Puranas. Versions differ across regions.\n\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Shiva #Neelkanth #HarHarMahadev #SamudraManthan #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "why shiva throat is blue",
+    "neelkanth story",
+    "shiva drinks poison",
+    "samudra manthan",
+    "halahala",
+    "kurma avatar",
+    "neelkanth mahadev temple",
+    "har har mahadev",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Samudra Manthan: devas and asuras churn the ocean of milk with Mount Mandara and Vasuki; Vishnu as Kurma supports the mountain; halahala poison; Shiva drinks it, Parvati stops it at his throat, which turns blue (Neelakantha)",
+      "url": "https://en.wikipedia.org/wiki/Samudra_manthan"
+    },
+    {
+      "claim": "Neelkanth Mahadev temple near Rishikesh (about 32 km by road), believed to be where Shiva drank the poison; carvings of the churning; Kanwar pilgrims in Shravan",
+      "url": "https://en.wikipedia.org/wiki/Neelkanth_Mahadev_Temple"
+    },
+    {
+      "claim": "Temple location and Kanwar pilgrims",
+      "url": "https://pauri.nic.in/tourist-place/neelkanth-mahadev-temple/"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Distance from Rishikesh is given as 22 to 36 km depending on the route, so the narration says \"about thirty kilometres\".",
+    "Asuras are shown as strong and grumpy, not as monsters; the poison is a dark cloud, nothing scary.",
+    "Which side held Vasuki's head differs between versions; here the asuras hold the head, as in the Bhagavata Purana."
+  ]
+}

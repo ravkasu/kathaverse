@@ -1,0 +1,215 @@
+{
+  "id": "grishneshwar-ellora",
+  "format": "short",
+  "topic": "grishneshwar jyotirlinga",
+  "angle": "12 Jyotirlingas series: location, legend, one surprising verified fact, how to visit.",
+  "language": "en",
+  "hook": "GRISHNESHWAR 🔱",
+  "voice": false,
+  "music_mood": "calm devotional shiva",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "GRISHNESHWAR 🔱",
+        "The 12th and last",
+        "Jyotirlinga"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Grishneshwar Temple",
+        "must_contain": "grishneshwar",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    },
+    {
+      "id": "where",
+      "duration": 5,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Verul, near Ellora Caves",
+        "Chh. Sambhajinagar, Maharashtra"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Grishneshwar Temple",
+        "must_contain": "grishneshwar",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    },
+    {
+      "id": "legend",
+      "duration": 7,
+      "heading": "Legend",
+      "on_screen_text": [
+        "Named after the devotee Ghushma,",
+        "whose faith Shiva rewarded"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Grishneshwar Temple",
+        "must_contain": "grishneshwar",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 7,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Rebuilt in the 18th century",
+        "by Queen Ahilyabai Holkar",
+        "in carved red stone 🪨"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Grishneshwar Temple",
+        "must_contain": "grishneshwar",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 5.5,
+      "heading": "Visit",
+      "on_screen_text": [
+        "Combine it with Ellora Caves,",
+        "a UNESCO World Heritage Site"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Ellora Caves Kailasa temple",
+        "must_contain": "ellora",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "12 Jyotirlingas series 🔱",
+        "Follow for the next one 🙏"
+      ],
+      "footage_query": [
+        "ellora caves",
+        "ellora",
+        "cave temple india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Grishneshwar Temple",
+        "must_contain": "grishneshwar",
+        "exclude": [
+          "panoramio"
+        ]
+      }
+    }
+  ],
+  "title": "Grishneshwar 🔱 The 12th Jyotirlinga Next to Ellora Caves | Maharashtra #Shorts",
+  "thumbnail_text": "The 12th Jyotirlinga",
+  "description": "Grishneshwar (Ghrishneshwar) at Verul, near the Ellora Caves in Chhatrapati Sambhajinagar (Aurangabad) district, Maharashtra, is traditionally listed as the 12th and last of the 12 Jyotirlingas. It takes its name from the devotee Ghushma, whose devotion Lord Shiva rewarded. The present temple, in carved red stone, was rebuilt in the 18th century by Maharani Ahilyabai Holkar. Visit it together with the Ellora Caves, a UNESCO World Heritage Site just next door.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Grishneshwar #HarHarMahadev #Maharashtra #Shorts",
+  "tags": [
+    "grishneshwar",
+    "ghrishneshwar",
+    "ellora",
+    "verul",
+    "aurangabad",
+    "sambhajinagar",
+    "maharashtra temple",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "12th Jyotirlinga, Verul near Ellora, Ghushma legend, rebuilt by Ahilyabai Holkar, red stone",
+      "url": "https://en.wikipedia.org/wiki/Grishneshwar_Temple"
+    },
+    {
+      "claim": "Ellora Caves UNESCO World Heritage Site",
+      "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Some lists order the Jyotirlingas differently; 'traditionally the 12th' follows the common Dvadasha Jyotirlinga Stotram order."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "stock_fallback": false
+}

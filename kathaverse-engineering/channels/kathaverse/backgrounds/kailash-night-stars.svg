@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080a26"/>
+      <stop offset="70%" stop-color="#1e2470"/>
+      <stop offset="100%" stop-color="#3a3f9a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbe6"/>
+      <stop offset="100%" stop-color="#f3e3a8"/>
+    </radialGradient>
+    <radialGradient id="moonglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3c4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff3c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff6d0">
+    <circle cx="120" cy="90" r="3"/><circle cx="260" cy="200" r="2"/><circle cx="380" cy="70" r="4"/>
+    <circle cx="520" cy="160" r="2"/><circle cx="640" cy="60" r="3"/><circle cx="760" cy="230" r="2"/>
+    <circle cx="880" cy="110" r="3"/><circle cx="1010" cy="40" r="2"/><circle cx="1120" cy="180" r="4"/>
+    <circle cx="1250" cy="90" r="2"/><circle cx="1380" cy="220" r="3"/><circle cx="1720" cy="80" r="3"/>
+    <circle cx="1840" cy="210" r="2"/><circle cx="60" cy="300" r="2"/><circle cx="1600" cy="300" r="2"/>
+    <circle cx="300" cy="350" r="3"/><circle cx="1800" cy="380" r="2"/><circle cx="700" cy="330" r="2"/>
+  </g>
+  <circle cx="1500" cy="170" r="200" fill="url(#moonglow)"/>
+  <circle cx="1500" cy="170" r="70" fill="url(#moon)"/>
+  <!-- distant ranges -->
+  <path d="M0 760 L180 620 L330 700 L520 560 L700 690 L860 600 L960 650 L1100 580 L1260 690 L1440 560 L1640 680 L1800 600 L1920 660 L1920 1080 L0 1080 Z" fill="#2a2f7c"/>
+  <!-- Kailash: the faceted pyramid peak -->
+  <path d="M620 820 L960 300 L1300 820 Z" fill="#3c4496"/>
+  <path d="M960 300 L1300 820 L1040 820 Z" fill="#2c3380"/>
+  <path d="M960 300 L1040 420 L1000 440 L980 520 L940 440 L900 430 Z" fill="#e6ecff"/>
+  <!-- foreground snow ridges -->
+  <path d="M0 880 Q300 800 600 870 Q900 940 1200 860 Q1500 790 1920 870 L1920 1080 L0 1080 Z" fill="#d8def5"/>
+  <path d="M0 960 Q400 900 800 960 Q1200 1020 1920 940 L1920 1080 L0 1080 Z" fill="#b9c3ea"/>
+</svg>

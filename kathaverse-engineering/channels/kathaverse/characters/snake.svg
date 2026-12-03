@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" width="400" height="160">
+  <!-- A small, friendly green snake crossing the path. -->
+
+  <path d="M20 120 Q80 60 140 110 Q200 160 260 100 Q310 50 350 80" stroke="#3f9a4a" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <ellipse cx="365" cy="84" rx="30" ry="22" fill="#3f9a4a"/><circle cx="374" cy="76" r="5" fill="#fff"/><circle cx="375" cy="77" r="2.5" fill="#000"/>
+  <path d="M394 90 l14 4 m-14 -4 l12 10" stroke="#d7263d" stroke-width="3"/>
+</svg>

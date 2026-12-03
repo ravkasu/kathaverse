@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Land of giant round boulders (like Hampi / Kishkindha) at sunrise, with palms and a river. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb877"/>
+      <stop offset="60%" stop-color="#ffdca8"/>
+      <stop offset="100%" stop-color="#fff2d8"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d79a6a"/>
+      <stop offset="100%" stop-color="#a8704a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- boulder hills -->
+  <g fill="url(#rock)">
+    <ellipse cx="200" cy="560" rx="170" ry="120"/><ellipse cx="360" cy="470" rx="130" ry="110"/><ellipse cx="300" cy="400" rx="80" ry="70"/>
+    <ellipse cx="1450" cy="540" rx="190" ry="130"/><ellipse cx="1640" cy="460" rx="150" ry="120"/><ellipse cx="1560" cy="380" rx="90" ry="80"/>
+    <ellipse cx="1800" cy="580" rx="160" ry="120"/><ellipse cx="560" cy="600" rx="140" ry="90"/>
+  </g>
+  <g fill="#8a5a3a" opacity="0.4"><ellipse cx="230" cy="600" rx="120" ry="40"/><ellipse cx="1480" cy="590" rx="140" ry="40"/></g>
+  <!-- ground -->
+  <path d="M0 660 Q960 610 1920 660 L1920 1080 L0 1080 Z" fill="#a8b86a"/>
+  <path d="M0 800 Q960 760 1920 800 L1920 1080 L0 1080 Z" fill="#8aa050"/>
+  <!-- river -->
+  <path d="M760 1080 Q880 900 1100 860 Q1300 830 1500 860 L1500 900 Q1300 880 1150 920 Q960 980 900 1080 Z" fill="#4fa8c8"/>
+  <!-- banana and coconut palms -->
+  <g>
+    <path d="M1180 820 Q1170 700 1150 600" stroke="#7a5a2a" stroke-width="16" fill="none"/>
+    <g fill="#3f8a3a"><path d="M1150 600 Q1080 570 1030 600 Q1090 585 1150 610 Z"/><path d="M1150 600 Q1220 560 1270 595 Q1210 585 1152 612 Z"/><path d="M1150 600 Q1125 530 1150 490 Q1150 550 1156 602 Z"/></g>
+    <path d="M760 760 Q770 680 790 610" stroke="#7a5a2a" stroke-width="14" fill="none"/>
+    <g fill="#3f8a3a"><path d="M790 610 Q730 590 690 615 Q740 600 790 620 Z"/><path d="M790 610 Q850 580 890 610 Q840 600 792 622 Z"/></g>
+  </g>
+  <!-- small hut -->
+  <rect x="1290" y="690" width="150" height="90" fill="#e8c98f"/>
+  <path d="M1270 700 L1365 630 L1460 700 Z" fill="#8a6a3a"/>
+  <rect x="1345" y="725" width="40" height="55" fill="#6b4a32"/>
+  <!-- rising sun glow on horizon -->
+  <circle cx="960" cy="640" r="160" fill="#ffd27a" opacity="0.5"/>
+</svg>

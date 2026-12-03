@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-11-24T10:35:41+00:00",
+  "niche": "Travel and spiritual destinations, India first, then the world",
+  "searched": [
+    "temples in india",
+    "char dham yatra",
+    "amarnath yatra"
+  ],
+  "quota_used_today": 303,
+  "quota_remaining_today": 9397,
+  "warnings": [],
+  "ideas": [
+    {
+      "topic": "amarnath yatra",
+      "seed": "amarnath yatra",
+      "sources": [
+        "youtube",
+        "trends"
+      ],
+      "yt_signal": 0.91,
+      "trend_signal": 0.516,
+      "median_views_per_day": 57948.8,
+      "suggested_format": "short",
+      "examples": [
+        {
+          "title": "Amarnath Ice Shivling Melted in Just 5 Days! What Happened in 2026? 😢🙏 #shorts #viral #trending #yt",
+          "channel": "Sanatan Verse",
+          "views": 348884,
+          "views_per_day": 107231.7,
+          "is_short": true,
+          "url": "https://youtu.be/eS-qIDbJmo8"
+        },
+        {
+          "title": "Amarnath ki Amar Yatra #Bholenath #shorts #bhakti #bhajan #viral #ytshorts #youtubeshorts #trending",
+          "channel": "sujeet pandey",
+          "views": 138514,
+          "views_per_day": 100857.2,
+          "is_short": true,
+          "url": "https://youtu.be/Lsfmhva9uNk"
+        },
+        {
+          "title": "Amarnath Yatra Explained",
+          "channel": "KC explains ",
+          "views": 253118,
+          "views_per_day": 57948.8,
+          "is_short": true,
+          "url": "https://youtu.be/3OK-l9FyOHU"
+        }
+      ],
+      "rising_queries": [
+        "amarnath yatra time"
+      ],
+      "score": 75.3,
+      "rank": 1
+    },
+    {
+      "topic": "10,000 years old temples in india",
+      "seed": "temples in india",
+      "sources": [
+        "trends"
+      ],
+      "yt_signal": 0.5,
+      "trend_signal": 1.0,
+      "trend_rise_pct": 5000,
+      "suggested_format": "short",
+      "examples": [],
+      "score": 70.0,
+      "rank": 2
+    },
+    {
+      "topic": "temples in india",
+      "seed": "temples in india",
+      "sources": [
+        "youtube"
+      ],
+      "yt_signal": 1.0,
+      "trend_signal": 0.0,
+      "median_views_per_day": 170964.6,
+      "suggested_format": "short",
+      "examples": [
+        {
+          "title": "India Ke 10 Paramparik Mandiron Ke Famous Prasad 😋🙏🏻 #shorts",
+          "channel": "Healthy Bite",
+          "views": 840036,
+          "views_per_day": 204007.0,
+          "is_short": true,
+          "url": "https://youtu.be/DHaLaIj1uu8"
+        },
+        {
+          "title": "Uttar pardesh ke 5 famous mandir 🛕 🚩 #bhakti #viral #shorts #youtube",
+          "channel": "Talk To Neeraj",
+          "views": 871232,
+          "views_per_day": 171185.0,
+          "is_short": true,
+          "url": "https://youtu.be/nFJNfDPVjgo"
+        },
+        {
+          "title": "भगवान विष्णु के पाँच दिव्य मंदिर 😱 | 5 Vishnu Temples in India #facts",
+          "channel": "Mukul Arora",
+          "views": 840874,
+          "views_per_day": 170964.6,
+          "is_short": true,
+          "url": "https://youtu.be/XWm-3Szhbeg"
+        }
+      ],
+      "score": 60.0,
+      "rank": 3
+    },
+    {
+      "topic": "char dham yatra",
+      "seed": "char dham yatra",
+      "sources": [
+        "youtube"
+      ],
+      "yt_signal": 0.892,
+      "trend_signal": 0.0,
+      "median_views_per_day": 46565.6,
+      "suggested_format": "short",
+      "examples": [
+        {
+          "title": "Puri Jagannath Mandir Ki Divya Pooja & Aarti! 🪔🙏 Bada Sundar Darshan | Jai Jagannath #jagannath",
+          "channel": "MOVABLE DUNIYA",
+          "views": 477448,
+          "views_per_day": 98074.9,
+          "is_short": true,
+          "url": "https://youtu.be/-MWbz5XIXHI"
+        },
+        {
+          "title": "Yamunotri #yamunotri #sanatandharma #yamunotritrek #yamunotridham #yamunotritemple #yamunotriyatra",
+          "channel": "Life_is_beautiful_1977",
+          "views": 358341,
+          "views_per_day": 93557.3,
+          "is_short": true,
+          "url": "https://youtu.be/GabF8hIJEh8"
+        },
+        {
+          "title": "12 jyotirling 4 dham skating yatra #shorts #skating #ytshorts #mahadev #trending",
+          "channel": "KIRAN SKATING",
+          "views": 154406,
+          "views_per_day": 46565.6,
+          "is_short": true,
+          "url": "https://youtu.be/Tx9fOw5kn3A"
+        }
+      ],
+      "score": 53.5,
+      "rank": 4
+    },
+    {
+      "topic": "char dham yatra package from mumbai",
+      "seed": "char dham yatra",
+      "sources": [
+        "trends"
+      ],
+      "yt_signal": 0.446,
+      "trend_signal": 0.572,
+      "trend_rise_pct": 130,
+      "suggested_format": "short",
+      "examples": [],
+      "score": 49.7,
+      "rank": 5
+    },
+    {
+      "topic": "krishna temples in india",
+      "seed": "temples in india",
+      "sources": [
+        "trends"
+      ],
+      "yt_signal": 0.5,
+      "trend_signal": 0.483,
+      "trend_rise_pct": 60,
+      "suggested_format": "short",
+      "examples": [],
+      "rising_queries": [
+        "richest temples in india"
+      ],
+      "score": 49.3,
+      "rank": 6
+    },
+    {
+      "topic": "famous temples in south india",
+      "seed": "temples in india",
+      "sources": [
+        "trends"
+      ],
+      "yt_signal": 0.5,
+      "trend_signal": 0.462,
+      "trend_rise_pct": 50,
+      "suggested_format": "short",
+      "examples": [],
+      "score": 48.5,
+      "rank": 7
+    }
+  ]
+}

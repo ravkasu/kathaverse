@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1000" width="400" height="1000">
+  <!-- The Ganga rushing down from the sky: wide at the top, narrowing to a stream, with spray at the bottom. -->
+  <defs>
+    <linearGradient id="gf-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9f8ff" stop-opacity="0.2"/><stop offset="25%" stop-color="#9fdcf7"/><stop offset="100%" stop-color="#4a9fdc"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 0 Q120 500 170 960 L230 960 Q280 500 380 0 Z" fill="url(#gf-water)"/>
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M90 60 Q150 420 186 900"/><path d="M200 40 L200 930"/><path d="M310 60 Q250 420 214 900"/>
+    <path d="M140 120 Q180 400 194 700" stroke-width="4"/><path d="M260 120 Q220 400 206 700" stroke-width="4"/>
+  </g>
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="150" cy="960" r="22"/><circle cx="200" cy="975" r="26"/><circle cx="250" cy="960" r="22"/>
+    <circle cx="120" cy="940" r="12"/><circle cx="280" cy="940" r="12"/><circle cx="100" cy="915" r="7"/><circle cx="300" cy="915" r="7"/>
+  </g>
+</svg>

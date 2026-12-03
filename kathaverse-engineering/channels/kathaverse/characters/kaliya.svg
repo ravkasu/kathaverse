@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Kaliya, the many-hooded serpent of the Yamuna: green and gold, grumpy but not scary for kids. -->
+  <path d="M300 860 Q180 760 260 640 Q340 520 300 380" stroke="#3d6b4a" stroke-width="120" fill="none" stroke-linecap="round"/>
+  <path d="M300 860 Q180 760 260 640 Q340 520 300 380" stroke="#a8c68a" stroke-width="50" fill="none" stroke-linecap="round" stroke-dasharray="20 30"/>
+  <ellipse cx="300" cy="870" rx="250" ry="30" fill="#2f7fb0" opacity="0.6"/>
+  <g transform="translate(190 200) scale(0.82)">
+    <ellipse cx="0" cy="0" rx="70" ry="80" fill="#3d6b4a"/><ellipse cx="0" cy="10" rx="44" ry="56" fill="#a8c68a"/>
+    <g id="e1"><circle cx="-22" cy="-18" r="12" fill="#ffd447"/><circle cx="22" cy="-18" r="12" fill="#ffd447"/><ellipse cx="-22" cy="-18" rx="3" ry="9" fill="#1d1410"/><ellipse cx="22" cy="-18" rx="3" ry="9" fill="#1d1410"/></g>
+    
+    <path d="M-16 28 Q0 36 16 28" stroke="#1d1410" stroke-width="4" fill="none"/>
+  </g><g transform="translate(410 200) scale(0.82)">
+    <ellipse cx="0" cy="0" rx="70" ry="80" fill="#3d6b4a"/><ellipse cx="0" cy="10" rx="44" ry="56" fill="#a8c68a"/>
+    <g id="e2"><circle cx="-22" cy="-18" r="12" fill="#ffd447"/><circle cx="22" cy="-18" r="12" fill="#ffd447"/><ellipse cx="-22" cy="-18" rx="3" ry="9" fill="#1d1410"/><ellipse cx="22" cy="-18" rx="3" ry="9" fill="#1d1410"/></g>
+    
+    <path d="M-16 28 Q0 36 16 28" stroke="#1d1410" stroke-width="4" fill="none"/>
+  </g><g transform="translate(110 290) scale(0.82)">
+    <ellipse cx="0" cy="0" rx="70" ry="80" fill="#3d6b4a"/><ellipse cx="0" cy="10" rx="44" ry="56" fill="#a8c68a"/>
+    <g id="e3"><circle cx="-22" cy="-18" r="12" fill="#ffd447"/><circle cx="22" cy="-18" r="12" fill="#ffd447"/><ellipse cx="-22" cy="-18" rx="3" ry="9" fill="#1d1410"/><ellipse cx="22" cy="-18" rx="3" ry="9" fill="#1d1410"/></g>
+    
+    <path d="M-16 28 Q0 36 16 28" stroke="#1d1410" stroke-width="4" fill="none"/>
+  </g><g transform="translate(490 290) scale(0.82)">
+    <ellipse cx="0" cy="0" rx="70" ry="80" fill="#3d6b4a"/><ellipse cx="0" cy="10" rx="44" ry="56" fill="#a8c68a"/>
+    <g id="e4"><circle cx="-22" cy="-18" r="12" fill="#ffd447"/><circle cx="22" cy="-18" r="12" fill="#ffd447"/><ellipse cx="-22" cy="-18" rx="3" ry="9" fill="#1d1410"/><ellipse cx="22" cy="-18" rx="3" ry="9" fill="#1d1410"/></g>
+    
+    <path d="M-16 28 Q0 36 16 28" stroke="#1d1410" stroke-width="4" fill="none"/>
+  </g>
+  <g transform="translate(300 150) scale(1.0)">
+    <ellipse cx="0" cy="0" rx="70" ry="80" fill="#3d6b4a"/><ellipse cx="0" cy="10" rx="44" ry="56" fill="#a8c68a"/>
+    <g id="eyes-open"><circle cx="-22" cy="-18" r="12" fill="#ffd447"/><circle cx="22" cy="-18" r="12" fill="#ffd447"/><ellipse cx="-22" cy="-18" rx="3" ry="9" fill="#1d1410"/><ellipse cx="22" cy="-18" rx="3" ry="9" fill="#1d1410"/></g>
+    <g id="eyes-closed"><path d="M-34 -16 Q-22 -8 -10 -16 M10 -16 Q22 -8 34 -16" stroke="#1d1410" stroke-width="5" fill="none"/></g>
+    <g id="mouth-open"><path d="M-20 26 Q0 50 20 26 Z" fill="#6b1f2a"/><path d="M0 40 L-6 60 M0 40 L6 60" stroke="#d7263d" stroke-width="4"/></g><g id="mouth-closed"><path d="M-20 28 Q0 38 20 28" stroke="#1d1410" stroke-width="5" fill="none"/></g>
+  </g>
+</svg>

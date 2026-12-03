@@ -1,0 +1,185 @@
+{
+  "id": "trimbakeshwar-nashik",
+  "format": "short",
+  "topic": "trimbakeshwar jyotirlinga",
+  "angle": "12 Jyotirlingas series: location, legend, one surprising verified fact, how to visit.",
+  "language": "en",
+  "hook": "TRIMBAKESHWAR 🔱",
+  "voice": false,
+  "music_mood": "calm devotional shiva",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "TRIMBAKESHWAR 🔱",
+        "Brahma, Vishnu and Shiva",
+        "in ONE Jyotirlinga"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    },
+    {
+      "id": "where",
+      "duration": 5,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Trimbak, near Nashik",
+        "Maharashtra"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    },
+    {
+      "id": "legend",
+      "duration": 7,
+      "heading": "Legend",
+      "on_screen_text": [
+        "Near the source of",
+        "the holy Godavari river 🌊"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 7,
+      "heading": "Fact",
+      "on_screen_text": [
+        "The linga has three small faces:",
+        "Brahma, Vishnu and Shiva",
+        "Unique among the 12 🙏"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 5.5,
+      "heading": "Visit",
+      "on_screen_text": [
+        "About 28 km from Nashik",
+        "Next Simhastha Kumbh: 2027"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "12 Jyotirlingas series 🔱",
+        "Follow for the next one 🙏"
+      ],
+      "footage_query": [
+        "diya lamp",
+        "aarti india",
+        "temple bells india"
+      ],
+      "photo_query": {
+        "query": "Trimbakeshwar temple",
+        "must_contain": "trimbak",
+        "exclude": [
+          "Maharastra (2)",
+          "Maharastra (4)"
+        ]
+      }
+    }
+  ],
+  "title": "Trimbakeshwar 🔱 Brahma, Vishnu & Shiva in One Jyotirlinga | Nashik #Shorts",
+  "thumbnail_text": "Three Gods One Linga",
+  "description": "Trimbakeshwar, at Trimbak near Nashik in Maharashtra, is one of the 12 Jyotirlingas of Lord Shiva. Its linga is unique: a hollow holding three small faces representing Brahma, Vishnu and Shiva. The temple stands near the Brahmagiri hills, where the holy Godavari river begins. The present temple was built in the 18th century by Peshwa Balaji Bajirao (Nanasaheb). Trimbak is about 28 km from Nashik, and Nashik-Trimbakeshwar hosts the Simhastha Kumbh Mela, next due in 2027.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Trimbakeshwar #HarHarMahadev #Maharashtra #Shorts",
+  "tags": [
+    "trimbakeshwar",
+    "trimbak",
+    "nashik",
+    "godavari",
+    "trimbakeshwar jyotirlinga",
+    "maharashtra temple",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Trimbak near Nashik, three-faced linga, Godavari source, built by Peshwa Balaji Bajirao",
+      "url": "https://en.wikipedia.org/wiki/Trimbakeshwar_Shiva_Temple"
+    },
+    {
+      "claim": "Nashik-Trimbakeshwar Simhastha Kumbh every 12 years (2015, next 2027)",
+      "url": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Distance Trimbak-Nashik is usually given as 28-30 km.",
+    "Simhastha 2027 dates are set by the government; check they're still current before upload."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "stock_fallback": false
+}

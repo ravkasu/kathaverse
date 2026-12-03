@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 12.914
+  },
+  {
+    "scene": "s02-title",
+    "start": 12.914,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 18.914,
+    "duration": 18.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 36.914,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-kurukshetra",
+    "start": 43.914,
+    "duration": 26.536
+  },
+  {
+    "scene": "s06-charioteer",
+    "start": 70.45,
+    "duration": 20.066
+  },
+  {
+    "scene": "s07-arjuna-sees",
+    "start": 90.516,
+    "duration": 20.0
+  },
+  {
+    "scene": "s08-krishna-speaks",
+    "start": 110.516,
+    "duration": 20.978
+  },
+  {
+    "scene": "s09-do-your-best",
+    "start": 131.494,
+    "duration": 24.136
+  },
+  {
+    "scene": "s10-vishvarupa",
+    "start": 155.63,
+    "duration": 24.0
+  },
+  {
+    "scene": "s11-stands-up",
+    "start": 179.63,
+    "duration": 24.0
+  },
+  {
+    "scene": "s12-real-place",
+    "start": 203.63,
+    "duration": 30.0
+  },
+  {
+    "scene": "s13-moral",
+    "start": 233.63,
+    "duration": 24.0
+  },
+  {
+    "scene": "s14-outro",
+    "start": 257.63,
+    "duration": 14.0
+  }
+]

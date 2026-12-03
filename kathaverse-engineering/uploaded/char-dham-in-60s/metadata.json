@@ -1,0 +1,44 @@
+{
+  "script_id": "char-dham-in-60s",
+  "format": "short",
+  "title": "Char Dham Yatra in 60 Seconds 🛕 Yamunotri, Gangotri, Kedarnath, Badrinath",
+  "description": "The complete Char Dham Yatra in 60 seconds: the route, what each shrine is, how high it is, how you reach it, and the best time to go.\n\n🛕 The route (west to east)\n1. Yamunotri: Goddess Yamuna, 3,293 m, 6 km trek from Janki Chatti. Pilgrims cook rice in the Surya Kund hot spring.\n2. Gangotri: Goddess Ganga, 3,415 m, reachable by road. The river's real source is the Gaumukh glacier, 19 km upstream.\n3. Kedarnath: Lord Shiva, one of the 12 Jyotirlingas, 3,583 m, 16 km trek from Gaurikund. In the 2013 flood a huge boulder (Bhim Shila) stopped behind the temple and shielded it.\n4. Badrinath: Lord Vishnu, about 3,300 m on the Alaknanda river. The only shrine that is part of both the Chota Char Dham and India's original Char Dham.\n\n📅 When to go\nThe temples open around April/May and close around Oct/Nov. May–June and September–October are the best months; July–August brings monsoon landslides.\nRegistration is mandatory: https://registrationandtouristcare.uk.gov.in\n\n❄️ All four shrines are closed for winter right now and reopen around April–May 2027. Opening dates are announced in early spring.\n\nSave this for your yatra and tell us in the comments which dham you're visiting first 🙏\n\n#CharDham #CharDhamYatra #Kedarnath #Badrinath #Shorts\n\nCredits:\n• Video: u_3n9fr3ml2r on Pixabay (https://pixabay.com/videos/id-329159/)\n• Video: Fidato78 on Pixabay (https://pixabay.com/videos/id-294617/)\n• Video: NickyPe on Pixabay (https://pixabay.com/videos/id-210926/)\n• Photo: envybalki, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gangotri_temple_2007.jpg)\n• Photo: Shaq774 at en.wikipedia, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg)\n• Photo: Vishwanath Negi, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Badrinath_Temple,_Uttarakhand_(Photo-_Vishwanath_Negi).jpg)\n• Video: iandianreeltrip on Pixabay (https://pixabay.com/videos/id-359897/)\n• Video: MAKY_OREL on Pixabay (https://pixabay.com/videos/id-139825/)\n• Music: Shiva Invocation II by inhaleexhalestudio (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "tags": [
+    "char dham yatra",
+    "char dham",
+    "kedarnath",
+    "badrinath",
+    "gangotri",
+    "yamunotri",
+    "uttarakhand",
+    "char dham yatra 2027",
+    "kedarnath yatra",
+    "himalayan temples",
+    "india travel",
+    "pilgrimage india"
+  ],
+  "contains_synthetic_media": false,
+  "duration": 59.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "music": {
+    "path": "/Users/ravindrakasukurthi/Desktop/freelances/youtube-automation-ch1/assets/music/inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "title": "Shiva Invocation II",
+    "artist": "inhaleexhalestudio",
+    "source": "https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/",
+    "license": "Pixabay Content License (not Content ID registered, checked 2026-11-24)"
+  },
+  "built_at": "2026-11-24T12:03:23+00:00",
+  "warnings": [
+    "section 'yamunotri': no freely licensed photo of 'yamunotri' found",
+    "section 'hook': generic clip ('himalaya temple snow'); on-screen text must not claim it shows 'kedarnath temple'",
+    "section 'route': generic clip ('winding mountain road india'); on-screen text must not claim it shows 'himalayan mountain road'",
+    "section 'yamunotri': generic clip ('hot spring mountains'); on-screen text must not claim it shows 'yamunotri'",
+    "section 'when': generic clip ('trekking himalaya'); on-screen text must not claim it shows 'pilgrims walking mountains'",
+    "section 'winter': generic clip ('snowfall himalaya'); on-screen text must not claim it shows 'snow covered temple'"
+  ],
+  "checks": []
+}

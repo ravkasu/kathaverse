@@ -1,0 +1,741 @@
+{
+  "id": "ep16-krishna-kaliya",
+  "series": "Kathaverse",
+  "episode": 16,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Why did Krishna dance on a snake? Little Krishna and the serpent Kaliya",
+  "angle": "The serpent Kaliya poisons part of the Yamuna. When the boys' ball falls in, Krishna jumps from the kadamba tree, faces Kaliya, climbs onto his hoods and dances until Kaliya tires. Kaliya and his family ask forgiveness; Krishna spares him and sends him to the sea, and the river is clean again. Ends at Kaliya Ghat, Vrindavan, with a keep-rivers-clean message.",
+  "moral": "Be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "krishna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+28Hz",
+      "rate": "+0%"
+    },
+    "kaliya": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-16Hz",
+      "rate": "-8%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "krishna",
+    "kaliya",
+    "cow",
+    "poison-cloud",
+    "fruit"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "yamuna-bank",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kaliya",
+          "x": 0.5,
+          "motion": "rise",
+          "y": 0.95
+        },
+        {
+          "id": "krishna",
+          "x": 0.5,
+          "motion": "hop",
+          "attach": {
+            "to": "kaliya",
+            "dx": 0.0,
+            "dy": -0.44
+          }
+        }
+      ],
+      "narration": [
+        "Little Krishna, dancing on the heads of a giant serpent!",
+        "How did he get up there?"
+      ],
+      "on_screen_text": [
+        "Krishna danced on a SNAKE! 🐍"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 16: Krishna and Kaliya"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! I saw a picture of little Krishna dancing on top of a giant snake! On its heads!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Why would anyone dance on a snake? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Dancing on a SNAKE?! 🐍"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-river",
+      "duration": 26,
+      "background": "yamuna-bank",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "krishna",
+          "x": 0.45,
+          "motion": "idle"
+        },
+        {
+          "id": "cow",
+          "x": 0.75,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "Long ago in Vrindavan, little Krishna and his friends played by the Yamuna river every day, while their cows grazed on the green grass."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Come on, friends! Let's play ball!"
+        }
+      ],
+      "on_screen_text": [
+        "🌊 The Yamuna river"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-poison",
+      "duration": 26,
+      "background": "yamuna-bank",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "poison-cloud",
+          "x": 0.7,
+          "motion": "idle",
+          "y": 0.72
+        }
+      ],
+      "narration": [
+        "But one part of the river had turned dark and bubbly. A huge serpent named Kaliya lived there, and his poison made the water so bad that fish, birds and even trees nearby got sick."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Yuck! The river's all poisoned!"
+        }
+      ],
+      "on_screen_text": [
+        "☠️ Poisoned water"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-ball",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.4,
+          "motion": "hop"
+        },
+        {
+          "id": "fruit",
+          "x": 0.7,
+          "motion": "float",
+          "y": 0.8
+        }
+      ],
+      "narration": [
+        "One day, their ball flew right into that part of the river! Krishna climbed the kadamba tree and, splash, jumped in!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Krishna, no! It's dangerous!"
+        }
+      ],
+      "on_screen_text": [
+        "💦 SPLASH!"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s08-kaliya",
+      "duration": 26,
+      "background": "yamuna-bank",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "kaliya",
+          "x": 0.62,
+          "motion": "rise"
+        },
+        {
+          "id": "krishna",
+          "x": 0.3,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Out of the dark water rose Kaliya, with many angry hoods!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kaliya",
+          "text": "Who dares to enter my river?"
+        },
+        {
+          "speaker": "krishna",
+          "text": "It's not your river, Kaliya. It belongs to everyone. And you're making it sick!"
+        }
+      ],
+      "on_screen_text": [
+        "🐍 Kaliya!"
+      ],
+      "sfx": [
+        {
+          "name": "roar",
+          "at": 0.5
+        },
+        {
+          "name": "drum",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s09-dance",
+      "duration": 30,
+      "background": "yamuna-bank",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kaliya",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna",
+          "x": 0.5,
+          "motion": "hop",
+          "attach": {
+            "to": "kaliya",
+            "dx": 0.0,
+            "dy": -0.44
+          },
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Kaliya wrapped around Krishna, but Krishna grew lighter and lighter, then heavier and heavier, and jumped right on top of Kaliya's heads. And then... he danced! Tap, tap, tap, from one hood to the next, until Kaliya was tired out."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's dancing on the snake! Go, Krishna!"
+        }
+      ],
+      "on_screen_text": [
+        "💃 Kaliya Mardan: Krishna's dance"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 2.0
+        },
+        {
+          "name": "thump",
+          "at": 3.0
+        },
+        {
+          "name": "thump",
+          "at": 4.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s10-sorry",
+      "duration": 30,
+      "background": "yamuna-bank",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kaliya",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna",
+          "x": 0.34,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Kaliya's family came and folded their hands, asking Krishna to forgive him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kaliya",
+          "text": "I'm sorry, Krishna. I was proud and selfish. Please let me go."
+        },
+        {
+          "speaker": "krishna",
+          "text": "I forgive you, Kaliya. But you must leave the river and go and live in the open sea, so everyone here can have clean water again."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"I'm sorry\"",
+        "💧 Clean water again"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-clean",
+      "duration": 18,
+      "background": "yamuna-bank",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "kavi",
+          "x": 0.62,
+          "motion": "hop"
+        },
+        {
+          "id": "cow",
+          "x": 0.82,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "Kaliya left, the river turned clear and blue again, and everyone cheered for little Krishna!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "The river's clean again! Hooray!"
+        }
+      ],
+      "on_screen_text": [
+        "🎉 Hooray!"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "kaliya-ghat",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.4,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Vrindavan, in Uttar Pradesh. By the river is Kaliya Ghat, also called Kaliya Daman Ghat, with an old kadamba tree. People believe Krishna jumped into the Yamuna from right here.",
+        "Today, many people are working to keep the Yamuna clean. You can help too: never throw rubbish into a river!"
+      ],
+      "on_screen_text": [
+        "📍 Kaliya Ghat, Vrindavan",
+        "🌳 The kadamba tree",
+        "💧 Keep rivers clean"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Krishna was brave enough to face Kaliya, and kind enough to let him go when he said sorry."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So be brave for your friends, and keep our rivers clean. And when someone says sorry, give them a second chance!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Be brave, and give second chances"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Krishna! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Dancing on a snake?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-river",
+      "title": "Playing by the Yamuna"
+    },
+    {
+      "scene": "s06-poison",
+      "title": "The poisoned river"
+    },
+    {
+      "scene": "s07-ball",
+      "title": "Splash!"
+    },
+    {
+      "scene": "s08-kaliya",
+      "title": "Kaliya rises"
+    },
+    {
+      "scene": "s09-dance",
+      "title": "Krishna's dance"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Kaliya Ghat, Vrindavan"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep16-short-1-dance",
+      "parts": [
+        {
+          "scene": "s08-kaliya",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s09-dance",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Krishna danced on a SNAKE 🐍",
+      "title": "Little Krishna danced on a giant snake 🐍 Kaliya #shorts #viral",
+      "description": "Kaliya the serpent poisoned the river... so little Krishna jumped on his heads and danced! 🐍\n\n▶ Full story: Kathaverse Episode 16 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Kaliya #Shorts",
+      "tags": [
+        "krishna kaliya",
+        "kaliya mardan",
+        "krishna dancing on snake",
+        "krishna stories for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep16-short-2-not-your-river",
+      "parts": [
+        {
+          "scene": "s08-kaliya",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "\"It's not YOUR river!\" 💧",
+      "title": "\"It belongs to everyone!\" Krishna vs Kaliya 💧 #shorts #viral",
+      "description": "Kaliya said the river was his. Krishna said: it belongs to everyone, and you're making it sick! 💧\n\n▶ Full story: Kathaverse Episode 16 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #CleanRivers #Shorts",
+      "tags": [
+        "krishna kaliya story",
+        "clean river",
+        "save yamuna",
+        "environment story for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep16-short-3-ghat",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where Krishna jumped into the river 📍",
+      "title": "The ghat where Krishna jumped into the Yamuna 📍 Vrindavan #shorts #viral",
+      "description": "At Kaliya Ghat in Vrindavan, people believe Krishna jumped into the Yamuna from the kadamba tree. 📍\n\n▶ Full story: Kathaverse Episode 16 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Vrindavan #Krishna #Shorts",
+      "tags": [
+        "kaliya ghat",
+        "kaliya daman ghat",
+        "vrindavan",
+        "kadamba tree",
+        "yamuna",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Little Krishna Danced on a Giant Snake! 🐍 | Krishna and Kaliya | Kathaverse Episode 16",
+  "thumbnail_text": "DANCING ON A SNAKE?! 🐍",
+  "thumbnail": {
+    "background": "yamuna-bank",
+    "text": "DANCING ON A SNAKE?! 🐍",
+    "characters": [
+      {
+        "id": "kaliya",
+        "x": 0.6,
+        "height": 0.85,
+        "bottom": 1.04
+      },
+      {
+        "id": "krishna",
+        "x": 0.26,
+        "height": 0.6,
+        "bottom": 1.0
+      }
+    ]
+  },
+  "description": "Little Krishna, dancing on the heads of a giant snake! 🐍\n\nIn Episode 16 of Kathaverse, Kavi's magic diya takes him to the Yamuna river in Vrindavan, where the serpent Kaliya has poisoned the water. When the boys' ball falls in, little Krishna jumps in after it, faces Kaliya, and dances on his many heads! Kaliya says sorry, Krishna forgives him, and the river is clean again. Then we visit Kaliya Ghat in Vrindavan.\n\n💛 Today's lesson: be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry.\n\n📍 Kaliya Ghat (Kaliya Daman Ghat), Vrindavan, Mathura district, Uttar Pradesh.\n\n⏱️ Chapters\n0:00 Dancing on a snake?\n\nThis is a simple retelling for children of the Kaliya story from the Bhagavata Purana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Krishna #Kaliya #Vrindavan #Yamuna #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "krishna and kaliya",
+    "kaliya mardan",
+    "kaliya naag",
+    "krishna dancing on snake",
+    "vrindavan",
+    "kaliya ghat",
+    "yamuna",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Kaliya: serpent who poisoned the Yamuna; Krishna dances on his hoods; Kaliya's wives plead; he is sent away to Ramanaka",
+      "url": "https://en.wikipedia.org/wiki/Kaliya"
+    },
+    {
+      "claim": "Kaliya Ghat / Kaliya Daman Ghat on the Yamuna at Vrindavan, with a kadamba tree",
+      "url": "https://en.wikipedia.org/wiki/Vrindavan"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Kaliya is sent 'to the open sea' (Ramanaka island in the source) to keep it simple.",
+    "The 'heavier and heavier' line is a gentle version of the fight; no harm is shown.",
+    "Krishna on Kaliya uses the attach feature (krishna attached above kaliya's main hood); check the position in the preview."
+  ]
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Goddess Ganga standing on a wave, holding a water pot and a lotus. Drawn with respect. -->
+  <defs>
+    <linearGradient id="gg-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+    <linearGradient id="gg-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f3c9a0"/><stop offset="100%" stop-color="#e2ad80"/></linearGradient>
+    <linearGradient id="gg-sari" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#d8ecfa"/></linearGradient>
+    <linearGradient id="gg-wave" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8fd3f5"/><stop offset="100%" stop-color="#3d8fd0"/></linearGradient>
+  </defs>
+  <!-- sari skirt -->
+  <path d="M220 520 Q300 505 380 520 L420 790 Q300 812 180 790 Z" fill="url(#gg-sari)"/>
+  <path d="M184 770 Q300 792 416 770 L420 792 Q300 814 180 792 Z" fill="#2f7fc8"/>
+  <path d="M260 520 Q280 650 250 790 M330 520 Q340 650 360 790" stroke="#b8dcf2" stroke-width="5" fill="none"/>
+  <!-- wave she stands on -->
+  <path d="M60 820 Q120 760 180 800 Q240 750 300 800 Q360 750 420 800 Q480 760 540 820 L560 880 Q300 900 40 880 Z" fill="url(#gg-wave)"/>
+  <g fill="none" stroke="#e9f8ff" stroke-width="7" stroke-linecap="round"><path d="M90 812 Q130 780 170 806"/><path d="M250 806 Q290 776 330 806"/><path d="M410 806 Q450 780 500 812"/></g>
+  <!-- blouse and torso -->
+  <path d="M232 372 Q300 352 368 372 L378 528 Q300 544 222 528 Z" fill="url(#gg-skin)"/>
+  <path d="M234 380 Q300 366 366 380 L370 440 Q300 456 230 440 Z" fill="#2f7fc8"/>
+  <path d="M222 510 Q300 528 378 510 L378 532 Q300 550 222 532 Z" fill="url(#gg-gold)"/>
+  <!-- sari pallu over the shoulder -->
+  <path d="M244 372 L278 366 L388 560 Q360 640 400 720 Q330 640 352 560 Z" fill="url(#gg-sari)" opacity="0.95"/>
+  <path d="M252 374 Q300 430 346 382" stroke="url(#gg-gold)" stroke-width="10" fill="none"/>
+  <!-- left arm (viewer left) holding a kalash -->
+  <path d="M234 390 Q186 450 206 520" stroke="url(#gg-skin)" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <rect x="190" y="486" width="32" height="10" rx="4" fill="url(#gg-gold)"/>
+  <path d="M170 520 Q166 560 206 570 Q246 560 242 520 Q236 500 206 500 Q176 500 170 520 Z" fill="url(#gg-gold)"/>
+  <rect x="190" y="488" width="32" height="14" rx="5" fill="#d79a1e"/>
+  <path d="M206 488 Q200 440 220 420 Q214 450 230 470" stroke="#8fd3f5" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- right arm (viewer right) holding a lotus -->
+  <path d="M366 390 Q420 420 420 340" stroke="url(#gg-skin)" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <rect x="404" y="350" width="32" height="10" rx="4" fill="url(#gg-gold)"/>
+  <circle cx="420" cy="330" r="18" fill="#e2ad80"/>
+  <g fill="#ff8ab0"><ellipse cx="420" cy="282" rx="12" ry="30"/><ellipse cx="402" cy="290" rx="11" ry="26" transform="rotate(-30 402 290)"/><ellipse cx="438" cy="290" rx="11" ry="26" transform="rotate(30 438 290)"/></g>
+  <rect x="286" y="316" width="28" height="44" rx="10" fill="#e2ad80"/>
+  <!-- head -->
+  <path d="M224 220 Q210 330 244 420 L356 420 Q390 330 376 220 Z" fill="#1d1410"/>
+  <ellipse cx="300" cy="234" rx="74" ry="82" fill="url(#gg-skin)"/>
+  <circle cx="230" cy="262" r="9" fill="url(#gg-gold)"/><circle cx="370" cy="262" r="9" fill="url(#gg-gold)"/>
+  <path d="M228 222 Q232 162 300 158 Q368 162 372 222 Q356 186 300 184 Q244 186 228 222 Z" fill="#1d1410"/>
+  <!-- crown with a crescent of water -->
+  <path d="M238 180 Q300 160 362 180 L350 112 Q300 92 250 112 Z" fill="url(#gg-gold)"/>
+  <path d="M300 64 L316 104 Q300 112 284 104 Z" fill="url(#gg-gold)"/>
+  <circle cx="300" cy="140" r="12" fill="#2f7fc8" stroke="#e9f8ff" stroke-width="3"/>
+  <circle cx="300" cy="198" r="6" fill="#d7263d"/>
+  <path d="M258 214 Q272 208 286 214" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M314 214 Q328 208 342 214" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="272" cy="236" rx="13" ry="14" fill="#fff"/><ellipse cx="328" cy="236" rx="13" ry="14" fill="#fff"/>
+    <circle cx="274" cy="238" r="8" fill="#1d1410"/><circle cx="330" cy="238" r="8" fill="#1d1410"/>
+    <circle cx="277" cy="234" r="3" fill="#fff"/><circle cx="333" cy="234" r="3" fill="#fff"/>
+    <path d="M258 226 L254 220 M342 226 L346 220" stroke="#1d1410" stroke-width="3"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M260 238 Q272 246 284 238" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M316 238 Q328 246 340 238" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 248 Q295 262 302 265" stroke="#c48a60" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="308" cy="262" r="3" fill="url(#gg-gold)"/>
+  <ellipse cx="254" cy="270" rx="12" ry="7" fill="#e07a9f" opacity="0.35"/><ellipse cx="346" cy="270" rx="12" ry="7" fill="#e07a9f" opacity="0.35"/>
+  <g id="mouth-open"><path d="M284 282 Q300 302 316 282 Q300 288 284 282 Z" fill="#9b2a3a"/></g>
+  <g id="mouth-closed"><path d="M286 284 Q300 294 314 284" stroke="#b03a4a" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

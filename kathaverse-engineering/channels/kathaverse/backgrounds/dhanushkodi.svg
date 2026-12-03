@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Arichal Munai, Dhanushkodi: the road ends at the tip of India, between two seas. -->
+  <defs>
+    <linearGradient id="dk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5eaee8"/><stop offset="100%" stop-color="#e6f4ff"/></linearGradient>
+    <linearGradient id="dk-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2c7fb8"/><stop offset="100%" stop-color="#1d5f94"/></linearGradient>
+    <linearGradient id="dk-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5cc6d6"/><stop offset="100%" stop-color="#3aa7c0"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#dk-sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="160" rx="170" ry="34"/><ellipse cx="1560" cy="200" rx="200" ry="38"/></g>
+  <!-- two seas: Bay of Bengal (rough, left) and Indian Ocean side (calm, right) -->
+  <rect y="520" width="960" height="560" fill="url(#dk-left)"/>
+  <rect x="960" y="520" width="960" height="560" fill="url(#dk-right)"/>
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.8"><path d="M80 640 Q120 620 160 640"/><path d="M300 760 Q350 736 400 760"/><path d="M120 900 Q180 870 240 900"/><path d="M520 640 Q560 620 600 640"/></g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.5"><path d="M1300 660 L1400 660"/><path d="M1600 820 L1720 820"/></g>
+  <!-- the sand strip and the road -->
+  <path d="M760 1080 L930 520 L990 520 L1160 1080 Z" fill="#f1dcae"/>
+  <path d="M880 1080 L950 560 L970 560 L1040 1080 Z" fill="#5c5f66"/>
+  <path d="M960 1080 L960 580" stroke="#ffffff" stroke-width="6" stroke-dasharray="40 40"/>
+  <!-- the pillar at the end of the road -->
+  <rect x="944" y="430" width="32" height="110" fill="#e8e0d0"/>
+  <rect x="930" y="416" width="60" height="16" fill="#d8ccb4"/>
+  <circle cx="960" cy="402" r="16" fill="#c8b48a"/>
+</svg>

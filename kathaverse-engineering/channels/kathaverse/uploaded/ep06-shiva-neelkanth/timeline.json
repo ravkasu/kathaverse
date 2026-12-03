@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 18.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 34.0,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-the-churning",
+    "start": 41.0,
+    "duration": 32.622
+  },
+  {
+    "scene": "s06-kurma",
+    "start": 73.622,
+    "duration": 18.53
+  },
+  {
+    "scene": "s07-the-poison",
+    "start": 92.152,
+    "duration": 22.624
+  },
+  {
+    "scene": "s08-ask-shiva",
+    "start": 114.776,
+    "duration": 18.424
+  },
+  {
+    "scene": "s09-drinks",
+    "start": 133.2,
+    "duration": 18.0
+  },
+  {
+    "scene": "s10-blue-throat",
+    "start": 151.2,
+    "duration": 24.0
+  },
+  {
+    "scene": "s11-neelkanth",
+    "start": 175.2,
+    "duration": 20.522
+  },
+  {
+    "scene": "s12-real-place",
+    "start": 195.722,
+    "duration": 32.08
+  },
+  {
+    "scene": "s13-moral",
+    "start": 227.802,
+    "duration": 24.0
+  },
+  {
+    "scene": "s14-outro",
+    "start": 251.802,
+    "duration": 14.0
+  }
+]

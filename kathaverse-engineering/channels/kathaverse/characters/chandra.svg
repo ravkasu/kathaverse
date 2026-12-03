@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Chandra, the Moon: a glowing full moon with a friendly face (eyes/mouth variants so he can talk and laugh). -->
+
+  <circle cx="250" cy="250" r="240" fill="#fffbe6" opacity="0.35"/>
+  <circle cx="250" cy="250" r="190" fill="#fdf6d8"/>
+  <g fill="#e8dfbe"><circle cx="170" cy="160" r="26"/><circle cx="340" cy="330" r="34"/><circle cx="330" cy="150" r="16"/><circle cx="150" cy="350" r="18"/></g>
+  <path d="M170 200 Q195 188 220 198" stroke="#8a7a52" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M280 198 Q305 188 330 200" stroke="#8a7a52" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open"><ellipse cx="195" cy="235" rx="18" ry="20" fill="#fff"/><ellipse cx="305" cy="235" rx="18" ry="20" fill="#fff"/><circle cx="198" cy="238" r="11" fill="#3a3a5a"/><circle cx="308" cy="238" r="11" fill="#3a3a5a"/><circle cx="202" cy="232" r="4" fill="#fff"/><circle cx="312" cy="232" r="4" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M177 238 Q195 250 213 238" stroke="#3a3a5a" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M287 238 Q305 250 323 238" stroke="#3a3a5a" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <ellipse cx="160" cy="285" rx="20" ry="11" fill="#f2a3b5" opacity="0.5"/><ellipse cx="340" cy="285" rx="20" ry="11" fill="#f2a3b5" opacity="0.5"/>
+  <g id="mouth-open"><path d="M205 300 Q250 360 295 300 Q250 318 205 300 Z" fill="#8a3a4a"/></g>
+  <g id="mouth-closed"><path d="M212 305 Q250 330 288 305" stroke="#8a3a4a" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+</svg>

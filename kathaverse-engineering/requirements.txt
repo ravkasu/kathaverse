@@ -1,0 +1,30 @@
+# Use Python 3.11 or 3.12: faster-whisper and moviepy dependencies lag behind newer Pythons.
+# System dependency: FFmpeg (macOS: brew install ffmpeg)
+
+# Core
+PyYAML>=6.0
+python-dotenv>=1.0
+requests>=2.31
+jsonschema>=4.20
+
+# Research (Phase 2)
+pytrends>=4.9            # unofficial Google Trends client; may be rate-limited (HTTP 429)
+
+# Media (Phase 4)
+edge-tts>=6.1            # free Microsoft Edge voices, no key
+faster-whisper>=1.0      # local Whisper, runs on CPU, no torch needed
+
+# Assembly (Phase 5)
+moviepy>=2.0
+Pillow>=10.0
+
+# Animated channel (Kathaverse)
+resvg-py>=0.5           # SVG art to PNG, offline, open source
+
+# YouTube (Phases 7, 9, 10)
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+
+# Tests
+pytest>=8.0

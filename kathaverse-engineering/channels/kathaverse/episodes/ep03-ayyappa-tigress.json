@@ -1,0 +1,240 @@
+{
+  "id": "ep03-ayyappa-tigress",
+  "series": "Kathaverse",
+  "episode": 3,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-25",
+  "topic": "Manikandan (Lord Ayyappa) and the tigress's milk, and the story of Sabarimala",
+  "angle": "Timed for the Sabarimala pilgrimage season (Nov-Jan), when searches for Ayyappa peak. Kavi watches the boy Manikandan accept an impossible task, return riding a tigress, forgive the queen who tricked him, and choose Sabarimala. Ends at the real temple and its 18 holy steps. Lesson: real strength is forgiving.",
+  "moral": "Being brave is great. Forgiving someone who hurt you is even braver.",
+  "voice": true,
+  "voices": {
+    "narrator": {"engine": "edge-tts", "voice": "en-IN-NeerjaNeural", "rate": "-5%"},
+    "kavi": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "+25Hz", "rate": "+5%"},
+    "manikandan": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "+15Hz", "rate": "+0%"},
+    "king": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "-12Hz", "rate": "-8%"},
+    "queen": {"engine": "edge-tts", "voice": "en-IN-NeerjaNeural", "pitch": "-4Hz", "rate": "-3%"}
+  },
+  "music_mood": "gentle indian flute, calm, devotional",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": ["kavi", "manikandan", "king", "queen", "tigress", "manikandan-riding-tigress", "baby"],
+  "scenes": [
+    {
+      "id": "s01-cold-open", "duration": 12, "background": "kerala-forest", "camera_motion": "push-in",
+      "characters": [{"id": "manikandan-riding-tigress", "x": 0.5, "motion": "enter-left", "action": "rides out of the jungle on a tigress"}],
+      "narration": ["A boy walked into the deepest jungle.", "And he came back... riding a tigress!"],
+      "on_screen_text": ["He came back riding a TIGRESS 🐯"],
+      "sfx": [{"name": "tiger roar", "at": 2.5}]
+    },
+    {
+      "id": "s02-title", "duration": 6, "background": "kathaverse-title-card", "camera_motion": "static",
+      "characters": [], "narration": "",
+      "on_screen_text": ["KATHAVERSE", "Episode 3: The Boy Who Rode a Tigress"], "sfx": ["chime"]
+    },
+    {
+      "id": "s03-kavi-room", "duration": 20, "background": "kavi-bedroom-evening", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "idle"}],
+      "dialogue": [
+        {"speaker": "kavi", "text": "Hi friends! Right now, millions of people are walking to a temple on a forest hill in Kerala, chanting Swamiye Saranam Ayyappa!"},
+        {"speaker": "kavi", "text": "Who is Ayyappa? Let's ask the magic diya!"}
+      ],
+      "on_screen_text": ["Swamiye Saranam Ayyappa 🙏"], "sfx": ["match strike"]
+    },
+    {
+      "id": "s04-portal", "duration": 7, "background": "golden-swirl-portal", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "spin-in"}],
+      "dialogue": [{"speaker": "kavi", "text": "Woo-hoo!"}], "on_screen_text": [], "sfx": ["magic whoosh"]
+    },
+    {
+      "id": "s05-the-baby", "duration": 26, "background": "kerala-forest", "camera_motion": "static",
+      "characters": [
+        {"id": "kavi", "x": 0.14, "motion": "land"},
+        {"id": "king", "x": 0.55, "motion": "enter-left"},
+        {"id": "baby", "x": 0.74, "motion": "float", "y": 0.82}
+      ],
+      "narration": [
+        "Long ago, King Rajasekhara of Pandalam had no children.",
+        "One day, by the Pampa river, he heard a baby crying. A baby with a little golden bell around his neck."
+      ],
+      "on_screen_text": ["📍 Pandalam, Kerala"], "sfx": ["birds", {"name": "bell", "at": 9.0}]
+    },
+    {
+      "id": "s06-manikandan", "duration": 16, "background": "kerala-forest", "camera_motion": "push-in",
+      "characters": [
+        {"id": "king", "x": 0.5, "motion": "idle"},
+        {"id": "baby", "x": 0.66, "motion": "float", "y": 0.62}
+      ],
+      "dialogue": [{"speaker": "king", "text": "A gift from God! I will name you Manikandan, the one with a bell on his neck."}],
+      "on_screen_text": ["🔔 Manikandan"]
+    },
+    {
+      "id": "s07-growing-up", "duration": 20, "background": "pandalam-palace", "camera_motion": "static",
+      "characters": [
+        {"id": "king", "x": 0.25, "motion": "idle"},
+        {"id": "manikandan", "x": 0.5, "motion": "idle"},
+        {"id": "queen", "x": 0.75, "motion": "idle"}
+      ],
+      "narration": [
+        "Manikandan grew up brave, clever and kind. Everyone in the palace loved him.",
+        "Then the queen had a baby son of her own. And a jealous minister began whispering in her ear."
+      ],
+      "on_screen_text": ["🏰 Pandalam palace"]
+    },
+    {
+      "id": "s08-the-trick", "duration": 18, "background": "pandalam-palace", "camera_motion": "push-in",
+      "characters": [
+        {"id": "queen", "x": 0.55, "motion": "idle", "eyes": "closed"},
+        {"id": "king", "x": 0.3, "motion": "idle"}
+      ],
+      "narration": ["The queen pretended to be very, very ill."],
+      "dialogue": [{"speaker": "queen", "text": "Oh, my head! The doctor says only the milk of a tigress can cure me!"}],
+      "on_screen_text": ["A trick! 😮"]
+    },
+    {
+      "id": "s09-i-will-go", "duration": 24, "background": "pandalam-palace", "camera_motion": "static",
+      "characters": [
+        {"id": "kavi", "x": 0.1, "motion": "idle"},
+        {"id": "king", "x": 0.32, "motion": "idle"},
+        {"id": "manikandan", "x": 0.56, "motion": "idle"},
+        {"id": "queen", "x": 0.82, "motion": "idle", "eyes": "closed"}
+      ],
+      "dialogue": [
+        {"speaker": "kavi", "text": "Tigress milk? Nobody can bring that!"},
+        {"speaker": "manikandan", "text": "Don't worry, Mother. I will bring it."},
+        {"speaker": "king", "text": "But you are only a boy!"},
+        {"speaker": "manikandan", "text": "Trust me, Father. I'll be back soon."}
+      ],
+      "on_screen_text": ["The impossible task 🐯"]
+    },
+    {
+      "id": "s10-into-the-jungle", "duration": 16, "background": "kerala-forest", "camera_motion": "pan-right",
+      "characters": [{"id": "manikandan", "x": 0.6, "motion": "enter-left"}],
+      "narration": ["So Manikandan walked alone, deep into the dark forest, where the wild animals live."],
+      "on_screen_text": [], "sfx": ["drum roll", {"name": "birds", "at": 6.0}]
+    },
+    {
+      "id": "s11-the-tigress", "duration": 18, "background": "kerala-forest", "camera_motion": "push-in",
+      "characters": [
+        {"id": "manikandan", "x": 0.3, "motion": "idle"},
+        {"id": "tigress", "x": 0.68, "motion": "fade-in", "start": 1.0}
+      ],
+      "narration": ["Suddenly... a huge tigress!", "But she did not attack. She bowed her head, because she knew who Manikandan really was."],
+      "on_screen_text": ["🐯"], "sfx": [{"name": "tiger roar", "at": 1.2}]
+    },
+    {
+      "id": "s12-the-return", "duration": 22, "background": "pandalam-palace", "camera_motion": "static",
+      "characters": [
+        {"id": "king", "x": 0.2, "motion": "idle"},
+        {"id": "queen", "x": 0.36, "motion": "idle"},
+        {"id": "manikandan-riding-tigress", "x": 0.68, "motion": "enter-left"}
+      ],
+      "narration": ["The next morning, the whole palace gasped. Manikandan came riding into the palace on the tigress!"],
+      "dialogue": [
+        {"speaker": "queen", "text": "Forgive me, my son. I was wrong. I tricked you."},
+        {"speaker": "manikandan", "text": "I forgive you, Mother. Don't be sad."}
+      ],
+      "on_screen_text": ["He forgave her 💛"], "sfx": [{"name": "tiger roar", "at": 1.0}]
+    },
+    {
+      "id": "s13-who-he-was", "duration": 22, "background": "pandalam-palace", "camera_motion": "push-in",
+      "characters": [
+        {"id": "king", "x": 0.3, "motion": "idle"},
+        {"id": "manikandan", "x": 0.6, "motion": "idle"},
+        {"id": "arrow", "x": 0.6, "motion": "fly-across", "y": 0.35, "start": 12.0}
+      ],
+      "narration": ["Now the king understood. Manikandan was no ordinary boy. He was Lord Ayyappa."],
+      "dialogue": [{"speaker": "manikandan", "text": "Father, it is time for me to go. Build a temple where my arrow lands."}],
+      "on_screen_text": ["✨ Lord Ayyappa"], "sfx": [{"name": "whoosh", "at": 12.2}]
+    },
+    {
+      "id": "s14-sabarimala", "duration": 20, "background": "sabarimala-hill", "camera_motion": "push-in",
+      "characters": [],
+      "narration": ["The arrow flew far into the forest and landed on a hill called Sabarimala.", "There, a temple was built, with eighteen holy steps leading up to it."],
+      "on_screen_text": ["🛕 Sabarimala", "18 holy steps"], "sfx": [{"name": "temple bell", "at": 3.0}]
+    },
+    {
+      "id": "s15-real-place", "duration": 30, "background": "sabarimala-hill", "camera_motion": "pan-right",
+      "characters": [{"id": "kavi", "x": 0.18, "motion": "idle"}],
+      "narration": [
+        "And this temple is real! Sabarimala is in Pathanamthitta district in Kerala, deep in the forests of the Western Ghats.",
+        "Every year from November to January, millions of pilgrims walk there. Many follow a vow of simple living for forty-one days before climbing the eighteen steps.",
+        "The biggest day is Makaravilakku, in the middle of January."
+      ],
+      "on_screen_text": ["📍 Sabarimala, Kerala", "Season: November to January"]
+    },
+    {
+      "id": "s16-moral", "duration": 26, "background": "kavi-bedroom-evening", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "idle"}],
+      "dialogue": [
+        {"speaker": "kavi", "text": "Manikandan was so brave. But you know what amazed me most? He forgave the queen, even after she tricked him!"},
+        {"speaker": "kavi", "text": "Being brave is great. But forgiving someone who hurt you? That's even braver."}
+      ],
+      "on_screen_text": ["💛 Today's lesson", "Forgiving is the bravest thing"]
+    },
+    {
+      "id": "s17-outro", "duration": 15, "background": "kathaverse-title-card", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.84, "motion": "wave"}],
+      "dialogue": [{"speaker": "kavi", "text": "Swamiye Saranam Ayyappa! Which story next? Tell me in the comments. Bye!"}],
+      "on_screen_text": ["Subscribe 🔔", "Next story: you choose! 💬"], "sfx": ["chime"]
+    }
+  ],
+  "chapters": [
+    {"scene": "s01-cold-open", "title": "The boy and the tigress"},
+    {"scene": "s03-kavi-room", "title": "Who is Ayyappa?"},
+    {"scene": "s05-the-baby", "title": "The baby with a bell"},
+    {"scene": "s07-growing-up", "title": "The queen's trick"},
+    {"scene": "s10-into-the-jungle", "title": "Into the jungle"},
+    {"scene": "s12-the-return", "title": "Riding home"},
+    {"scene": "s14-sabarimala", "title": "Sabarimala and the 18 steps"},
+    {"scene": "s16-moral", "title": "Today's lesson"}
+  ],
+  "shorts": [
+    {"id": "ep03-short-1-tigress", "parts": [
+       {"scene": "s08-the-trick", "lines": [1, 1]}, {"scene": "s09-i-will-go", "lines": [1, 1]},
+       {"scene": "s11-the-tigress", "lines": [0, 1]}, {"scene": "s12-the-return", "lines": [0, 0]}],
+     "hook": "He brought back a TIGRESS 🐯",
+     "title": "He brought back a TIGRESS 🐯 The story of Ayyappa #Shorts",
+     "description": "The queen asked for tigress milk, an impossible task. Young Manikandan went into the jungle alone... and came back riding a tigress! 🐯\n\n▶ Full story: Kathaverse Episode 3 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ayyappa #SwamiyeSaranamAyyappa #Sabarimala #Shorts",
+     "tags": ["ayyappa story", "manikandan tigress", "ayyappa tiger", "sabarimala", "swamiye saranam ayyappa", "kathaverse", "shorts"]},
+    {"id": "ep03-short-2-18-steps", "parts": [
+       {"scene": "s14-sabarimala", "lines": [0, 1]}, {"scene": "s15-real-place", "lines": [0, 1]}],
+     "hook": "Why does Sabarimala have 18 steps? 🛕",
+     "title": "Why does Sabarimala have 18 holy steps? 🛕 #Shorts",
+     "description": "Lord Ayyappa's arrow landed on a forest hill in Kerala: Sabarimala. A temple was built there with 18 holy steps, and millions of pilgrims climb them every season (November to January). 📍 Pathanamthitta, Kerala\n\n▶ Full story: Kathaverse Episode 3 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Sabarimala #Ayyappa #Kerala #Shorts",
+     "tags": ["sabarimala 18 steps", "pathinettam padi", "sabarimala temple", "ayyappa", "kerala temples", "kathaverse", "shorts"]},
+    {"id": "ep03-short-3-bell", "parts": [
+       {"scene": "s05-the-baby", "lines": [0, 1]}, {"scene": "s06-manikandan", "lines": [0, 0]}],
+     "hook": "Why is Ayyappa called Manikandan? 🔔",
+     "title": "Why is Ayyappa called Manikandan? 🔔 #Shorts",
+     "description": "A king found a crying baby by the Pampa river, with a little golden bell around his neck. He named him Manikandan: the one with a bell on his neck. 🔔\n\n▶ Full story: Kathaverse Episode 3 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ayyappa #Manikandan #Pandalam #Shorts",
+     "tags": ["manikandan meaning", "ayyappa birth story", "pandalam king", "ayyappa", "kathaverse", "shorts"]},
+    {"id": "ep03-short-4-forgive", "parts": [
+       {"scene": "s12-the-return", "lines": [1, 2]}, {"scene": "s16-moral", "lines": [1, 1]}],
+     "hook": "She tricked him. He forgave her. 💛",
+     "title": "She tricked him... and he forgave her 💛 Ayyappa story #Shorts",
+     "description": "The queen tricked young Manikandan into a dangerous task. When he came back safe, she said sorry... and he forgave her. Real strength is forgiving. 💛\n\n▶ Full story: Kathaverse Episode 3 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ayyappa #MoralStories #Shorts",
+     "tags": ["ayyappa moral story", "forgiveness story", "moral stories for kids", "ayyappa", "kathaverse", "shorts"]}
+  ],
+  "title": "The Boy Who Rode a Tigress 🐯 | Story of Lord Ayyappa & Sabarimala | Kathaverse Episode 3",
+  "thumbnail_text": "RIDING A TIGRESS!",
+  "thumbnail": {"background": "kerala-forest", "text": "HE RODE A TIGRESS!", "characters": [
+    {"id": "manikandan-riding-tigress", "x": 0.55, "height": 0.8, "bottom": 1.02}]},
+  "description": "Who is Lord Ayyappa, and why do millions of pilgrims climb 18 holy steps at Sabarimala every year? 🐯🛕\n\nIn Episode 3 of Kathaverse, Kavi's magic diya takes him to Pandalam in Kerala. King Rajasekhara finds a baby with a golden bell by the Pampa river and names him Manikandan. When the queen asks for the impossible, tigress milk, young Manikandan walks into the jungle alone... and comes back riding a tigress! Then we visit the real Sabarimala temple.\n\n💛 Today's lesson: being brave is great. Forgiving someone who hurt you is even braver.\n\n📍 Sabarimala Sree Dharma Sastha Temple, Pathanamthitta district, Kerala. Pilgrimage season: November to January, with Makaravilakku in mid-January.\n\n⏱️ Chapters\n0:00 The boy and the tigress\n\nThis is a retelling of a traditional story. Versions differ between regions and families.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Ayyappa #SwamiyeSaranamAyyappa #Sabarimala #Manikandan #IndianMythology #AnimatedStory",
+  "tags": ["kathaverse", "ayyappa story", "lord ayyappa", "manikandan story", "ayyappa tigress milk", "sabarimala", "sabarimala 18 steps", "swamiye saranam ayyappa", "pandalam", "ayyappa story in english", "indian mythology for kids", "moral stories", "animated mythology"],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {"claim": "The Pandalam king adopted the boy Manikandan; the queen's feigned illness and the tigress milk", "url": "https://en.wikipedia.org/wiki/Ayyappan"},
+    {"claim": "Sabarimala temple, its 18 steps and pilgrimage season", "url": "https://en.wikipedia.org/wiki/Sabarimala_Temple"},
+    {"claim": "Mythology of Sabarimala (Kerala Tourism)", "url": "https://www.keralatourism.org/sabarimala/mythology"}
+  ],
+  "notes_for_reviewer": [
+    "Timed for the Sabarimala season, when Ayyappa searches peak.",
+    "The battle with Mahishi is left out to keep it gentle for families.",
+    "The queen is drawn as a person who makes a mistake and says sorry, not as a villain."
+  ]
+}

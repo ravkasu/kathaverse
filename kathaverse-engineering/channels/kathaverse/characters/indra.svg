@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Indra, king of the gods, standing on a cloud and holding the vajra. Drawn with respect. -->
+  <defs>
+    <linearGradient id="in-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <!-- cloud -->
+  <g fill="#ffffff" stroke="#dfe8f7" stroke-width="4">
+    <ellipse cx="300" cy="830" rx="250" ry="56"/><ellipse cx="180" cy="800" rx="110" ry="60"/>
+    <ellipse cx="420" cy="800" rx="120" ry="62"/><ellipse cx="300" cy="780" rx="120" ry="62"/>
+  </g>
+  <!-- dhoti -->
+  <path d="M215 480 Q300 465 385 480 L400 780 Q300 795 200 780 Z" fill="#7a3fb8"/>
+  <path d="M202 760 Q300 776 398 760 L400 780 Q300 795 200 780 Z" fill="url(#in-gold)"/>
+  <path d="M292 480 L300 780 L308 480 Z" fill="#5a2a90"/>
+  <!-- torso -->
+  <path d="M228 280 Q300 260 372 280 L384 490 Q300 504 216 490 Z" fill="#e8b07a"/>
+  <path d="M212 470 Q300 490 388 470 L388 494 Q300 512 212 494 Z" fill="url(#in-gold)"/>
+  <path d="M250 292 Q300 352 350 292" stroke="url(#in-gold)" stroke-width="12" fill="none"/>
+  <circle cx="300" cy="340" r="12" fill="#1f5fbf" stroke="#ffd447" stroke-width="3"/>
+  <path d="M232 282 L254 278 L384 470 L360 480 Z" fill="#ffd447" opacity="0.8"/>
+  <!-- arm holding vajra (viewer right) raised -->
+  <path d="M370 295 Q440 260 450 190" stroke="#e8b07a" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <circle cx="452" cy="176" r="24" fill="#d89a64"/>
+  <g transform="translate(452 150)">
+    <rect x="-8" y="-40" width="16" height="80" rx="6" fill="url(#in-gold)"/>
+    <path d="M0 -40 L-22 -80 L0 -66 L22 -80 Z" fill="url(#in-gold)"/>
+    <path d="M0 40 L-22 80 L0 66 L22 80 Z" fill="url(#in-gold)"/>
+  </g>
+  <!-- other arm (viewer left) open -->
+  <path d="M230 295 Q170 370 190 450" stroke="#e8b07a" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <circle cx="192" cy="462" r="22" fill="#d89a64"/>
+  <rect x="284" y="226" width="32" height="48" rx="12" fill="#d89a64"/>
+  <!-- head -->
+  <ellipse cx="226" cy="172" rx="14" ry="20" fill="#e8b07a"/><ellipse cx="374" cy="172" rx="14" ry="20" fill="#e8b07a"/>
+  <circle cx="224" cy="196" r="9" fill="url(#in-gold)"/><circle cx="376" cy="196" r="9" fill="url(#in-gold)"/>
+  <ellipse cx="300" cy="168" rx="76" ry="82" fill="#e8b07a"/>
+  <path d="M226 160 Q230 104 300 100 Q370 104 374 160 Q360 124 300 122 Q240 124 226 160 Z" fill="#1d1410"/>
+  <!-- tall crown -->
+  <path d="M234 116 Q300 96 366 116 L352 40 Q300 22 248 40 Z" fill="url(#in-gold)"/>
+  <path d="M300 -10 L322 34 Q300 46 278 34 Z" fill="url(#in-gold)"/>
+  <circle cx="300" cy="80" r="12" fill="#1f5fbf" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="262" cy="90" r="6" fill="#d7263d"/><circle cx="338" cy="90" r="6" fill="#d7263d"/>
+  <path d="M294 124 L306 124 L305 146 L295 146 Z" fill="#d7263d"/>
+  <path d="M254 148 Q270 140 286 146" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 146 Q330 140 346 148" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="166" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="166" rx="12" ry="14" fill="#fff"/>
+    <circle cx="272" cy="168" r="8" fill="#2a1a10"/><circle cx="332" cy="168" r="8" fill="#2a1a10"/>
+    <circle cx="275" cy="164" r="3" fill="#fff"/><circle cx="335" cy="164" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M258 168 Q270 176 282 168" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 168 Q330 176 342 168" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 178 Q294 194 302 197" stroke="#a86f45" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M272 206 Q300 196 328 206" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

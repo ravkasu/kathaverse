@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 900" width="300" height="900">
+  <!-- The stone pillar cracking open with golden light bursting out. -->
+
+  <defs><linearGradient id="pc-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b8a690"/><stop offset="100%" stop-color="#8a7a68"/></linearGradient></defs>
+  <ellipse cx="150" cy="880" rx="130" ry="14" fill="#000" opacity="0.15"/>
+  <circle cx="150" cy="430" r="150" fill="#fff3c0" opacity="0.6"/>
+  <rect x="20" y="0" width="260" height="60" fill="#8a7a68"/>
+  <path d="M60 60 L240 60 L240 820 L60 820 Z" fill="url(#pc-s)"/>
+  <path d="M150 60 L120 250 L175 380 L110 520 L165 640 L140 820" stroke="#fff3c0" stroke-width="26" fill="none" stroke-linejoin="round"/>
+  <path d="M150 60 L120 250 L175 380 L110 520 L165 640 L140 820" stroke="#ffd447" stroke-width="10" fill="none" stroke-linejoin="round"/>
+  <rect x="20" y="820" width="260" height="60" fill="#8a7a68"/>
+</svg>

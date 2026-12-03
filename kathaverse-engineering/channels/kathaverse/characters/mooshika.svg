@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <!-- Mooshika: Ganesha's little mouse friend, facing right. -->
+  <ellipse cx="160" cy="246" rx="110" ry="10" fill="#000" opacity="0.12"/>
+  <path d="M70 200 Q20 200 25 150 Q30 115 60 110" stroke="#c99a9a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="150" cy="185" rx="92" ry="62" fill="#9aa0aa"/>
+  <ellipse cx="160" cy="200" rx="60" ry="38" fill="#c3c8d0"/>
+  <ellipse cx="110" cy="240" rx="20" ry="8" fill="#f2b5b5"/>
+  <ellipse cx="190" cy="240" rx="20" ry="8" fill="#f2b5b5"/>
+  <circle cx="205" cy="80" r="30" fill="#9aa0aa"/>
+  <circle cx="205" cy="80" r="18" fill="#f2b5b5"/>
+  <circle cx="252" cy="88" r="26" fill="#9aa0aa"/>
+  <circle cx="252" cy="88" r="15" fill="#f2b5b5"/>
+  <path d="M190 100 Q250 90 292 140 Q260 165 210 160 Q180 140 190 100 Z" fill="#9aa0aa"/>
+  <circle cx="294" cy="140" r="9" fill="#e88a9a"/>
+  <g id="eyes-open"><circle cx="248" cy="122" r="8" fill="#1d1410"/><circle cx="250" cy="119" r="3" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M240 124 Q248 130 256 124" stroke="#1d1410" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+  <path d="M280 148 L314 140 M280 152 L314 156 M280 156 L310 168" stroke="#5a5f68" stroke-width="2"/>
+  <g id="mouth-open"><ellipse cx="276" cy="158" rx="7" ry="5" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M268 156 Q276 162 284 156" stroke="#5a5f68" stroke-width="3" fill="none"/></g>
+  <!-- tiny gold anklet -->
+  <path d="M95 236 L125 236" stroke="#d79a1e" stroke-width="4"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <!-- Paravani: Murugan's peacock, in flight, facing right. -->
+  <defs>
+    <linearGradient id="pc-tail" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2e8b57"/>
+      <stop offset="100%" stop-color="#1f6b45"/>
+    </linearGradient>
+    <linearGradient id="pc-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a7ad8"/>
+      <stop offset="100%" stop-color="#1a4fa0"/>
+    </linearGradient>
+    <g id="pc-eye">
+      <ellipse rx="30" ry="20" fill="#d4b13a"/>
+      <ellipse rx="22" ry="14" fill="#2fae6a"/>
+      <ellipse rx="14" ry="9" fill="#1f5fbf"/>
+      <ellipse rx="7" ry="5" fill="#0d1a3a"/>
+    </g>
+  </defs>
+  <!-- tail -->
+  <path d="M520 330 Q300 260 30 330 Q60 400 40 470 Q300 470 520 380 Z" fill="url(#pc-tail)"/>
+  <path d="M520 340 Q300 290 60 340 M520 360 Q300 360 50 400 M520 372 Q300 420 50 455" stroke="#5fc48a" stroke-width="3" fill="none"/>
+  <use href="#pc-eye" x="110" y="340"/><use href="#pc-eye" x="100" y="420"/>
+  <use href="#pc-eye" x="200" y="320"/><use href="#pc-eye" x="190" y="390"/><use href="#pc-eye" x="180" y="450"/>
+  <use href="#pc-eye" x="290" y="320"/><use href="#pc-eye" x="285" y="390"/><use href="#pc-eye" x="280" y="440"/>
+  <use href="#pc-eye" x="380" y="330"/><use href="#pc-eye" x="380" y="395"/>
+  <!-- legs -->
+  <path d="M560 400 L540 470 M600 400 L590 470" stroke="#8a8f99" stroke-width="8" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="580" cy="340" rx="125" ry="78" fill="url(#pc-body)"/>
+  <!-- wing -->
+  <path d="M500 310 Q580 200 700 260 Q640 300 610 370 Q540 380 500 310 Z" fill="#a07a44"/>
+  <path d="M530 320 Q590 250 680 270 M540 340 Q600 290 660 300" stroke="#7a5a2a" stroke-width="4" fill="none"/>
+  <!-- neck + head -->
+  <path d="M650 320 Q700 270 690 190 Q690 150 720 140 Q760 140 760 175 Q740 200 735 260 Q730 320 690 360 Z" fill="url(#pc-body)"/>
+  <ellipse cx="732" cy="160" rx="34" ry="28" fill="#2a7ad8"/>
+  <path d="M760 160 L800 172 L760 180 Z" fill="#e8a33a"/>
+  <path d="M728 162 Q738 150 752 160 Q740 172 728 162 Z" fill="#fff"/>
+  <g id="eyes-open"><circle cx="742" cy="160" r="5" fill="#0d1a3a"/></g>
+  <g id="eyes-closed"><path d="M734 162 Q742 168 750 162" stroke="#0d1a3a" stroke-width="3" fill="none"/></g>
+  <!-- crest -->
+  <g stroke="#1a4fa0" stroke-width="3">
+    <path d="M720 135 L705 95"/><path d="M728 132 L722 90"/><path d="M736 132 L740 92"/>
+  </g>
+  <g fill="#2fae6a"><circle cx="705" cy="92" r="6"/><circle cx="722" cy="87" r="6"/><circle cx="740" cy="89" r="6"/></g>
+</svg>

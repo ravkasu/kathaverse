@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Sudama: Krishna's poor, kind childhood friend. Simple white dhoti, old patched shawl, grey beard, a little cloth bundle of rice. -->
+  <defs><linearGradient id="sud-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient></defs>
+  <ellipse cx="300" cy="868" rx="160" ry="16" fill="#000" opacity="0.12"/>
+
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#b57a4c"/>
+  <path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#b57a4c"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#a86f45"/><ellipse cx="338" cy="850" rx="30" ry="12" fill="#a86f45"/>
+  <path d="M210 470 Q300 455 390 470 L410 800 Q300 815 190 800 Z" fill="#f1ead8"/>
+  <path d="M192 780 Q300 796 408 780 L410 800 Q300 815 190 800 Z" fill="#c9b98f"/>
+  <path d="M225 270 Q300 250 375 270 L388 480 Q300 494 212 480 Z" fill="#b57a4c"/>
+  <path d="M225 272 L262 266 L390 470 L360 484 Z" fill="#e8dcc0"/>
+  <rect x="300" y="360" width="30" height="26" fill="#cbb994" transform="rotate(35 315 373)"/>
+  <path d="M246 286 L352 470" stroke="#fff" stroke-width="3"/>
+  <path d="M208 466 Q300 486 392 466 L392 488 Q300 506 208 488 Z" fill="#c9b98f"/>
+  <path d="M228 285 Q180 360 200 450" stroke="#b57a4c" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <circle cx="202" cy="462" r="22" fill="#a86f45"/>
+  <path d="M372 285 Q430 340 420 420" stroke="#b57a4c" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <circle cx="420" cy="432" r="22" fill="#a86f45"/>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#a86f45"/>
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#b57a4c"/><ellipse cx="374" cy="170" rx="14" ry="20" fill="#b57a4c"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#b57a4c"/>
+  <path d="M226 150 Q232 104 300 100 Q368 104 374 150 Q352 126 300 124 Q248 126 226 150 Z" fill="#3a2a20" opacity="0.9"/>
+  <path d="M300 100 Q286 70 300 52 Q314 70 300 100 Z" fill="#3a2a20"/>
+  <g stroke="#fffaf0" stroke-width="5" stroke-linecap="round"><path d="M276 118 L324 118"/><path d="M280 128 L320 128"/></g>
+  <path d="M254 146 Q270 138 286 144" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 144 Q330 138 346 146" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="14" fill="#fff"/>
+    <circle cx="273" cy="167" r="8" fill="#1d1410"/><circle cx="333" cy="167" r="8" fill="#1d1410"/>
+    <circle cx="277" cy="161" r="4" fill="#fff"/><circle cx="337" cy="161" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M252 168 Q270 178 288 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M312 168 Q330 178 348 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 176 Q294 192 302 195" stroke="#a86f45" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M262 206 Q300 250 338 206 Q340 240 300 262 Q260 240 262 206 Z" fill="#9a9088"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+  <path d="M392 418 Q420 400 448 418 Q462 446 420 456 Q384 450 392 418 Z" fill="#c7b08a" stroke="#8a6a40" stroke-width="4"/>
+  <path d="M410 410 Q420 394 432 410" stroke="#8a6a40" stroke-width="5" fill="none"/>
+</svg>

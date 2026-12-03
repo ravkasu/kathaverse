@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <text x="960" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#1a1a2e">User flow: from story to scheduled YouTube video</text>
+  <text x="960" y="125" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#555">The only user is the channel owner. Every video is watched and approved by the owner before upload.</text>
+  <defs><marker id="m" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="20" refY="11" orient="auto"><path d="M0 0 L22 11 L0 22 Z" fill="#4a5bd8"/></marker></defs>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1a1a2e">
+    <!-- row 1 -->
+    <g>
+      <rect x="80" y="220" width="380" height="230" rx="20" fill="#f4f6ff" stroke="#4a5bd8" stroke-width="4"/>
+      <circle cx="130" cy="270" r="30" fill="#4a5bd8"/><text x="130" y="281" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">1</text>
+      <text x="270" y="335" text-anchor="middle" font-size="30" font-weight="bold">Write the story</text>
+      <text x="270" y="380" text-anchor="middle" font-size="22">Owner prepares the episode</text>
+      <text x="270" y="410" text-anchor="middle" font-size="22">script (scenes, facts, sources)</text>
+    </g>
+    <g>
+      <rect x="770" y="220" width="380" height="230" rx="20" fill="#f4f6ff" stroke="#4a5bd8" stroke-width="4"/>
+      <circle cx="820" cy="270" r="30" fill="#4a5bd8"/><text x="820" y="281" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">2</text>
+      <text x="960" y="335" text-anchor="middle" font-size="30" font-weight="bold">Render locally</text>
+      <text x="960" y="380" text-anchor="middle" font-size="22">Animated episode + Shorts +</text>
+      <text x="960" y="410" text-anchor="middle" font-size="22">thumbnail (no API used)</text>
+    </g>
+    <g>
+      <rect x="1460" y="220" width="380" height="230" rx="20" fill="#fffbe6" stroke="#d79a1e" stroke-width="4"/>
+      <circle cx="1510" cy="270" r="30" fill="#d79a1e"/><text x="1510" y="281" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">3</text>
+      <text x="1650" y="335" text-anchor="middle" font-size="30" font-weight="bold">Owner reviews</text>
+      <text x="1650" y="380" text-anchor="middle" font-size="22">Watches each video on a</text>
+      <text x="1650" y="410" text-anchor="middle" font-size="22">local review page</text>
+    </g>
+    <!-- row 2 -->
+    <g>
+      <rect x="1460" y="560" width="380" height="230" rx="20" fill="#eafaf0" stroke="#2e8b57" stroke-width="4"/>
+      <circle cx="1510" cy="610" r="30" fill="#2e8b57"/><text x="1510" y="621" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">4</text>
+      <text x="1650" y="675" text-anchor="middle" font-size="30" font-weight="bold">Owner approves</text>
+      <text x="1650" y="720" text-anchor="middle" font-size="22">Moves the video folder</text>
+      <text x="1650" y="750" text-anchor="middle" font-size="22">to "approved"</text>
+    </g>
+    <g>
+      <rect x="770" y="560" width="380" height="230" rx="20" fill="#fff4f4" stroke="#d7263d" stroke-width="4"/>
+      <circle cx="820" cy="610" r="30" fill="#d7263d"/><text x="820" y="621" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">5</text>
+      <text x="960" y="675" text-anchor="middle" font-size="30" font-weight="bold">Upload (API)</text>
+      <text x="960" y="720" text-anchor="middle" font-size="22">videos.insert as private with</text>
+      <text x="960" y="750" text-anchor="middle" font-size="22">publishAt 2 pm IST, thumbnail</text>
+    </g>
+    <g>
+      <rect x="80" y="560" width="380" height="230" rx="20" fill="#fff4f4" stroke="#d7263d" stroke-width="4"/>
+      <circle cx="130" cy="610" r="30" fill="#d7263d"/><text x="130" y="621" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">6</text>
+      <text x="270" y="675" text-anchor="middle" font-size="30" font-weight="bold">Goes public</text>
+      <text x="270" y="720" text-anchor="middle" font-size="22">YouTube publishes it at the</text>
+      <text x="270" y="750" text-anchor="middle" font-size="22">scheduled time</text>
+    </g>
+    <g>
+      <rect x="770" y="880" width="380" height="150" rx="20" fill="#f4f6ff" stroke="#4a5bd8" stroke-width="4"/>
+      <circle cx="820" cy="930" r="30" fill="#4a5bd8"/><text x="820" y="941" text-anchor="middle" font-size="30" fill="#fff" font-weight="bold">7</text>
+      <text x="980" y="945" text-anchor="middle" font-size="28" font-weight="bold">Daily stats report</text>
+      <text x="980" y="990" text-anchor="middle" font-size="22">own channel, read-only</text>
+    </g>
+  </g>
+  <g stroke="#4a5bd8" stroke-width="6" fill="none" marker-end="url(#m)">
+    <path d="M460 335 L760 335"/><path d="M1150 335 L1450 335"/><path d="M1650 450 L1650 550"/>
+    <path d="M1460 675 L1160 675"/><path d="M770 675 L470 675"/><path d="M270 790 Q270 955 760 955"/>
+  </g>
+</svg>

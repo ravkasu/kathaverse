@@ -1,0 +1,49 @@
+# CLAUDE.md: rules for working in this repo
+
+Semi-automated YouTube pipeline for the channel **Itscrazyworldtour** (travel and spiritual
+destinations, India first). Shorts (9:16, 30-60 s) and long videos (16:9, 6-8 min). Default
+style is music plus on-screen text; narration only when the user asks for it per video.
+
+## Hard rules
+
+- **Free tools only.** Python, FFmpeg, MoviePy, edge-tts, faster-whisper (local), Pexels and
+  Pixabay APIs, YouTube Data API v3 and Analytics API, GitHub Actions.
+- **Never call the paid Claude API.** Claude Code writes script JSON files into
+  `queue/scripts/` when the user asks. The pipeline only reads them.
+- **No secrets in code or config.** Use `.env` (see `.env.example`). `.env`,
+  `client_secret.json` and `token.json` stay gitignored. In CI, use GitHub Secrets.
+- **OAuth only** for YouTube. Never ask the user for a password. The channel's Google account
+  is not the user's Claude account.
+- **Human review gate.** The pipeline stops at `review/`. Only videos the user has moved to
+  `approved/` are uploaded. `review.required` must stay `true`. The user watches every
+  video and Short before upload: after rendering, send them the file and stop. Upload code
+  and CI read only from `approved/`, never from `review/` or `work/`.
+- **Quota.** 10,000 units/day. Upload ≈ 1,600, search 100, thumbnail 50. Every API call goes
+  through the quota ledger. Hold uploads that would go over the budget rather than failing
+  halfway.
+- **YouTube policy.** Original content that adds real value: specific facts, travel info,
+  original edit. No reused or copied content, no spammy repetition across videos. Set the
+  synthetic-media disclosure when a video has realistic AI-generated or altered scenes.
+  Uploads start private with a scheduled publish time.
+- **Licensing.** Record the source and licence of all footage and music. Credit Pexels and
+  Pixabay creators in descriptions.
+
+## How to work
+
+- Work in phases (see README). After each phase: run it, show the result, wait for the
+  user's OK.
+- Each phase is a small, independent package in `pipeline/<module>` with a CLI entry point
+  (`python -m pipeline.<module>`) and tests in `tests/`. Modules share data through files
+  (`queue/`, `work/`, `review/`), not imports, so any tool can be swapped.
+- Write tests for each module and run `pytest` before saying a phase is done. Mock network
+  APIs in tests.
+- Before building around a free tool, tell the user its limits (quota, rate limits, licence).
+- Be honest about manual steps: channel verification, OAuth consent, API audit, YPP
+  application, AdSense.
+
+## Script JSON (written by Claude Code on request)
+
+One file per video in `queue/scripts/<id>.json`, with: `id`, `format` (`short` | `long`),
+`topic`, `hook`, `sections` (each with `narration`, `on_screen_text`, `footage_query`,
+`duration`), `voice` (bool), `title`, `description`, `tags`, `contains_synthetic_media`,
+and `sources` for facts. The exact schema is defined in Phase 3.

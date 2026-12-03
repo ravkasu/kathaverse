@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- The queen of Pandalam: Kerala kasavu saree, jasmine in her hair. Drawn as a person, not a villain. -->
+  <defs>
+    <linearGradient id="qn-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="150" ry="16" fill="#000" opacity="0.12"/>
+  <!-- saree skirt (cream with gold border) -->
+  <path d="M220 460 Q300 445 380 460 L420 845 Q300 862 180 845 Z" fill="#fbf3df"/>
+  <path d="M184 820 Q300 838 416 820 L420 845 Q300 862 180 845 Z" fill="url(#qn-gold)"/>
+  <path d="M260 470 Q270 650 240 845 M340 470 Q330 650 360 845" stroke="#eadfc4" stroke-width="4" fill="none"/>
+  <!-- feet -->
+  <ellipse cx="270" cy="856" rx="24" ry="9" fill="#d29a6c"/><ellipse cx="330" cy="856" rx="24" ry="9" fill="#d29a6c"/>
+  <!-- torso: red blouse, pallu over shoulder -->
+  <path d="M235 280 Q300 262 365 280 L375 470 Q300 482 225 470 Z" fill="#d29a6c"/>
+  <path d="M238 284 Q300 268 362 284 L364 360 Q300 374 236 360 Z" fill="#b8102a"/>
+  <path d="M332 278 L366 282 L380 470 Q330 478 268 476 Z" fill="#fbf3df"/>
+  <path d="M332 278 L344 279 L282 476 L268 476 Z" fill="url(#qn-gold)"/>
+  <!-- necklace -->
+  <path d="M262 292 Q300 336 338 292" stroke="url(#qn-gold)" stroke-width="9" fill="none"/>
+  <circle cx="300" cy="318" r="8" fill="#2e8b57" stroke="#ffd447" stroke-width="3"/>
+  <!-- arms -->
+  <path d="M240 292 Q195 370 215 450" stroke="#d29a6c" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <rect x="198" y="418" width="34" height="9" rx="4" fill="url(#qn-gold)"/><rect x="198" y="430" width="34" height="7" rx="3" fill="#b8102a"/>
+  <circle cx="216" cy="460" r="20" fill="#c48c5e"/>
+  <path d="M360 292 Q405 370 385 450" stroke="#d29a6c" stroke-width="32" stroke-linecap="round" fill="none"/>
+  <rect x="368" y="418" width="34" height="9" rx="4" fill="url(#qn-gold)"/>
+  <circle cx="384" cy="460" r="20" fill="#c48c5e"/>
+  <rect x="286" y="226" width="28" height="48" rx="12" fill="#c48c5e"/>
+  <!-- head -->
+  <ellipse cx="300" cy="172" rx="72" ry="80" fill="#d29a6c"/>
+  <path d="M228 170 Q226 98 300 94 Q374 98 372 170 Q360 128 300 124 Q240 128 228 170 Z" fill="#1d1410"/>
+  <!-- bun with jasmine -->
+  <ellipse cx="300" cy="80" rx="40" ry="30" fill="#1d1410"/>
+  <g fill="#ffffff"><circle cx="266" cy="72" r="7"/><circle cx="278" cy="62" r="7"/><circle cx="292" cy="56" r="7"/><circle cx="308" cy="56" r="7"/><circle cx="322" cy="62" r="7"/><circle cx="334" cy="72" r="7"/></g>
+  <!-- small crown -->
+  <path d="M262 118 Q300 104 338 118 L330 92 Q300 84 270 92 Z" fill="url(#qn-gold)"/>
+  <circle cx="300" cy="108" r="6" fill="#d7263d"/>
+  <!-- jhumkas -->
+  <path d="M230 196 L230 214" stroke="url(#qn-gold)" stroke-width="3"/><path d="M220 214 Q230 204 240 214 L236 226 L224 226 Z" fill="url(#qn-gold)"/>
+  <path d="M370 196 L370 214" stroke="url(#qn-gold)" stroke-width="3"/><path d="M360 214 Q370 204 380 214 L376 226 L364 226 Z" fill="url(#qn-gold)"/>
+  <circle cx="300" cy="150" r="6" fill="#d7263d"/>
+  <path d="M256 158 Q272 150 286 156" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M314 156 Q328 150 344 158" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <path d="M256 176 Q271 162 288 176 Q271 186 256 176 Z" fill="#fff"/>
+    <path d="M312 176 Q329 162 344 176 Q329 186 312 176 Z" fill="#fff"/>
+    <circle cx="272" cy="176" r="7" fill="#2a1a10"/><circle cx="328" cy="176" r="7" fill="#2a1a10"/>
+    <circle cx="274" cy="173" r="2.5" fill="#fff"/><circle cx="330" cy="173" r="2.5" fill="#fff"/>
+    <path d="M254 174 Q271 160 290 174" stroke="#1d1410" stroke-width="4" fill="none"/>
+    <path d="M310 174 Q329 160 346 174" stroke="#1d1410" stroke-width="4" fill="none"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M256 178 Q271 188 288 178" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M312 178 Q329 188 344 178" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 186 Q295 200 302 203" stroke="#a86f45" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="258" cy="204" rx="12" ry="7" fill="#e07a5f" opacity="0.35"/><ellipse cx="342" cy="204" rx="12" ry="7" fill="#e07a5f" opacity="0.35"/>
+  <g id="mouth-open"><path d="M286 218 Q300 238 314 218 Q300 224 286 218 Z" fill="#8e1a2a"/></g>
+  <g id="mouth-closed"><path d="M287 220 Q300 230 313 220" stroke="#b0263a" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

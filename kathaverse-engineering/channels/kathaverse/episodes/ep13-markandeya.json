@@ -1,0 +1,745 @@
+{
+  "id": "ep13-markandeya",
+  "series": "Kathaverse",
+  "episode": 13,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "The boy who stayed sixteen forever: Markandeya, Yama and Lord Shiva",
+  "angle": "Sage Mrikandu chooses a wise son with a 16-year life. On his 16th birthday Markandeya prays at the Shivalinga; Yama comes, Markandeya hugs the linga, Yama's noose falls around it, Shiva emerges, sends Yama away and grants Markandeya eternal youth at sixteen. Ends at Thirukadaiyur, where 60th/80th birthday rites are held.",
+  "moral": "When you are scared, be brave, hold on to love and faith. Every day is a gift.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "markandeya": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+20Hz",
+      "rate": "-3%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-12%"
+    },
+    "yama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-20Hz",
+      "rate": "-8%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "music_credit": "Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "characters": [
+    "kavi",
+    "vyasa",
+    "markandeya",
+    "markandeya-hug",
+    "shivalinga",
+    "yama",
+    "shiva"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "temple-sanctum",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shivalinga",
+          "x": 0.5,
+          "motion": "fade-in",
+          "y": 0.9,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A boy who hugged a Shivalinga, and stayed sixteen years old forever!",
+        "Who was he?"
+      ],
+      "on_screen_text": [
+        "The boy who stays 16 FOREVER 🔱"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 13: Markandeya, Forever Sixteen"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati says there's a boy who will stay sixteen years old forever. Forever!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "How can anyone stay sixteen forever? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "Sixteen FOREVER? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-the-sage",
+      "duration": 28,
+      "background": "kerala-forest",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "vyasa",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, a sage named Mrikandu and his wife Marudvati prayed to Lord Shiva for a child. Shiva appeared and asked them a strange question."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Would you like a son who is very wise, but lives only sixteen years? Or a son who lives long, but is not wise?"
+        },
+        {
+          "speaker": "narrator",
+          "text": "They chose the wise son."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 A wise son"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-markandeya",
+      "duration": 26,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "markandeya",
+          "x": 0.45,
+          "motion": "idle"
+        },
+        {
+          "id": "kavi",
+          "x": 0.78,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Their son was Markandeya. He was clever, kind, and loved Lord Shiva more than anything. Every day he prayed, and sang Shiva's name."
+      ],
+      "dialogue": [
+        {
+          "speaker": "markandeya",
+          "text": "Om Namah Shivaya. Om Namah Shivaya."
+        }
+      ],
+      "on_screen_text": [
+        "🔱 Om Namah Shivaya"
+      ]
+    },
+    {
+      "id": "s07-sixteen",
+      "duration": 22,
+      "background": "temple-sanctum",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "markandeya",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.92
+        }
+      ],
+      "narration": [
+        "On his sixteenth birthday, his parents were very sad. Markandeya knew why. So he went to the temple, sat by the Shivalinga, and prayed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "markandeya",
+          "text": "Lord Shiva, I am not afraid. I am with you."
+        }
+      ],
+      "on_screen_text": [
+        "🎂 Sixteen today"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s08-yama",
+      "duration": 26,
+      "background": "temple-sanctum",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "markandeya-hug",
+          "x": 0.44,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.56,
+          "motion": "idle",
+          "y": 0.92
+        },
+        {
+          "id": "yama",
+          "x": 0.82,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Then Yama, the lord of time, arrived, holding his long rope."
+      ],
+      "dialogue": [
+        {
+          "speaker": "yama",
+          "text": "Markandeya, your sixteen years are over. Come with me."
+        },
+        {
+          "speaker": "markandeya",
+          "text": "I will not let go of Lord Shiva!"
+        }
+      ],
+      "on_screen_text": [
+        "⏳ Yama arrives"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.5
+        },
+        {
+          "name": "drum",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s09-the-rope",
+      "duration": 22,
+      "background": "temple-sanctum",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.6
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "markandeya-hug",
+          "x": 0.44,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.56,
+          "motion": "idle",
+          "y": 0.92
+        },
+        {
+          "id": "yama",
+          "x": 0.82,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Markandeya hugged the Shivalinga tight. Yama threw his rope... and it fell around Markandeya, and the Shivalinga too!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Oh no! He threw it around Shiva's Linga!"
+        }
+      ],
+      "on_screen_text": [
+        "😮 The rope!"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.5
+        },
+        {
+          "name": "thump",
+          "at": 3.5
+        }
+      ]
+    },
+    {
+      "id": "s10-shiva",
+      "duration": 32,
+      "background": "temple-sanctum",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "markandeya-hug",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "shiva",
+          "x": 0.6,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "yama",
+          "x": 0.86,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "In a flash of light, Lord Shiva burst out of the Linga!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Stop, Yama! This child came to me with love. He is under my protection."
+        },
+        {
+          "speaker": "yama",
+          "text": "Forgive me, Lord. I will go."
+        },
+        {
+          "speaker": "shiva",
+          "text": "Markandeya, you will stay sixteen forever, and you will never have to fear time again."
+        }
+      ],
+      "on_screen_text": [
+        "🔱 Shiva protects!",
+        "✨ Sixteen forever"
+      ],
+      "sfx": [
+        {
+          "name": "snap",
+          "at": 0.3
+        },
+        {
+          "name": "chime",
+          "at": 0.8
+        },
+        {
+          "name": "sparkle",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-kalantaka",
+      "duration": 16,
+      "background": "temple-sanctum",
+      "camera_motion": "close-up",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "markandeya",
+          "x": 0.4,
+          "motion": "idle",
+          "glow": "#fff3c0"
+        },
+        {
+          "id": "kavi",
+          "x": 0.74,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "That's why Shiva is also called Kalantaka, the one who is greater than time itself."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He saved his friend from time itself? Wow!"
+        }
+      ],
+      "on_screen_text": [
+        "⏳ Kalantaka"
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "thirukadaiyur",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.35
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Thirukadaiyur, in Tamil Nadu, near the sea. People believe this is where Shiva saved Markandeya, at the Amritaghateswarar and Abhirami temple.",
+        "Here, families celebrate their grandparents' sixtieth and eightieth birthdays, praying for a long and happy life, just like Markandeya's."
+      ],
+      "on_screen_text": [
+        "📍 Thirukadaiyur, Tamil Nadu",
+        "🛕 Amritaghateswarar-Abhirami Temple",
+        "🎂 60th and 80th birthdays"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Markandeya didn't run away when he was scared. He held on to what he loved most, and he was saved."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when you're scared, be brave, hold on to love, and keep your faith. And remember, every day is a gift!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Hold on to love when you're scared"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namah Shivaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Sixteen forever?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-the-sage",
+      "title": "A strange choice"
+    },
+    {
+      "scene": "s06-markandeya",
+      "title": "Little Markandeya"
+    },
+    {
+      "scene": "s07-sixteen",
+      "title": "The sixteenth birthday"
+    },
+    {
+      "scene": "s08-yama",
+      "title": "Yama arrives"
+    },
+    {
+      "scene": "s10-shiva",
+      "title": "Shiva protects"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Thirukadaiyur"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep13-short-1-hug",
+      "parts": [
+        {
+          "scene": "s08-yama",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-the-rope",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s10-shiva",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "He hugged the Shivalinga and WON 🔱",
+      "title": "He hugged the Shivalinga... and Shiva appeared 🔱 #shorts #viral",
+      "description": "Yama came for 16-year-old Markandeya. He hugged the Shivalinga tight, and Lord Shiva burst out to protect him! 🔱\n\n▶ Full story: Kathaverse Episode 13 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Shiva #Markandeya #Shorts",
+      "tags": [
+        "markandeya story",
+        "shiva saves markandeya",
+        "markandeya yama",
+        "kalantaka",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep13-short-2-choice",
+      "parts": [
+        {
+          "scene": "s05-the-sage",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Would YOU choose this? 🤔",
+      "title": "Wise but 16 years, or long life but not wise? 🤔 #shorts #viral",
+      "description": "Shiva gave a sage a hard choice: a very wise son who lives 16 years, or a long-lived son who isn't wise. Which would you pick? 🤔\n\n▶ Full story: Kathaverse Episode 13 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Shiva #Markandeya #Shorts",
+      "tags": [
+        "markandeya birth",
+        "shiva boon",
+        "mrikandu",
+        "would you rather",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep13-short-3-thirukadaiyur",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The temple for 60th birthdays 🎂",
+      "title": "The temple where grandparents celebrate 60th birthdays 🎂 #shorts #viral",
+      "description": "In Thirukadaiyur, Tamil Nadu, families celebrate 60th and 80th birthdays, where Shiva is believed to have saved Markandeya. 🎂\n\n▶ Full story: Kathaverse Episode 13 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Thirukadaiyur #Shiva #Shorts",
+      "tags": [
+        "thirukadaiyur",
+        "abhirami temple",
+        "amritaghateswarar",
+        "shashtiabdapurthi",
+        "tamil nadu temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "The Boy Who Stays 16 Forever! 🔱 | Markandeya and Lord Shiva | Kathaverse Episode 13",
+  "thumbnail_text": "SIXTEEN FOREVER?! 🔱",
+  "thumbnail": {
+    "background": "temple-sanctum",
+    "text": "SIXTEEN FOREVER?! 🔱",
+    "characters": [
+      {
+        "id": "markandeya-hug",
+        "x": 0.3,
+        "height": 0.55,
+        "bottom": 1.0
+      },
+      {
+        "id": "shiva",
+        "x": 0.72,
+        "height": 0.7,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "A boy who will stay sixteen years old forever! 🔱\n\nIn Episode 13 of Kathaverse, Kavi's magic diya takes him to young Markandeya, a wise boy who loves Lord Shiva. On his sixteenth birthday, Yama, the lord of time, comes for him. Markandeya hugs the Shivalinga and won't let go, and Lord Shiva bursts out to protect him. Then we visit Thirukadaiyur in Tamil Nadu, where families still celebrate 60th and 80th birthdays.\n\n💛 Today's lesson: when you're scared, be brave and hold on to love and faith. Every day is a gift.\n\n📍 Thirukadaiyur, Mayiladuthurai district, Tamil Nadu: Amritaghateswarar-Abhirami Temple.\n\n⏱️ Chapters\n0:00 Sixteen forever?\n\nThis is a simple, gentle retelling for children of the Markandeya story from the Puranas. Versions differ across regions.\n\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Shiva #Markandeya #Thirukadaiyur #OmNamahShivaya #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "markandeya story",
+    "markandeya and shiva",
+    "shiva and yama",
+    "kalantaka",
+    "thirukadaiyur",
+    "abhirami temple",
+    "om namah shivaya",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Markandeya: son of Mrikandu and Marudvati, destined to die at 16, embraced the linga; Shiva defeated Yama and granted him eternal life",
+      "url": "https://en.wikipedia.org/wiki/Markandeya"
+    },
+    {
+      "claim": "Shiva as Kalantaka / Kalari, conqueror of time and death, saving Markandeya",
+      "url": "https://en.wikipedia.org/wiki/Kalantaka"
+    },
+    {
+      "claim": "Amritaghateswarar-Abhirami Temple, Thirukkadaiyur, Mayiladuthurai district; site of the Markandeya legend; 60th/80th birthday ceremonies",
+      "url": "https://en.wikipedia.org/wiki/Amritaghateswarar-Abhirami_Temple,_Thirukkadaiyur"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Death is never named for kids: Yama is 'the lord of time' and the sixteen years are 'over'.",
+    "Shiva's kick of Yama is softened to 'Stop, Yama!' and Yama leaves.",
+    "Sage Mrikandu reuses the Vyasa art; Shiva reuses the seated Shiva art with the 'rise' motion."
+  ]
+}

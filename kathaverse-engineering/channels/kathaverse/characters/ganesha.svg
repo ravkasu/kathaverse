@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Bal Ganesha: child Ganesha, gentle and wise. Flat 2D style matching Kavi. -->
+  <defs>
+    <linearGradient id="g-dhoti" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd447"/>
+      <stop offset="100%" stop-color="#f5b700"/>
+    </linearGradient>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="170" ry="18" fill="#000" opacity="0.15"/>
+
+  <!-- feet -->
+  <ellipse cx="245" cy="840" rx="42" ry="18" fill="#f6b08a"/>
+  <ellipse cx="355" cy="840" rx="42" ry="18" fill="#f6b08a"/>
+  <path d="M210 838 Q245 828 280 838" stroke="url(#g-gold)" stroke-width="6" fill="none"/>
+  <path d="M320 838 Q355 828 390 838" stroke="url(#g-gold)" stroke-width="6" fill="none"/>
+
+  <!-- dhoti -->
+  <path d="M175 560 Q300 545 425 560 L410 820 L320 820 L300 700 L280 820 L190 820 Z" fill="url(#g-dhoti)"/>
+  <path d="M190 800 L280 800 L280 820 L190 820 Z" fill="#d7263d"/>
+  <path d="M320 800 L410 800 L410 820 L320 820 Z" fill="#d7263d"/>
+
+  <!-- body + belly -->
+  <path d="M215 400 Q300 375 385 400 L420 560 Q300 600 180 560 Z" fill="#f6b08a"/>
+  <ellipse cx="300" cy="510" rx="125" ry="100" fill="#f6b08a"/>
+  <ellipse cx="300" cy="530" rx="95" ry="70" fill="#f9c0a0"/>
+  <circle cx="300" cy="545" r="6" fill="#e8946c"/>
+  <!-- gold belt -->
+  <path d="M178 568 Q300 600 422 568 L420 588 Q300 620 180 588 Z" fill="url(#g-gold)"/>
+  <circle cx="300" cy="600" r="12" fill="#d7263d"/>
+
+  <!-- green angavastram over shoulders -->
+  <path d="M205 405 Q300 450 395 405 L400 430 Q300 480 200 430 Z" fill="#2e8b57"/>
+  <!-- necklace -->
+  <path d="M235 420 Q300 470 365 420" stroke="url(#g-gold)" stroke-width="9" fill="none"/>
+  <circle cx="300" cy="455" r="11" fill="#d7263d" stroke="#ffd447" stroke-width="4"/>
+
+  <!-- arm raised in blessing (viewer left) -->
+  <path d="M215 420 Q160 430 150 360" stroke="#f6b08a" stroke-width="42" stroke-linecap="round" fill="none"/>
+  <rect x="133" y="368" width="34" height="10" rx="4" fill="url(#g-gold)"/>
+  <ellipse cx="150" cy="330" rx="30" ry="36" fill="#f6b08a"/>
+  <path d="M132 312 L130 286 M146 304 L146 278 M160 304 L162 280 M172 318 L180 300" stroke="#f6b08a" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="150" cy="335" r="7" fill="#d7263d"/>
+
+  <!-- arm holding modak (viewer right) -->
+  <path d="M385 420 Q440 460 445 525" stroke="#f6b08a" stroke-width="42" stroke-linecap="round" fill="none"/>
+  <rect x="428" y="500" width="34" height="10" rx="4" fill="url(#g-gold)"/>
+  <circle cx="447" cy="540" r="28" fill="#f6b08a"/>
+  <!-- modak -->
+  <path d="M447 470 C470 495 478 520 447 530 C416 520 424 495 447 470 Z" fill="#fff4dc" stroke="#e8c98f" stroke-width="3"/>
+  <path d="M447 478 L447 528 M435 495 Q440 515 438 528 M459 495 Q454 515 456 528" stroke="#e8c98f" stroke-width="3" fill="none"/>
+
+  <!-- ears (behind head) -->
+  <ellipse cx="168" cy="255" rx="88" ry="105" fill="#f6b08a"/>
+  <ellipse cx="432" cy="255" rx="88" ry="105" fill="#f6b08a"/>
+  <ellipse cx="175" cy="258" rx="62" ry="80" fill="#f9c9b0"/>
+  <ellipse cx="425" cy="258" rx="62" ry="80" fill="#f9c9b0"/>
+  <!-- ear ornaments -->
+  <circle cx="122" cy="318" r="10" fill="url(#g-gold)"/>
+  <circle cx="478" cy="318" r="10" fill="url(#g-gold)"/>
+
+  <!-- head -->
+  <ellipse cx="300" cy="245" rx="112" ry="118" fill="#f6b08a"/>
+
+  <!-- crown -->
+  <path d="M215 175 Q300 150 385 175 L372 120 Q300 95 228 120 Z" fill="url(#g-gold)"/>
+  <path d="M235 118 Q300 60 365 118 Q300 100 235 118 Z" fill="url(#g-gold)"/>
+  <path d="M300 30 L318 75 Q300 95 282 75 Z" fill="url(#g-gold)"/>
+  <circle cx="300" cy="140" r="13" fill="#d7263d" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="255" cy="148" r="7" fill="#2e8b57"/>
+  <circle cx="345" cy="148" r="7" fill="#2e8b57"/>
+  <path d="M215 175 Q300 150 385 175" stroke="#b5791a" stroke-width="5" fill="none"/>
+
+  <!-- tilak -->
+  <path d="M290 182 Q300 210 310 182" stroke="#d7263d" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="300" cy="200" r="5" fill="#d7263d"/>
+
+  <!-- eyebrows -->
+  <path d="M232 212 Q252 202 272 210" stroke="#7a3f22" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M328 210 Q348 202 368 212" stroke="#7a3f22" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- eyes -->
+  <g id="eyes-open">
+    <ellipse cx="252" cy="238" rx="15" ry="18" fill="#fff"/>
+    <ellipse cx="348" cy="238" rx="15" ry="18" fill="#fff"/>
+    <circle cx="255" cy="241" r="10" fill="#3a2416"/>
+    <circle cx="351" cy="241" r="10" fill="#3a2416"/>
+    <circle cx="259" cy="236" r="4" fill="#fff"/>
+    <circle cx="355" cy="236" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M237 242 Q252 252 267 242" stroke="#7a3f22" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M333 242 Q348 252 363 242" stroke="#7a3f22" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- cheeks -->
+  <ellipse cx="228" cy="290" rx="20" ry="12" fill="#e8786a" opacity="0.35"/>
+  <ellipse cx="372" cy="290" rx="20" ry="12" fill="#e8786a" opacity="0.35"/>
+
+  <!-- mouth (left of the trunk) -->
+  <g id="mouth-open">
+    <ellipse cx="266" cy="338" rx="16" ry="13" fill="#7a2a2a"/>
+    <ellipse cx="266" cy="344" rx="9" ry="5" fill="#e0606b"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M250 334 Q264 346 282 338" stroke="#7a2a2a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- tusks: one whole, one broken -->
+  <path d="M332 318 Q352 342 380 346 Q356 352 330 334 Z" fill="#fffaf0" stroke="#e8dcc0" stroke-width="2"/>
+  <path d="M270 318 Q262 326 256 330 Q262 334 274 328 Z" fill="#fffaf0" stroke="#e8dcc0" stroke-width="2"/>
+
+  <!-- trunk -->
+  <path d="M300 285 Q294 360 314 400" stroke="#f6b08a" stroke-width="54" stroke-linecap="round" fill="none"/>
+  <path d="M314 400 Q330 444 364 442" stroke="#f6b08a" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <path d="M364 442 Q394 436 388 408" stroke="#f6b08a" stroke-width="28" stroke-linecap="round" fill="none"/>
+  <path d="M282 320 Q300 326 318 320 M284 344 Q302 350 320 344 M290 368 Q306 374 322 366" stroke="#e8946c" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

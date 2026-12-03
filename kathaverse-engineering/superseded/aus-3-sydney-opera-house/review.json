@@ -1,0 +1,9 @@
+{
+  "script_id": "aus-3-sydney-opera-house",
+  "submitted_at": "2026-11-29T09:28:46+00:00",
+  "video_sha256": "520a1bd1610db93f89a74bef594dcb7a45f83e4a128d6fc59c5d4202a1a12246",
+  "status": "in_review",
+  "approved_at": "2026-11-29T09:28:56+00:00",
+  "approval_note": "Owner OK in project thread 2026-11-29 09:28 UTC",
+  "approved_via": "cli"
+}

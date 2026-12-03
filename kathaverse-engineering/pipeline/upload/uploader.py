@@ -1,0 +1,185 @@
+"""Upload approved videos. Reads ONLY approved/ (via the review gate's verifier)."""
+from __future__ import annotations
+
+import json
+import shutil
+from datetime import datetime, timezone
+from pathlib import Path
+
+from pipeline.quota import QuotaExceeded, QuotaLedger
+from pipeline.review import gate
+
+from .schedule import next_batch_slot, next_slot, taken_counts, taken_slots
+
+
+def request_body(meta: dict, cfg: dict, publish_at: str) -> dict:
+    yt = cfg["youtube"]
+    return {
+        "snippet": {
+            "title": meta["title"][:100],
+            "description": meta["description"][:5000],
+            "tags": meta["tags"],
+            "categoryId": yt["category_id"],
+            "defaultLanguage": cfg["channel"]["language"],
+            "defaultAudioLanguage": cfg["channel"]["language"],
+        },
+        "status": {
+            "privacyStatus": "private",            # stays private until publishAt (or for good, if None)
+            **({"publishAt": publish_at} if publish_at else {}),
+            "selfDeclaredMadeForKids": yt["made_for_kids"],
+            "containsSyntheticMedia": bool(meta["contains_synthetic_media"]),
+            "embeddable": True,
+        },
+    }
+
+
+def upload_one(youtube, folder: Path, cfg: dict, ledger: QuotaLedger, publish_at: str, chunk=8 * 1024 * 1024,
+               media_cls=None) -> dict:
+    if media_cls is None:
+        from googleapiclient.http import MediaFileUpload as media_cls
+    meta = json.loads((folder / "metadata.json").read_text())
+    ledger.spend("videos.insert")  # reserve before the call; refuses if over budget
+    media = media_cls(str(folder / "video.mp4"), mimetype="video/mp4", chunksize=chunk, resumable=True)
+    req = youtube.videos().insert(part="snippet,status", body=request_body(meta, cfg, publish_at), media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    vid = resp["id"]
+    result = {"video_id": vid, "url": f"https://youtu.be/{vid}", "publish_at": publish_at,
+              "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+              "privacy": resp.get("status", {}).get("privacyStatus"), "thumbnail": None}
+    thumb = folder / "thumbnail.jpg"
+    if meta["format"] == "long" and thumb.exists():   # the API can't set thumbnails on Shorts
+        try:
+            ledger.spend("thumbnails.set")
+            youtube.thumbnails().set(videoId=vid, media_body=media_cls(str(thumb), mimetype="image/jpeg")).execute()
+            result["thumbnail"] = "set"
+        except QuotaExceeded:
+            result["thumbnail"] = "skipped: quota"
+        except Exception as exc:  # e.g. channel not verified for custom thumbnails
+            result["thumbnail"] = f"failed: {str(exc)[:200]}"
+    return result
+
+
+def run(root: Path, cfg: dict, youtube_factory, dry_run: bool = False, limit: int | None = None, log=print,
+        only: list[str] | None = None, no_publish: bool = False) -> list[dict]:
+    """no_publish: upload as private with no scheduled publish time (publish later by hand in Studio)."""
+    d = gate.dirs(root, cfg)
+    ledger = QuotaLedger.from_config(cfg, root)
+    ledger.tag = cfg["channel"].get("key", "main")
+    held_back = reserved_for_priority(root, cfg, ledger)
+    if held_back:
+        log(f"NOTE    {held_back} units held back today for the priority channel "
+            f"'{cfg['quota']['priority']['channel']}'")
+    taken = taken_slots(d["uploaded"])
+    batch = bool(cfg["schedule"].get("batch_time"))
+    counts = taken_counts(d["uploaded"])
+    youtube = None
+    done = []
+    planned: dict[str, str] = {}      # episode id -> publish time (this run, incl. dry runs)
+    items = gate.approved_items(root, cfg)
+    if only:                          # e.g. --only ep01: upload just this episode and its Shorts
+        items = [it for it in items if any(it[0].name.startswith(p) for p in only)]
+    for folder, problems in _episodes_first(items)[: limit or None]:
+        if problems:
+            log(f"BLOCKED {folder.name}: {'; '.join(problems)}")
+            continue
+        meta = json.loads((folder / "metadata.json").read_text())
+        parent = _parent(meta)
+        not_before = None
+        if parent:
+            # a Short cut from an episode publishes only after its episode ("full story" must exist)
+            rec = d["uploaded"] / parent / "upload.json"
+            not_before = planned.get(parent) or (json.loads(rec.read_text())["publish_at"] if rec.exists() else None)
+            if not not_before:
+                log(f"HELD    {folder.name}: waiting for its episode '{parent}' to upload first")
+                continue
+        if no_publish:
+            slot = None
+        elif batch:
+            slot = next_batch_slot(cfg, meta["format"], counts, not_before=not_before)
+        else:
+            slot = next_slot(cfg, meta["format"], taken, not_before=not_before)
+        need = ledger.cost("videos.insert") + (ledger.cost("thumbnails.set") if meta["format"] == "long" else 0)
+        if need > ledger.remaining() - held_back:
+            log(f"HELD    {folder.name}: needs {need} quota units, {max(ledger.remaining() - held_back, 0)} "
+                f"left today for this channel (resets 1:30 pm IST)")
+            continue
+        if dry_run:
+            log(f"WOULD   {folder.name} -> publish {slot}")
+            taken.add(slot)
+            counts[(slot, meta["format"])] += 1
+            planned[meta.get("script_id", folder.name)] = slot
+            continue
+        youtube = youtube or youtube_factory()
+        log(f"UPLOAD  {folder.name} -> publish {slot} …")
+        res = upload_one(youtube, folder, cfg, ledger, slot)
+        (folder / "upload.json").write_text(json.dumps(res, indent=2))
+        d["uploaded"].mkdir(parents=True, exist_ok=True)
+        shutil.move(str(folder), str(d["uploaded"] / folder.name))
+        taken.add(slot)
+        counts[(slot, meta["format"])] += 1
+        planned[meta.get("script_id", folder.name)] = slot
+        log(f"DONE    {res['url']}  ({res['privacy']}, publishes {slot})")
+        done.append(res)
+    return done
+
+
+def reserved_for_priority(root: Path, cfg: dict, ledger: QuotaLedger) -> int:
+    """Units this channel must leave free today so the priority channel's daily batch fits.
+    Only while the priority channel has approved videos waiting and hasn't spent its share yet."""
+    pr = (cfg.get("quota") or {}).get("priority")
+    if not pr or cfg["channel"].get("key") == pr["channel"]:
+        return 0
+    other = (cfg.get("channels") or {}).get(pr["channel"])
+    if not other:
+        return 0
+    approved = root / other["approved_dir"]
+    if not approved.exists() or not any(p.is_dir() for p in approved.iterdir()):
+        return 0
+    return max(0, int(pr["reserve_units"]) - ledger.used_by(pr["channel"]))
+
+
+def _parent(meta: dict) -> str | None:
+    p = meta.get("episode_id")
+    return p if p and p != meta.get("script_id") else None
+
+
+def _episodes_first(items: list) -> list:
+    """Episodes before the Shorts cut from them, so a Short can be scheduled after its episode."""
+    def is_child(item) -> bool:
+        try:
+            return _parent(json.loads((item[0] / "metadata.json").read_text())) is not None
+        except (OSError, json.JSONDecodeError):
+            return False
+    return sorted(items, key=is_child)
+
+
+def retry_thumbnails(root: Path, cfg: dict, youtube, log=print, media_cls=None) -> int:
+    """Set thumbnails that failed at upload time (e.g. before the channel was phone-verified)."""
+    if media_cls is None:
+        from googleapiclient.http import MediaFileUpload as media_cls
+    d = gate.dirs(root, cfg)
+    ledger = QuotaLedger.from_config(cfg, root)
+    ledger.tag = cfg["channel"].get("key", "main")
+    fixed = 0
+    for rec_path in sorted(d["uploaded"].glob("*/upload.json")) if d["uploaded"].exists() else []:
+        rec = json.loads(rec_path.read_text())
+        thumb = rec_path.parent / "thumbnail.jpg"
+        if rec.get("thumbnail") == "set" or not thumb.exists():
+            continue
+        try:
+            ledger.spend("thumbnails.set")
+            youtube.thumbnails().set(videoId=rec["video_id"],
+                                     media_body=media_cls(str(thumb), mimetype="image/jpeg")).execute()
+            rec["thumbnail"] = "set"
+            fixed += 1
+            log(f"SET     thumbnail for {rec_path.parent.name}")
+        except QuotaExceeded as exc:
+            log(f"HELD    {rec_path.parent.name}: {exc}")
+            break
+        except Exception as exc:
+            rec["thumbnail"] = f"failed: {str(exc)[:200]}"
+            log(f"FAILED  {rec_path.parent.name}: {str(exc)[:160]}")
+        rec_path.write_text(json.dumps(rec, indent=2))
+    return fixed

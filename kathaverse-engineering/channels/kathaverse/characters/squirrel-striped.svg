@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <!-- The little squirrel of Ram Setu, facing right, after Rama's blessing: three white stripes from his fingers. -->
+  <ellipse cx="190" cy="288" rx="120" ry="9" fill="#000" opacity="0.13"/>
+  <!-- big bushy tail -->
+  <path d="M120 250 Q30 250 30 160 Q30 60 110 40 Q150 32 160 70 Q120 70 104 110 Q90 170 140 210 Z" fill="#a87a52"/>
+  <path d="M110 230 Q56 222 56 160 Q58 92 108 62" stroke="#c99a6e" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- body -->
+  <ellipse cx="190" cy="220" rx="78" ry="62" fill="#b08458"/>
+  <ellipse cx="214" cy="236" rx="42" ry="40" fill="#f2dcb8"/>
+  <g id="stripes" stroke="#fff6e0" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M124 222 Q150 160 236 162"/><path d="M138 232 Q166 178 240 180"/><path d="M152 240 Q180 196 238 198"/>
+  </g>
+  <!-- feet -->
+  <ellipse cx="160" cy="280" rx="26" ry="9" fill="#8a6440"/><ellipse cx="226" cy="280" rx="22" ry="9" fill="#8a6440"/>
+  <!-- little arms holding sand -->
+  <ellipse cx="248" cy="226" rx="14" ry="22" fill="#9a7048" transform="rotate(-20 248 226)"/>
+  <!-- head -->
+  <circle cx="262" cy="140" r="50" fill="#b08458"/>
+  <ellipse cx="226" cy="96" rx="14" ry="22" fill="#9a7048" transform="rotate(-18 226 96)"/>
+  <ellipse cx="226" cy="98" rx="7" ry="12" fill="#f2b5a0" transform="rotate(-18 226 98)"/>
+  <ellipse cx="290" cy="160" rx="34" ry="26" fill="#f2dcb8"/>
+  <circle cx="320" cy="150" r="9" fill="#5a3a24"/>
+  <ellipse cx="266" cy="162" rx="10" ry="6" fill="#e8786a" opacity="0.45"/>
+  <g id="eyes-open"><circle cx="280" cy="128" r="10" fill="#1d1410"/><circle cx="283" cy="124" r="3.5" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M270 130 Q280 138 290 130" stroke="#1d1410" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+  <g id="mouth-open"><ellipse cx="310" cy="172" rx="7" ry="5" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M302 170 Q310 176 318 170" stroke="#5a3a24" stroke-width="3" fill="none"/></g>
+</svg>

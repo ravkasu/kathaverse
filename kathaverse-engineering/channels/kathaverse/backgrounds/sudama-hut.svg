@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Sudama's tiny thatched hut in a poor village: mud walls, a broken fence, a dry tree, a cloudy morning. -->
+  <defs><linearGradient id="sh-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8cfe0"/><stop offset="100%" stop-color="#f2e8d2"/></linearGradient></defs>
+
+  <rect width="1920" height="1080" fill="url(#sh-sky)"/>
+  <path d="M0 720 Q960 680 1920 720 L1920 1080 L0 1080 Z" fill="#c9ad7a"/>
+  <g transform="translate(700 470)"><rect x="0" y="80" width="460" height="260" fill="#b98a5a"/>
+    <path d="M-60 90 L230 -80 L520 90 Z" fill="#a88a4a"/><g stroke="#8a6a32" stroke-width="5"><path d="M0 101 L-10 90"/><path d="M40 73 L30 90"/><path d="M80 45 L70 90"/><path d="M120 17 L110 90"/><path d="M160 -11 L150 90"/><path d="M200 -39 L190 90"/><path d="M240 -53 L230 90"/><path d="M280 -25 L270 90"/><path d="M320 3 L310 90"/><path d="M360 31 L350 90"/><path d="M400 59 L390 90"/><path d="M440 87 L430 90"/></g>
+    <rect x="190" y="180" width="90" height="160" fill="#5a3a20"/><rect x="340" y="160" width="70" height="60" fill="#5a3a20"/></g>
+  <g stroke="#8a6a42" stroke-width="10"><path d="M200 860 L206 760"/><path d="M260 860 L266 760"/><path d="M320 860 L326 760"/><path d="M380 860 L386 760"/><path d="M440 860 L446 760"/><path d="M500 860 L506 760"/><path d="M560 860 L566 760"/><path d="M620 860 L626 760"/><path d="M190 800 L640 790"/></g>
+  <path d="M1500 900 L1520 560" stroke="#6a4a2a" stroke-width="26"/><g stroke="#6a4a2a" stroke-width="10"><path d="M1515 650 L1440 580"/><path d="M1518 610 L1600 540"/></g>
+</svg>

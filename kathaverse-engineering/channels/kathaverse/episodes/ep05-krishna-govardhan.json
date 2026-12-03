@@ -1,0 +1,785 @@
+{
+  "id": "ep05-krishna-govardhan",
+  "series": "Kathaverse",
+  "episode": 5,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-26",
+  "topic": "Little Krishna lifts Govardhan hill to shelter Vrindavan from Indra's storm",
+  "angle": "Krishna asks the village to thank the hill that feeds their cows; Indra's pride sends a storm; Krishna lifts the hill like an umbrella for seven days; Indra says sorry. Ends at the real Govardhan hill near Mathura and the Govardhan Puja / Annakut festival. Lesson: real strength is protecting others, and we should thank nature that takes care of us.",
+  "moral": "Real strength is using your power to protect others. And always thank the nature that takes care of you.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "krishna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+20Hz",
+      "rate": "+0%"
+    },
+    "nanda": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+    },
+    "indra": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-15Hz",
+      "rate": "-5%"
+    }
+  },
+  "music_mood": "playful flute, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "krishna",
+    "krishna-lifting",
+    "nanda",
+    "cow",
+    "govardhan",
+    "indra"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "vrindavan-storm",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "krishna-lifting",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "govardhan",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "krishna-lifting",
+            "dx": 0.09,
+            "dy": -0.64
+          }
+        }
+      ],
+      "narration": [
+        "A little boy lifted a whole mountain...",
+        "on just ONE finger!"
+      ],
+      "on_screen_text": [
+        "He lifted a MOUNTAIN ☝️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "wind",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 5: The Boy Who Lifted a Mountain"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 18,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Can you lift a mountain? I can't even lift my school bag sometimes!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "But I heard a little boy once lifted a whole hill. Let's go see! Diya, take us to Vrindavan!"
+        }
+      ],
+      "on_screen_text": [
+        "Can you lift a mountain? ⛰️"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-the-question",
+      "duration": 26,
+      "background": "vrindavan-village",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "cow",
+          "x": 0.85,
+          "motion": "idle"
+        },
+        {
+          "id": "nanda",
+          "x": 0.6,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna",
+          "x": 0.36,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Kavi lands in Vrindavan, a village of cowherds. Everyone is cooking a big feast for Indra, the god of rain. Little Krishna has a question."
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Father, why do we make this feast for Indra?"
+        },
+        {
+          "speaker": "nanda",
+          "text": "Because Indra sends the rain, my son."
+        },
+        {
+          "speaker": "krishna",
+          "text": "But it's Govardhan hill that gives our cows grass, water and shade every day. Let's thank the hill!"
+        }
+      ],
+      "on_screen_text": [
+        "📍 Vrindavan"
+      ],
+      "sfx": [
+        "birds"
+      ]
+    },
+    {
+      "id": "s06-thank-the-hill",
+      "duration": 18,
+      "background": "vrindavan-village",
+      "camera_motion": "pan-right",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.3,
+          "motion": "hop"
+        },
+        {
+          "id": "cow",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So the whole village carried their food to Govardhan hill. They piled it up like a little mountain of food, and thanked the hill for everything it gives."
+      ],
+      "on_screen_text": [
+        "🍲 A mountain of food"
+      ],
+      "sfx": [
+        {
+          "name": "bell",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s07-indra-angry",
+      "duration": 16,
+      "background": "sky-dusk",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "indra",
+          "x": 0.55,
+          "motion": "float-down",
+          "y": 0.95,
+          "eyes": "closed"
+        }
+      ],
+      "narration": [
+        "But up in the clouds, Indra was not happy. His pride was hurt."
+      ],
+      "dialogue": [
+        {
+          "speaker": "indra",
+          "text": "They forgot me? Clouds! Bring the biggest storm Vrindavan has ever seen!"
+        }
+      ],
+      "on_screen_text": [
+        "⛈️ Indra's storm"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 7.0
+        },
+        {
+          "name": "wind",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s08-the-storm",
+      "duration": 18,
+      "background": "vrindavan-storm",
+      "camera_motion": "pan-left",
+      "characters": [
+        {
+          "id": "nanda",
+          "x": 0.3,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "cow",
+          "x": 0.55,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna",
+          "x": 0.78,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Rain poured down. The wind howled. The river rose higher and higher. The people and their cows had nowhere to go."
+      ],
+      "dialogue": [
+        {
+          "speaker": "nanda",
+          "text": "Krishna! What will we do?"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "wind",
+        {
+          "name": "drum roll",
+          "at": 5.0
+        }
+      ]
+    },
+    {
+      "id": "s09-the-lift",
+      "duration": 20,
+      "background": "vrindavan-storm",
+      "camera_motion": "pull-out",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.15,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-lifting",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "govardhan",
+          "x": 0,
+          "motion": "float",
+          "start": 1.5,
+          "attach": {
+            "to": "krishna-lifting",
+            "dx": 0.09,
+            "dy": -0.64
+          }
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "krishna",
+          "text": "Don't be scared. Everyone, come with me!"
+        }
+      ],
+      "narration": [
+        "Krishna walked to Govardhan hill, and lifted the whole hill up into the air, on the little finger of his left hand, like a giant umbrella!"
+      ],
+      "narration_after": true,
+      "on_screen_text": [
+        "☝️ On ONE little finger!"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.5
+        },
+        {
+          "name": "thump",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s10-under-the-hill",
+      "duration": 22,
+      "background": "vrindavan-storm",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-lifting",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "govardhan",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "krishna-lifting",
+            "dx": 0.09,
+            "dy": -0.64
+          }
+        },
+        {
+          "id": "nanda",
+          "x": 0.79,
+          "motion": "idle"
+        },
+        {
+          "id": "cow",
+          "x": 0.93,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "On his LITTLE finger?! And everyone fits under it, even the cows!"
+        }
+      ],
+      "narration": [
+        "For seven days and seven nights, the storm raged. And for seven days, Krishna held up the hill. Everyone stayed dry and safe, sharing their food together."
+      ],
+      "on_screen_text": [
+        "7 days, 7 nights 🌧️"
+      ]
+    },
+    {
+      "id": "s11-indra-sorry",
+      "duration": 24,
+      "background": "vrindavan-village",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.35,
+          "motion": "idle"
+        },
+        {
+          "id": "indra",
+          "x": 0.7,
+          "motion": "float-down",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "Finally Indra understood. The rain stopped, and he came down from the sky."
+      ],
+      "dialogue": [
+        {
+          "speaker": "indra",
+          "text": "Krishna, my pride made me angry. I am sorry."
+        },
+        {
+          "speaker": "krishna",
+          "text": "Everyone makes mistakes, Indra. Just keep sending kind rain to help the farmers."
+        }
+      ],
+      "on_screen_text": [
+        "Even a god said sorry 🙏"
+      ],
+      "sfx": [
+        "sparkle"
+      ]
+    },
+    {
+      "id": "s12-giridhari",
+      "duration": 16,
+      "background": "vrindavan-village",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "krishna",
+          "x": 0.45,
+          "motion": "hop"
+        },
+        {
+          "id": "cow",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Krishna put the hill back down, gently. And from that day, people called him Giridhari, the one who holds the mountain."
+      ],
+      "on_screen_text": [
+        "Giridhari = the one who holds the mountain ⛰️"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s13-real-place",
+      "duration": 30,
+      "background": "govardhan-real",
+      "camera_motion": "pan-right",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.18,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And Govardhan hill is real! It's in the Mathura district of Uttar Pradesh, near Vrindavan.",
+        "Pilgrims walk all the way around it, a walk of about twenty-one kilometres, many of them barefoot.",
+        "And every year, the day after Diwali, people celebrate Govardhan Puja and Annakut, and make a mountain of food, just like the people of Vrindavan did."
+      ],
+      "on_screen_text": [
+        "📍 Govardhan hill, Mathura",
+        "🪔 Govardhan Puja: the day after Diwali"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s14-moral",
+      "duration": 24,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Krishna was super strong, but he used his strength to protect everyone. That's what real strength is!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "And he reminded us to say thank you to nature, to the hills, rivers and trees that take care of us every day."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Use your strength to protect others"
+      ]
+    },
+    {
+      "id": "s15-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Krishna! Which story next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "A mountain on one finger"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Can you lift a mountain?"
+    },
+    {
+      "scene": "s05-the-question",
+      "title": "Krishna's question"
+    },
+    {
+      "scene": "s07-indra-angry",
+      "title": "Indra's storm"
+    },
+    {
+      "scene": "s09-the-lift",
+      "title": "Lifting Govardhan"
+    },
+    {
+      "scene": "s11-indra-sorry",
+      "title": "Indra says sorry"
+    },
+    {
+      "scene": "s13-real-place",
+      "title": "The real Govardhan hill"
+    },
+    {
+      "scene": "s14-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep05-short-1-one-finger",
+      "parts": [
+        {
+          "scene": "s08-the-storm",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s09-the-lift",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10-under-the-hill",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "He lifted a MOUNTAIN on one finger ☝️",
+      "title": "Little Krishna lifted a MOUNTAIN on one finger ☝️ #Shorts",
+      "description": "A giant storm hit Vrindavan... so little Krishna lifted Govardhan hill on his little finger, like an umbrella! ☝️⛰️\n\n▶ Full story: Kathaverse Episode 5 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Govardhan #JaiShriKrishna #Shorts",
+      "tags": [
+        "krishna govardhan",
+        "krishna lifts mountain",
+        "govardhan leela",
+        "little krishna",
+        "jai shri krishna",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep05-short-2-annakut",
+      "parts": [
+        {
+          "scene": "s06-thank-the-hill",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s13-real-place",
+          "lines": [
+            2,
+            2
+          ]
+        }
+      ],
+      "hook": "Why a MOUNTAIN of food after Diwali? 🍲",
+      "title": "Why do we make a mountain of food after Diwali? 🍲 Govardhan Puja #Shorts",
+      "description": "The day after Diwali, people celebrate Govardhan Puja and Annakut with a mountain of food. Here's the story behind it! 🍲🪔\n\n▶ Full story: Kathaverse Episode 5 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #GovardhanPuja #Annakut #Krishna #Shorts",
+      "tags": [
+        "govardhan puja story",
+        "annakut",
+        "why govardhan puja",
+        "krishna",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep05-short-3-indra-sorry",
+      "parts": [
+        {
+          "scene": "s07-indra-angry",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s11-indra-sorry",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Even a god said sorry 🙏",
+      "title": "Indra said sorry to little Krishna 🙏 #Shorts",
+      "description": "Indra's pride sent a huge storm... but in the end, even the king of the gods said sorry. And Krishna forgave him. 🙏\n\n▶ Full story: Kathaverse Episode 5 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Krishna #Indra #MoralStories #Shorts",
+      "tags": [
+        "krishna and indra",
+        "indra pride story",
+        "moral stories",
+        "krishna story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep05-short-4-giridhari",
+      "parts": [
+        {
+          "scene": "s12-giridhari",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s13-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why is Krishna called Giridhari? ⛰️",
+      "title": "Why is Krishna called Giridhari? ⛰️ #Shorts",
+      "description": "Giridhari means \"the one who holds the mountain\". And that mountain, Govardhan hill, is real: it's near Mathura in Uttar Pradesh! ⛰️\n\n▶ Full story: Kathaverse Episode 5 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Giridhari #Krishna #Govardhan #Shorts",
+      "tags": [
+        "giridhari meaning",
+        "govardhan hill",
+        "govardhan parikrama",
+        "krishna names",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Little Krishna Lifted a Mountain! ⛰️ | Govardhan Story | Kathaverse Episode 5",
+  "thumbnail_text": "ON ONE FINGER!",
+  "thumbnail": {
+    "background": "vrindavan-storm",
+    "text": "ON ONE FINGER?! ☝️",
+    "characters": [
+      {
+        "id": "krishna-lifting",
+        "x": 0.5,
+        "height": 0.55,
+        "bottom": 1.02
+      },
+      {
+        "id": "govardhan",
+        "x": 0.52,
+        "height": 0.4,
+        "bottom": 0.5
+      }
+    ]
+  },
+  "description": "How did little Krishna lift a whole mountain? ⛰️☝️\n\nIn Episode 5 of Kathaverse, Kavi's magic diya takes him to Vrindavan. Krishna asks the village to thank Govardhan hill for feeding their cows, but Indra's pride sends a giant storm. So Krishna lifts the whole hill on his little finger, like an umbrella, for seven days and nights! Then we visit the real Govardhan hill near Mathura and learn why people make a mountain of food the day after Diwali.\n\n💛 Today's lesson: real strength is protecting others. And always thank the nature that takes care of you.\n\n📍 Govardhan hill, Mathura district, Uttar Pradesh. Govardhan Puja / Annakut is celebrated the day after Diwali.\n\n⏱️ Chapters\n0:00 A mountain on one finger\n\nThis is a retelling of a traditional story from the Bhagavata Purana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Krishna #Govardhan #JaiShriKrishna #Giridhari #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "krishna story",
+    "govardhan story",
+    "krishna lifts govardhan",
+    "little krishna",
+    "govardhan puja",
+    "annakut",
+    "giridhari",
+    "jai shri krishna",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Govardhan hill in Mathura district; Krishna lifted it for seven days to shelter Vrindavan from Indra's rain; the parikrama",
+      "url": "https://en.wikipedia.org/wiki/Govardhan_Hill"
+    },
+    {
+      "claim": "Govardhan Puja and Annakut, the day after Diwali, commemorating the lifting of the hill",
+      "url": "https://en.wikipedia.org/wiki/Govardhan_Puja"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The parikrama distance is commonly given as about 21 km (some sources say more), so the narration says \"about\".",
+    "Indra is shown as proud and then sorry, not as a villain."
+  ]
+}
