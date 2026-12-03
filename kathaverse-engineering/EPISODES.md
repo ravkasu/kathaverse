@@ -20,17 +20,17 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 12 | Ganesha and the Moon | Why We Don't Look at the Moon on Ganesh Chaturthi 🌙 | Never laugh when someone falls; help them up. And when you make a mistake, say sorry. | Siddhivinayak Temple, Mumbai | The Moon laughed at Ganesha... big mistake 🌕<br>Why don't we look at the Moon on Ganesh Chaturthi? 🌙<br>How many modaks can Ganesha eat? 🍡 | Written, not rendered yet |
 | 13 | Markandeya and Lord Shiva | The Boy Who Stays 16 Forever! 🔱 | When you are scared, be brave, hold on to love and faith. Every day is a gift. | Thirukadaiyur, Tamil Nadu | He hugged the Shivalinga... and Shiva appeared 🔱<br>Wise but 16 years, or long life but not wise? 🤔<br>The temple where grandparents celebrate 60th birthdays 🎂 | Written, not rendered yet |
 | 14 | Krishna and Sudama | Krishna's Best Gift Was a Handful of Rice! 🍚 | The size of a gift doesn't matter, the love does. Never forget your true friends, rich or poor. | Sudama Mandir, Porbandar, Gujarat | Krishna's favourite gift was a handful of rice 🍚<br>The king ran out barefoot to hug his poor friend 🤗<br>There's a temple just for Krishna's best friend 📍 Porbandar | Written, not rendered yet |
+| 15 | Vaikuntha Ekadashi | The Door That Opens Once a Year! 🚪 | It's okay to rest when you're tired, and there's more strength inside you than you think. | Srirangam, Tamil Nadu | A goddess burst out of sleeping Vishnu ✨<br>The temple door that opens once a year 🚪<br>Why is it called 'Ekadashi'? 🌙 | Written, not rendered yet |
+| 16 | Krishna and Kaliya | Little Krishna Danced on a Giant Snake! 🐍 | Be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry. | Kaliya Ghat, Vrindavan | Little Krishna danced on a giant snake 🐍<br>"It belongs to everyone!" Krishna vs Kaliya 💧<br>The ghat where Krishna jumped into the Yamuna 📍 | Written, not rendered yet |
 
-## Planned next (Episode 15 onward)
+## Planned next (Episode 17 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 15 | Vaikuntha Ekadashi: the gates of Vaikuntha | Festival in late Dec/Jan; "Why do temples open a special north gate?" | Srirangam, Tamil Nadu |
-| 16 | Ayyappa and Makaravilakku | Sabarimala season peaks mid-January (Ep 3 was the most searched topic) | Sabarimala, Kerala |
 | 17 | Surya, the Sun's chariot and Makar Sankranti / Pongal | Sankranti on 14 Jan; "Why do we fly kites?" | Konark Sun Temple, Odisha |
-| 18 | Krishna and the serpent Kaliya | "Krishna danced on a snake!" | Vrindavan, Kaliya Ghat |
+| 18 | Ayyappa and Makaravilakku | Sabarimala season peaks mid-January (Ep 3 was the most searched topic) | Sabarimala, Kerala |
 | 19 | Nachiketa and Yama's three wishes | A brave kid asks the biggest questions | Kathopanishad (story); Varanasi |
 | 20 | Hanuman lifts the Sanjeevani mountain | "Hanuman carried a whole mountain!" | Dronagiri, Uttarakhand |
 | 21 | Ekalavya, the student who learned alone | Respect and determination | Khandawa / Gurugram (Eklavya temple) |

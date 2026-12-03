@@ -471,6 +471,16 @@
       "svg": "characters/sudama-young.svg",
       "height": 0.42,
       "kind": "standing"
+    },
+    "ekadashi": {
+      "svg": "characters/ekadashi.svg",
+      "height": 0.6,
+      "kind": "standing"
+    },
+    "kaliya": {
+      "svg": "characters/kaliya.svg",
+      "height": 0.62,
+      "kind": "standing"
     }
   },
   "backgrounds": {
@@ -640,6 +650,18 @@
     "sudama-mandir": {
       "svg": "backgrounds/sudama-mandir.svg",
       "ground": 0.92
+    },
+    "yamuna-bank": {
+      "svg": "backgrounds/yamuna-bank.svg",
+      "ground": 0.93
+    },
+    "kaliya-ghat": {
+      "svg": "backgrounds/kaliya-ghat.svg",
+      "ground": 0.9
+    },
+    "srirangam": {
+      "svg": "backgrounds/srirangam.svg",
+      "ground": 0.9
     }
   },
   "hashtags_first": [
