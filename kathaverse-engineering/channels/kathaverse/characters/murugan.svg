@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Bal Murugan (Kartikeya): brave, fast, holds his vel (spear). -->
+  <defs>
+    <linearGradient id="m-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+    <linearGradient id="m-dhoti" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8343f"/>
+      <stop offset="100%" stop-color="#b81d2b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="160" ry="18" fill="#000" opacity="0.15"/>
+
+  <!-- vel (behind hand) -->
+  <rect x="452" y="210" width="12" height="640" rx="6" fill="url(#m-gold)"/>
+  <path d="M458 90 C495 140 495 190 458 225 C421 190 421 140 458 90 Z" fill="url(#m-gold)" stroke="#b5791a" stroke-width="4"/>
+  <path d="M458 110 C478 145 478 185 458 205 C438 185 438 145 458 110 Z" fill="#fff3c0" opacity="0.6"/>
+  <circle cx="458" cy="232" r="11" fill="#d7263d"/>
+
+  <!-- legs -->
+  <path d="M245 690 L238 830 L282 830 L290 690 Z" fill="#c68a5c"/>
+  <path d="M355 690 L362 830 L318 830 L310 690 Z" fill="#c68a5c"/>
+  <ellipse cx="258" cy="838" rx="34" ry="14" fill="#c68a5c"/>
+  <ellipse cx="342" cy="838" rx="34" ry="14" fill="#c68a5c"/>
+  <path d="M232 820 L286 820 M314 820 L368 820" stroke="url(#m-gold)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- dhoti -->
+  <path d="M215 560 Q300 545 385 560 L400 700 Q300 720 200 700 Z" fill="url(#m-dhoti)"/>
+  <path d="M202 688 Q300 708 398 688 L400 704 Q300 724 200 704 Z" fill="url(#m-gold)"/>
+  <path d="M290 560 L300 700 L310 560 Z" fill="#9c1622"/>
+
+  <!-- torso -->
+  <path d="M222 400 Q300 375 378 400 L390 570 Q300 585 210 570 Z" fill="#c68a5c"/>
+  <!-- belt -->
+  <path d="M208 552 Q300 572 392 552 L392 574 Q300 594 208 574 Z" fill="url(#m-gold)"/>
+  <!-- sash -->
+  <path d="M230 400 L250 400 L392 560 L372 566 Z" fill="#ff8c1a"/>
+  <!-- necklace -->
+  <path d="M245 410 Q300 455 355 410" stroke="url(#m-gold)" stroke-width="9" fill="none"/>
+  <path d="M300 440 L288 462 L300 478 L312 462 Z" fill="#d7263d" stroke="#ffd447" stroke-width="3"/>
+
+  <!-- arm on hip (viewer left) -->
+  <path d="M225 415 Q170 470 215 545" stroke="#c68a5c" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="190" y="500" width="34" height="10" rx="4" fill="url(#m-gold)" transform="rotate(-30 207 505)"/>
+  <circle cx="222" cy="550" r="22" fill="#b47a4c"/>
+
+  <!-- arm holding vel (viewer right) -->
+  <path d="M375 415 Q430 440 450 470" stroke="#c68a5c" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="425" y="440" width="34" height="10" rx="4" fill="url(#m-gold)" transform="rotate(30 442 445)"/>
+  <circle cx="458" cy="478" r="26" fill="#c68a5c"/>
+  <path d="M446 464 L470 464 M444 478 L472 478 M446 492 L470 492" stroke="#a86f45" stroke-width="3"/>
+
+  <!-- neck -->
+  <rect x="282" y="340" width="36" height="50" rx="12" fill="#b47a4c"/>
+
+  <!-- head -->
+  <ellipse cx="198" cy="252" rx="18" ry="26" fill="#c68a5c"/>
+  <ellipse cx="402" cy="252" rx="18" ry="26" fill="#c68a5c"/>
+  <circle cx="196" cy="280" r="9" fill="url(#m-gold)"/>
+  <circle cx="404" cy="280" r="9" fill="url(#m-gold)"/>
+  <ellipse cx="300" cy="245" rx="102" ry="112" fill="#c68a5c"/>
+  <!-- hair -->
+  <path d="M196 240 Q186 130 300 122 Q414 130 404 240 Q392 190 360 178 Q300 196 240 178 Q208 190 196 240 Z" fill="#1d1410"/>
+  <!-- crown -->
+  <path d="M220 160 Q300 135 380 160 L366 108 Q300 88 234 108 Z" fill="url(#m-gold)"/>
+  <path d="M300 40 L324 100 Q300 112 276 100 Z" fill="url(#m-gold)"/>
+  <circle cx="300" cy="132" r="11" fill="#2e8b57" stroke="#fff3c0" stroke-width="3"/>
+  <!-- peacock feather on crown -->
+  <path d="M340 110 Q370 70 390 40" stroke="#2e8b57" stroke-width="5" fill="none"/>
+  <ellipse cx="392" cy="38" rx="12" ry="16" fill="#1f5fbf" stroke="#2e8b57" stroke-width="5"/>
+
+  <!-- vibhuti + kumkum -->
+  <path d="M265 186 L335 186 M262 196 L338 196 M265 206 L335 206" stroke="#f5f1e8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="300" cy="196" r="6" fill="#d7263d"/>
+
+  <!-- eyebrows (confident) -->
+  <path d="M238 220 Q258 208 280 216" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M320 216 Q342 208 362 220" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <g id="eyes-open">
+    <ellipse cx="258" cy="248" rx="18" ry="21" fill="#fff"/>
+    <ellipse cx="342" cy="248" rx="18" ry="21" fill="#fff"/>
+    <circle cx="261" cy="251" r="12" fill="#3a2416"/>
+    <circle cx="345" cy="251" r="12" fill="#3a2416"/>
+    <circle cx="266" cy="245" r="4" fill="#fff"/>
+    <circle cx="350" cy="245" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M240 252 Q258 262 276 252" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M324 252 Q342 262 360 252" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <path d="M300 264 Q293 284 302 288" stroke="#8a522b" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="234" cy="292" rx="16" ry="9" fill="#e07a5f" opacity="0.4"/>
+  <ellipse cx="366" cy="292" rx="16" ry="9" fill="#e07a5f" opacity="0.4"/>
+
+  <g id="mouth-open">
+    <path d="M268 310 Q300 344 332 310 Q300 320 268 310 Z" fill="#6b1f1f"/>
+    <path d="M276 312 Q300 320 324 312 L322 317 Q300 324 278 317 Z" fill="#fff"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M270 312 Q300 330 330 312" stroke="#6b1f1f" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

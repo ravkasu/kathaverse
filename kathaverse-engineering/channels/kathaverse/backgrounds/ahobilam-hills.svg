@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Ahobilam in the Nallamala hills, Andhra Pradesh: green forested hills, the tall split rock Ugra Stambham on a peak, a small Narasimha temple. -->
+  <defs><linearGradient id="ah-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7fc0ee"/><stop offset="100%" stop-color="#fff0d0"/></linearGradient></defs>
+
+  <rect width="1920" height="1080" fill="url(#ah-sky)"/>
+  <g fill="#fff" opacity="0.85"><ellipse cx="400" cy="160" rx="170" ry="32"/><ellipse cx="1500" cy="120" rx="150" ry="28"/></g>
+  <path d="M0 640 Q300 420 620 560 Q900 380 1200 520 Q1500 360 1920 560 L1920 1080 L0 1080 Z" fill="#6f9a5a"/>
+  <path d="M1180 520 L1210 200 L1250 190 L1262 520 Z" fill="#8a7a6a"/>
+  <path d="M1268 520 L1278 210 L1316 220 L1330 520 Z" fill="#7a6a5a"/>
+  <path d="M1110 560 Q1250 470 1400 560 Z" fill="#5a8a4a"/>
+  <path d="M0 760 Q480 640 960 720 Q1440 790 1920 690 L1920 1080 L0 1080 Z" fill="#4f7f3f"/>
+  <g fill="#3f6a32"><circle cx="80" cy="760" r="60"/><circle cx="200" cy="740" r="70"/><circle cx="1700" cy="720" r="64"/><circle cx="1820" cy="740" r="70"/><circle cx="560" cy="700" r="50"/><circle cx="1500" cy="760" r="56"/></g>
+  <g transform="translate(700 650)"><rect x="0" y="60" width="220" height="120" fill="#efe2c4" stroke="#b8a07a" stroke-width="4"/>
+    <path d="M40 60 L110 -30 L180 60 Z" fill="#e8b04a" stroke="#b9802a" stroke-width="4"/><rect x="88" y="110" width="44" height="70" rx="20" fill="#7a4a2a"/>
+    <path d="M110 -30 L110 -70" stroke="#d7263d" stroke-width="5"/><path d="M110 -70 L140 -60 L110 -50 Z" fill="#f08a24"/></g>
+  <path d="M0 960 Q960 900 1920 960 L1920 1080 L0 1080 Z" fill="#8a6a42"/>
+</svg>

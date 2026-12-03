@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Jyotisar, Kurukshetra (Haryana): the old banyan tree on its raised platform, the sacred pond, a small white shrine. -->
+  <defs>
+    <linearGradient id="jy-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8cc8f5"/><stop offset="100%" stop-color="#fff1d6"/></linearGradient>
+    <linearGradient id="jy-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c9b48a"/><stop offset="100%" stop-color="#a89066"/></linearGradient>
+    <linearGradient id="jy-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6fb3d8"/><stop offset="100%" stop-color="#3d82b0"/></linearGradient>
+    <radialGradient id="jy-leaves" cx="0.5" cy="0.4" r="0.6"><stop offset="0%" stop-color="#5aa04a"/><stop offset="100%" stop-color="#2f6a32"/></radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#jy-sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="260" cy="140" rx="160" ry="36"/><ellipse cx="340" cy="118" rx="80" ry="38"/><ellipse cx="1660" cy="170" rx="170" ry="38"/></g>
+  <path d="M0 660 Q960 620 1920 660 L1920 1080 L0 1080 Z" fill="url(#jy-ground)"/>
+  <!-- distant trees -->
+  <g fill="#5d8f4e" opacity="0.8"><circle cx="80" cy="640" r="60"/><circle cx="170" cy="630" r="48"/><circle cx="1780" cy="630" r="62"/><circle cx="1870" cy="640" r="50"/></g>
+  <!-- white shrine on the right -->
+  <g>
+    <rect x="1440" y="470" width="260" height="200" fill="#fbf6ea" stroke="#e0d6c0" stroke-width="4"/>
+    <path d="M1420 476 L1570 360 L1720 476 Z" fill="#fbf6ea" stroke="#e0d6c0" stroke-width="4"/>
+    <path d="M1570 360 L1570 300" stroke="#c98a14" stroke-width="6"/><path d="M1570 300 L1620 316 L1570 332 Z" fill="#ff8c1a"/>
+    <path d="M1530 670 L1530 560 Q1570 520 1610 560 L1610 670 Z" fill="#b8642a"/>
+    <g fill="#ffcf4a"><circle cx="1480" cy="520" r="10"/><circle cx="1660" cy="520" r="10"/></g>
+  </g>
+  <!-- the banyan tree: wide crown, hanging roots, red and yellow prayer threads -->
+  <g>
+    <path d="M820 700 Q830 520 790 420 L890 420 Q880 520 900 700 Z" fill="#7a4a26"/>
+    <path d="M800 470 Q700 420 600 440 M900 460 Q1000 410 1100 430" stroke="#7a4a26" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <ellipse cx="860" cy="330" rx="520" ry="200" fill="url(#jy-leaves)"/>
+    <g fill="#4a8a3e"><circle cx="520" cy="320" r="120"/><circle cx="1200" cy="320" r="120"/><circle cx="700" cy="220" r="140"/><circle cx="1030" cy="220" r="140"/><circle cx="860" cy="180" r="140"/></g>
+    <g fill="#6ab45a" opacity="0.6"><circle cx="760" cy="200" r="50"/><circle cx="980" cy="180" r="44"/><circle cx="560" cy="300" r="40"/><circle cx="1160" cy="300" r="40"/></g>
+    <g stroke="#8a5a32" stroke-width="7" opacity="0.9">
+      <path d="M560 420 L566 600"/><path d="M620 440 L616 640"/><path d="M1100 430 L1104 620"/><path d="M1160 420 L1154 600"/><path d="M700 470 L704 620"/><path d="M1020 470 L1016 620"/>
+    </g>
+    <g stroke-width="6"><path d="M812 600 Q860 616 908 600" stroke="#d7263d" fill="none"/><path d="M810 620 Q860 636 910 620" stroke="#ffcf4a" fill="none"/><path d="M812 640 Q860 656 908 640" stroke="#d7263d" fill="none"/></g>
+  </g>
+  <!-- round raised platform around the tree -->
+  <ellipse cx="860" cy="720" rx="360" ry="60" fill="#e9dcc0" stroke="#c9b48a" stroke-width="6"/>
+  <path d="M500 720 L500 760 Q860 840 1220 760 L1220 720 Q860 800 500 720 Z" fill="#d8c8a6"/>
+  <!-- the sacred pond in front -->
+  <path d="M120 900 Q600 860 1100 880 Q1600 870 1800 920 L1800 1000 Q960 1040 120 990 Z" fill="url(#jy-water)"/>
+  <g stroke="#cfe8ff" stroke-width="4" stroke-linecap="round" opacity="0.7"><path d="M300 940 L380 938"/><path d="M800 960 L900 958"/><path d="M1400 950 L1480 948"/></g>
+  <path d="M120 900 Q600 860 1100 880 Q1600 870 1800 920" stroke="#e9dcc0" stroke-width="12" fill="none"/>
+</svg>

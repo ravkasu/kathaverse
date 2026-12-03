@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 160" width="700" height="160">
+  <!-- Arjuna's bow Gandiva lying on the ground. -->
+  <defs><linearGradient id="bw-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient></defs>
+  <ellipse cx="350" cy="140" rx="330" ry="14" fill="#000" opacity="0.15"/>
+  <path d="M20 120 Q350 -20 680 120" stroke="#7a3d14" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M20 120 Q350 -20 680 120" stroke="url(#bw-gold)" stroke-width="5" fill="none" stroke-dasharray="18 30"/>
+  <path d="M20 120 L680 120" stroke="#f4ead2" stroke-width="3"/>
+  <rect x="330" y="40" width="40" height="22" rx="6" fill="url(#bw-gold)"/>
+</svg>

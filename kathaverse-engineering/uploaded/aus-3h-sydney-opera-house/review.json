@@ -1,0 +1,10 @@
+{
+  "script_id": "aus-3h-sydney-opera-house",
+  "submitted_at": "2026-11-30T03:46:37+00:00",
+  "video_sha256": "5819dacb8197c0f0f238ccdeba10a0242c64b71d2b2666fd604c59c21dc7d1dd",
+  "status": "in_review",
+  "note": "hook-caption version of aus-3-sydney-opera-house",
+  "approved_at": "2026-11-30T03:58:42+00:00",
+  "approval_note": "Owner OK 'approbe both' in project thread 2026-11-30 03:57 UTC",
+  "approved_via": "cli"
+}

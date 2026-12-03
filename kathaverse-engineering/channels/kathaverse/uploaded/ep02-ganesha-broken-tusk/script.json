@@ -1,0 +1,756 @@
+{
+  "id": "ep02-ganesha-broken-tusk",
+  "series": "Kathaverse",
+  "episode": 2,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-25",
+  "topic": "How Ganesha broke his tusk to write the Mahabharata for Sage Vyasa",
+  "angle": "Answers the question from Episode 1 (why is one tusk broken?). Kavi visits Sage Vyasa's cave, watches the writing contest, and ends at the real Vyas Gufa and Ganesh Gufa in Mana village near Badrinath. Lesson: keep your promise and finish what you start.",
+  "moral": "When you make a promise, keep it. When you start something good, finish it.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "ganesha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-5Hz",
+      "rate": "-5%"
+    },
+    "vyasa": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-18Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "gentle indian flute, calm, devotional",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "ganesha",
+    "ganesha-two-tusks",
+    "mooshika",
+    "vyasa"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 14,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.5,
+          "motion": "write",
+          "action": "writing very fast"
+        },
+        {
+          "id": "palm-leaves",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.93
+        },
+        {
+          "id": "pen-broken",
+          "x": 0,
+          "motion": "float",
+          "start": 6.0,
+          "attach": {
+            "to": "ganesha-two-tusks",
+            "dx": 0.085,
+            "dy": -0.19
+          }
+        }
+      ],
+      "narration": "The greatest story in the world is being written. It cannot stop, not even for a second. And then... the pen breaks.",
+      "on_screen_text": [
+        "The pen just broke... ✍️"
+      ],
+      "sfx": [
+        "snap"
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 2: The Broken Tusk"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 24,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Last time, did you notice something about Lord Ganesha? One of his tusks is broken!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "How did that happen? Let's ask the magic diya. Ready?"
+        }
+      ],
+      "on_screen_text": [
+        "Why is one tusk broken? 🐘"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go-o-o!"
+        }
+      ],
+      "on_screen_text": []
+    },
+    {
+      "id": "s05-arrive-mana",
+      "duration": 22,
+      "background": "mana-village",
+      "camera_motion": "pan-right",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.25,
+          "motion": "land",
+          "action": "lands near a rushing river"
+        }
+      ],
+      "narration": "Kavi lands high in the Himalayas, near Badrinath, where a cold blue river called the Saraswati rushes between the mountains.",
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Brrr! It's so cold up here! And look, a cave!"
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ The Himalayas, near Badrinath"
+      ]
+    },
+    {
+      "id": "s06-meet-vyasa",
+      "duration": 30,
+      "background": "vyasa-cave",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.15,
+          "motion": "enter-left"
+        },
+        {
+          "id": "vyasa",
+          "x": 0.6,
+          "motion": "idle",
+          "action": "seated, deep in thought"
+        }
+      ],
+      "narration": "Inside the cave sat the great Sage Vyasa. In his heart was a story so big, it held kings and queens, brothers and battles, and the wisdom of Lord Krishna. It was the Mahabharata.",
+      "dialogue": [
+        {
+          "speaker": "vyasa",
+          "text": "Such a long story. Who could ever write it all down, as fast as I can tell it?"
+        }
+      ],
+      "on_screen_text": [
+        "📜 Sage Vyasa"
+      ]
+    },
+    {
+      "id": "s07-ganesha-arrives",
+      "duration": 26,
+      "background": "vyasa-cave",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "vyasa",
+          "x": 0.7,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.38,
+          "motion": "fade-in",
+          "start": 3.0
+        },
+        {
+          "id": "mooshika",
+          "x": 0.26,
+          "motion": "hop",
+          "start": 3.5
+        },
+        {
+          "id": "kavi",
+          "x": 0.1,
+          "motion": "idle"
+        }
+      ],
+      "narration": "The stories say Lord Brahma, the creator, gave him the answer. Only one god was wise enough, and quick enough. Lord Ganesha!",
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "You called me, Sage Vyasa? I would be happy to write your story."
+        }
+      ],
+      "on_screen_text": [
+        "✨ Lord Ganesha"
+      ]
+    },
+    {
+      "id": "s08-ganesha-condition",
+      "duration": 22,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "vyasa",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "But I have one condition. Once we begin, you must never stop. If you pause even once, I will put down my pen."
+        }
+      ],
+      "narration": "That was a big challenge. How could anyone speak for days without stopping?",
+      "narration_after": true,
+      "on_screen_text": [
+        "Condition 1: Never stop! ⏩"
+      ]
+    },
+    {
+      "id": "s09-vyasa-clever",
+      "duration": 28,
+      "background": "vyasa-cave",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "vyasa",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "vyasa",
+          "text": "I agree. And I have a condition too. You must understand every verse before you write it down."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ooh, clever! Whenever he needs a rest, he can say something really tricky!"
+        }
+      ],
+      "on_screen_text": [
+        "Condition 2: Understand every verse 🧠"
+      ]
+    },
+    {
+      "id": "s10-writing",
+      "duration": 30,
+      "background": "vyasa-cave",
+      "camera_motion": "pull-out",
+      "characters": [
+        {
+          "id": "vyasa",
+          "x": 0.72,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.4,
+          "motion": "write"
+        },
+        {
+          "id": "palm-leaves",
+          "x": 0.4,
+          "motion": "idle",
+          "y": 0.94
+        },
+        {
+          "id": "pen",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "ganesha-two-tusks",
+            "dx": 0.085,
+            "dy": -0.19
+          }
+        }
+      ],
+      "narration": "And so they began. Vyasa spoke, and Ganesha wrote. Day and night, through rain and snow, the leaves piled up higher and higher. The Mahabharata would grow to about one hundred thousand verses, one of the longest poems ever written.",
+      "on_screen_text": [
+        "📜 About 100,000 verses!"
+      ]
+    },
+    {
+      "id": "s11-pen-breaks",
+      "duration": 18,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha-two-tusks",
+          "x": 0.42,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "pen-broken",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "ganesha-two-tusks",
+            "dx": 0.085,
+            "dy": -0.19
+          }
+        },
+        {
+          "id": "vyasa",
+          "x": 0.74,
+          "motion": "idle"
+        }
+      ],
+      "narration": "Then, snap! Ganesha's pen broke in two. And Vyasa was still speaking.",
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Oh no! If he stops now, he breaks his promise!"
+        }
+      ],
+      "on_screen_text": [
+        "SNAP! 💥"
+      ]
+    },
+    {
+      "id": "s12-the-tusk",
+      "duration": 26,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.45,
+          "motion": "write"
+        },
+        {
+          "id": "tusk-pen",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "ganesha",
+            "dx": 0.085,
+            "dy": -0.19
+          }
+        },
+        {
+          "id": "vyasa",
+          "x": 0.76,
+          "motion": "idle"
+        }
+      ],
+      "narration": "But Ganesha did not stop. Without a second thought, he broke off one of his own tusks, and kept on writing with it.",
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He broke his own tusk?! Wow!"
+        }
+      ],
+      "on_screen_text": [
+        "He used his own tusk! 🐘✍️"
+      ]
+    },
+    {
+      "id": "s13-promise",
+      "duration": 26,
+      "background": "vyasa-cave",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.52,
+          "motion": "idle"
+        },
+        {
+          "id": "tusk-pen",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "ganesha",
+            "dx": 0.085,
+            "dy": -0.19
+          }
+        },
+        {
+          "id": "mooshika",
+          "x": 0.4,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Didn't it hurt? Why didn't you just stop for a minute?"
+        },
+        {
+          "speaker": "ganesha",
+          "text": "A promise is a promise, Kavi. When you start something good, you finish it."
+        }
+      ],
+      "on_screen_text": [
+        "💛 A promise is a promise"
+      ]
+    },
+    {
+      "id": "s14-complete",
+      "duration": 22,
+      "background": "vyasa-cave",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "palm-leaves",
+          "x": 0.42,
+          "motion": "idle",
+          "y": 0.94
+        },
+        {
+          "id": "vyasa",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "vyasa",
+          "text": "It is complete. Thank you, Ganesha. No one else could have done this."
+        }
+      ],
+      "narration": "And that is why Ganesha is also called Ekadanta. The one with one tusk.",
+      "on_screen_text": [
+        "Ekadanta = the one with one tusk"
+      ]
+    },
+    {
+      "id": "s15-real-caves",
+      "duration": 30,
+      "background": "vyas-gufa-mana",
+      "camera_motion": "push-in",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": "And you can visit this place! In Mana village, about five kilometres from Badrinath in Uttarakhand, there is a small cave called Vyas Gufa, where people believe Vyasa told the Mahabharata. Just below it is Ganesh Gufa, the cave of Ganesha. And the Saraswati river still rushes past.",
+      "on_screen_text": [
+        "📍 Vyas Gufa, Mana village",
+        "Near Badrinath, Uttarakhand"
+      ]
+    },
+    {
+      "id": "s16-moral",
+      "duration": 30,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So that's how Ganesha lost his tusk! He kept his promise, even when it was hard."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Is there something you started, like a drawing, a book or your homework? Let's finish it today, just like Ganesha!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Keep your promise. Finish what you start."
+      ]
+    },
+    {
+      "id": "s17-outro",
+      "duration": 15,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Which story should we visit next? Tell me in the comments. See you in the next Kathaverse adventure! Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep02-short-1-broken-tusk",
+      "from_scenes": [
+        "s11-pen-breaks",
+        "s12-the-tusk"
+      ],
+      "hook": "Why is one of Ganesha's tusks broken? 🐘",
+      "title": "Why is one of Ganesha's tusks broken? 🐘 #Shorts",
+      "description": "Ganesha was writing the Mahabharata for Sage Vyasa and had promised never to stop. Then his pen broke... so he broke off his own tusk and kept writing! 🐘✍️\n\n▶ Full story: Kathaverse Episode 2 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Ekadanta #Mahabharata #Shorts",
+      "tags": [
+        "ganesha broken tusk",
+        "ekadanta",
+        "ganesha mahabharata",
+        "kathaverse",
+        "indian mythology",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep02-short-2-conditions",
+      "from_scenes": [
+        "s08-ganesha-condition",
+        "s09-vyasa-clever"
+      ],
+      "hook": "Ganesha's one rule for writing the Mahabharata ✍️",
+      "title": "Ganesha's one rule for writing the Mahabharata ✍️ #Shorts",
+      "description": "\"You must never stop.\" Ganesha's condition for writing the Mahabharata... and Sage Vyasa's clever answer! 🧠\n\n▶ Full story: Kathaverse Episode 2 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Vyasa #Mahabharata #Shorts",
+      "tags": [
+        "ganesha vyasa",
+        "mahabharata story",
+        "ganesha story",
+        "kathaverse",
+        "animated mythology",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep02-short-3-vyas-gufa",
+      "from_scenes": [
+        "s14-complete",
+        "s15-real-caves"
+      ],
+      "hook": "The cave where the Mahabharata was told 🏔️",
+      "title": "The cave where the Mahabharata was told 🏔️ Vyas Gufa, Mana #Shorts",
+      "description": "In Mana village, about 5 km from Badrinath, is Vyas Gufa, where people believe Sage Vyasa told the Mahabharata to Lord Ganesha. Ganesh Gufa is just below it. 📍 Mana, Uttarakhand\n\n▶ Full story: Kathaverse Episode 2 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #VyasGufa #Mana #Badrinath #Shorts",
+      "tags": [
+        "vyas gufa",
+        "ganesh gufa",
+        "mana village",
+        "badrinath",
+        "uttarakhand temples",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep02-short-4-100k-verses",
+      "from_scenes": [
+        "s01-cold-open",
+        "s10-writing"
+      ],
+      "hook": "100,000 verses... without stopping once 📜",
+      "title": "Ganesha wrote 100,000 verses without stopping 📜 #Shorts",
+      "description": "Day and night, through rain and snow, Ganesha wrote the Mahabharata as Sage Vyasa spoke: about 100,000 verses, one of the longest poems ever written. 📜\n\n▶ Full story: Kathaverse Episode 2 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Mahabharata #IndianMythology #Shorts",
+      "tags": [
+        "mahabharata",
+        "ganesha writing mahabharata",
+        "longest poem",
+        "kathaverse",
+        "indian mythology",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Is Ganesha's Tusk Broken? 🐘 | Kathaverse Episode 2 | Ganesha Writes the Mahabharata",
+  "thumbnail_text": "HE BROKE IT! 🐘",
+  "thumbnail": {
+    "background": "vyasa-cave",
+    "text": "HE BROKE IT? 🐘",
+    "characters": [
+      {
+        "id": "ganesha",
+        "x": 0.3,
+        "height": 0.82,
+        "bottom": 1.04
+      },
+      {
+        "id": "tusk-pen",
+        "x": 0.55,
+        "height": 0.34,
+        "bottom": 0.7
+      },
+      {
+        "id": "vyasa",
+        "x": 0.8,
+        "height": 0.62,
+        "bottom": 1.0
+      }
+    ]
+  },
+  "description": "Why is one of Lord Ganesha's tusks broken? 🐘\n\nIn Episode 2 of Kathaverse, Kavi's magic diya takes him to a cave high in the Himalayas, where Sage Vyasa needs someone to write down the Mahabharata, a story of about 100,000 verses! Lord Ganesha agrees, on one condition: Vyasa must never stop. Then Ganesha's pen breaks... and what he does next gives him the name Ekadanta.\n\nThen we visit the real Vyas Gufa and Ganesh Gufa in Mana village near Badrinath, Uttarakhand.\n\n💛 Today's lesson: keep your promise, and finish what you start.\n\n📍 Vyas Gufa and Ganesh Gufa: Mana village, about 5 km from Badrinath, Chamoli district, Uttarakhand.\n\n⏱️ Chapters\n0:00 The pen breaks\n\nThis is a retelling of a popular traditional story. Versions differ: some say a reed pen broke, others a quill or stylus.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every week.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Ganesha #Ekadanta #Mahabharata #Vyasa #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "ganesha broken tusk",
+    "why ganesha has one tusk",
+    "ekadanta",
+    "ganesha writes mahabharata",
+    "vyasa and ganesha",
+    "vyas gufa",
+    "mana village",
+    "badrinath",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Legend of Ganesha writing the Mahabharata for Vyasa, the condition, and the broken tusk (Ekadanta)",
+      "url": "https://en.wikipedia.org/wiki/Mythological_anecdotes_of_Ganesha"
+    },
+    {
+      "claim": "The Mahabharata has over 100,000 shlokas, one of the longest epic poems",
+      "url": "https://en.wikipedia.org/wiki/Mahabharata"
+    },
+    {
+      "claim": "Vyas Cave in Mana village, where Vyasa is believed to have composed the Mahabharata",
+      "url": "https://en.wikipedia.org/wiki/Vyas_Cave"
+    },
+    {
+      "claim": "Mana village near Badrinath in Chamoli district, Uttarakhand",
+      "url": "https://en.wikipedia.org/wiki/Mana,_India"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Ganesha appears with both tusks until scene 12, then with one broken tusk, so it matches Episode 1.",
+    "Lord Brahma is only mentioned by the narrator, not drawn.",
+    "Chapters in the description are filled in after the render, from the real scene timings."
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "The pen breaks"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Why is one tusk broken?"
+    },
+    {
+      "scene": "s05-arrive-mana",
+      "title": "High in the Himalayas"
+    },
+    {
+      "scene": "s06-meet-vyasa",
+      "title": "Sage Vyasa's big story"
+    },
+    {
+      "scene": "s08-ganesha-condition",
+      "title": "Two conditions"
+    },
+    {
+      "scene": "s10-writing",
+      "title": "Writing day and night"
+    },
+    {
+      "scene": "s11-pen-breaks",
+      "title": "Snap!"
+    },
+    {
+      "scene": "s14-complete",
+      "title": "Ekadanta"
+    },
+    {
+      "scene": "s15-real-caves",
+      "title": "The real caves in Mana"
+    },
+    {
+      "scene": "s16-moral",
+      "title": "Today's lesson"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Lord Narasimha: Vishnu as the lion-man. Lion head with a golden mane and crown, human body, yellow pitambar. Powerful but kind-eyed for kids. -->
+  <defs><linearGradient id="nar-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient></defs>
+  <ellipse cx="300" cy="868" rx="160" ry="16" fill="#000" opacity="0.12"/>
+  <circle cx="300" cy="200" r="190" fill="#fff3c0" opacity="0.5"/>
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#e8a33a"/>
+  <path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#e8a33a"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#d4821f"/><ellipse cx="338" cy="850" rx="30" ry="12" fill="#d4821f"/>
+  <path d="M210 470 Q300 455 390 470 L410 800 Q300 815 190 800 Z" fill="#ffd447"/>
+  <path d="M192 780 Q300 796 408 780 L410 800 Q300 815 190 800 Z" fill="url(#nar-gold)"/>
+  <path d="M225 270 Q300 250 375 270 L388 480 Q300 494 212 480 Z" fill="#e8a33a"/>
+  <path d="M250 285 Q300 380 350 285" stroke="#ff8c4a" stroke-width="12" stroke-dasharray="2 14" stroke-linecap="round" fill="none"/>
+  <path d="M258 280 Q300 330 342 280" stroke="url(#nar-gold)" stroke-width="10" fill="none"/>
+  <path d="M208 466 Q300 486 392 466 L392 488 Q300 506 208 488 Z" fill="url(#nar-gold)"/>
+  <path d="M228 285 Q160 370 190 450" stroke="#e8a33a" stroke-width="42" stroke-linecap="round" fill="none"/>
+  <circle cx="194" cy="462" r="26" fill="#f4c264"/>
+  <g stroke="#fffaf0" stroke-width="5" stroke-linecap="round"><path d="M176 478 l-6 12"/><path d="M190 484 l-2 13"/><path d="M204 482 l3 12"/></g>
+  <path d="M372 285 Q440 370 410 450" stroke="#e8a33a" stroke-width="42" stroke-linecap="round" fill="none"/>
+  <circle cx="406" cy="462" r="26" fill="#f4c264"/>
+  <g stroke="#fffaf0" stroke-width="5" stroke-linecap="round"><path d="M392 482 l-3 12"/><path d="M406 484 l2 13"/><path d="M420 478 l6 12"/></g>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#d4821f"/>
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#e8a33a"/><ellipse cx="374" cy="170" rx="14" ry="20" fill="#e8a33a"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#e8a33a"/>
+  <circle cx="300" cy="160" r="128" fill="#e8a33a"/>
+  <g fill="#d4821f"><ellipse cx="418" cy="160" rx="34" ry="24" transform="rotate(0 418 160)"/><ellipse cx="395" cy="229" rx="34" ry="24" transform="rotate(36 395 229)"/><ellipse cx="336" cy="272" rx="34" ry="24" transform="rotate(72 336 272)"/><ellipse cx="264" cy="272" rx="34" ry="24" transform="rotate(108 264 272)"/><ellipse cx="205" cy="229" rx="34" ry="24" transform="rotate(144 205 229)"/><ellipse cx="182" cy="160" rx="34" ry="24" transform="rotate(180 182 160)"/><ellipse cx="205" cy="91" rx="34" ry="24" transform="rotate(216 205 91)"/><ellipse cx="264" cy="48" rx="34" ry="24" transform="rotate(252 264 48)"/><ellipse cx="336" cy="48" rx="34" ry="24" transform="rotate(288 336 48)"/><ellipse cx="395" cy="91" rx="34" ry="24" transform="rotate(324 395 91)"/></g>
+  <ellipse cx="300" cy="170" rx="84" ry="88" fill="#f4c264"/>
+  <ellipse cx="230" cy="96" rx="20" ry="22" fill="#f4c264"/><ellipse cx="370" cy="96" rx="20" ry="22" fill="#f4c264"/>
+  <path d="M236 70 Q300 40 364 70 L356 30 Q300 12 244 30 Z" fill="url(#nar-gold)"/>
+  <circle cx="300" cy="52" r="9" fill="#d7263d"/>
+  <ellipse cx="300" cy="214" rx="48" ry="36" fill="#fff3d6"/>
+  <path d="M286 186 Q300 176 314 186 Q308 200 300 202 Q292 200 286 186 Z" fill="#5a2a14"/>
+  <path d="M254 146 Q270 138 286 144" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 144 Q330 138 346 146" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="14" fill="#fff"/>
+    <circle cx="273" cy="167" r="8" fill="#1d1410"/><circle cx="333" cy="167" r="8" fill="#1d1410"/>
+    <circle cx="277" cy="161" r="4" fill="#fff"/><circle cx="337" cy="161" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M252 168 Q270 178 288 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M312 168 Q330 178 348 168" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M290 110 L300 136 L310 110" stroke="#fffaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M300 116 L300 134" stroke="#d7263d" stroke-width="4"/>
+  <g stroke="#c9822a" stroke-width="3"><path d="M262 214 L226 206"/><path d="M262 222 L228 226"/><path d="M338 214 L374 206"/><path d="M338 222 L372 226"/></g>
+  <g id="mouth-open"><path d="M276 226 Q300 262 324 226 Q300 236 276 226 Z" fill="#7a1f1f"/><path d="M282 228 l6 12 l6 -10 M306 228 l6 10 l6 -12" fill="#fff"/></g>
+  <g id="mouth-closed"><path d="M280 230 Q290 240 300 230 Q310 240 320 230" stroke="#5a2a14" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+
+</svg>

@@ -1,0 +1,765 @@
+{
+  "id": "ep09-rama-squirrel",
+  "series": "Kathaverse",
+  "episode": 9,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-29",
+  "topic": "Why Indian squirrels have three stripes: the little squirrel who helped Lord Rama build Rama Setu",
+  "angle": "Rama's army builds a bridge of floating stones from Rameswaram to Lanka. A tiny squirrel rolls in sand and shakes it between the stones to help. The vanaras laugh, but Rama says every bit of help matters and strokes its back; the three stripes are his fingermarks. Ends at Dhanushkodi and Arichal Munai, where the chain of shoals called Rama Setu begins.",
+  "moral": "No help is too small. Do what you can, with a big heart.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "rama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-2Hz",
+      "rate": "-8%"
+    },
+    "hanuman": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-14Hz",
+      "rate": "+0%"
+    },
+    "squirrel": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+35Hz",
+      "rate": "+10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "rama",
+    "hanuman",
+    "squirrel",
+    "squirrel-striped",
+    "stone",
+    "squirrel-big",
+    "squirrel-striped-big"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "ram-setu",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.62
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "squirrel-striped-big",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.8,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Why do squirrels in India have three white stripes on their backs?",
+        "Because Lord Rama himself stroked one, long, long ago!"
+      ],
+      "on_screen_text": [
+        "Why do squirrels have 3 STRIPES? 🐿️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 9: The Squirrel Who Helped Rama"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Today a little squirrel sat on my window. It had three white stripes on its back, like someone drew them!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Who gave squirrels their stripes? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "Who drew these stripes? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-the-sea",
+      "duration": 30,
+      "background": "rameswaram-shore",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "rama",
+          "x": 0.46,
+          "motion": "idle"
+        },
+        {
+          "id": "hanuman",
+          "x": 0.76,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Long ago, Sita was taken far away, to the island of Lanka, across the sea. Lord Rama, Hanuman and a big army of vanaras came to the very end of India, the shore at Rameswaram.",
+        "But the sea was huge. How could they cross it?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "rama",
+          "text": "We will build a bridge, all the way across the sea."
+        },
+        {
+          "speaker": "hanuman",
+          "text": "Then we will build it, my Lord! Jai Shri Ram!"
+        }
+      ],
+      "on_screen_text": [
+        "🌊 The sea to Lanka"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "id": "s06-floating-stones",
+      "duration": 26,
+      "background": "ram-setu",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "stone",
+          "x": 0.62,
+          "motion": "float",
+          "y": 0.86,
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "The vanaras carried huge rocks from the hills. Led by the builders Nala and Nila, they wrote Rama's name on every stone.",
+        "And when they put the stones in the sea... they floated!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Floating rocks?! Whoa!"
+        }
+      ],
+      "on_screen_text": [
+        "🪨 Shri Ram on every stone",
+        "They FLOATED! 😮"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 9.0
+        }
+      ]
+    },
+    {
+      "id": "s07-tiny-helper",
+      "duration": 30,
+      "background": "rameswaram-shore",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.48,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "squirrel",
+          "x": 0.34,
+          "motion": "hop",
+          "y": 0.82
+        },
+        {
+          "id": "hanuman",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then, a tiny squirrel came along. It dipped in the sea, rolled in the sand, and ran onto the bridge to shake the sand off between the stones. Again, and again, and again!",
+        "Some of the vanaras laughed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "hanuman",
+          "text": "Little one, move aside! These rocks are heavy. What can a tiny squirrel do?"
+        },
+        {
+          "speaker": "squirrel",
+          "text": "I can't carry rocks. But I can carry sand! I want to help Lord Rama too."
+        }
+      ],
+      "on_screen_text": [
+        "🐿️ A tiny helper"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s08-rama-blesses",
+      "duration": 26,
+      "background": "rameswaram-shore",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "squirrel",
+          "x": 0.4,
+          "motion": "idle",
+          "y": 0.82
+        },
+        {
+          "id": "rama",
+          "x": 0.6,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Lord Rama saw everything. He gently picked up the little squirrel."
+      ],
+      "dialogue": [
+        {
+          "speaker": "rama",
+          "text": "Do not laugh. The sand fills the gaps between the big stones, and makes the bridge strong."
+        },
+        {
+          "speaker": "rama",
+          "text": "Every bit of help matters. Your love is as big as anyone's here."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 Every bit of help matters"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-three-stripes",
+      "duration": 18,
+      "background": "rameswaram-shore",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "squirrel-striped-big",
+          "x": 0.56,
+          "motion": "fade-in",
+          "y": 0.82,
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Then Rama softly stroked its back with three fingers. And three lines appeared!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So THAT'S why squirrels have three stripes! They're Lord Rama's fingermarks!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ 3 stripes = Rama's fingers"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.8
+        },
+        {
+          "name": "chime",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10-bridge-done",
+      "duration": 20,
+      "background": "ram-setu",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "rama",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "hanuman",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Everyone worked together, big and small. In just five days, the bridge was ready, and Rama's army walked across the sea to Lanka.",
+        "That bridge is called Rama Setu."
+      ],
+      "on_screen_text": [
+        "🌉 Rama Setu: built in 5 days"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "dhanushkodi",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Rameswaram, an island town in Tamil Nadu. At its tip is Dhanushkodi, where the road ends at a point called Arichal Munai, with the sea on both sides.",
+        "From there, a line of sandbanks and shallow rocks stretches about 48 kilometres towards Sri Lanka. People call it Rama Setu.",
+        "And in Rameswaram's Ramanathaswamy temple, Rama is believed to have prayed to Lord Shiva."
+      ],
+      "on_screen_text": [
+        "📍 Dhanushkodi, Rameswaram, Tamil Nadu",
+        "🌉 Rama Setu: about 48 km of sandbanks",
+        "🛕 Ramanathaswamy Temple"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "The squirrel couldn't carry big rocks. But it did what it could, with a big heart, and Lord Rama loved it."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So no help is too small! Next time you help at home, even a little bit, remember the squirrel."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "No help is too small"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Ram! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Why do squirrels have three stripes?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-the-sea",
+      "title": "A bridge across the sea"
+    },
+    {
+      "scene": "s06-floating-stones",
+      "title": "The floating stones"
+    },
+    {
+      "scene": "s07-tiny-helper",
+      "title": "The tiny helper"
+    },
+    {
+      "scene": "s08-rama-blesses",
+      "title": "Rama's blessing"
+    },
+    {
+      "scene": "s10-bridge-done",
+      "title": "Rama Setu"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Dhanushkodi and Rameswaram"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep09-short-1-three-stripes",
+      "parts": [
+        {
+          "scene": "s07-tiny-helper",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s08-rama-blesses",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-three-stripes",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why do squirrels have 3 STRIPES? 🐿️",
+      "title": "Why do squirrels have 3 stripes? 🐿️ Rama's blessing #Shorts",
+      "description": "A tiny squirrel helped build Rama Setu by carrying sand. Lord Rama blessed it by stroking its back, and the three stripes are his fingermarks! 🐿️\n\n▶ Full story: Kathaverse Episode 9 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Rama #RamSetu #Shorts",
+      "tags": [
+        "why squirrels have stripes",
+        "rama squirrel story",
+        "ram setu squirrel",
+        "squirrel stripes story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep09-short-2-floating-stones",
+      "parts": [
+        {
+          "scene": "s06-floating-stones",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s10-bridge-done",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Stones that FLOAT?! 🪨",
+      "title": "The stones that FLOATED 🪨 How Rama Setu was built #Shorts",
+      "description": "Rama's army wrote his name on every stone, and the stones floated! In five days they built a bridge across the sea. 🪨🌊\n\n▶ Full story: Kathaverse Episode 9 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Rama #RamSetu #Shorts",
+      "tags": [
+        "ram setu floating stones",
+        "rama setu story",
+        "ram naam stone",
+        "ramayana for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep09-short-3-no-help-too-small",
+      "parts": [
+        {
+          "scene": "s07-tiny-helper",
+          "lines": [
+            2,
+            3
+          ]
+        },
+        {
+          "scene": "s08-rama-blesses",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s12-moral",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "\"What can a tiny squirrel do?\" 🐿️",
+      "title": "\"What can a tiny squirrel do?\" 🐿️ No help is too small #Shorts",
+      "description": "Everyone laughed at the little squirrel carrying sand. But Lord Rama said every bit of help matters. 💛\n\n▶ Full story: Kathaverse Episode 9 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Rama #RamSetu #Shorts",
+      "tags": [
+        "no help is too small",
+        "rama squirrel moral story",
+        "moral stories for kids",
+        "ramayana squirrel",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep09-short-4-dhanushkodi",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Where India's road ENDS 📍",
+      "title": "The REAL Rama Setu 📍 Dhanushkodi, Rameswaram #Shorts",
+      "description": "At Dhanushkodi in Rameswaram, the road ends with the sea on both sides. From here a chain of sandbanks, Rama Setu, stretches towards Sri Lanka. 📍\n\n▶ Full story: Kathaverse Episode 9 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Rama #RamSetu #Shorts",
+      "tags": [
+        "dhanushkodi",
+        "arichal munai",
+        "rameswaram",
+        "ram setu real",
+        "adams bridge",
+        "tamil nadu temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Do Squirrels Have 3 Stripes? 🐿️ | Rama and the Squirrel | Kathaverse Episode 9",
+  "thumbnail_text": "RAMA'S 3 STRIPES?!",
+  "thumbnail": {
+    "background": "ram-setu",
+    "text": "WHY 3 STRIPES? 🐿️",
+    "characters": [
+      {
+        "id": "rama",
+        "x": 0.7,
+        "height": 0.7,
+        "bottom": 1.04
+      },
+      {
+        "id": "squirrel-striped",
+        "x": 0.3,
+        "height": 0.3,
+        "bottom": 0.98
+      }
+    ]
+  },
+  "description": "Why do squirrels in India have three white stripes on their backs? 🐿️\n\nIn Episode 9 of Kathaverse, Kavi's magic diya takes him to the shore at Rameswaram, where Lord Rama's army is building a bridge of floating stones across the sea to Lanka. A tiny squirrel wants to help too, so it rolls in the sand and shakes it between the stones. The vanaras laugh, but Lord Rama says every bit of help matters, and blesses the squirrel with three strokes of his fingers. Then we visit Dhanushkodi, where the road ends and Rama Setu begins.\n\n💛 Today's lesson: no help is too small. Do what you can, with a big heart.\n\n📍 Dhanushkodi and Arichal Munai, Rameswaram island, Ramanathapuram district, Tamil Nadu. Ramanathaswamy Temple, Rameswaram.\n\n⏱️ Chapters\n0:00 Why do squirrels have three stripes?\n\nThis is a simple retelling for children. The squirrel story is a much-loved folk tradition found in later retellings of the Ramayana (such as the Tamil Kamba Ramayanam tradition and popular tellings); it is not in Valmiki's Ramayana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Rama #RamSetu #Rameswaram #Dhanushkodi #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "why squirrels have stripes",
+    "rama and the squirrel",
+    "ram setu story",
+    "rama setu",
+    "floating stones",
+    "dhanushkodi",
+    "rameswaram",
+    "ramayana for kids",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Rama's army builds the bridge (Setu) to Lanka led by Nala, in five days, with floating stones",
+      "url": "https://en.wikipedia.org/wiki/Adam%27s_Bridge"
+    },
+    {
+      "claim": "The squirrel helping build the bridge and Rama's stroke giving its stripes is a popular folk legend from later retellings",
+      "url": "https://en.wikipedia.org/wiki/Indian_palm_squirrel"
+    },
+    {
+      "claim": "Adam's Bridge / Rama Setu: chain of limestone shoals about 48 km long between Pamban Island and Mannar Island",
+      "url": "https://en.wikipedia.org/wiki/Adam%27s_Bridge"
+    },
+    {
+      "claim": "Dhanushkodi at the tip of Pamban (Rameswaram) Island; road ends at Arichal Munai",
+      "url": "https://en.wikipedia.org/wiki/Dhanushkodi"
+    },
+    {
+      "claim": "Ramanathaswamy Temple, Rameswaram: Rama prayed to Shiva here",
+      "url": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Sita's abduction by Ravana is mentioned only as 'Sita was taken far away', to keep it gentle.",
+    "The squirrel legend is folk tradition, not Valmiki; the description says so.",
+    "Hanuman's line is a gentle 'move aside' rather than mocking, out of respect; 'some vanaras laughed' carries the story beat.",
+    "Rama and Hanuman both use the only male en-IN voice (Prabhat) at different pitches; they may sound alike."
+  ]
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <!-- The tigress, side view facing right, calm and proud. -->
+  <defs>
+    <linearGradient id="tg-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa33a"/>
+      <stop offset="100%" stop-color="#e8801e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="450" cy="575" rx="330" ry="18" fill="#000" opacity="0.15"/>
+  <!-- tail -->
+  <path d="M170 300 Q80 280 70 200 Q66 170 90 160" stroke="url(#tg-fur)" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M110 286 l-8 22 M86 250 l-22 8 M78 210 l-22 0" stroke="#2a1a10" stroke-width="10" stroke-linecap="round"/>
+  <!-- back legs -->
+  <path d="M200 380 Q190 480 210 560 L260 560 Q262 470 280 400 Z" fill="url(#tg-fur)"/>
+  <path d="M300 400 Q300 480 310 560 L355 560 Q350 470 360 410 Z" fill="#e07a18"/>
+  <!-- body -->
+  <path d="M170 300 Q200 220 330 220 L580 230 Q650 240 670 300 Q680 380 620 420 L240 430 Q160 410 170 300 Z" fill="url(#tg-fur)"/>
+  <path d="M260 400 Q430 450 610 410 L600 430 Q430 470 250 428 Z" fill="#fff3e0"/>
+  <!-- front legs -->
+  <path d="M540 400 Q535 480 545 560 L590 560 Q588 480 598 410 Z" fill="#e07a18"/>
+  <path d="M610 390 Q615 480 625 560 L672 560 Q665 470 660 400 Z" fill="url(#tg-fur)"/>
+  <g fill="#fff3e0"><ellipse cx="235" cy="562" rx="32" ry="12"/><ellipse cx="333" cy="562" rx="28" ry="11"/><ellipse cx="568" cy="562" rx="28" ry="11"/><ellipse cx="648" cy="562" rx="32" ry="12"/></g>
+  <!-- stripes -->
+  <g stroke="#2a1a10" stroke-width="12" stroke-linecap="round" fill="none">
+    <path d="M250 232 Q240 280 260 320"/><path d="M310 224 Q296 276 318 330"/><path d="M370 222 Q356 280 380 336"/>
+    <path d="M430 224 Q418 282 440 338"/><path d="M490 226 Q478 284 500 336"/><path d="M548 232 Q538 284 556 330"/>
+    <path d="M210 340 Q230 360 222 392"/><path d="M640 300 Q620 320 628 350"/>
+  </g>
+  <!-- head -->
+  <ellipse cx="720" cy="250" rx="110" ry="100" fill="url(#tg-fur)"/>
+  <circle cx="660" cy="160" r="30" fill="url(#tg-fur)"/><circle cx="660" cy="160" r="15" fill="#2a1a10"/>
+  <circle cx="770" cy="152" r="30" fill="url(#tg-fur)"/><circle cx="770" cy="152" r="15" fill="#2a1a10"/>
+  <!-- white face patches -->
+  <ellipse cx="770" cy="290" rx="70" ry="48" fill="#fff3e0"/>
+  <g stroke="#2a1a10" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M690 180 Q700 200 690 220"/><path d="M720 172 L720 206"/><path d="M750 176 Q742 196 752 216"/>
+    <path d="M630 250 Q650 256 664 250"/><path d="M630 280 Q652 284 668 276"/>
+  </g>
+  <!-- eyes -->
+  <g id="eyes-open">
+    <ellipse cx="738" cy="236" rx="16" ry="12" fill="#ffe680"/>
+    <ellipse cx="740" cy="236" rx="5" ry="10" fill="#1d1410"/>
+  </g>
+  <g id="eyes-closed"><path d="M722 238 Q738 246 754 238" stroke="#1d1410" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <!-- nose + mouth -->
+  <path d="M812 262 Q830 258 828 274 Q818 284 806 272 Z" fill="#c0584a"/>
+  <g id="mouth-closed"><path d="M818 282 Q812 300 790 304 M818 282 Q826 300 840 300" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="mouth-open"><path d="M790 296 Q816 340 846 300 Q818 310 790 296 Z" fill="#7a1f1f"/>
+    <path d="M800 300 l4 12 l4 -10 M832 302 l-4 12 l-4 -10" fill="#fff"/></g>
+  <!-- whiskers -->
+  <g stroke="#fff" stroke-width="3"><path d="M820 290 L870 282"/><path d="M820 296 L872 300"/><path d="M820 302 L866 316"/></g>
+</svg>

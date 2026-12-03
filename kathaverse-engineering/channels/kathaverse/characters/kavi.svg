@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Kavi: main character of Kathaverse. About 10 years old, curious, kind. Flat 2D style. -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffcf4d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flame" cx="50%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="55%" stop-color="#ffd34d"/>
+      <stop offset="100%" stop-color="#ff8c1a"/>
+    </radialGradient>
+    <linearGradient id="kurta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa53d"/>
+      <stop offset="100%" stop-color="#f07f1e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- shadow -->
+  <ellipse cx="300" cy="868" rx="150" ry="18" fill="#000" opacity="0.15"/>
+
+  <!-- legs (blue pyjama) -->
+  <g id="legs">
+    <path d="M240 640 L232 830 L282 830 L292 660 Z" fill="#2f4fa3"/>
+    <path d="M360 640 L368 830 L318 830 L308 660 Z" fill="#2f4fa3"/>
+    <!-- sandals -->
+    <path d="M222 828 Q256 818 290 828 L290 846 Q256 852 222 846 Z" fill="#7a4a24"/>
+    <path d="M310 828 Q344 818 378 828 L378 846 Q344 852 310 846 Z" fill="#7a4a24"/>
+    <ellipse cx="256" cy="826" rx="26" ry="9" fill="#a8693a"/>
+    <ellipse cx="344" cy="826" rx="26" ry="9" fill="#a8693a"/>
+  </g>
+
+  <!-- satchel strap -->
+  <path d="M215 395 L395 600" stroke="#6b3f1f" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- body (kurta) -->
+  <g id="body">
+    <path d="M220 400 Q300 370 380 400 L410 680 Q300 700 190 680 Z" fill="url(#kurta)"/>
+    <!-- placket and buttons -->
+    <path d="M300 395 L300 520" stroke="#c9601a" stroke-width="5"/>
+    <circle cx="300" cy="430" r="5" fill="#ffe28a"/>
+    <circle cx="300" cy="465" r="5" fill="#ffe28a"/>
+    <circle cx="300" cy="500" r="5" fill="#ffe28a"/>
+    <!-- hem border -->
+    <path d="M196 662 Q300 682 404 662 L408 680 Q300 700 192 680 Z" fill="#c9601a"/>
+    <!-- collar -->
+    <path d="M270 392 Q300 412 330 392 L330 382 Q300 398 270 382 Z" fill="#c9601a"/>
+  </g>
+
+  <!-- satchel -->
+  <g id="satchel">
+    <rect x="360" y="580" width="78" height="64" rx="10" fill="#8a5428"/>
+    <path d="M360 590 Q399 625 438 590 L438 600 Q399 635 360 600 Z" fill="#6b3f1f"/>
+    <circle cx="399" cy="612" r="6" fill="#ffd34d"/>
+  </g>
+
+  <!-- left arm (viewer's left) waving -->
+  <g id="arm-left">
+    <path d="M222 410 Q170 400 150 330" stroke="url(#kurta)" stroke-width="44" stroke-linecap="round" fill="none"/>
+    <path d="M222 410 Q170 400 150 330" stroke="#f07f1e" stroke-width="44" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <circle cx="146" cy="300" r="30" fill="#a8693a"/>
+    <!-- fingers -->
+    <path d="M128 282 L120 258 M142 276 L140 250 M156 276 L160 252 M168 290 L184 276" stroke="#a8693a" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- right arm holding diya -->
+  <g id="arm-right">
+    <path d="M378 412 Q420 470 400 520" stroke="url(#kurta)" stroke-width="44" stroke-linecap="round" fill="none"/>
+    <circle cx="392" cy="530" r="28" fill="#a8693a"/>
+  </g>
+
+  <!-- diya -->
+  <g id="diya">
+    <circle cx="395" cy="470" r="80" fill="url(#glow)"/>
+    <path d="M345 515 Q395 560 445 515 Q440 500 395 505 Q350 500 345 515 Z" fill="#c98a2b"/>
+    <path d="M345 515 Q395 528 445 515" stroke="#8a5a14" stroke-width="4" fill="none"/>
+    <path d="M440 512 Q458 504 462 494" stroke="#c98a2b" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M462 492 C478 470 474 448 462 430 C450 448 446 470 462 492 Z" fill="url(#flame)"/>
+  </g>
+
+  <!-- neck -->
+  <rect x="282" y="340" width="36" height="50" rx="12" fill="#9a5e33"/>
+
+  <!-- head -->
+  <g id="head">
+    <!-- ears -->
+    <ellipse cx="196" cy="250" rx="20" ry="28" fill="#a8693a"/>
+    <ellipse cx="404" cy="250" rx="20" ry="28" fill="#a8693a"/>
+    <!-- face -->
+    <ellipse cx="300" cy="245" rx="105" ry="115" fill="#b47443"/>
+    <!-- hair -->
+    <path d="M192 236 Q180 120 300 112 Q420 116 410 236 Q398 178 352 166 Q360 190 336 196 Q330 168 300 168 Q276 196 252 180 Q246 200 222 196 Q206 206 192 236 Z" fill="#1d1410"/>
+    <path d="M300 112 Q330 90 350 104 Q330 108 322 120 Z" fill="#1d1410"/>
+    <!-- tilak -->
+    <path d="M300 186 L294 206 Q300 212 306 206 Z" fill="#e2412b"/>
+    <!-- eyebrows -->
+    <path d="M238 214 Q258 202 278 212" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M322 212 Q342 202 362 214" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <!-- eyes -->
+    <g id="eyes-open">
+    <ellipse cx="258" cy="246" rx="20" ry="24" fill="#fff"/>
+    <ellipse cx="342" cy="246" rx="20" ry="24" fill="#fff"/>
+    <circle cx="262" cy="250" r="13" fill="#3a2416"/>
+    <circle cx="346" cy="250" r="13" fill="#3a2416"/>
+    <circle cx="267" cy="244" r="5" fill="#fff"/>
+    <circle cx="351" cy="244" r="5" fill="#fff"/>
+    </g>
+    <g id="eyes-closed">
+    <path d="M238 250 Q258 262 278 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M322 250 Q342 262 362 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- nose -->
+    <path d="M300 262 Q292 286 302 290" stroke="#8a522b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- cheeks -->
+    <ellipse cx="232" cy="292" rx="18" ry="10" fill="#e07a5f" opacity="0.45"/>
+    <ellipse cx="368" cy="292" rx="18" ry="10" fill="#e07a5f" opacity="0.45"/>
+    <!-- mouth -->
+    <g id="mouth-open">
+    <path d="M262 308 Q300 350 338 308 Q300 322 262 308 Z" fill="#6b1f1f"/>
+    <path d="M272 312 Q300 322 328 312 L326 318 Q300 326 274 318 Z" fill="#fff"/>
+    <path d="M284 330 Q300 340 316 330" stroke="#e0606b" stroke-width="6" stroke-linecap="round" fill="none"/>
+    </g>
+    <g id="mouth-closed">
+    <path d="M266 312 Q300 334 334 312" stroke="#6b1f1f" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>

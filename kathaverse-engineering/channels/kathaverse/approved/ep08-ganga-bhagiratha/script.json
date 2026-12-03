@@ -1,0 +1,760 @@
+{
+  "id": "ep08-ganga-bhagiratha",
+  "series": "Kathaverse",
+  "episode": 8,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-28",
+  "topic": "Why there is a river in Lord Shiva's hair: King Bhagiratha brings the Ganga down to Earth",
+  "angle": "King Bhagiratha prays for years so the Ganga will come down from heaven and free his ancestors' souls. Ganga warns that her fall would break the Earth, so Bhagiratha prays to Shiva, who catches her in his matted hair and lets her out gently. Ganga follows Bhagiratha to the sea. Shiva becomes Gangadhara; 'Bhagirath prayas' means a never-give-up effort. Ends at Gangotri, where the river is still called Bhagirathi. Follows on from Episode 6 (Shiva).",
+  "moral": "Don't give up when something is hard. And when a job is too big, it's okay to ask for help.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-12Hz",
+      "rate": "-10%"
+    },
+    "bhagiratha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-3Hz",
+      "rate": "-4%"
+    },
+    "ganga": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "-4%"
+    }
+  },
+  "music_mood": "calm devotional, Shiva",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "music_credit": "Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "characters": [
+    "kavi",
+    "bhagiratha",
+    "ganga",
+    "shiva",
+    "shiva-ganga",
+    "ganga-fall"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kailash-night-stars",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva-ganga",
+          "x": 0.5,
+          "motion": "idle",
+          "eyes": "closed",
+          "glow": "#bfe9ff"
+        }
+      ],
+      "narration": [
+        "Why is there a river flowing out of Lord Shiva's hair?",
+        "Because he caught a mighty river falling from the sky, to save the whole Earth!"
+      ],
+      "on_screen_text": [
+        "Why is there a RIVER in Shiva's hair? 🌊"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 8: The River in Shiva's Hair"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 18,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Remember when Lord Shiva drank the poison? Look at this picture of him. There's a little river coming out of his hair!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "How did a river get in there? Diya, take us to the Himalayas!"
+        }
+      ],
+      "on_screen_text": [
+        "A river in his hair? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-bhagiratha-prays",
+      "duration": 28,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "land"
+        },
+        {
+          "id": "bhagiratha",
+          "x": 0.55,
+          "motion": "idle",
+          "eyes": "closed"
+        }
+      ],
+      "narration": [
+        "Long ago, a kind king named Bhagiratha had a big problem. The souls of thousands of his ancestors were stuck, and could not rest. Only the holy water of Ganga, the river of heaven, could set them free.",
+        "So Bhagiratha left his palace, came to the snowy Himalayas, and prayed, for years and years."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Years? I can't even wait five minutes for my snack!"
+        }
+      ],
+      "on_screen_text": [
+        "🙏 King Bhagiratha prays"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "id": "s06-ganga-appears",
+      "duration": 26,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "bhagiratha",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "ganga",
+          "x": 0.66,
+          "motion": "fade-in",
+          "glow": "#bfe9ff"
+        }
+      ],
+      "narration": [
+        "At last, Goddess Ganga appeared before him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganga",
+          "text": "Bhagiratha, your prayers have touched my heart. I will come down to Earth."
+        },
+        {
+          "speaker": "ganga",
+          "text": "But I fall from heaven with so much force, the Earth will crack into pieces!"
+        },
+        {
+          "speaker": "bhagiratha",
+          "text": "Then what can we do?"
+        },
+        {
+          "speaker": "ganga",
+          "text": "Only Lord Shiva is strong enough to hold me."
+        }
+      ],
+      "on_screen_text": [
+        "🌊 Ganga, the river of heaven"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 0.5
+        },
+        {
+          "name": "chime",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s07-ask-shiva",
+      "duration": 18,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "static",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.58,
+          "motion": "idle"
+        },
+        {
+          "id": "bhagiratha",
+          "x": 0.24,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "So Bhagiratha prayed again, this time to Lord Shiva."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhagiratha",
+          "text": "Lord Shiva, please catch the Ganga, or the Earth will break!"
+        },
+        {
+          "speaker": "shiva",
+          "text": "Do not worry, Bhagiratha. I will hold her."
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ Bhagiratha asks Shiva for help"
+      ],
+      "sfx": [
+        "temple bell"
+      ]
+    },
+    {
+      "id": "s08-ganga-falls",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.42
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.5,
+          "motion": "idle",
+          "eyes": "closed",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "ganga-fall",
+          "x": 0,
+          "motion": "float-down",
+          "attach": {
+            "to": "shiva",
+            "dx": 0.0,
+            "dy": -0.44
+          }
+        }
+      ],
+      "narration": [
+        "With a mighty roar, the Ganga came rushing down from the sky!",
+        "But Shiva sat calmly, and caught her in his long, thick hair, his jata."
+      ],
+      "on_screen_text": [
+        "😮 Caught in his hair!"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.3
+        },
+        {
+          "name": "whoosh",
+          "at": 0.8
+        },
+        {
+          "name": "thump",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s09-gangadhara",
+      "duration": 22,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.15,
+          "motion": "hop"
+        },
+        {
+          "id": "shiva-ganga",
+          "x": 0.58,
+          "motion": "idle",
+          "glow": "#bfe9ff"
+        }
+      ],
+      "narration": [
+        "The mighty river got lost in his hair! Then Shiva let her out gently, as a small, calm stream."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So THAT'S why there's a river in Shiva's hair! That's why he's called Gangadhara, the one who holds the Ganga!"
+        }
+      ],
+      "on_screen_text": [
+        "🌊 Gangadhara = the one who holds the Ganga"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10-to-the-sea",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "bhagiratha",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "ganga",
+          "x": 0.74,
+          "motion": "float",
+          "glow": "#bfe9ff"
+        }
+      ],
+      "narration": [
+        "Then Ganga followed King Bhagiratha, all the way across India, down to the sea. And at last, the souls of his ancestors were free!"
+      ],
+      "on_screen_text": [
+        "🌊 All the way to the sea"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-never-give-up",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.3,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "bhagiratha",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "ganga",
+          "x": 0.72,
+          "motion": "idle",
+          "glow": "#bfe9ff"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhagiratha",
+          "text": "It took years, but I never gave up. Now my family is at peace."
+        }
+      ],
+      "narration": [
+        "Even today, when someone works very hard and never gives up, people call it a Bhagiratha effort, a Bhagirath prayas!"
+      ],
+      "narration_after": true,
+      "on_screen_text": [
+        "💪 Bhagirath prayas = never giving up"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s12-real-place",
+      "duration": 30,
+      "background": "gangotri",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And there's a real place for this story! Gangotri, high in the Himalayas, in Uttarakhand.",
+        "Near the white temple of Goddess Ganga is a big rock called Bhagirath Shila. People believe King Bhagiratha prayed right here.",
+        "And the river here is still called Bhagirathi, after him! Further down, at Devprayag, it meets the Alaknanda river, and becomes the Ganga."
+      ],
+      "on_screen_text": [
+        "📍 Gangotri, Uttarakhand",
+        "🪨 Bhagirath Shila",
+        "🌊 Bhagirathi + Alaknanda = Ganga"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        },
+        {
+          "name": "wind",
+          "at": 5.0
+        }
+      ]
+    },
+    {
+      "id": "s13-moral",
+      "duration": 24,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Bhagiratha kept trying for years, even when it was really, really hard. And when the job was too big, he asked for help."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when something feels too hard, don't give up. And don't be shy to ask for help!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Never give up, and ask for help"
+      ]
+    },
+    {
+      "id": "s14-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Har Har Gange! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Why is there a river in Shiva's hair?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-bhagiratha-prays",
+      "title": "King Bhagiratha prays"
+    },
+    {
+      "scene": "s06-ganga-appears",
+      "title": "Goddess Ganga's warning"
+    },
+    {
+      "scene": "s07-ask-shiva",
+      "title": "Asking Shiva for help"
+    },
+    {
+      "scene": "s08-ganga-falls",
+      "title": "Shiva catches the Ganga"
+    },
+    {
+      "scene": "s10-to-the-sea",
+      "title": "All the way to the sea"
+    },
+    {
+      "scene": "s12-real-place",
+      "title": "Gangotri and Bhagirath Shila"
+    },
+    {
+      "scene": "s13-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep08-short-1-river-in-hair",
+      "parts": [
+        {
+          "scene": "s08-ganga-falls",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s09-gangadhara",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why is there a RIVER in Shiva's hair? 🌊",
+      "title": "Why is there a river in Lord Shiva's hair? 🌊 #Shorts",
+      "description": "The mighty Ganga came rushing down from heaven... and Lord Shiva caught her in his hair to save the Earth! That's why he's called Gangadhara. 🌊\n\n▶ Full story: Kathaverse Episode 8 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Shiva #Ganga #Gangadhara #Shorts",
+      "tags": [
+        "why ganga in shiva hair",
+        "gangadhara",
+        "ganga avatar story",
+        "shiva ganga story",
+        "har har gange",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep08-short-2-earth-will-break",
+      "parts": [
+        {
+          "scene": "s06-ganga-appears",
+          "lines": [
+            1,
+            4
+          ]
+        }
+      ],
+      "hook": "This river could BREAK the Earth 😮",
+      "title": "The river that could BREAK the Earth 😮 Ganga's warning #Shorts",
+      "description": "Goddess Ganga agreed to come down to Earth... but she warned King Bhagiratha that her fall would crack the Earth into pieces! Only one god could hold her. 😮\n\n▶ Full story: Kathaverse Episode 8 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Ganga #Bhagiratha #Shiva #Shorts",
+      "tags": [
+        "ganga story",
+        "bhagiratha story",
+        "ganga comes to earth",
+        "ganga avataran",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep08-short-3-never-give-up",
+      "parts": [
+        {
+          "scene": "s05-bhagiratha-prays",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s11-never-give-up",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "He prayed for YEARS and never gave up 💪",
+      "title": "What is a 'Bhagirath prayas'? 💪 Never give up #Shorts",
+      "description": "King Bhagiratha prayed for years to bring the Ganga to Earth, and never gave up. That's why a huge, never-give-up effort is called a Bhagirath prayas! 💪\n\n▶ Full story: Kathaverse Episode 8 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Bhagiratha #NeverGiveUp #Ganga #Shorts",
+      "tags": [
+        "bhagirath prayas meaning",
+        "bhagiratha story",
+        "never give up story",
+        "ganga story for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep08-short-4-gangotri",
+      "parts": [
+        {
+          "scene": "s12-real-place",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Where the Ganga's story begins 📍",
+      "title": "The REAL place where Bhagiratha prayed 📍 Gangotri #Shorts",
+      "description": "At Gangotri in Uttarakhand, a rock called Bhagirath Shila marks where King Bhagiratha is believed to have prayed. The river here is still called Bhagirathi! 📍\n\n▶ Full story: Kathaverse Episode 8 on our channel.\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n#Kathaverse #Gangotri #Uttarakhand #CharDham #Shorts",
+      "tags": [
+        "gangotri temple",
+        "bhagirath shila",
+        "bhagirathi river",
+        "char dham",
+        "uttarakhand temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Is There a River in Shiva's Hair? 🌊 | Ganga and Bhagiratha | Kathaverse Episode 8",
+  "thumbnail_text": "A RIVER IN HIS HAIR?!",
+  "thumbnail": {
+    "background": "kailash-day-snow-peaks",
+    "text": "A RIVER IN HIS HAIR?! 🌊",
+    "characters": [
+      {
+        "id": "shiva-ganga",
+        "x": 0.5,
+        "height": 0.62,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "Why is there a river flowing out of Lord Shiva's hair? 🌊\n\nIn Episode 8 of Kathaverse, Kavi's magic diya takes him to the Himalayas, where King Bhagiratha has been praying for years. He needs the holy Ganga to come down from heaven and free the souls of his ancestors. Goddess Ganga agrees, but warns that her fall would break the Earth! So Bhagiratha asks Lord Shiva for help, and Shiva catches the mighty river in his hair and lets her out gently. Then we visit Gangotri, where the river is still called Bhagirathi.\n\n💛 Today's lesson: don't give up when something is hard. And when a job is too big, it's okay to ask for help.\n\n📍 Gangotri, Uttarkashi district, Uttarakhand: the Gangotri temple and Bhagirath Shila. The temple is open from about April-May to Diwali.\n\n⏱️ Chapters\n0:00 Why is there a river in Shiva's hair?\n\nThis is a simple retelling for children of the descent of the Ganga (Ganga Avataran) from the Ramayana and the Puranas. Versions differ across regions.\n\n🎵 Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Shiva #Ganga #Bhagiratha #Gangotri #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "why ganga in shiva hair",
+    "ganga bhagiratha story",
+    "gangadhara",
+    "ganga avataran",
+    "bhagirath prayas",
+    "gangotri temple",
+    "bhagirath shila",
+    "har har gange",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Descent of the Ganga: Bhagiratha's penance to free the souls of King Sagara's sons; the force of her fall; Shiva catches her in his matted locks and releases her gently; she follows Bhagiratha to the sea; Shiva as Gangadhara",
+      "url": "https://en.wikipedia.org/wiki/Bhagiratha"
+    },
+    {
+      "claim": "Ganga in Hinduism, descent story and Gangadhara",
+      "url": "https://en.wikipedia.org/wiki/Ganga_in_Hinduism"
+    },
+    {
+      "claim": "Gangotri temple in Uttarkashi district, Uttarakhand; Bhagirath Shila near the temple; open from Akshaya Tritiya to around Diwali",
+      "url": "https://en.wikipedia.org/wiki/Gangotri_Temple"
+    },
+    {
+      "claim": "The Bhagirathi becomes the Ganga at Devprayag, where it meets the Alaknanda",
+      "url": "https://en.wikipedia.org/wiki/Bhagirathi_River"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The ancestors' backstory (King Sagara's sons turned to ash by sage Kapila) is softened to 'their souls were stuck and could not rest', to keep it gentle for children.",
+    "Brahma's part in granting the boon is left out to keep the story short; Ganga herself appears and agrees.",
+    "The sage Jahnu episode (Jahnavi) is left out for length.",
+    "'Bhagirath prayas' is a common Hindi phrase for a huge, persistent effort."
+  ]
+}

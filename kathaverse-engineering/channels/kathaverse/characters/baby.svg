@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Baby Manikandan wrapped in cloth, with a golden bell, softly glowing. -->
+  <defs>
+    <radialGradient id="bb-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6c2" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffd34d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="150" cy="150" r="145" fill="url(#bb-glow)"/>
+  <ellipse cx="150" cy="190" rx="95" ry="62" fill="#fbf3df" stroke="#e8d6a8" stroke-width="4"/>
+  <path d="M70 190 Q150 160 230 190" stroke="#e8d6a8" stroke-width="5" fill="none"/>
+  <path d="M80 210 Q150 238 222 208" stroke="#d79a1e" stroke-width="6" fill="none"/>
+  <circle cx="150" cy="128" r="50" fill="#d29a6c"/>
+  <path d="M110 112 Q150 72 190 112 Q170 96 150 100 Q130 96 110 112 Z" fill="#1d1410"/>
+  <path d="M128 130 Q136 136 144 130 M156 130 Q164 136 172 130" stroke="#1d1410" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M140 152 Q150 160 160 152" stroke="#8e1a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="126" cy="146" rx="9" ry="5" fill="#e07a5f" opacity="0.4"/><ellipse cx="174" cy="146" rx="9" ry="5" fill="#e07a5f" opacity="0.4"/>
+  <!-- golden bell -->
+  <path d="M136 180 Q150 166 164 180" stroke="#d79a1e" stroke-width="4" fill="none"/>
+  <path d="M141 186 Q150 172 159 186 L162 200 L138 200 Z" fill="#ffd447" stroke="#b5791a" stroke-width="3"/>
+  <circle cx="150" cy="203" r="4" fill="#b5791a"/>
+</svg>

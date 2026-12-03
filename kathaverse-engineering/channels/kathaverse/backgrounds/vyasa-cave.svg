@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Inside Sage Vyasa's cave: warm lamp light, rock walls, snowy peaks through the opening. -->
+  <defs>
+    <radialGradient id="warm" cx="50%" cy="62%" r="65%">
+      <stop offset="0%" stop-color="#8a5a3a"/>
+      <stop offset="60%" stop-color="#5a3a28"/>
+      <stop offset="100%" stop-color="#2e1f18"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ab6f0"/>
+      <stop offset="100%" stop-color="#dcefff"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe9a0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a5a40"/>
+      <stop offset="100%" stop-color="#4a3424"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#warm)"/>
+  <!-- cave opening (top right) with mountains -->
+  <path d="M1280 120 Q1500 40 1760 160 Q1800 360 1720 520 L1300 520 Q1220 320 1280 120 Z" fill="url(#sky)"/>
+  <path d="M1290 470 L1400 300 L1480 400 L1580 250 L1700 420 L1730 520 L1300 520 Z" fill="#a9c4e8"/>
+  <path d="M1580 250 L1615 300 L1590 305 L1580 285 L1560 300 Z M1400 300 L1430 345 L1408 348 L1400 330 L1385 342 Z" fill="#fff"/>
+  <!-- rock texture -->
+  <g fill="#3e2a1f" opacity="0.55">
+    <path d="M0 0 L1920 0 L1920 90 Q1500 0 1280 120 Q1220 320 1300 520 L1720 520 Q1800 360 1760 160 Q1860 230 1920 200 L1920 1080 L0 1080 Z" opacity="0.4"/>
+    <ellipse cx="200" cy="260" rx="180" ry="90"/><ellipse cx="620" cy="140" rx="220" ry="70"/>
+    <ellipse cx="980" cy="230" rx="160" ry="60"/><ellipse cx="120" cy="620" rx="140" ry="110"/>
+    <ellipse cx="1840" cy="680" rx="120" ry="120"/>
+  </g>
+  <g stroke="#2a1c14" stroke-width="6" fill="none" opacity="0.6">
+    <path d="M80 400 Q200 360 300 420"/><path d="M500 300 Q620 260 740 320"/><path d="M1000 380 Q1100 350 1180 400"/>
+  </g>
+  <!-- floor -->
+  <path d="M0 800 Q960 740 1920 800 L1920 1080 L0 1080 Z" fill="url(#floor)"/>
+  <g fill="#5e4430"><ellipse cx="300" cy="900" rx="90" ry="18"/><ellipse cx="1500" cy="940" rx="120" ry="20"/><ellipse cx="900" cy="1020" rx="140" ry="20"/></g>
+  <!-- oil lamps on ledges -->
+  <g>
+    <circle cx="420" cy="560" r="160" fill="url(#lamp)"/>
+    <rect x="360" y="580" width="120" height="16" rx="6" fill="#6b4a32"/>
+    <path d="M395 578 Q420 600 445 578 Z" fill="#c98a2b"/>
+    <path d="M420 540 C432 556 430 566 420 576 C410 566 408 556 420 540 Z" fill="#ffd34d"/>
+    <circle cx="1080" cy="600" r="150" fill="url(#lamp)"/>
+    <rect x="1020" y="620" width="120" height="16" rx="6" fill="#6b4a32"/>
+    <path d="M1055 618 Q1080 640 1105 618 Z" fill="#c98a2b"/>
+    <path d="M1080 580 C1092 596 1090 606 1080 616 C1070 606 1068 596 1080 580 Z" fill="#ffd34d"/>
+  </g>
+  <!-- warm light on the floor where the characters sit -->
+  <ellipse cx="960" cy="900" rx="760" ry="160" fill="#ffcf7a" opacity="0.12"/>
+</svg>

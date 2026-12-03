@@ -1,0 +1,97 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 16.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 16.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 22.0,
+    "duration": 31.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 53.0,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-arrive-kailash",
+    "start": 60.0,
+    "duration": 21.0
+  },
+  {
+    "scene": "s06-meet-brothers",
+    "start": 81.0,
+    "duration": 22.0
+  },
+  {
+    "scene": "s07-narada-arrives",
+    "start": 103.0,
+    "duration": 29.0
+  },
+  {
+    "scene": "s08-one-fruit",
+    "start": 132.0,
+    "duration": 20.0
+  },
+  {
+    "scene": "s09-the-challenge",
+    "start": 152.0,
+    "duration": 21.0
+  },
+  {
+    "scene": "s10-murugan-flies",
+    "start": 173.0,
+    "duration": 28.0
+  },
+  {
+    "scene": "s11-kavi-worried",
+    "start": 201.0,
+    "duration": 19.0
+  },
+  {
+    "scene": "s12-ganesha-circles",
+    "start": 220.0,
+    "duration": 23.0
+  },
+  {
+    "scene": "s13-ganesha-explains",
+    "start": 243.0,
+    "duration": 23.0
+  },
+  {
+    "scene": "s14-fruit-given",
+    "start": 266.0,
+    "duration": 15.0
+  },
+  {
+    "scene": "s15-murugan-returns",
+    "start": 281.0,
+    "duration": 23.0
+  },
+  {
+    "scene": "s16-palani",
+    "start": 304.0,
+    "duration": 29.0
+  },
+  {
+    "scene": "s17-real-temple",
+    "start": 333.0,
+    "duration": 28.0
+  },
+  {
+    "scene": "s18-moral",
+    "start": 361.0,
+    "duration": 36.0
+  },
+  {
+    "scene": "s19-outro",
+    "start": 397.0,
+    "duration": 17.0
+  }
+]

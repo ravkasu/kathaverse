@@ -1,0 +1,228 @@
+{
+  "id": "ep04-hanuman-sun",
+  "series": "Kathaverse",
+  "episode": 4,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-25",
+  "topic": "Baby Hanuman thinks the Sun is a fruit, and how he got his name",
+  "angle": "The most-loved kids' mythology hero. Kavi watches baby Hanuman leap at the Sun thinking it is a mango, learns why he is called Hanuman (hanu = jaw), and visits Anjanadri hill near Hampi, one of the places believed to be his birthplace. Lesson: curiosity is wonderful, but look before you leap.",
+  "moral": "Curiosity is wonderful. But look, and ask, before you leap!",
+  "voice": true,
+  "voices": {
+    "narrator": {"engine": "edge-tts", "voice": "en-IN-NeerjaNeural", "rate": "-5%"},
+    "kavi": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "+25Hz", "rate": "+5%"},
+    "hanuman": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "+40Hz", "rate": "+10%"},
+    "anjana": {"engine": "edge-tts", "voice": "en-IN-NeerjaNeural", "pitch": "+0Hz", "rate": "-5%"},
+    "surya": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "-8Hz", "rate": "-8%"},
+    "indra": {"engine": "edge-tts", "voice": "en-IN-PrabhatNeural", "pitch": "-15Hz", "rate": "-5%"}
+  },
+  "music_mood": "playful flute, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": ["kavi", "baby-hanuman", "anjana", "surya", "indra", "vajra"],
+  "scenes": [
+    {
+      "id": "s01-cold-open", "duration": 10, "background": "sky-clouds", "camera_motion": "push-in",
+      "characters": [
+        {"id": "surya", "x": 0.78, "motion": "float", "y": 0.3},
+        {"id": "baby-hanuman", "x": 0.5, "motion": "fly-across", "y": 0.7}
+      ],
+      "narration": ["A baby looked at the Sun... and thought it was a giant mango.", "So he jumped up to eat it!"],
+      "on_screen_text": ["He tried to eat the SUN ☀️"], "sfx": ["whoosh"]
+    },
+    {
+      "id": "s02-title", "duration": 6, "background": "kathaverse-title-card", "camera_motion": "static",
+      "characters": [], "narration": "",
+      "on_screen_text": ["KATHAVERSE", "Episode 4: The Baby Who Tried to Eat the Sun"], "sfx": ["chime"]
+    },
+    {
+      "id": "s03-kavi-room", "duration": 18, "background": "kavi-bedroom-evening", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "idle"}],
+      "dialogue": [
+        {"speaker": "kavi", "text": "Hi friends! Who is the strongest hero in all of Indian stories? Hanuman, of course!"},
+        {"speaker": "kavi", "text": "But do you know how he got his name? Let's go and see. Diya, take us there!"}
+      ],
+      "on_screen_text": ["How did Hanuman get his name? 🐒"], "sfx": ["match strike"]
+    },
+    {
+      "id": "s04-portal", "duration": 7, "background": "golden-swirl-portal", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "spin-in"}],
+      "dialogue": [{"speaker": "kavi", "text": "Wheee!"}], "on_screen_text": [], "sfx": ["magic whoosh"]
+    },
+    {
+      "id": "s05-morning", "duration": 22, "background": "hampi-hills", "camera_motion": "static",
+      "characters": [
+        {"id": "kavi", "x": 0.15, "motion": "land"},
+        {"id": "anjana", "x": 0.5, "motion": "idle"},
+        {"id": "baby-hanuman", "x": 0.68, "motion": "idle"}
+      ],
+      "narration": [
+        "Kavi lands among giant round rocks, where Mother Anjana lived with her baby son.",
+        "He was the son of the wind god, Vayu, and he was always hungry!"
+      ],
+      "dialogue": [{"speaker": "anjana", "text": "Sleep now, little one. I'll bring you some fruit."}],
+      "on_screen_text": ["Mother Anjana and her baby"], "sfx": ["birds"]
+    },
+    {
+      "id": "s06-the-mango", "duration": 18, "background": "hampi-hills", "camera_motion": "push-in",
+      "characters": [
+        {"id": "kavi", "x": 0.2, "motion": "idle"},
+        {"id": "baby-hanuman", "x": 0.55, "motion": "hop"},
+        {"id": "surya", "x": 0.82, "motion": "float", "y": 0.25}
+      ],
+      "narration": ["The baby woke up. And there, in the sky, was something big, round and orange."],
+      "dialogue": [
+        {"speaker": "hanuman", "text": "Ooh! A big shiny mango! Yummy!"},
+        {"speaker": "kavi", "text": "Wait! That's not a mango! That's the Sun!"}
+      ],
+      "on_screen_text": ["A mango? 🥭"]
+    },
+    {
+      "id": "s07-the-leap", "duration": 16, "background": "sky-clouds", "camera_motion": "static",
+      "characters": [
+        {"id": "surya", "x": 0.82, "motion": "float", "y": 0.28},
+        {"id": "baby-hanuman", "x": 0.5, "motion": "fly-across", "y": 0.66}
+      ],
+      "narration": ["But he was the son of the wind. He jumped, and he flew! Up past the trees, up past the birds, up past the clouds!"],
+      "on_screen_text": ["WHOOSH! 💨"], "sfx": ["whoosh", {"name": "wind rush", "at": 4.0}]
+    },
+    {
+      "id": "s08-surya", "duration": 18, "background": "sky-clouds", "camera_motion": "push-in",
+      "characters": [
+        {"id": "baby-hanuman", "x": 0.3, "motion": "idle", "y": 0.78},
+        {"id": "surya", "x": 0.68, "motion": "float", "y": 0.42}
+      ],
+      "dialogue": [
+        {"speaker": "surya", "text": "Ha ha! Hello, little one. I am Surya, the Sun. I am not a fruit!"},
+        {"speaker": "hanuman", "text": "But you look so tasty!"}
+      ],
+      "on_screen_text": ["☀️ Surya, the Sun god"], "sfx": ["sparkle"]
+    },
+    {
+      "id": "s09-indra", "duration": 22, "background": "sky-clouds", "camera_motion": "static",
+      "characters": [
+        {"id": "baby-hanuman", "x": 0.45, "motion": "idle", "y": 0.78},
+        {"id": "indra", "x": 0.8, "motion": "float-down", "y": 0.95},
+        {"id": "vajra", "x": 0.45, "motion": "fly-across", "y": 0.42, "start": 13.0}
+      ],
+      "narration": ["Indra, the king of the gods, was worried. If the baby swallowed the Sun, the whole world would go dark!"],
+      "dialogue": [{"speaker": "indra", "text": "Stop, child! The world needs the Sun!"}],
+      "on_screen_text": ["⚡ Indra, king of the gods"], "sfx": [{"name": "thump", "at": 14.0}]
+    },
+    {
+      "id": "s10-the-fall", "duration": 16, "background": "sky-dusk", "camera_motion": "pull-out",
+      "characters": [{"id": "baby-hanuman", "x": 0.5, "motion": "land", "eyes": "closed"}],
+      "narration": ["Indra's thunderbolt touched the baby's chin, and down he tumbled, all the way back to the earth."],
+      "on_screen_text": [], "sfx": [{"name": "thump", "at": 1.2}]
+    },
+    {
+      "id": "s11-wind-stops", "duration": 18, "background": "sky-dusk", "camera_motion": "static",
+      "characters": [{"id": "anjana", "x": 0.5, "motion": "idle", "eyes": "closed"}],
+      "narration": ["Vayu, the wind god, was so sad that he stopped the wind. Leaves stopped moving. Nobody could breathe! So all the gods came, to say sorry and make things right."],
+      "on_screen_text": ["The wind stopped... 🍃"], "sfx": ["wind"]
+    },
+    {
+      "id": "s12-blessings", "duration": 24, "background": "sky-clouds", "camera_motion": "push-in",
+      "characters": [
+        {"id": "baby-hanuman", "x": 0.4, "motion": "fade-in"},
+        {"id": "indra", "x": 0.72, "motion": "idle", "y": 0.95}
+      ],
+      "narration": ["The gods healed the baby, and each one gave him a gift: great strength, great wisdom, and a long, happy life."],
+      "dialogue": [{"speaker": "indra", "text": "Little one, my thunderbolt will never hurt you again. And because of your brave chin, you will be called Hanuman!"}],
+      "on_screen_text": ["✨ Gifts from the gods"], "sfx": ["sparkle"]
+    },
+    {
+      "id": "s13-name", "duration": 14, "background": "hampi-hills", "camera_motion": "static",
+      "characters": [
+        {"id": "kavi", "x": 0.3, "motion": "idle"},
+        {"id": "baby-hanuman", "x": 0.6, "motion": "hop"}
+      ],
+      "dialogue": [{"speaker": "kavi", "text": "I get it! In Sanskrit, hanu means jaw. So Hanuman means the one with the strong jaw!"}],
+      "on_screen_text": ["Hanu = jaw 💪"], "sfx": ["pop"]
+    },
+    {
+      "id": "s14-real-place", "duration": 28, "background": "anjanadri-hill", "camera_motion": "push-in",
+      "characters": [{"id": "kavi", "x": 0.18, "motion": "idle"}],
+      "narration": [
+        "Where was Hanuman born? Many places in India believe it was there.",
+        "One of them is Anjanadri hill, near Hampi in Karnataka, named after Mother Anjana. Pilgrims climb hundreds of steps to the small white temple on top.",
+        "Others believe it was Anjaneri near Nashik, or Anjanadri hill at Tirumala."
+      ],
+      "on_screen_text": ["📍 Anjanadri hill, near Hampi", "One of Hanuman's birthplaces?"], "sfx": [{"name": "temple bell", "at": 2.0}]
+    },
+    {
+      "id": "s15-moral", "duration": 24, "background": "kavi-bedroom-evening", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.5, "motion": "idle"}],
+      "dialogue": [
+        {"speaker": "kavi", "text": "Baby Hanuman was so curious! Being curious is wonderful. It's how we learn everything."},
+        {"speaker": "kavi", "text": "But remember, look and ask before you leap! Not everything that shines is a mango!"}
+      ],
+      "on_screen_text": ["💛 Today's lesson", "Look and ask before you leap!"]
+    },
+    {
+      "id": "s16-outro", "duration": 14, "background": "kathaverse-title-card", "camera_motion": "static",
+      "characters": [{"id": "kavi", "x": 0.84, "motion": "wave"}],
+      "dialogue": [{"speaker": "kavi", "text": "Jai Hanuman! Which story next? Tell me in the comments. Bye!"}],
+      "on_screen_text": ["Subscribe 🔔", "Next story: you choose! 💬"], "sfx": ["chime"]
+    }
+  ],
+  "chapters": [
+    {"scene": "s01-cold-open", "title": "The baby and the Sun"},
+    {"scene": "s03-kavi-room", "title": "How did Hanuman get his name?"},
+    {"scene": "s05-morning", "title": "Mother Anjana"},
+    {"scene": "s06-the-mango", "title": "A giant mango?"},
+    {"scene": "s08-surya", "title": "Meeting Surya"},
+    {"scene": "s09-indra", "title": "Indra's thunderbolt"},
+    {"scene": "s12-blessings", "title": "Gifts from the gods"},
+    {"scene": "s14-real-place", "title": "Where was Hanuman born?"},
+    {"scene": "s15-moral", "title": "Today's lesson"}
+  ],
+  "shorts": [
+    {"id": "ep04-short-1-eat-the-sun", "parts": [
+       {"scene": "s06-the-mango", "lines": [0, 2]}, {"scene": "s07-the-leap", "lines": [0, 0]}],
+     "hook": "A baby tried to eat the SUN ☀️",
+     "title": "Baby Hanuman tried to eat the SUN ☀️ #Shorts",
+     "description": "Baby Hanuman woke up hungry, saw the Sun and thought it was a giant mango... so he flew up to eat it! ☀️🥭\n\n▶ Full story: Kathaverse Episode 4 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Hanuman #BalHanuman #JaiHanuman #Shorts",
+     "tags": ["baby hanuman sun", "hanuman sun story", "bal hanuman", "jai hanuman", "kathaverse", "shorts"]},
+    {"id": "ep04-short-2-name", "parts": [
+       {"scene": "s10-the-fall", "lines": [0, 0]}, {"scene": "s12-blessings", "lines": [1, 1]}, {"scene": "s13-name", "lines": [0, 0]}],
+     "hook": "How did Hanuman get his name? 💪",
+     "title": "How did Hanuman get his name? 💪 #Shorts",
+     "description": "Indra's thunderbolt touched baby Hanuman's chin... and that's how he got his name! In Sanskrit, \"hanu\" means jaw. 💪\n\n▶ Full story: Kathaverse Episode 4 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Hanuman #JaiHanuman #IndianMythology #Shorts",
+     "tags": ["hanuman name meaning", "why is he called hanuman", "hanuman story", "jai hanuman", "kathaverse", "shorts"]},
+    {"id": "ep04-short-3-birthplace", "parts": [
+       {"scene": "s14-real-place", "lines": [0, 2]}],
+     "hook": "Where was Hanuman born? 📍",
+     "title": "Where was Hanuman born? 📍 Anjanadri, Anjaneri or Tirumala? #Shorts",
+     "description": "Several places in India believe they are Hanuman's birthplace: Anjanadri hill near Hampi (Karnataka), Anjaneri near Nashik (Maharashtra) and Anjanadri at Tirumala. Which one do you believe? 📍\n\n▶ Full story: Kathaverse Episode 4 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Hanuman #Anjanadri #Hampi #Shorts",
+     "tags": ["hanuman birthplace", "anjanadri hill", "anjaneri", "hampi", "hanuman temple", "kathaverse", "shorts"]},
+    {"id": "ep04-short-4-not-a-fruit", "parts": [
+       {"scene": "s08-surya", "lines": [0, 1]}, {"scene": "s15-moral", "lines": [1, 1]}],
+     "hook": "\"I am not a fruit!\" ☀️😂",
+     "title": "\"I am NOT a fruit!\" Surya and baby Hanuman ☀️ #Shorts",
+     "description": "Baby Hanuman flew all the way to the Sun to eat it... and the Sun had something to say! ☀️😂 Look and ask before you leap!\n\n▶ Full story: Kathaverse Episode 4 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Hanuman #Surya #Shorts",
+     "tags": ["hanuman and surya", "baby hanuman", "funny mythology", "kathaverse", "shorts"]}
+  ],
+  "title": "Baby Hanuman Tried to Eat the Sun! ☀️ | How Hanuman Got His Name | Kathaverse Episode 4",
+  "thumbnail_text": "HE TRIED TO EAT THE SUN!",
+  "thumbnail": {"background": "sky-clouds", "text": "EAT THE SUN?! ☀️", "characters": [
+    {"id": "surya", "x": 0.74, "height": 0.62, "bottom": 0.95},
+    {"id": "baby-hanuman", "x": 0.3, "height": 0.75, "bottom": 1.02}]},
+  "description": "How did Hanuman get his name? ☀️🐒\n\nIn Episode 4 of Kathaverse, Kavi's magic diya takes him to the land of giant boulders, where baby Hanuman wakes up hungry, sees the Sun and thinks it's a giant mango! He flies up to eat it... until Indra steps in. Find out what \"Hanu\" means, and visit Anjanadri hill near Hampi, one of the places believed to be Hanuman's birthplace.\n\n💛 Today's lesson: curiosity is wonderful, but look and ask before you leap!\n\n📍 Anjanadri hill, near Hampi, Karnataka. Other places believed to be his birthplace: Anjaneri near Nashik (Maharashtra) and Anjanadri at Tirumala (Andhra Pradesh).\n\n⏱️ Chapters\n0:00 The baby and the Sun\n\nThis is a retelling of a traditional story. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Hanuman #BalHanuman #JaiHanuman #IndianMythology #AnimatedStory",
+  "tags": ["kathaverse", "hanuman story", "baby hanuman", "bal hanuman", "hanuman sun story", "how hanuman got his name", "hanuman name meaning", "anjanadri hill", "hanuman birthplace", "jai hanuman", "indian mythology for kids", "moral stories", "animated mythology"],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {"claim": "Baby Hanuman leapt at the Sun, Indra's vajra struck his jaw, the name Hanuman (hanu = jaw), Vayu withdrew the air, the gods' boons", "url": "https://en.wikipedia.org/wiki/Hanuman"},
+    {"claim": "Anjanadri (Anjeyanadri) hill near Hampi, believed to be Hanuman's birthplace, temple on top reached by steps", "url": "https://en.wikipedia.org/wiki/Anjeyanadri_Hill"},
+    {"claim": "Anjanadri hill, Karnataka Tourism", "url": "https://karnatakatourism.org/en/attractions/anjanadri-hill"},
+    {"claim": "Competing birthplace claims (Hampi, Anjaneri, Tirumala)", "url": "https://www.deccanherald.com/india/karnataka/a-hill-and-a-deity-the-search-for-hanuman-s-birthplace-981342.html"}
+  ],
+  "notes_for_reviewer": [
+    "The thunderbolt is shown as a gentle touch on the chin; no injury is shown.",
+    "The birthplace is presented honestly as disputed: three places are named."
+  ]
+}

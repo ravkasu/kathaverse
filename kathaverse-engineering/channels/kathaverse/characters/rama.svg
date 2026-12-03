@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Lord Rama, prince of Ayodhya, holding his bow Kodanda. Drawn with respect. -->
+  <defs>
+    <linearGradient id="ra-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+    <linearGradient id="ra-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6fa8e0"/><stop offset="100%" stop-color="#4a82c4"/></linearGradient>
+    <linearGradient id="ra-armour" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2f6f8f"/><stop offset="50%" stop-color="#4a93b5"/><stop offset="100%" stop-color="#2f6f8f"/></linearGradient>
+  </defs>
+  <ellipse cx="300" cy="872" rx="170" ry="18" fill="#000" opacity="0.15"/>
+  <!-- quiver on the back -->
+  <rect x="352" y="250" width="44" height="190" rx="12" fill="#8a4a22" transform="rotate(18 374 345)"/>
+  <g stroke="#f4ead2" stroke-width="5"><path d="M392 236 L404 196"/><path d="M404 242 L420 204"/><path d="M380 232 L388 192"/></g>
+  <g fill="#d7263d"><path d="M398 190 L414 196 L404 206 Z"/><path d="M414 198 L430 206 L418 214 Z"/><path d="M382 186 L398 190 L388 200 Z"/></g>
+  <!-- legs -->
+  <path d="M250 690 L244 836 L286 836 L292 690 Z" fill="url(#ra-skin)"/>
+  <path d="M350 690 L356 836 L314 836 L308 690 Z" fill="url(#ra-skin)"/>
+  <ellipse cx="262" cy="842" rx="34" ry="14" fill="#8a4a22"/><ellipse cx="338" cy="842" rx="34" ry="14" fill="#8a4a22"/>
+  <!-- white dhoti with red border -->
+  <path d="M212 540 Q300 525 388 540 L404 712 Q300 732 196 712 Z" fill="#ffc93c"/>
+  <path d="M198 694 Q300 714 402 694 L404 714 Q300 734 196 714 Z" fill="#c62f3a"/>
+  <path d="M292 540 L300 712 L308 540 Z" fill="#e8ac22"/>
+  <!-- bare chest, sacred thread, garland -->
+  <path d="M222 380 Q300 356 378 380 L390 552 Q300 568 210 552 Z" fill="url(#ra-skin)"/>
+  <path d="M236 384 Q300 470 366 548" stroke="#fff3c0" stroke-width="5" fill="none"/>
+  <path d="M236 396 Q300 500 364 396" stroke="#ff8c3a" stroke-width="12" fill="none" stroke-dasharray="14 6"/>
+  <path d="M250 400 Q300 452 350 400" stroke="url(#ra-gold)" stroke-width="9" fill="none"/>
+  <circle cx="300" cy="428" r="12" fill="#d7263d" stroke="#ffe27a" stroke-width="3"/>
+  <path d="M208 532 Q300 552 392 532 L392 556 Q300 576 208 556 Z" fill="url(#ra-gold)"/>
+  <!-- shoulder guards -->
+  <rect x="200" y="440" width="34" height="12" rx="5" fill="url(#ra-gold)"/><rect x="380" y="430" width="34" height="12" rx="5" fill="url(#ra-gold)"/>
+  <!-- right arm (viewer left) relaxed -->
+  <path d="M220 400 Q176 466 196 540" stroke="url(#ra-skin)" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <rect x="176" y="508" width="36" height="14" rx="5" fill="url(#ra-gold)"/>
+  <circle cx="198" cy="552" r="21" fill="#4a82c4"/>
+  <!-- left arm (viewer right) holding the bow -->
+  <path d="M380 400 Q440 450 446 520" stroke="url(#ra-skin)" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <rect x="428" y="488" width="36" height="14" rx="5" fill="url(#ra-gold)"/>
+  <!-- the bow Gandiva -->
+  <path d="M470 170 Q560 520 470 860" stroke="#7a3d14" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M470 170 Q560 520 470 860" stroke="url(#ra-gold)" stroke-width="5" fill="none" stroke-dasharray="18 30"/>
+  <path d="M470 170 L470 860" stroke="#f4ead2" stroke-width="3"/>
+  <circle cx="452" cy="530" r="22" fill="#4a82c4"/>
+  <rect x="282" y="320" width="36" height="48" rx="12" fill="#4a82c4"/>
+  <!-- head -->
+  <ellipse cx="222" cy="236" rx="15" ry="22" fill="url(#ra-skin)"/><ellipse cx="378" cy="236" rx="15" ry="22" fill="url(#ra-skin)"/>
+  <circle cx="220" cy="262" r="10" fill="url(#ra-gold)"/><circle cx="380" cy="262" r="10" fill="url(#ra-gold)"/>
+  <ellipse cx="300" cy="232" rx="80" ry="88" fill="url(#ra-skin)"/>
+  <path d="M220 230 Q214 300 238 360 Q226 290 232 240 Z" fill="#1d1410"/><path d="M380 230 Q386 300 362 360 Q374 290 368 240 Z" fill="#1d1410"/>
+  <path d="M222 220 Q226 160 300 156 Q374 160 378 220 Q362 182 300 180 Q238 182 222 220 Z" fill="#1d1410"/>
+  <!-- crown -->
+  <path d="M228 176 Q300 150 372 176 L352 70 Q300 50 248 70 Z" fill="url(#ra-gold)"/><path d="M252 110 L348 110" stroke="#d7263d" stroke-width="6"/>
+  <path d="M300 14 L320 64 Q300 74 280 64 Z" fill="url(#ra-gold)"/>
+  <circle cx="300" cy="128" r="13" fill="#2e8b57" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="262" cy="140" r="6" fill="#d7263d"/><circle cx="338" cy="140" r="6" fill="#d7263d"/>
+  <path d="M288 178 L292 206 L308 206 L312 178" stroke="#fff3c0" stroke-width="4" fill="none"/><path d="M297 184 L303 184 L302 204 L298 204 Z" fill="#d7263d"/>
+  <path d="M252 208 Q268 200 284 206" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M316 206 Q332 200 348 208" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="268" cy="230" rx="13" ry="15" fill="#fff"/><ellipse cx="332" cy="230" rx="13" ry="15" fill="#fff"/>
+    <circle cx="270" cy="232" r="8" fill="#2a1a10"/><circle cx="334" cy="232" r="8" fill="#2a1a10"/>
+    <circle cx="273" cy="228" r="3" fill="#fff"/><circle cx="337" cy="228" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M256 232 Q268 240 280 232" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M320 232 Q332 240 344 232" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 244 Q294 260 302 263" stroke="#2f5f98" stroke-width="4" stroke-linecap="round" fill="none"/>
+  
+  <g id="mouth-open"><path d="M284 282 Q300 304 316 282 Q300 288 284 282 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M286 284 Q300 294 314 284" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

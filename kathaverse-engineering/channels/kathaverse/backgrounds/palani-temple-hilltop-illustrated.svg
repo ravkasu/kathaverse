@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Illustration of a hilltop Murugan temple with a golden tower and steps (inspired by Palani, not a photo). -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6fb4f0"/>
+      <stop offset="100%" stop-color="#e6f3ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe680"/>
+      <stop offset="100%" stop-color="#e0a020"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fb35e"/>
+      <stop offset="100%" stop-color="#4f8a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="160" rx="150" ry="40"/><ellipse cx="380" cy="130" rx="80" ry="40"/><ellipse cx="1600" cy="200" rx="160" ry="42"/></g>
+  <!-- hill -->
+  <path d="M200 1080 Q500 520 960 460 Q1420 520 1720 1080 Z" fill="url(#hill)"/>
+  <!-- winding steps -->
+  <path d="M760 1080 Q820 960 1040 900 Q1200 850 1080 760 Q960 680 1000 600 Q1020 560 980 520" stroke="#e8d6b0" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M760 1080 Q820 960 1040 900 Q1200 850 1080 760 Q960 680 1000 600 Q1020 560 980 520" stroke="#c9b48a" stroke-width="44" stroke-dasharray="4 14" fill="none"/>
+  <!-- temple complex -->
+  <rect x="740" y="380" width="440" height="140" fill="#f4e3c3"/>
+  <rect x="740" y="380" width="440" height="20" fill="#d7263d"/>
+  <g fill="#e8d2a8"><rect x="770" y="420" width="30" height="100"/><rect x="840" y="420" width="30" height="100"/><rect x="1050" y="420" width="30" height="100"/><rect x="1120" y="420" width="30" height="100"/></g>
+  <rect x="930" y="430" width="60" height="90" rx="30" fill="#7a4520"/>
+  <!-- golden vimana -->
+  <path d="M860 380 L900 260 L1020 260 L1060 380 Z" fill="url(#gold)"/>
+  <path d="M900 260 L930 180 L990 180 L1020 260 Z" fill="url(#gold)"/>
+  <path d="M930 180 Q960 120 990 180 Z" fill="#ffd94d"/>
+  <circle cx="960" cy="118" r="12" fill="#ffd94d"/>
+  <g stroke="#c98a10" stroke-width="4"><path d="M880 320 L1040 320"/><path d="M915 220 L1005 220"/></g>
+  <!-- flag -->
+  <path d="M1170 380 L1170 300" stroke="#7a4520" stroke-width="6"/>
+  <path d="M1170 300 L1220 315 L1170 330 Z" fill="#ff8c1a"/>
+  <!-- foreground: palms + ground -->
+  <path d="M0 960 Q480 920 960 960 Q1440 1000 1920 940 L1920 1080 L0 1080 Z" fill="#5e9e48"/>
+  <path d="M140 1000 Q150 820 180 700" stroke="#8a5a2a" stroke-width="18" fill="none"/>
+  <g fill="#2f7a35"><path d="M180 700 Q100 660 40 700 Q110 680 180 710 Z"/><path d="M180 700 Q260 650 320 690 Q250 675 182 712 Z"/><path d="M180 700 Q150 620 180 570 Q175 640 186 702 Z"/><path d="M180 700 Q120 740 90 800 Q135 740 182 708 Z"/></g>
+  <path d="M1780 1010 Q1770 830 1740 710" stroke="#8a5a2a" stroke-width="18" fill="none"/>
+  <g fill="#2f7a35"><path d="M1740 710 Q1660 670 1600 710 Q1670 690 1740 720 Z"/><path d="M1740 710 Q1820 660 1880 700 Q1810 685 1742 722 Z"/><path d="M1740 710 Q1710 630 1740 580 Q1735 650 1746 712 Z"/><path d="M1740 710 Q1800 750 1830 810 Q1785 750 1738 718 Z"/></g>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Hiranyakashipu, the proud demon king: big, red-skinned, gold crown and mace. Grumpy, not scary for kids. -->
+  <defs>
+    <linearGradient id="hk-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c0544a"/>
+      <stop offset="100%" stop-color="#9e3a34"/>
+    </linearGradient>
+    <linearGradient id="hk-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="880" rx="200" ry="16" fill="#000" opacity="0.15"/>
+  <!-- mace behind -->
+  <rect x="470" y="300" width="18" height="520" rx="8" fill="#7a4520"/>
+  <circle cx="479" cy="290" r="48" fill="url(#hk-gold)"/>
+  <g fill="#b5791a"><circle cx="455" cy="270" r="8"/><circle cx="500" cy="280" r="8"/><circle cx="478" cy="315" r="8"/></g>
+  <!-- legs -->
+  <rect x="210" y="640" width="70" height="210" rx="26" fill="url(#hk-skin)"/>
+  <rect x="320" y="640" width="70" height="210" rx="26" fill="url(#hk-skin)"/>
+  <ellipse cx="240" cy="855" rx="50" ry="20" fill="#5a1a14"/><ellipse cx="360" cy="855" rx="50" ry="20" fill="#5a1a14"/>
+  <!-- dhoti -->
+  <path d="M180 560 L420 560 L440 720 Q300 760 160 720 Z" fill="#2b2b6e"/>
+  <path d="M180 575 L420 575" stroke="url(#hk-gold)" stroke-width="14"/>
+  <!-- torso -->
+  <path d="M170 360 Q300 320 430 360 L425 570 Q300 590 175 570 Z" fill="url(#hk-skin)"/>
+  <path d="M220 420 Q300 440 380 420" stroke="#7a2a24" stroke-width="5" fill="none"/>
+  <path d="M200 365 Q300 420 400 365" stroke="url(#hk-gold)" stroke-width="14" fill="none"/>
+  <!-- arms -->
+  <path d="M180 380 Q110 480 140 580" stroke="url(#hk-skin)" stroke-width="56" stroke-linecap="round" fill="none"/>
+  <path d="M420 380 Q480 440 470 520" stroke="url(#hk-skin)" stroke-width="56" stroke-linecap="round" fill="none"/>
+  <circle cx="140" cy="590" r="30" fill="#b04a40"/><circle cx="470" cy="525" r="30" fill="#b04a40"/>
+  <rect x="115" y="520" width="50" height="14" rx="6" fill="url(#hk-gold)"/><rect x="445" y="460" width="50" height="14" rx="6" fill="url(#hk-gold)"/>
+  <!-- neck + head -->
+  <rect x="270" y="300" width="60" height="50" rx="16" fill="#9e3a34"/>
+  <ellipse cx="300" cy="230" rx="100" ry="105" fill="url(#hk-skin)"/>
+  <!-- horns -->
+  <path d="M220 150 Q190 100 210 70 Q225 120 248 140 Z" fill="#f3ece0"/>
+  <path d="M380 150 Q410 100 390 70 Q375 120 352 140 Z" fill="#f3ece0"/>
+  <!-- crown -->
+  <path d="M220 150 L240 95 L270 135 L300 80 L330 135 L360 95 L380 150 Z" fill="url(#hk-gold)"/>
+  <circle cx="300" cy="125" r="10" fill="#3fa0d8"/>
+  <!-- hair -->
+  <path d="M200 200 Q200 150 240 148 L360 148 Q400 150 400 200 Q380 170 300 168 Q220 170 200 200 Z" fill="#2a1a3a"/>
+  <!-- earrings -->
+  <circle cx="200" cy="250" r="14" fill="none" stroke="url(#hk-gold)" stroke-width="6"/>
+  <circle cx="400" cy="250" r="14" fill="none" stroke="url(#hk-gold)" stroke-width="6"/>
+  <!-- thick brows -->
+  <path d="M240 200 L285 214" stroke="#2a1a3a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M360 200 L315 214" stroke="#2a1a3a" stroke-width="12" stroke-linecap="round"/>
+  <g id="eyes-open">
+    <ellipse cx="262" cy="232" rx="18" ry="14" fill="#fff"/><ellipse cx="338" cy="232" rx="18" ry="14" fill="#fff"/>
+    <circle cx="265" cy="234" r="8" fill="#2a1a10"/><circle cx="335" cy="234" r="8" fill="#2a1a10"/>
+    <circle cx="268" cy="230" r="2.5" fill="#fff"/><circle cx="338" cy="230" r="2.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M246 234 Q262 244 278 234" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M322 234 Q338 244 354 234" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="300" cy="268" rx="16" ry="12" fill="#7a2a24"/>
+  <!-- curled moustache -->
+  <path d="M300 288 Q260 278 235 300 Q225 312 238 318 Q240 300 262 300 Q285 300 300 296 Q315 300 338 300 Q360 300 362 318 Q375 312 365 300 Q340 278 300 288 Z" fill="#2a1a3a"/>
+  <g id="mouth-open"><ellipse cx="300" cy="316" rx="22" ry="12" fill="#3a1020"/><path d="M286 308 l4 10 l4 -10 M306 308 l4 10 l4 -10" fill="#fff"/></g>
+  <g id="mouth-closed"><path d="M278 314 Q300 322 322 314" stroke="#3a1020" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb26b"/>
+      <stop offset="55%" stop-color="#ffd9a0"/>
+      <stop offset="100%" stop-color="#fff0d0"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6aa84f"/>
+      <stop offset="100%" stop-color="#3f7a35"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6c2"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1560" cy="260" r="200" fill="url(#sun)"/>
+  <circle cx="1560" cy="260" r="70" fill="#fff0b0"/>
+  <!-- far hills -->
+  <path d="M0 640 Q300 520 600 600 Q900 500 1200 590 Q1500 520 1920 600 L1920 1080 L0 1080 Z" fill="#9cc489"/>
+  <!-- Palani hill with temple on top -->
+  <path d="M520 760 Q700 360 960 330 Q1220 360 1400 760 Z" fill="url(#hill)"/>
+  <path d="M600 700 Q760 520 900 470 M1320 700 Q1180 520 1020 470" stroke="#5a9445" stroke-width="10" fill="none"/>
+  <!-- temple on hilltop -->
+  <rect x="890" y="270" width="140" height="70" fill="#f4e3c3"/>
+  <path d="M905 270 L935 200 L985 200 L1015 270 Z" fill="#ffc83a"/>
+  <path d="M935 200 L960 160 L985 200 Z" fill="#ffd94d"/>
+  <circle cx="960" cy="152" r="8" fill="#ffd94d"/>
+  <rect x="945" y="300" width="30" height="40" fill="#7a4520"/>
+  <!-- foreground fields -->
+  <path d="M0 760 Q480 720 960 760 Q1440 800 1920 740 L1920 1080 L0 1080 Z" fill="#7cb85e"/>
+  <path d="M0 880 Q600 840 1200 890 Q1600 920 1920 870 L1920 1080 L0 1080 Z" fill="#5e9e48"/>
+  <!-- coconut palms -->
+  <g>
+    <path d="M220 900 Q230 700 260 560" stroke="#8a5a2a" stroke-width="18" fill="none"/>
+    <g fill="#2f7a35"><path d="M260 560 Q180 520 120 560 Q190 540 260 570 Z"/><path d="M260 560 Q340 510 400 550 Q330 535 262 572 Z"/><path d="M260 560 Q230 480 260 430 Q255 500 266 562 Z"/><path d="M260 560 Q200 600 170 660 Q215 600 262 568 Z"/><path d="M260 560 Q320 600 350 660 Q305 600 258 568 Z"/></g>
+    <path d="M1700 920 Q1690 720 1660 580" stroke="#8a5a2a" stroke-width="18" fill="none"/>
+    <g fill="#2f7a35"><path d="M1660 580 Q1580 540 1520 580 Q1590 560 1660 590 Z"/><path d="M1660 580 Q1740 530 1800 570 Q1730 555 1662 592 Z"/><path d="M1660 580 Q1630 500 1660 450 Q1655 520 1666 582 Z"/><path d="M1660 580 Q1600 620 1570 680 Q1615 620 1662 588 Z"/><path d="M1660 580 Q1720 620 1750 680 Q1705 620 1658 588 Z"/></g>
+  </g>
+</svg>

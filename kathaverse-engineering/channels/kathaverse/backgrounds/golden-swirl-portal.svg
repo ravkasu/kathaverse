@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fffbe0"/>
+      <stop offset="25%" stop-color="#ffd34d"/>
+      <stop offset="60%" stop-color="#f07a12"/>
+      <stop offset="100%" stop-color="#3a1a5a"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#core)"/>
+  <g transform="translate(960 540)" fill="none" stroke-linecap="round">
+    <g stroke="#fff3c0" stroke-width="18" opacity="0.55">
+      <path d="M0 0 C120 -40 260 40 300 180"/>
+      <path d="M0 0 C-120 40 -260 -40 -300 -180"/>
+      <path d="M0 0 C40 120 -40 260 -180 300"/>
+      <path d="M0 0 C-40 -120 40 -260 180 -300"/>
+    </g>
+    <g stroke="#ffb347" stroke-width="30" opacity="0.45">
+      <path d="M0 0 C220 -80 520 60 620 380"/>
+      <path d="M0 0 C-220 80 -520 -60 -620 -380"/>
+      <path d="M0 0 C80 220 -60 520 -380 620"/>
+      <path d="M0 0 C-80 -220 60 -520 380 -620"/>
+    </g>
+    <g stroke="#ff8c4a" stroke-width="44" opacity="0.35">
+      <path d="M0 0 C360 -140 860 100 1000 640"/>
+      <path d="M0 0 C-360 140 -860 -100 -1000 -640"/>
+      <path d="M0 0 C140 360 -100 860 -640 1000"/>
+      <path d="M0 0 C-140 -360 100 -860 640 -1000"/>
+    </g>
+    <g fill="#fffbe0">
+      <circle cx="220" cy="-160" r="8"/><circle cx="-260" cy="140" r="10"/><circle cx="120" cy="300" r="7"/>
+      <circle cx="-120" cy="-320" r="9"/><circle cx="420" cy="120" r="6"/><circle cx="-440" cy="-90" r="7"/>
+    </g>
+  </g>
+</svg>

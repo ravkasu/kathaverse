@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Deep Western Ghats forest with the Pampa river. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ed6b0"/>
+      <stop offset="100%" stop-color="#e6f5d8"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3fa8c8"/>
+      <stop offset="100%" stop-color="#2a7fa8"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6a9a3f"/>
+      <stop offset="100%" stop-color="#4a7a2a"/>
+    </linearGradient>
+    <radialGradient id="sunbeam" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#fff6c2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fff6c2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- far misty hills -->
+  <path d="M0 520 Q300 380 600 480 Q900 360 1200 470 Q1500 380 1920 470 L1920 700 L0 700 Z" fill="#7fb88f" opacity="0.7"/>
+  <!-- back tree line -->
+  <g fill="#3f7a45">
+    <ellipse cx="80" cy="470" rx="140" ry="120"/><ellipse cx="300" cy="430" rx="160" ry="140"/><ellipse cx="560" cy="460" rx="150" ry="130"/>
+    <ellipse cx="820" cy="420" rx="170" ry="140"/><ellipse cx="1100" cy="450" rx="160" ry="130"/><ellipse cx="1380" cy="420" rx="170" ry="150"/>
+    <ellipse cx="1640" cy="450" rx="150" ry="130"/><ellipse cx="1860" cy="430" rx="140" ry="140"/>
+  </g>
+  <!-- tall trunks -->
+  <g fill="#5a3a22">
+    <rect x="140" y="420" width="44" height="420"/><rect x="460" y="400" width="38" height="430"/>
+    <rect x="1250" y="410" width="42" height="420"/><rect x="1700" y="400" width="46" height="440"/>
+  </g>
+  <!-- front canopy -->
+  <g fill="#2f6b35">
+    <ellipse cx="160" cy="330" rx="210" ry="150"/><ellipse cx="480" cy="300" rx="190" ry="140"/>
+    <ellipse cx="1270" cy="300" rx="200" ry="150"/><ellipse cx="1720" cy="320" rx="230" ry="160"/>
+    <ellipse cx="900" cy="120" rx="420" ry="110"/>
+  </g>
+  <!-- hanging vines -->
+  <g stroke="#3f8a45" stroke-width="6" fill="none">
+    <path d="M300 300 Q310 420 290 520"/><path d="M620 280 Q600 380 630 470"/><path d="M1450 290 Q1470 400 1440 500"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#sunbeam)"/>
+  <!-- ground -->
+  <path d="M0 760 Q960 700 1920 760 L1920 1080 L0 1080 Z" fill="url(#ground)"/>
+  <!-- Pampa river across the front right -->
+  <path d="M1100 1080 Q1200 900 1500 860 Q1720 840 1920 860 L1920 1000 Q1700 980 1560 1020 Q1420 1060 1380 1080 Z" fill="url(#river)"/>
+  <g stroke="#e8f7ff" stroke-width="5" fill="none" stroke-linecap="round"><path d="M1300 1000 q20 -14 40 0"/><path d="M1560 900 q20 -14 40 0"/><path d="M1760 940 q20 -14 40 0"/></g>
+  <!-- ferns and bushes -->
+  <g fill="#3a7a30">
+    <path d="M40 900 Q90 820 140 900 Q190 820 240 900 Z"/><path d="M700 940 Q750 860 800 940 Q850 860 900 940 Z"/>
+    <path d="M980 880 Q1020 820 1060 880 Z"/>
+  </g>
+  <g fill="#ff8c4a"><circle cx="90" cy="890" r="8"/><circle cx="760" cy="930" r="8"/><circle cx="840" cy="925" r="7"/></g>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "script_id": "kashi-vishwanath",
+  "format": "short",
+  "title": "Kashi Vishwanath 🔱 Shiva's Golden Temple on the Ganga | Varanasi #Shorts",
+  "description": "Kashi Vishwanath, in Varanasi on the western bank of the Ganga, is one of the 12 Jyotirlingas and one of the holiest Shiva temples in India. Lord Shiva is worshipped here as Vishwanath, the Lord of the Universe. The present temple was built in 1780 by Maharani Ahilyabai Holkar of Indore, and its spires were later covered in gold donated by Maharaja Ranjit Singh. The Kashi Vishwanath Dham corridor, opened in December 2021, connects the temple directly to the Ganga ghats.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #KashiVishwanath #HarHarMahadev #UttarPradesh #Shorts\n\nCredits:\n• Photo: Thenerdatul, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shree_Kashi_Vishwanath_temple.jpg)\n• Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Temple_View_of_Ghat-2.jpg)\n• Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Temple_Main_Area-2.jpg)\n• Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Temple_Main_Area-3.jpg)\n• Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Temple_Main_Area-4.jpg)\n• Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath_Temple_View_of_Ghat-1.jpg)\n• Music: Free SOUL Shiva Panchakshara Mantra V1 by kalsstockmedia (https://pixabay.com/music/religious-theme-free-soul-shiva-panchakshara-mantra-v1-374359/)",
+  "tags": [
+    "kashi vishwanath",
+    "varanasi",
+    "kashi",
+    "banaras",
+    "kashi vishwanath temple",
+    "ganga ghat",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "duration": 32.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "music": {
+    "path": "/Users/ravindrakasukurthi/Desktop/freelances/youtube-automation-ch1/assets/music/kalsstockmedia-free-soul-shiva-panchakshara-mantra-v1-374359.mp3",
+    "file": "kalsstockmedia-free-soul-shiva-panchakshara-mantra-v1-374359.mp3",
+    "title": "Free SOUL Shiva Panchakshara Mantra V1",
+    "artist": "kalsstockmedia",
+    "source": "https://pixabay.com/music/religious-theme-free-soul-shiva-panchakshara-mantra-v1-374359/",
+    "license": "Pixabay Content License (not Content ID registered, checked 2026-11-24)"
+  },
+  "built_at": "2026-11-24T15:32:07+00:00",
+  "warnings": [
+    "section 'where': download failed (wikimedia 169598130): 429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this messag",
+    "section 'where': used backup wikimedia 155388192 (real-photo)"
+  ],
+  "checks": []
+}

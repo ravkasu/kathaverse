@@ -1,0 +1,203 @@
+{
+  "id": "baidyanath-deoghar",
+  "format": "short",
+  "topic": "baidyanath jyotirlinga deoghar",
+  "angle": "12 Jyotirlingas series: location, legend, one surprising verified fact, how to visit.",
+  "language": "en",
+  "hook": "BAIDYANATH DHAM 🔱",
+  "voice": false,
+  "music_mood": "calm devotional shiva",
+  "music_file": "kalsstockmedia-free-soul-shiva-panchakshara-mantra-v1-374359.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "BAIDYANATH DHAM 🔱",
+        "Pilgrims walk 100+ km",
+        "to offer Ganga water"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    },
+    {
+      "id": "where",
+      "duration": 5,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Deoghar, Jharkhand",
+        "Also called Baba Dham"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    },
+    {
+      "id": "legend",
+      "duration": 7,
+      "heading": "Legend",
+      "on_screen_text": [
+        "Legend says Ravana",
+        "set Shiva's linga down here",
+        "and could never lift it again"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 7,
+      "heading": "Fact",
+      "on_screen_text": [
+        "In the month of Shravan, millions",
+        "of Kanwariyas carry Ganga water",
+        "on foot from Sultanganj 🚶"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 5.5,
+      "heading": "Visit",
+      "on_screen_text": [
+        "Nearest railway: Jasidih Junction",
+        "Deoghar now has its own airport ✈️"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "12 Jyotirlingas series 🔱",
+        "Follow for the next one 🙏"
+      ],
+      "footage_query": [
+        "kanwar yatra",
+        "pilgrims walking india",
+        "ganga river india",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Baidyanath temple Deoghar",
+        "must_contain": "baidyanath"
+      }
+    }
+  ],
+  "title": "Baidyanath Dham 🔱 Where Pilgrims Walk 100+ km for Shiva | Deoghar #Shorts",
+  "thumbnail_text": "Walk 100 km for Shiva",
+  "description": "Baba Baidyanath Dham in Deoghar, Jharkhand, is one of the 12 Jyotirlingas. Legend says Ravana was carrying Shiva's linga to Lanka and set it down here, after which it could not be lifted again. Every year in the month of Shravan, millions of Kanwariyas walk more than 100 km from Sultanganj, carrying Ganga water to offer here, one of the largest pilgrimages in the world. Nearest railway: Jasidih Junction; Deoghar also has its own airport.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Baidyanath #HarHarMahadev #Jharkhand #Shorts",
+  "tags": [
+    "baidyanath",
+    "baba dham",
+    "deoghar",
+    "baidyanath dham",
+    "kanwar yatra",
+    "shravani mela",
+    "jharkhand temple",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Deoghar, Jyotirlinga, Ravana legend",
+      "url": "https://en.wikipedia.org/wiki/Baidyanath_Temple"
+    },
+    {
+      "claim": "Shravani Mela, Kanwariyas walk from Sultanganj (~105 km)",
+      "url": "https://en.wikipedia.org/wiki/Baidyanath_Temple"
+    },
+    {
+      "claim": "Deoghar Airport",
+      "url": "https://en.wikipedia.org/wiki/Deoghar_Airport"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Some traditions place the Vaidyanath Jyotirlinga at Parli (Maharashtra) instead of Deoghar; the video follows the widely accepted Deoghar tradition.",
+    "The Sultanganj-Deoghar walk is about 105-108 km; the video says 'over 100 km'."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "stock_fallback": false
+}

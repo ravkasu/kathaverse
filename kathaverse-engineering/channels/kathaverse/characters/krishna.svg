@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Little Krishna: blue skin, peacock feather, yellow pitambar, flute in his sash. Drawn with respect. -->
+  <defs>
+    <linearGradient id="kr-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a8ad8"/>
+      <stop offset="100%" stop-color="#3f6fc0"/>
+    </linearGradient>
+    <linearGradient id="kr-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+    <linearGradient id="kr-yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd447"/>
+      <stop offset="100%" stop-color="#f5b700"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="160" ry="18" fill="#000" opacity="0.15"/>
+  <!-- legs -->
+  <path d="M248 690 L240 830 L284 830 L292 690 Z" fill="url(#kr-skin)"/>
+  <path d="M352 690 L360 830 L316 830 L308 690 Z" fill="url(#kr-skin)"/>
+  <ellipse cx="260" cy="838" rx="34" ry="14" fill="#3f6fc0"/><ellipse cx="340" cy="838" rx="34" ry="14" fill="#3f6fc0"/>
+  <path d="M234 820 L288 820 M312 820 L366 820" stroke="url(#kr-gold)" stroke-width="8" stroke-linecap="round"/>
+  <!-- pitambar -->
+  <path d="M215 560 Q300 545 385 560 L400 700 Q300 720 200 700 Z" fill="url(#kr-yellow)"/>
+  <path d="M202 688 Q300 708 398 688 L400 704 Q300 724 200 704 Z" fill="#d7263d"/>
+  <!-- torso -->
+  <path d="M222 400 Q300 375 378 400 L390 570 Q300 585 210 570 Z" fill="url(#kr-skin)"/>
+  <path d="M208 552 Q300 572 392 552 L392 574 Q300 594 208 574 Z" fill="url(#kr-gold)"/>
+  <!-- flute tucked in the sash -->
+  <path d="M215 600 L395 540" stroke="#8a5a2a" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#3a2416"><circle cx="300" cy="572" r="3"/><circle cx="320" cy="565" r="3"/><circle cx="340" cy="558" r="3"/></g>
+  <!-- flower garland (vaijayanti) -->
+  <path d="M235 405 Q300 520 365 405" stroke="#ff8c4a" stroke-width="12" stroke-dasharray="2 14" stroke-linecap="round" fill="none"/>
+  <path d="M245 408 Q300 500 355 408" stroke="#ffffff" stroke-width="8" stroke-dasharray="2 16" stroke-linecap="round" fill="none"/>
+  <path d="M250 410 Q300 450 350 410" stroke="url(#kr-gold)" stroke-width="7" fill="none"/>
+  <!-- arms -->
+  <path d="M225 415 Q170 470 200 540" stroke="url(#kr-skin)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="182" y="512" width="34" height="10" rx="4" fill="url(#kr-gold)"/>
+  <circle cx="204" cy="552" r="22" fill="#3f6fc0"/>
+  <path d="M375 415 Q430 470 400 540" stroke="url(#kr-skin)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="384" y="512" width="34" height="10" rx="4" fill="url(#kr-gold)"/>
+  <circle cx="396" cy="552" r="22" fill="#3f6fc0"/>
+  <rect x="282" y="340" width="36" height="50" rx="12" fill="#3f6fc0"/>
+  <!-- head -->
+  <ellipse cx="198" cy="252" rx="18" ry="26" fill="url(#kr-skin)"/><ellipse cx="402" cy="252" rx="18" ry="26" fill="url(#kr-skin)"/>
+  <circle cx="196" cy="282" r="10" fill="url(#kr-gold)"/><circle cx="404" cy="282" r="10" fill="url(#kr-gold)"/>
+  <ellipse cx="300" cy="245" rx="102" ry="112" fill="url(#kr-skin)"/>
+  <!-- curly hair -->
+  <path d="M196 240 Q186 130 300 122 Q414 130 404 240 Q396 196 370 186 Q360 210 336 200 Q320 178 300 182 Q280 178 264 200 Q240 210 230 186 Q204 196 196 240 Z" fill="#1d1410"/>
+  <!-- crown band + peacock feather -->
+  <path d="M220 162 Q300 136 380 162 L372 132 Q300 110 228 132 Z" fill="url(#kr-gold)"/>
+  <circle cx="300" cy="140" r="8" fill="#d7263d"/>
+  <path d="M330 130 Q356 80 350 30" stroke="#2e8b57" stroke-width="6" fill="none"/>
+  <ellipse cx="350" cy="40" rx="22" ry="32" fill="#2e8b57"/>
+  <ellipse cx="350" cy="44" rx="15" ry="22" fill="#d4b13a"/>
+  <ellipse cx="350" cy="48" rx="9" ry="13" fill="#1f5fbf"/>
+  <ellipse cx="350" cy="51" rx="4" ry="6" fill="#0d1a3a"/>
+  <!-- tilak -->
+  <path d="M290 176 L300 204 L310 176" stroke="#fffaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M300 182 L300 202" stroke="#d7263d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 216 Q258 206 280 214" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M320 214 Q342 206 362 216" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="258" cy="246" rx="18" ry="21" fill="#fff"/><ellipse cx="342" cy="246" rx="18" ry="21" fill="#fff"/>
+    <circle cx="261" cy="249" r="12" fill="#1d1410"/><circle cx="345" cy="249" r="12" fill="#1d1410"/>
+    <circle cx="266" cy="243" r="4" fill="#fff"/><circle cx="350" cy="243" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M240 250 Q258 260 276 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M324 250 Q342 260 360 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 262 Q293 282 302 286" stroke="#2f5aa8" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="234" cy="292" rx="16" ry="9" fill="#e07a9f" opacity="0.4"/><ellipse cx="366" cy="292" rx="16" ry="9" fill="#e07a9f" opacity="0.4"/>
+  <g id="mouth-open">
+    <path d="M268 308 Q300 342 332 308 Q300 318 268 308 Z" fill="#6b1f2a"/>
+    <path d="M276 310 Q300 318 324 310 L322 315 Q300 322 278 315 Z" fill="#fff"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M272 310 Q300 328 328 310" stroke="#6b1f2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

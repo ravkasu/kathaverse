@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Reed pen, held at an angle. -->
+  <path d="M70 250 L230 50" stroke="#c9a15a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M70 250 L230 50" stroke="#e8c98f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M62 262 L58 280 L76 266 Z" fill="#3a2416"/>
+  <g stroke="#a8804f" stroke-width="4"><path d="M120 190 L134 200"/><path d="M170 128 L184 138"/></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- A gentle village cow, facing right, with a bell and painted horns. -->
+  <ellipse cx="400" cy="575" rx="300" ry="16" fill="#000" opacity="0.13"/>
+  <!-- tail -->
+  <path d="M150 260 Q100 300 110 400" stroke="#f3ece0" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <ellipse cx="112" cy="410" rx="14" ry="22" fill="#7a4a2a"/>
+  <!-- legs -->
+  <g fill="#f3ece0"><rect x="200" y="380" width="44" height="180" rx="16"/><rect x="270" y="380" width="44" height="180" rx="16"/>
+  <rect x="470" y="380" width="44" height="180" rx="16"/><rect x="540" y="380" width="44" height="180" rx="16"/></g>
+  <g fill="#3a2a20"><rect x="200" y="540" width="44" height="22" rx="6"/><rect x="270" y="540" width="44" height="22" rx="6"/>
+  <rect x="470" y="540" width="44" height="22" rx="6"/><rect x="540" y="540" width="44" height="22" rx="6"/></g>
+  <!-- body -->
+  <path d="M150 240 Q170 180 280 180 L560 186 Q640 196 640 280 Q640 380 580 410 L210 410 Q150 390 150 300 Z" fill="#f8f3ea"/>
+  <g fill="#9a6a44"><ellipse cx="300" cy="260" rx="70" ry="50"/><ellipse cx="480" cy="320" rx="60" ry="44"/><ellipse cx="220" cy="360" rx="40" ry="30"/></g>
+  <ellipse cx="420" cy="410" rx="50" ry="18" fill="#f2b5b5"/>
+  <!-- head -->
+  <path d="M600 200 Q640 140 700 150 Q760 160 760 230 Q760 300 720 320 Q680 330 650 300 Q610 260 600 200 Z" fill="#f8f3ea"/>
+  <ellipse cx="730" cy="286" rx="40" ry="32" fill="#f2c0b0"/>
+  <circle cx="722" cy="286" r="6" fill="#7a3a2a"/><circle cx="746" cy="286" r="6" fill="#7a3a2a"/>
+  <!-- horns painted -->
+  <path d="M650 160 Q630 110 650 80" stroke="#d7263d" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M700 152 Q700 100 726 80" stroke="#1f5fbf" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <!-- ear -->
+  <ellipse cx="620" cy="190" rx="40" ry="18" fill="#9a6a44" transform="rotate(-20 620 190)"/>
+  <g id="eyes-open"><circle cx="690" cy="210" r="11" fill="#2a1a10"/><circle cx="693" cy="206" r="3.5" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M678 212 Q690 220 702 212" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="mouth-open"><ellipse cx="736" cy="314" rx="12" ry="7" fill="#7a2a2a"/></g>
+  <g id="mouth-closed"><path d="M722 312 Q736 318 750 312" stroke="#7a3a2a" stroke-width="4" fill="none"/></g>
+  <!-- bell -->
+  <path d="M640 300 Q660 340 690 330" stroke="#d7263d" stroke-width="8" fill="none"/>
+  <path d="M652 330 Q666 316 680 330 L684 352 L648 352 Z" fill="#ffd447" stroke="#b5791a" stroke-width="3"/>
+</svg>

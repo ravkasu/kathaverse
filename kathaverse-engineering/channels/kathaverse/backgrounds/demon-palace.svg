@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Hiranyakashipu's grand palace hall at twilight: red and gold pillars, a big arched doorway, sunset sky outside. -->
+  <defs><linearGradient id="dp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f08a5a"/><stop offset="100%" stop-color="#6a3a8a"/></linearGradient><linearGradient id="dp-col" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c0392b"/><stop offset="100%" stop-color="#7a1f1f"/></linearGradient><linearGradient id="dp-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient><linearGradient id="dp-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8a5a3a"/><stop offset="100%" stop-color="#5a3a2a"/></linearGradient></defs>
+
+  <rect width="1920" height="1080" fill="#5a1f2a"/>
+  <rect y="0" width="1920" height="200" fill="#3a1018"/>
+  <path d="M760 880 L760 420 Q960 220 1160 420 L1160 880 Z" fill="url(#dp-sky)"/>
+  <circle cx="960" cy="640" r="70" fill="#ffb25a" opacity="0.9"/>
+  <path d="M760 880 L760 420 Q960 220 1160 420 L1160 880" stroke="url(#dp-gold)" stroke-width="24" fill="none"/>
+  <rect x="120" y="230" width="90" height="640" fill="url(#dp-col)"/><rect x="105" y="210" width="120" height="30" fill="#8a2a2a"/><rect x="105" y="860" width="120" height="30" fill="#8a2a2a"/><rect x="420" y="230" width="90" height="640" fill="url(#dp-col)"/><rect x="405" y="210" width="120" height="30" fill="#8a2a2a"/><rect x="405" y="860" width="120" height="30" fill="#8a2a2a"/><rect x="1410" y="230" width="90" height="640" fill="url(#dp-col)"/><rect x="1395" y="210" width="120" height="30" fill="#8a2a2a"/><rect x="1395" y="860" width="120" height="30" fill="#8a2a2a"/><rect x="1710" y="230" width="90" height="640" fill="url(#dp-col)"/><rect x="1695" y="210" width="120" height="30" fill="#8a2a2a"/><rect x="1695" y="860" width="120" height="30" fill="#8a2a2a"/>
+  <rect x="0" y="880" width="1920" height="200" fill="url(#dp-floor)"/>
+  <g stroke="#c98a2a" stroke-width="3" opacity="0.5"><path d="M0 940 L1920 940"/><path d="M0 1010 L1920 1010"/></g>
+  <path d="M720 880 L1200 880 L1240 920 L680 920 Z" fill="#b8902a"/>
+  <g fill="#ffd447" opacity="0.8"><circle cx="300" cy="150" r="14"/><circle cx="960" cy="120" r="18"/><circle cx="1620" cy="150" r="14"/></g>
+  <path d="M0 200 Q480 260 960 200 Q1440 260 1920 200" stroke="url(#dp-gold)" stroke-width="14" fill="none"/>
+</svg>

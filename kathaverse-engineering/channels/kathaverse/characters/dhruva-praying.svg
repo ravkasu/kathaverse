@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Prince Dhruva praying in the forest, eyes calm, hands folded. -->
+  <defs><linearGradient id="dhr-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient></defs>
+  <ellipse cx="300" cy="868" rx="160" ry="18" fill="#000" opacity="0.15"/>
+
+  <path d="M248 690 L240 830 L284 830 L292 690 Z" fill="#c98c5c"/>
+  <path d="M352 690 L360 830 L316 830 L308 690 Z" fill="#c98c5c"/>
+  <ellipse cx="260" cy="838" rx="34" ry="14" fill="#a86f45"/><ellipse cx="340" cy="838" rx="34" ry="14" fill="#a86f45"/>
+  <path d="M215 560 Q300 545 385 560 L400 700 Q300 720 200 700 Z" fill="#5fa8e8"/>
+  <path d="M202 688 Q300 708 398 688 L400 704 Q300 724 200 704 Z" fill="#ffd447"/>
+  <path d="M222 400 Q300 375 378 400 L390 570 Q300 585 210 570 Z" fill="#c98c5c"/>
+  <path d="M208 552 Q300 572 392 552 L392 574 Q300 594 208 574 Z" fill="#ffd447"/>
+  <path d="M236 402 L262 396 L392 560 L366 572 Z" fill="#fff6e0"/>
+  <path d="M250 410 Q300 450 350 410" stroke="#8a4a2a" stroke-width="5" stroke-dasharray="3 8" fill="none"/>
+  <path d="M225 415 Q180 490 270 500" stroke="#c98c5c" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <path d="M375 415 Q420 490 330 500" stroke="#c98c5c" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <path d="M300 430 Q276 470 284 506 L316 506 Q324 470 300 430 Z" fill="#a86f45"/>
+  <rect x="282" y="340" width="36" height="50" rx="12" fill="#a86f45"/>
+  <ellipse cx="198" cy="252" rx="18" ry="26" fill="#c98c5c"/><ellipse cx="402" cy="252" rx="18" ry="26" fill="#c98c5c"/>
+  <ellipse cx="300" cy="245" rx="102" ry="112" fill="#c98c5c"/>
+  <path d="M196 240 Q186 130 300 122 Q414 130 404 240 Q392 180 300 172 Q208 180 196 240 Z" fill="#1d1410"/>
+  <path d="M226 160 Q300 136 374 160 L366 120 L340 136 L320 100 L300 128 L280 100 L260 136 L234 120 Z" fill="url(#dhr-gold)"/>
+  <circle cx="300" cy="142" r="8" fill="#d7263d"/>
+  <path d="M290 176 L300 204 L310 176" stroke="#fffaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M300 182 L300 202" stroke="#d7263d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 216 Q258 206 280 214" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M320 214 Q342 206 362 216" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="258" cy="246" rx="18" ry="21" fill="#fff"/><ellipse cx="342" cy="246" rx="18" ry="21" fill="#fff"/>
+    <circle cx="261" cy="249" r="12" fill="#1d1410"/><circle cx="345" cy="249" r="12" fill="#1d1410"/>
+    <circle cx="265" cy="243" r="4" fill="#fff"/><circle cx="349" cy="243" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M240 250 Q258 260 276 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M324 250 Q342 260 360 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 262 Q293 282 302 286" stroke="#a86f45" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="234" cy="292" rx="16" ry="9" fill="#e07a9f" opacity="0.4"/><ellipse cx="366" cy="292" rx="16" ry="9" fill="#e07a9f" opacity="0.4"/>
+  <g id="mouth-open">
+    <path d="M272 308 Q300 342 328 308 Q300 318 272 308 Z" fill="#6b1f2a"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M276 310 Q300 326 324 310" stroke="#6b1f2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+
+</svg>

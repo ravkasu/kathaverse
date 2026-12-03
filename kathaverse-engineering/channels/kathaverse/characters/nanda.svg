@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Nanda, Krishna's father: kind village chief with a turban, moustache and a cowherd's staff. -->
+  <ellipse cx="300" cy="868" rx="150" ry="16" fill="#000" opacity="0.12"/>
+  <!-- staff -->
+  <rect x="440" y="250" width="14" height="610" rx="7" fill="#8a5a2a"/>
+  <!-- legs -->
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#b57a4c"/><path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#b57a4c"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#7a4520"/><ellipse cx="338" cy="850" rx="30" ry="12" fill="#7a4520"/>
+  <!-- dhoti -->
+  <path d="M212 470 Q300 455 388 470 L405 800 Q300 815 195 800 Z" fill="#fbf6ea"/>
+  <path d="M197 784 Q300 800 403 784 L405 800 Q300 815 195 800 Z" fill="#d79a1e"/>
+  <!-- kurta -->
+  <path d="M222 270 Q300 250 378 270 L392 560 Q300 576 208 560 Z" fill="#f2c94c"/>
+  <path d="M300 268 L300 400" stroke="#c99a1e" stroke-width="5"/>
+  <!-- shawl -->
+  <path d="M224 272 L260 266 L392 470 L362 482 Z" fill="#d7263d"/>
+  <!-- arms -->
+  <path d="M228 285 Q180 360 200 450" stroke="#f2c94c" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <circle cx="202" cy="462" r="22" fill="#a86f45"/>
+  <path d="M372 285 Q420 330 440 360" stroke="#f2c94c" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <circle cx="447" cy="368" r="22" fill="#a86f45"/>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#a86f45"/>
+  <!-- head -->
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#b57a4c"/><ellipse cx="374" cy="170" rx="14" ry="20" fill="#b57a4c"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#b57a4c"/>
+  <!-- turban -->
+  <path d="M222 140 Q226 70 300 66 Q374 70 378 140 Q350 112 300 110 Q250 112 222 140 Z" fill="#ff8c1a"/>
+  <path d="M232 112 Q300 84 368 112" stroke="#e0701a" stroke-width="10" fill="none"/>
+  <path d="M240 96 Q300 72 360 96" stroke="#e0701a" stroke-width="8" fill="none"/>
+  <circle cx="300" cy="92" r="9" fill="#d7263d"/>
+  <!-- grey sideburns -->
+  <path d="M230 150 L232 196 M370 150 L368 196" stroke="#cfc8c0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M294 120 L306 120 L305 140 L295 140 Z" fill="#d7263d"/>
+  <path d="M254 144 Q270 136 286 142" stroke="#cfc8c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M314 142 Q330 136 346 144" stroke="#cfc8c0" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="13" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="13" fill="#fff"/>
+    <circle cx="272" cy="166" r="8" fill="#2a1a10"/><circle cx="332" cy="166" r="8" fill="#2a1a10"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M258 166 Q270 174 282 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 166 Q330 174 342 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 176 Q294 192 302 195" stroke="#8a522b" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- big grey moustache -->
+  <path d="M262 206 Q300 190 338 206 Q356 200 362 186 Q356 214 324 212 Q300 206 276 212 Q244 214 238 186 Q244 200 262 206 Z" fill="#e6e0d8"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

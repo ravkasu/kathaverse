@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- The bridge of floating stones, Rama Setu, reaching across the sea towards Lanka. -->
+  <defs>
+    <linearGradient id="st-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffb47a"/><stop offset="100%" stop-color="#ffe7c0"/></linearGradient>
+    <linearGradient id="st-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3a86b8"/><stop offset="100%" stop-color="#1f5f8f"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#st-sky)"/>
+  <circle cx="960" cy="430" r="110" fill="#fff0b0" opacity="0.85"/>
+  <path d="M1500 470 Q1640 440 1780 456 Q1860 450 1920 460 L1920 490 L1500 490 Z" fill="#7a8f88" opacity="0.6"/>
+  <rect y="480" width="1920" height="600" fill="url(#st-sea)"/>
+  <g stroke="#ffe0a8" stroke-width="5" stroke-linecap="round" opacity="0.5"><path d="M860 520 L1060 520"/><path d="M900 560 L1020 560"/><path d="M200 700 L360 700"/><path d="M1560 760 L1720 760"/><path d="M300 900 L460 900"/><path d="M1460 940 L1640 940"/></g>
+  <!-- the bridge, narrow in the distance, wide in front -->
+  <path d="M600 1080 L900 492 L1020 492 L1320 1080 Z" fill="#8f99a3"/>
+  <g fill="#a8b1ba" stroke="#7a838c" stroke-width="3">
+    <ellipse cx="760" cy="1040" rx="90" ry="34"/><ellipse cx="960" cy="1050" rx="100" ry="34"/><ellipse cx="1160" cy="1040" rx="90" ry="34"/>
+    <ellipse cx="800" cy="950" rx="78" ry="28"/><ellipse cx="960" cy="958" rx="84" ry="28"/><ellipse cx="1120" cy="950" rx="78" ry="28"/>
+    <ellipse cx="840" cy="868" rx="64" ry="22"/><ellipse cx="960" cy="872" rx="70" ry="22"/><ellipse cx="1080" cy="868" rx="64" ry="22"/>
+    <ellipse cx="876" cy="796" rx="52" ry="18"/><ellipse cx="960" cy="798" rx="56" ry="18"/><ellipse cx="1044" cy="796" rx="52" ry="18"/>
+    <ellipse cx="906" cy="730" rx="40" ry="14"/><ellipse cx="960" cy="732" rx="44" ry="14"/><ellipse cx="1014" cy="730" rx="40" ry="14"/>
+    <ellipse cx="932" cy="672" rx="30" ry="10"/><ellipse cx="988" cy="672" rx="30" ry="10"/>
+    <ellipse cx="946" cy="620" rx="22" ry="7"/><ellipse cx="976" cy="620" rx="22" ry="7"/>
+    <ellipse cx="960" cy="576" rx="24" ry="6"/><ellipse cx="960" cy="540" rx="18" ry="5"/>
+  </g>
+  <g fill="#d7263d" font-family="Kohinoor Devanagari, Devanagari Sangam MN, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="760" y="1052" font-size="34">राम</text><text x="960" y="1062" font-size="34">राम</text><text x="1160" y="1052" font-size="34">राम</text>
+    <text x="800" y="960" font-size="28">राम</text><text x="1120" y="960" font-size="28">राम</text><text x="960" y="880" font-size="22">राम</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+Kathaverse Studio TV – Privacy Policy
+Last updated: 26 November 2026
+
+This privacy policy covers the "Kathaverse publishing tool", a private software tool used by Ravindra Kasukurthi (the owner) to publish videos to his own YouTube channels, Kathaverse Studio TV (https://www.youtube.com/@Kathaversetvstudio) and Itscrazyworldtour.
+
+1. Who uses the tool
+The tool is used only by the owner, on the owner's own computer. It is not offered to the public and has no other users.
+
+2. YouTube API Services
+The tool uses YouTube API Services to upload and schedule the owner's own videos, set their thumbnails, and read statistics for the owner's own channels. By using YouTube content you agree to the YouTube Terms of Service: https://www.youtube.com/t/terms
+Google Privacy Policy: https://policies.google.com/privacy
+
+3. What data is accessed
+- The owner's own channel information and video statistics (views, likes, comments counts, watch time), read-only, for the owner's own reports.
+- No personal data of viewers or any other people is collected, stored, sold or shared.
+
+4. How data is stored
+OAuth access tokens and reports are stored only on the owner's computer. They are never shared with anyone. Statistics reports are kept for the owner's own use.
+
+5. Revoking access
+Access can be revoked at any time at https://myaccount.google.com/permissions. Stored data can be deleted by deleting the token and report files on the owner's computer.
+
+6. Contact
+trendyrocks23@gmail.com

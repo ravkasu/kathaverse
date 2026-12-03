@@ -1,0 +1,760 @@
+{
+  "id": "ep12-ganesha-moon",
+  "series": "Kathaverse",
+  "episode": 12,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Why don't we look at the Moon on Ganesh Chaturthi? The Moon laughs at Ganesha and says sorry",
+  "angle": "On his birthday Ganesha eats lots of modaks; riding home on Mooshika at night, a snake startles the mouse and Ganesha falls. The Moon laughs at him. Ganesha curses the Moon; the Moon apologises and the curse is softened: he waxes and wanes, and people avoid looking at him only on Ganesh Chaturthi. Ends at Siddhivinayak Temple, Mumbai.",
+  "moral": "Never laugh when someone falls; help them up. And when you make a mistake, say sorry.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "ganesha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+8Hz",
+      "rate": "-3%"
+    },
+    "chandra": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+14Hz",
+      "rate": "+5%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "ganesha",
+    "mooshika",
+    "modak-plate",
+    "snake",
+    "chandra",
+    "chandra-crescent"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "moonlit-path",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "chandra",
+          "x": 0.5,
+          "motion": "fade-in",
+          "y": 0.5,
+          "glow": "#fff3c0"
+        }
+      ],
+      "narration": [
+        "Why do people not look at the Moon on Ganesh Chaturthi?",
+        "Because the Moon once did something very rude!"
+      ],
+      "on_screen_text": [
+        "Why NOT look at the Moon? 🌙"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 12: Ganesha and the Moon"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! On Ganesh Chaturthi, Paati told me not to look at the Moon. Not even a peek!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Why would anyone be scared of the Moon? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "Don't look at the Moon?! 🌙"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-feast",
+      "duration": 28,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.48,
+          "motion": "idle"
+        },
+        {
+          "id": "modak-plate",
+          "x": 0.72,
+          "motion": "idle",
+          "y": 0.9
+        }
+      ],
+      "narration": [
+        "Long ago, it was Lord Ganesha's birthday. Everyone brought him his favourite sweets, modaks! Ganesha ate one, and another, and another..."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "Just one more modak. Okay, two more!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "That's a mountain of modaks!"
+        }
+      ],
+      "on_screen_text": [
+        "🍡 So many modaks!"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 3.0
+        },
+        {
+          "name": "pop",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-the-ride",
+      "duration": 24,
+      "background": "moonlit-path",
+      "camera_motion": "pan-right",
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "mooshika",
+          "x": 0.5,
+          "motion": "hop",
+          "y": 0.93
+        }
+      ],
+      "narration": [
+        "That night, with a very full tummy, Ganesha climbed onto his little mouse, Mooshika, to ride home. The road was dark and quiet."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "Slowly, Mooshika. I'm very full!"
+        }
+      ],
+      "on_screen_text": [
+        "🐭 Riding home"
+      ]
+    },
+    {
+      "id": "s07-the-fall",
+      "duration": 22,
+      "background": "moonlit-path",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.75
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "snake",
+          "x": 0.55,
+          "motion": "idle",
+          "y": 0.92
+        },
+        {
+          "id": "mooshika",
+          "x": 0.4,
+          "motion": "hop",
+          "y": 0.93
+        },
+        {
+          "id": "ganesha",
+          "x": 0.32,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Suddenly, a snake slid across the path! Mooshika got a fright and jumped, and down tumbled Ganesha, plop, onto the road. His modaks rolled everywhere!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "Oof!"
+        }
+      ],
+      "on_screen_text": [
+        "😱 Whoops!"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 3.0
+        },
+        {
+          "name": "pop",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s08-moon-laughs",
+      "duration": 26,
+      "background": "moonlit-path",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.45
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "chandra",
+          "x": 0.7,
+          "motion": "idle",
+          "y": 0.45
+        }
+      ],
+      "narration": [
+        "High up in the sky, Chandra, the Moon, was watching. And he laughed, and laughed, and laughed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "chandra",
+          "text": "Ha ha ha! Look at that round belly, rolling on the road!"
+        },
+        {
+          "speaker": "ganesha",
+          "text": "You're laughing at someone who fell? That's not kind at all!"
+        }
+      ],
+      "on_screen_text": [
+        "🌕 The Moon LAUGHED"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s09-the-curse",
+      "duration": 26,
+      "background": "moonlit-path",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.32,
+          "motion": "idle",
+          "glow": "#ffb25a"
+        },
+        {
+          "id": "chandra",
+          "x": 0.7,
+          "motion": "idle",
+          "y": 0.45
+        }
+      ],
+      "narration": [
+        "Ganesha was very upset."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "You are proud of your beauty, Moon. From now on, nobody will want to look at you!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Uh oh. The Moon is in big trouble!"
+        }
+      ],
+      "on_screen_text": [
+        "⚡ \"Nobody will look at you!\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 0.5
+        },
+        {
+          "name": "thump",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10-sorry",
+      "duration": 32,
+      "background": "moonlit-path",
+      "camera_motion": "push-in",
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "chandra-crescent",
+          "x": 0.7,
+          "motion": "fade-in",
+          "y": 0.45
+        }
+      ],
+      "narration": [
+        "The Moon began to fade. He felt so sorry, and so did all the gods. They asked Ganesha to forgive him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "chandra",
+          "text": "I'm sorry, Ganesha. I was proud and rude. Please forgive me."
+        },
+        {
+          "speaker": "ganesha",
+          "text": "Because you said sorry, I will make the curse smaller. You will shrink and grow again every month. And only on my birthday, Ganesh Chaturthi, people should not look at you."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"I'm sorry\"",
+        "🌙 Shrink and grow every month"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-phases",
+      "duration": 18,
+      "background": "moonlit-path",
+      "camera_motion": "pan-right",
+      "light": "night",
+      "characters": [
+        {
+          "id": "chandra-crescent",
+          "x": 0.3,
+          "motion": "idle",
+          "y": 0.4
+        },
+        {
+          "id": "chandra",
+          "x": 0.72,
+          "motion": "idle",
+          "y": 0.4
+        },
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "And that's the old story of why the Moon grows bigger and smaller, again and again, every month."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So THAT'S why Paati says don't look at the Moon on Ganesh Chaturthi!"
+        }
+      ],
+      "on_screen_text": [
+        "🌒🌓🌔🌕"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "siddhivinayak",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And there's a real place where Ganesha's birthday is a giant celebration! Shree Siddhivinayak Temple in Mumbai, first built in 1801, with its shining gold dome.",
+        "Every Ganesh Chaturthi, Mumbai fills with music, drums and beautiful Ganesha idols, and lots and lots of modaks!",
+        "And by the way, the Moon really does change shape every month. Scientists call those the phases of the Moon."
+      ],
+      "on_screen_text": [
+        "📍 Siddhivinayak Temple, Mumbai",
+        "🥁 Ganesh Chaturthi",
+        "🌙 Phases of the Moon"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 8.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "The Moon laughed at someone who fell, and that hurt. But when he said sorry, Ganesha forgave him."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So never laugh when someone falls. Help them up! And if you make a mistake, say sorry."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Never laugh when someone falls"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ganapati Bappa Morya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Why not look at the Moon?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-feast",
+      "title": "Ganesha's birthday feast"
+    },
+    {
+      "scene": "s07-the-fall",
+      "title": "The fall"
+    },
+    {
+      "scene": "s08-moon-laughs",
+      "title": "The Moon laughs"
+    },
+    {
+      "scene": "s09-the-curse",
+      "title": "Ganesha's curse"
+    },
+    {
+      "scene": "s10-sorry",
+      "title": "The Moon says sorry"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Siddhivinayak, Mumbai"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep12-short-1-moon-laughed",
+      "parts": [
+        {
+          "scene": "s07-the-fall",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s08-moon-laughs",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "The Moon LAUGHED at Ganesha 🌕",
+      "title": "The Moon laughed at Ganesha... big mistake 🌕 #shorts #viral",
+      "description": "Ganesha fell off his mouse after a big modak feast, and the Moon laughed at him. Big mistake! 🌕\n\n▶ Full story: Kathaverse Episode 12 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Moon #Shorts",
+      "tags": [
+        "ganesha and the moon",
+        "ganesha moon story",
+        "ganesh chaturthi story",
+        "chandra curse",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep12-short-2-dont-look",
+      "parts": [
+        {
+          "scene": "s03-kavi-room",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10-sorry",
+          "lines": [
+            3,
+            4
+          ]
+        }
+      ],
+      "hook": "Why NOT look at the Moon? 🌙",
+      "title": "Why don't we look at the Moon on Ganesh Chaturthi? 🌙 #shorts #viral",
+      "description": "On Ganesh Chaturthi, people don't look at the Moon. Here's the old story why! 🌙\n\n▶ Full story: Kathaverse Episode 12 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #GaneshChaturthi #Ganesha #Shorts",
+      "tags": [
+        "ganesh chaturthi moon",
+        "dont look at moon ganesh chaturthi",
+        "ganesha curse moon",
+        "ganpati story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep12-short-3-modaks",
+      "parts": [
+        {
+          "scene": "s05-feast",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s06-the-ride",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "How many modaks can Ganesha eat? 🍡",
+      "title": "How many modaks can Ganesha eat? 🍡 #shorts #viral",
+      "description": "It was Ganesha's birthday and everyone brought modaks. One, two, ten... a mountain of modaks! 🍡\n\n▶ Full story: Kathaverse Episode 12 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Modak #Shorts",
+      "tags": [
+        "ganesha modak",
+        "ganesha birthday",
+        "modak story",
+        "ganpati bappa",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why We Don't Look at the Moon on Ganesh Chaturthi 🌙 | Ganesha and the Moon | Kathaverse Episode 12",
+  "thumbnail_text": "THE MOON LAUGHED?! 🌕",
+  "thumbnail": {
+    "background": "moonlit-path",
+    "text": "THE MOON LAUGHED?! 🌕",
+    "characters": [
+      {
+        "id": "ganesha",
+        "x": 0.3,
+        "height": 0.7,
+        "bottom": 1.04
+      },
+      {
+        "id": "chandra",
+        "x": 0.74,
+        "height": 0.55,
+        "bottom": 0.75
+      }
+    ]
+  },
+  "description": "Why don't people look at the Moon on Ganesh Chaturthi? 🌙\n\nIn Episode 12 of Kathaverse, Kavi's magic diya takes him to Lord Ganesha's birthday feast, with a mountain of modaks! Riding home that night on his mouse Mooshika, Ganesha takes a tumble, and Chandra, the Moon, laughs at him. Ganesha is upset and curses the Moon. But when the Moon says sorry, Ganesha forgives him and softens the curse. Then we visit Siddhivinayak Temple in Mumbai.\n\n💛 Today's lesson: never laugh when someone falls; help them up. And when you make a mistake, say sorry.\n\n📍 Shree Siddhivinayak Temple, Prabhadevi, Mumbai, Maharashtra.\n\n⏱️ Chapters\n0:00 Why not look at the Moon?\n\nThis is a simple retelling for children of a popular Ganesh Chaturthi legend about Ganesha and Chandra, found in Puranic and folk tellings. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Ganesha #GaneshChaturthi #Moon #Siddhivinayak #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "ganesha and the moon",
+    "ganesh chaturthi story",
+    "why not look at moon",
+    "chandra and ganesha",
+    "modak",
+    "siddhivinayak",
+    "ganpati bappa",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Ganesh Chaturthi: tradition of not looking at the Moon; legend of the Moon mocking Ganesha after a fall and being cursed",
+      "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    },
+    {
+      "claim": "Ganesha's love of modaks; his mount the mouse",
+      "url": "https://en.wikipedia.org/wiki/Ganesha"
+    },
+    {
+      "claim": "Shree Siddhivinayak Temple, Prabhadevi, Mumbai, originally built in 1801",
+      "url": "https://en.wikipedia.org/wiki/Shree_Siddhivinayak_Temple"
+    },
+    {
+      "claim": "Lunar phases",
+      "url": "https://en.wikipedia.org/wiki/Lunar_phase"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The 'belly bursts and is tied with a snake' detail is left out; Ganesha just falls and the modaks spill.",
+    "The episode says the waxing and waning is an old story and adds the real science (phases of the Moon).",
+    "Ganesh Chaturthi itself is in Aug-Sep; this episode is evergreen and can also be re-promoted then."
+  ]
+}

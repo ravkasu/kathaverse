@@ -1,0 +1,34 @@
+# This folder lives inside the public ravkasu/kathaverse repo (the GitHub Pages site).
+# Everything needed to remake any video is committed. Secrets and rendered media are not.
+
+# --- Secrets: never commit (keep them in your private store, copy in when you set up) ---
+.env
+.env.*
+!.env.example
+client_secret.json
+client_secret*.json
+token.json
+*.token.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# --- Rendered and downloaded media (videos live on YouTube; music/footage can be re-downloaded) ---
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+data/cache/
+work/
+site/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Deep space with glowing clouds of stars, for Krishna's cosmic form. -->
+  <defs>
+    <radialGradient id="cs-bg" cx="0.5" cy="0.45" r="0.8"><stop offset="0%" stop-color="#3a2a8a"/><stop offset="55%" stop-color="#160f45"/><stop offset="100%" stop-color="#05041a"/></radialGradient>
+    <radialGradient id="cs-neb1" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#ff7ad0" stop-opacity="0.55"/><stop offset="100%" stop-color="#ff7ad0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cs-neb2" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#5ad0ff" stop-opacity="0.45"/><stop offset="100%" stop-color="#5ad0ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cs-neb3" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#ffd36a" stop-opacity="0.4"/><stop offset="100%" stop-color="#ffd36a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#cs-bg)"/>
+  <ellipse cx="420" cy="300" rx="520" ry="260" fill="url(#cs-neb1)"/>
+  <ellipse cx="1560" cy="360" rx="480" ry="300" fill="url(#cs-neb2)"/>
+  <ellipse cx="960" cy="560" rx="620" ry="360" fill="url(#cs-neb3)"/>
+  <g fill="#fff">
+    <circle cx="120" cy="90" r="3"/><circle cx="300" cy="180" r="2"/><circle cx="520" cy="80" r="3.5"/><circle cx="700" cy="220" r="2"/><circle cx="880" cy="110" r="3"/>
+    <circle cx="1060" cy="60" r="2.5"/><circle cx="1240" cy="170" r="3"/><circle cx="1420" cy="90" r="2"/><circle cx="1600" cy="150" r="3.5"/><circle cx="1800" cy="70" r="2.5"/>
+    <circle cx="200" cy="420" r="2"/><circle cx="380" cy="520" r="3"/><circle cx="160" cy="700" r="2.5"/><circle cx="420" cy="860" r="2"/><circle cx="260" cy="980" r="3"/>
+    <circle cx="1700" cy="480" r="3"/><circle cx="1840" cy="620" r="2"/><circle cx="1640" cy="800" r="3.5"/><circle cx="1780" cy="960" r="2"/><circle cx="1500" cy="1000" r="2.5"/>
+    <circle cx="640" cy="980" r="2"/><circle cx="1300" cy="1010" r="2.5"/><circle cx="1100" cy="900" r="2"/><circle cx="820" cy="880" r="3"/><circle cx="1380" cy="760" r="2"/>
+  </g>
+  <!-- small planets and a sun far away -->
+  <circle cx="240" cy="260" r="34" fill="#ffb84a"/><circle cx="230" cy="250" r="12" fill="#ffd88a" opacity="0.7"/>
+  <circle cx="1700" cy="250" r="26" fill="#7fc3ff"/><ellipse cx="1700" cy="250" rx="52" ry="12" fill="none" stroke="#cfe8ff" stroke-width="4" transform="rotate(-18 1700 250)"/>
+  <circle cx="1560" cy="880" r="20" fill="#e86a5a"/>
+  <path d="M0 1080 Q960 980 1920 1080 Z" fill="#2a1f6a" opacity="0.6"/>
+</svg>

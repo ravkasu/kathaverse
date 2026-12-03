@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Sage Narada: travelling sage with his veena, cheerful. -->
+  <defs>
+    <linearGradient id="n-dhoti" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffbf3d"/>
+      <stop offset="100%" stop-color="#f29a12"/>
+    </linearGradient>
+    <linearGradient id="n-wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b0672e"/>
+      <stop offset="100%" stop-color="#7a431b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="150" ry="16" fill="#000" opacity="0.12"/>
+
+  <!-- legs + feet -->
+  <path d="M255 780 L250 840 L285 840 L290 780 Z" fill="#d9a273"/>
+  <path d="M345 780 L350 840 L315 840 L310 780 Z" fill="#d9a273"/>
+  <ellipse cx="262" cy="846" rx="30" ry="12" fill="#d9a273"/>
+  <ellipse cx="338" cy="846" rx="30" ry="12" fill="#d9a273"/>
+
+  <!-- dhoti -->
+  <path d="M215 470 Q300 455 385 470 L405 790 Q300 805 195 790 Z" fill="url(#n-dhoti)"/>
+  <path d="M290 470 L300 790 L310 470 Z" fill="#d98a0c"/>
+  <path d="M197 776 Q300 792 403 776 L405 792 Q300 808 195 792 Z" fill="#c0392b"/>
+
+  <!-- torso -->
+  <path d="M232 280 Q300 262 368 280 L380 480 Q300 492 220 480 Z" fill="#d9a273"/>
+  <!-- white upper cloth -->
+  <path d="M232 282 L262 278 L382 470 L355 482 Z" fill="#fbf6ea"/>
+  <!-- tulsi mala -->
+  <path d="M255 292 Q300 360 345 292" stroke="#4f8a3a" stroke-width="7" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/>
+
+  <!-- upper arms -->
+  <path d="M236 295 Q200 360 225 430" stroke="#d9a273" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <path d="M364 295 Q395 330 385 380" stroke="#d9a273" stroke-width="34" stroke-linecap="round" fill="none"/>
+
+  <!-- veena (held diagonally across the body) -->
+  <path d="M175 640 L460 175" stroke="url(#n-wood)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M190 610 L452 188 M182 622 L446 196" stroke="#f3e3c3" stroke-width="2"/>
+  <g stroke="#f3d58a" stroke-width="4">
+    <path d="M240 520 L258 532"/><path d="M270 472 L288 484"/><path d="M300 424 L318 436"/>
+    <path d="M330 376 L348 388"/><path d="M360 328 L378 340"/><path d="M390 280 L408 292"/>
+  </g>
+  <circle cx="165" cy="660" r="72" fill="url(#n-wood)"/>
+  <circle cx="165" cy="660" r="52" fill="#a85f28"/>
+  <circle cx="165" cy="660" r="16" fill="#5a2f10"/>
+  <circle cx="468" cy="160" r="38" fill="url(#n-wood)"/>
+  <circle cx="468" cy="160" r="12" fill="#5a2f10"/>
+
+  <!-- hands on veena -->
+  <circle cx="230" cy="440" r="22" fill="#d9a273"/>
+  <circle cx="380" cy="392" r="22" fill="#d9a273"/>
+
+  <!-- neck -->
+  <rect x="284" y="225" width="32" height="50" rx="12" fill="#c98f60"/>
+
+  <!-- head -->
+  <ellipse cx="226" cy="175" rx="14" ry="20" fill="#d9a273"/>
+  <ellipse cx="374" cy="175" rx="14" ry="20" fill="#d9a273"/>
+  <ellipse cx="300" cy="170" rx="76" ry="82" fill="#d9a273"/>
+  <!-- hair + topknot -->
+  <path d="M226 160 Q228 92 300 88 Q372 92 374 160 Q360 120 300 116 Q240 120 226 160 Z" fill="#1d1410"/>
+  <ellipse cx="300" cy="70" rx="28" ry="26" fill="#1d1410"/>
+  <path d="M280 66 Q300 56 320 66" stroke="#4f8a3a" stroke-width="5" fill="none"/>
+  <!-- small beard -->
+  <path d="M250 205 Q300 270 350 205 Q340 245 300 252 Q260 245 250 205 Z" fill="#2b1d14"/>
+
+  <!-- vaishnava tilak -->
+  <path d="M288 112 L294 150 L306 150 L312 112" stroke="#f5f1e8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M300 120 L300 148" stroke="#d7263d" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M254 150 Q270 142 286 148" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M314 148 Q330 142 346 150" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="168" rx="12" ry="14" fill="#fff"/>
+    <ellipse cx="330" cy="168" rx="12" ry="14" fill="#fff"/>
+    <circle cx="272" cy="170" r="8" fill="#2a1a10"/>
+    <circle cx="332" cy="170" r="8" fill="#2a1a10"/>
+    <circle cx="275" cy="166" r="3" fill="#fff"/>
+    <circle cx="335" cy="166" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M258 170 Q270 178 282 170" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 170 Q330 178 342 170" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 180 Q295 196 302 199" stroke="#a86f45" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- moustache -->
+  <path d="M276 212 Q300 202 324 212" stroke="#2b1d14" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g id="mouth-open">
+    <path d="M284 218 Q300 240 316 218 Q300 224 284 218 Z" fill="#6b1f1f"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M286 220 Q300 230 314 220" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+{
+  "id": "somnath-jyotirlinga",
+  "format": "short",
+  "topic": "somnath jyotirlinga",
+  "angle": "12 Jyotirlingas series: location, legend, one surprising verified fact, how to visit.",
+  "language": "en",
+  "hook": "SOMNATH 🔱",
+  "voice": false,
+  "music_mood": "calm devotional shiva",
+  "music_file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "SOMNATH 🔱",
+        "Destroyed many times.",
+        "Rebuilt every time."
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    },
+    {
+      "id": "where",
+      "duration": 5,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Prabhas Patan, Gujarat",
+        "On the Arabian Sea shore 🌊"
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    },
+    {
+      "id": "legend",
+      "duration": 7,
+      "heading": "Legend",
+      "on_screen_text": [
+        "Traditionally the FIRST",
+        "of the 12 Jyotirlingas",
+        "of Lord Shiva"
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 7,
+      "heading": "Fact",
+      "on_screen_text": [
+        "The arrow pillar here says:",
+        "no land in a straight line",
+        "from here to the South Pole 🧭"
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 5.5,
+      "heading": "Visit",
+      "on_screen_text": [
+        "Today's temple was completed in 1951",
+        "Nearest railway: Veraval"
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "12 Jyotirlingas series 🔱",
+        "Follow for the next one 🙏"
+      ],
+      "footage_query": [
+        "arabian sea waves",
+        "sea waves sunset india",
+        "ocean waves",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Somnath Temple",
+        "must_contain": "somnath",
+        "exclude": [
+          "surya",
+          "ancient"
+        ]
+      }
+    }
+  ],
+  "title": "Somnath Jyotirlinga 🔱 The Temple Rebuilt Again and Again | Gujarat #Shorts",
+  "thumbnail_text": "Rebuilt Every Time",
+  "description": "Somnath, on the Arabian Sea shore at Prabhas Patan in Gujarat, is traditionally counted as the first of the 12 Jyotirlingas. It was attacked and destroyed many times over the centuries and rebuilt each time; the present temple was completed in 1951. In its courtyard stands the Baan Stambh (arrow pillar), whose inscription says there is no land in a straight line between Somnath and the South Pole. Nearest railway station: Veraval.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Somnath #HarHarMahadev #Gujarat #Shorts",
+  "tags": [
+    "somnath",
+    "somnath temple",
+    "somnath jyotirlinga",
+    "gujarat temple",
+    "prabhas patan",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "First Jyotirlinga, Prabhas Patan, destroyed and rebuilt, present temple 1951",
+      "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+    },
+    {
+      "claim": "Baan Stambh inscription about the South Pole",
+      "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The number of times Somnath was destroyed varies by source (often quoted as 17), so the video just says 'many times'."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "stock_fallback": false
+}

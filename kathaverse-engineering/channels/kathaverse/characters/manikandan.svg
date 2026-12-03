@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Manikandan (young Lord Ayyappa): brave boy with a golden bell necklace and a bow. -->
+  <defs>
+    <linearGradient id="mk-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+    <linearGradient id="mk-dhoti" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a6fd8"/>
+      <stop offset="100%" stop-color="#2450a8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="160" ry="18" fill="#000" opacity="0.15"/>
+
+  <!-- bow (behind, held in right hand) -->
+  <path d="M470 180 Q560 480 470 780" stroke="#8a5a2a" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M470 180 L470 780" stroke="#f3e3c3" stroke-width="3"/>
+  <path d="M470 180 Q560 480 470 780" stroke="#d79a1e" stroke-width="4" stroke-dasharray="10 40" fill="none"/>
+
+  <!-- legs -->
+  <path d="M248 690 L240 830 L284 830 L292 690 Z" fill="#c98a5a"/>
+  <path d="M352 690 L360 830 L316 830 L308 690 Z" fill="#c98a5a"/>
+  <ellipse cx="260" cy="838" rx="34" ry="14" fill="#c98a5a"/>
+  <ellipse cx="340" cy="838" rx="34" ry="14" fill="#c98a5a"/>
+  <path d="M234 820 L288 820 M312 820 L366 820" stroke="url(#mk-gold)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- dhoti -->
+  <path d="M215 560 Q300 545 385 560 L400 700 Q300 720 200 700 Z" fill="url(#mk-dhoti)"/>
+  <path d="M202 688 Q300 708 398 688 L400 704 Q300 724 200 704 Z" fill="url(#mk-gold)"/>
+
+  <!-- torso -->
+  <path d="M222 400 Q300 375 378 400 L390 570 Q300 585 210 570 Z" fill="#c98a5a"/>
+  <path d="M208 552 Q300 572 392 552 L392 574 Q300 594 208 574 Z" fill="url(#mk-gold)"/>
+  <!-- saffron sash -->
+  <path d="M370 400 L350 400 L208 560 L228 566 Z" fill="#ff8c1a"/>
+  <!-- bell necklace -->
+  <path d="M245 410 Q300 460 355 410" stroke="url(#mk-gold)" stroke-width="7" fill="none"/>
+  <path d="M286 448 Q300 430 314 448 L318 470 L282 470 Z" fill="url(#mk-gold)" stroke="#b5791a" stroke-width="3"/>
+  <circle cx="300" cy="474" r="5" fill="#b5791a"/>
+
+  <!-- quiver strap + arrows peeking over shoulder -->
+  <g stroke="#8a5a2a" stroke-width="5"><path d="M205 300 L215 400"/><path d="M190 305 L205 400"/></g>
+  <g fill="#e8dcc0"><path d="M205 300 l-10 -16 l20 0 z"/><path d="M190 305 l-10 -16 l20 0 z"/></g>
+
+  <!-- arm on hip (viewer left) -->
+  <path d="M225 415 Q170 470 215 545" stroke="#c98a5a" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <circle cx="222" cy="550" r="22" fill="#b47a4c"/>
+  <!-- arm holding the bow (viewer right) -->
+  <path d="M375 415 Q430 450 462 470" stroke="#c98a5a" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="430" y="444" width="34" height="10" rx="4" fill="url(#mk-gold)" transform="rotate(28 447 449)"/>
+  <circle cx="470" cy="476" r="26" fill="#c98a5a"/>
+
+  <rect x="282" y="340" width="36" height="50" rx="12" fill="#b47a4c"/>
+
+  <!-- head -->
+  <ellipse cx="198" cy="252" rx="18" ry="26" fill="#c98a5a"/>
+  <ellipse cx="402" cy="252" rx="18" ry="26" fill="#c98a5a"/>
+  <circle cx="196" cy="282" r="9" fill="url(#mk-gold)"/>
+  <circle cx="404" cy="282" r="9" fill="url(#mk-gold)"/>
+  <ellipse cx="300" cy="245" rx="102" ry="112" fill="#c98a5a"/>
+  <!-- hair tied in a top bun with a small gold crown band -->
+  <path d="M196 240 Q186 130 300 122 Q414 130 404 240 Q392 190 360 178 Q300 196 240 178 Q208 190 196 240 Z" fill="#1d1410"/>
+  <ellipse cx="300" cy="104" rx="42" ry="34" fill="#1d1410"/>
+  <path d="M252 118 Q300 98 348 118 L344 132 Q300 116 256 132 Z" fill="url(#mk-gold)"/>
+  <circle cx="300" cy="118" r="8" fill="#d7263d"/>
+  <!-- sandal tilak -->
+  <path d="M292 172 L308 172 L306 200 L294 200 Z" fill="#f4d7a1"/>
+  <circle cx="300" cy="190" r="5" fill="#d7263d"/>
+
+  <path d="M238 216 Q258 204 280 212" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M320 212 Q342 204 362 216" stroke="#1d1410" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="258" cy="246" rx="18" ry="21" fill="#fff"/>
+    <ellipse cx="342" cy="246" rx="18" ry="21" fill="#fff"/>
+    <circle cx="261" cy="249" r="12" fill="#3a2416"/>
+    <circle cx="345" cy="249" r="12" fill="#3a2416"/>
+    <circle cx="266" cy="243" r="4" fill="#fff"/>
+    <circle cx="350" cy="243" r="4" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M240 250 Q258 260 276 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M324 250 Q342 260 360 250" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 262 Q293 282 302 286" stroke="#8a522b" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <ellipse cx="234" cy="292" rx="16" ry="9" fill="#e07a5f" opacity="0.4"/>
+  <ellipse cx="366" cy="292" rx="16" ry="9" fill="#e07a5f" opacity="0.4"/>
+  <g id="mouth-open">
+    <path d="M268 308 Q300 342 332 308 Q300 318 268 308 Z" fill="#6b1f1f"/>
+    <path d="M276 310 Q300 318 324 310 L322 315 Q300 322 278 315 Z" fill="#fff"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M272 310 Q300 328 328 310" stroke="#6b1f1f" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

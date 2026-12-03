@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Krishna as Arjuna's charioteer, one hand raised as he teaches. Blue skin, peacock feather, yellow pitambar. Drawn with respect. -->
+  <defs>
+    <linearGradient id="ks-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5a8ad8"/><stop offset="100%" stop-color="#3f6fc0"/></linearGradient>
+    <linearGradient id="ks-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+    <linearGradient id="ks-yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd447"/><stop offset="100%" stop-color="#f0a800"/></linearGradient>
+  </defs>
+  <ellipse cx="300" cy="872" rx="170" ry="18" fill="#000" opacity="0.15"/>
+  <!-- legs -->
+  <path d="M250 690 L244 836 L286 836 L292 690 Z" fill="url(#ks-skin)"/>
+  <path d="M350 690 L356 836 L314 836 L308 690 Z" fill="url(#ks-skin)"/>
+  <ellipse cx="262" cy="842" rx="34" ry="14" fill="#3f6fc0"/><ellipse cx="338" cy="842" rx="34" ry="14" fill="#3f6fc0"/>
+  <path d="M238 826 L288 826 M312 826 L362 826" stroke="url(#ks-gold)" stroke-width="8" stroke-linecap="round"/>
+  <!-- pitambar -->
+  <path d="M212 540 Q300 525 388 540 L404 712 Q300 732 196 712 Z" fill="url(#ks-yellow)"/>
+  <path d="M198 694 Q300 714 402 694 L404 714 Q300 734 196 714 Z" fill="#d7263d"/>
+  <path d="M292 540 L300 712 L308 540 Z" fill="#e09a00"/>
+  <!-- torso -->
+  <path d="M222 380 Q300 356 378 380 L390 552 Q300 568 210 552 Z" fill="url(#ks-skin)"/>
+  <path d="M208 532 Q300 552 392 532 L392 556 Q300 576 208 556 Z" fill="url(#ks-gold)"/>
+  <!-- yellow scarf across the chest -->
+  <path d="M228 384 L256 378 L392 530 L364 546 Z" fill="#ffd447" opacity="0.9"/>
+  <!-- vaijayanti garland -->
+  <path d="M236 386 Q300 520 364 386" stroke="#ff8c4a" stroke-width="12" stroke-dasharray="2 14" stroke-linecap="round" fill="none"/>
+  <path d="M246 390 Q300 500 354 390" stroke="#ffffff" stroke-width="8" stroke-dasharray="2 16" stroke-linecap="round" fill="none"/>
+  <path d="M250 392 Q300 436 350 392" stroke="url(#ks-gold)" stroke-width="8" fill="none"/>
+  <circle cx="300" cy="432" r="10" fill="#d7263d" stroke="#ffe27a" stroke-width="3"/>
+  <!-- left arm (viewer right) holding the reins -->
+  <path d="M378 400 Q436 460 420 534" stroke="url(#ks-skin)" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <rect x="402" y="500" width="36" height="12" rx="5" fill="url(#ks-gold)"/>
+  <circle cx="418" cy="548" r="21" fill="#3f6fc0"/>
+  <path d="M418 548 Q500 600 600 640" stroke="#8a4a22" stroke-width="6" fill="none"/>
+  <!-- right arm (viewer left) raised, palm forward: teaching -->
+  <path d="M222 400 Q160 380 168 290" stroke="url(#ks-skin)" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <rect x="150" y="300" width="36" height="12" rx="5" fill="url(#ks-gold)"/>
+  <path d="M146 288 Q144 240 156 232 Q164 230 166 250 L168 226 Q172 214 180 220 L182 246 L188 224 Q194 216 200 224 L196 286 Q190 300 168 300 Q150 300 146 288 Z" fill="#4a7bd0"/>
+  <circle cx="174" cy="268" r="6" fill="#d7263d" opacity="0.8"/>
+  <rect x="282" y="320" width="36" height="48" rx="12" fill="#3f6fc0"/>
+  <!-- head -->
+  <ellipse cx="222" cy="236" rx="15" ry="22" fill="url(#ks-skin)"/><ellipse cx="378" cy="236" rx="15" ry="22" fill="url(#ks-skin)"/>
+  <path d="M212 254 Q220 286 228 254" fill="url(#ks-gold)"/><path d="M372 254 Q380 286 388 254" fill="url(#ks-gold)"/>
+  <ellipse cx="300" cy="232" rx="80" ry="88" fill="url(#ks-skin)"/>
+  <path d="M220 236 Q206 310 232 370 Q222 300 230 244 Z" fill="#1d1410"/><path d="M380 236 Q394 310 368 370 Q378 300 370 244 Z" fill="#1d1410"/>
+  <path d="M222 222 Q226 160 300 156 Q374 160 378 222 Q362 182 300 180 Q238 182 222 222 Z" fill="#1d1410"/>
+  <!-- crown + peacock feather -->
+  <path d="M230 176 Q300 150 370 176 L356 100 Q300 80 244 100 Z" fill="url(#ks-gold)"/>
+  <path d="M300 56 L316 96 Q300 104 284 96 Z" fill="url(#ks-gold)"/>
+  <circle cx="300" cy="134" r="12" fill="#d7263d" stroke="#fff3c0" stroke-width="3"/>
+  <g fill="#1f5fbf"><circle cx="264" cy="146" r="5"/><circle cx="336" cy="146" r="5"/></g>
+  <path d="M340 104 Q364 60 356 14" stroke="#2e8b57" stroke-width="6" fill="none"/>
+  <ellipse cx="356" cy="24" rx="22" ry="32" fill="#2e8b57"/>
+  <ellipse cx="356" cy="28" rx="15" ry="22" fill="#d4b13a"/>
+  <ellipse cx="356" cy="32" rx="9" ry="13" fill="#1f5fbf"/>
+  <ellipse cx="356" cy="35" rx="4" ry="6" fill="#0d1a3a"/>
+  <!-- tilak -->
+  <path d="M291 180 L300 206 L309 180" stroke="#fffaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M300 186 L300 204" stroke="#d7263d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M252 210 Q268 202 284 208" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M316 208 Q332 202 348 210" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="268" cy="232" rx="14" ry="15" fill="#fff"/><ellipse cx="332" cy="232" rx="14" ry="15" fill="#fff"/>
+    <circle cx="270" cy="234" r="8" fill="#1d1410"/><circle cx="334" cy="234" r="8" fill="#1d1410"/>
+    <circle cx="273" cy="230" r="3" fill="#fff"/><circle cx="337" cy="230" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M254 234 Q268 242 282 234" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 234 Q332 242 346 234" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 246 Q294 262 302 265" stroke="#2f5aa8" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <ellipse cx="250" cy="268" rx="13" ry="7" fill="#e07a9f" opacity="0.35"/><ellipse cx="350" cy="268" rx="13" ry="7" fill="#e07a9f" opacity="0.35"/>
+  <g id="mouth-open">
+    <path d="M280 282 Q300 308 320 282 Q300 290 280 282 Z" fill="#6b1f2a"/>
+    <path d="M286 284 Q300 290 314 284 L312 288 Q300 294 288 288 Z" fill="#fff"/>
+  </g>
+  <g id="mouth-closed"><path d="M282 284 Q300 298 318 284" stroke="#6b1f2a" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+</svg>

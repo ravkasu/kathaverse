@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 12.074
+  },
+  {
+    "scene": "s02-title",
+    "start": 12.074,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 18.074,
+    "duration": 18.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 36.074,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-bhagiratha-prays",
+    "start": 43.074,
+    "duration": 31.48
+  },
+  {
+    "scene": "s06-ganga-appears",
+    "start": 74.554,
+    "duration": 26.132
+  },
+  {
+    "scene": "s07-ask-shiva",
+    "start": 100.686,
+    "duration": 18.0
+  },
+  {
+    "scene": "s08-ganga-falls",
+    "start": 118.686,
+    "duration": 20.0
+  },
+  {
+    "scene": "s09-gangadhara",
+    "start": 138.686,
+    "duration": 22.0
+  },
+  {
+    "scene": "s10-to-the-sea",
+    "start": 160.686,
+    "duration": 20.0
+  },
+  {
+    "scene": "s11-never-give-up",
+    "start": 180.686,
+    "duration": 20.0
+  },
+  {
+    "scene": "s12-real-place",
+    "start": 200.686,
+    "duration": 31.864
+  },
+  {
+    "scene": "s13-moral",
+    "start": 232.55,
+    "duration": 24.0
+  },
+  {
+    "scene": "s14-outro",
+    "start": 256.55,
+    "duration": 14.0
+  }
+]

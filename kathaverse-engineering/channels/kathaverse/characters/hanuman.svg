@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Hanuman, devoted helper of Rama, strong and gentle, carrying no weapon here. Drawn with respect. -->
+  <defs>
+    <linearGradient id="hn-fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e08a3a"/><stop offset="100%" stop-color="#c46a22"/></linearGradient>
+    <linearGradient id="hn-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+  </defs>
+  <ellipse cx="300" cy="872" rx="170" ry="18" fill="#000" opacity="0.15"/>
+  <!-- tail -->
+  <path d="M380 660 Q520 680 530 540 Q540 420 470 400 Q430 392 440 440" stroke="url(#hn-fur)" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M246 690 L238 836 L284 836 L292 690 Z" fill="url(#hn-fur)"/>
+  <path d="M354 690 L362 836 L316 836 L308 690 Z" fill="url(#hn-fur)"/>
+  <ellipse cx="258" cy="842" rx="36" ry="14" fill="#f2c08a"/><ellipse cx="342" cy="842" rx="36" ry="14" fill="#f2c08a"/>
+  <path d="M236 816 L290 816 M310 816 L364 816" stroke="url(#hn-gold)" stroke-width="8"/>
+  <!-- red dhoti -->
+  <path d="M214 560 Q300 545 386 560 L398 712 Q300 730 202 712 Z" fill="#d7263d"/>
+  <path d="M204 694 Q300 712 396 694 L398 714 Q300 732 202 714 Z" fill="url(#hn-gold)"/>
+  <!-- strong chest -->
+  <path d="M206 380 Q300 350 394 380 L400 566 Q300 584 200 566 Z" fill="url(#hn-fur)"/>
+  <path d="M240 420 Q300 400 360 420 Q366 540 300 556 Q234 540 240 420 Z" fill="#f2c08a"/>
+  <path d="M230 392 Q300 470 370 392" stroke="url(#hn-gold)" stroke-width="10" fill="none"/>
+  <circle cx="300" cy="432" r="14" fill="#d7263d" stroke="#ffe27a" stroke-width="3"/>
+  <path d="M200 552 Q300 572 400 552 L400 574 Q300 594 200 574 Z" fill="url(#hn-gold)"/>
+  <!-- arms -->
+  <path d="M212 396 Q160 470 184 548" stroke="url(#hn-fur)" stroke-width="46" stroke-linecap="round" fill="none"/>
+  <path d="M388 396 Q440 470 416 548" stroke="url(#hn-fur)" stroke-width="46" stroke-linecap="round" fill="none"/>
+  <rect x="160" y="500" width="44" height="14" rx="5" fill="url(#hn-gold)"/><rect x="396" y="500" width="44" height="14" rx="5" fill="url(#hn-gold)"/>
+  <circle cx="186" cy="560" r="25" fill="#f2c08a"/><circle cx="414" cy="560" r="25" fill="#f2c08a"/>
+  <rect x="280" y="318" width="40" height="50" rx="14" fill="#c46a22"/>
+  <!-- head -->
+  <ellipse cx="206" cy="230" rx="30" ry="36" fill="url(#hn-fur)"/><ellipse cx="394" cy="230" rx="30" ry="36" fill="url(#hn-fur)"/>
+  <ellipse cx="208" cy="232" rx="15" ry="21" fill="#f2c08a"/><ellipse cx="392" cy="232" rx="15" ry="21" fill="#f2c08a"/>
+  <circle cx="300" cy="226" r="104" fill="url(#hn-fur)"/>
+  <path d="M226 222 Q230 170 300 168 Q370 170 374 222 Q380 300 300 318 Q220 300 226 222 Z" fill="#f2c08a"/>
+  <ellipse cx="300" cy="274" rx="62" ry="44" fill="#f7d3a6"/>
+  <!-- crown -->
+  <path d="M232 150 Q300 124 368 150 L352 80 Q300 62 248 80 Z" fill="url(#hn-gold)"/>
+  <path d="M300 30 L318 74 Q300 84 282 74 Z" fill="url(#hn-gold)"/>
+  <circle cx="300" cy="112" r="11" fill="#d7263d" stroke="#fff3c0" stroke-width="3"/>
+  <path d="M294 170 L306 170 L304 200 L296 200 Z" fill="#ff8c1a"/>
+  <path d="M250 198 Q266 190 282 196" stroke="#8a4a1a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M318 196 Q334 190 350 198" stroke="#8a4a1a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="266" cy="222" rx="14" ry="17" fill="#fff"/><ellipse cx="334" cy="222" rx="14" ry="17" fill="#fff"/>
+    <circle cx="268" cy="225" r="9" fill="#3a2416"/><circle cx="336" cy="225" r="9" fill="#3a2416"/>
+    <circle cx="271" cy="221" r="3.5" fill="#fff"/><circle cx="339" cy="221" r="3.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M252 226 Q266 234 280 226" stroke="#3a2416" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M320 226 Q334 234 348 226" stroke="#3a2416" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="300" cy="256" rx="11" ry="7" fill="#8a4a1a"/>
+  <g id="mouth-open"><path d="M270 280 Q300 312 330 280 Q300 290 270 280 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M272 282 Q300 300 328 282" stroke="#6b1f1f" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+</svg>

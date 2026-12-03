@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <!-- A pile of palm-leaf manuscript pages (the Mahabharata being written). Sits in front of Ganesha. -->
+  <ellipse cx="300" cy="186" rx="280" ry="12" fill="#000" opacity="0.15"/>
+  <g stroke="#a8804f" stroke-width="3">
+    <rect x="40" y="140" width="250" height="34" rx="10" fill="#e8c98f"/>
+    <rect x="60" y="108" width="240" height="34" rx="10" fill="#f0d6a0"/>
+    <rect x="50" y="76" width="245" height="34" rx="10" fill="#e8c98f"/>
+    <rect x="310" y="140" width="250" height="34" rx="10" fill="#f0d6a0"/>
+    <rect x="300" y="108" width="240" height="34" rx="10" fill="#e8c98f"/>
+  </g>
+  <g stroke="#7a5a2a" stroke-width="2">
+    <path d="M60 152 L270 152 M60 162 L250 162 M80 120 L280 120 M80 130 L260 130 M70 88 L275 88 M70 98 L250 98"/>
+    <path d="M330 152 L540 152 M330 162 L520 162 M320 120 L520 120 M320 130 L500 130"/>
+  </g>
+  <g fill="#7a3f22"><circle cx="165" cy="157" r="6"/><circle cx="180" cy="125" r="6"/><circle cx="172" cy="93" r="6"/><circle cx="435" cy="157" r="6"/><circle cx="420" cy="125" r="6"/></g>
+</svg>

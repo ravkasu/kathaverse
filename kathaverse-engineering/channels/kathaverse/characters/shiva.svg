@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+  <!-- Lord Shiva, seated in calm meditation on a tiger skin, trishul behind. Drawn with respect. -->
+  <defs>
+    <linearGradient id="s-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa9e0"/>
+      <stop offset="100%" stop-color="#5a8bcb"/>
+    </linearGradient>
+    <linearGradient id="s-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+    <linearGradient id="s-tiger" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6a23a"/>
+      <stop offset="100%" stop-color="#e08420"/>
+    </linearGradient>
+  </defs>
+
+  <!-- trishul + damaru (behind) -->
+  <rect x="604" y="110" width="12" height="560" rx="6" fill="#8a8f99"/>
+  <path d="M610 40 L622 110 L598 110 Z" fill="#c9ced6"/>
+  <path d="M570 60 Q566 110 600 118 L600 106 Q582 100 584 66 Z" fill="#c9ced6"/>
+  <path d="M650 60 Q654 110 620 118 L620 106 Q638 100 636 66 Z" fill="#c9ced6"/>
+  <path d="M590 150 L630 150 L615 172 L630 194 L590 194 L605 172 Z" fill="#a0522d"/>
+  <path d="M590 150 L630 150 M590 194 L630 194" stroke="#ffd447" stroke-width="4"/>
+
+  <!-- tiger skin rug -->
+  <ellipse cx="350" cy="640" rx="320" ry="48" fill="url(#s-tiger)"/>
+  <path d="M80 630 Q100 615 110 640 M170 615 Q185 600 200 630 M280 605 Q290 595 300 615 M420 605 Q430 595 440 615 M520 615 Q535 600 545 630 M600 630 Q615 615 625 640 M210 660 Q225 650 235 670 M460 660 Q475 650 485 670" stroke="#2a1a10" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- hair falling behind shoulders -->
+  <path d="M250 200 Q215 300 230 380 L270 360 Q260 280 285 220 Z" fill="#3a2416"/>
+  <path d="M450 200 Q485 300 470 380 L430 360 Q440 280 415 220 Z" fill="#3a2416"/>
+
+  <!-- crossed legs in tiger-skin wrap -->
+  <path d="M150 560 Q350 500 550 560 Q580 620 520 640 L180 640 Q120 620 150 560 Z" fill="url(#s-tiger)"/>
+  <path d="M190 575 Q210 560 220 590 M300 560 Q312 548 320 572 M400 560 Q412 548 420 572 M480 575 Q495 560 505 590 M250 615 Q262 602 270 625 M430 615 Q442 602 450 625" stroke="#2a1a10" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- feet -->
+  <ellipse cx="270" cy="590" rx="40" ry="16" fill="url(#s-skin)"/>
+  <ellipse cx="430" cy="590" rx="40" ry="16" fill="url(#s-skin)"/>
+
+  <!-- torso -->
+  <path d="M240 330 Q350 300 460 330 L470 540 Q350 565 230 540 Z" fill="url(#s-skin)"/>
+  <!-- rudraksha mala -->
+  <g fill="#7a3f22">
+    <circle cx="275" cy="350" r="7"/><circle cx="285" cy="372" r="7"/><circle cx="297" cy="394" r="7"/>
+    <circle cx="311" cy="414" r="7"/><circle cx="326" cy="432" r="7"/><circle cx="342" cy="444" r="7"/>
+    <circle cx="358" cy="444" r="7"/><circle cx="374" cy="432" r="7"/><circle cx="389" cy="414" r="7"/>
+    <circle cx="403" cy="394" r="7"/><circle cx="415" cy="372" r="7"/><circle cx="425" cy="350" r="7"/>
+  </g>
+  <!-- snake around neck -->
+  <path d="M290 320 Q350 360 410 320" stroke="#3f9a4a" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M410 320 Q440 290 430 255" stroke="#3f9a4a" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <ellipse cx="430" cy="248" rx="16" ry="12" fill="#3f9a4a"/>
+  <circle cx="436" cy="245" r="3" fill="#1d1410"/>
+  <path d="M300 326 Q350 356 400 326" stroke="#a8d58a" stroke-width="4" stroke-dasharray="6 8" fill="none"/>
+
+  <!-- arm in blessing (viewer left) -->
+  <path d="M248 345 Q170 430 200 470" stroke="url(#s-skin)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <path d="M200 470 Q225 440 222 380" stroke="url(#s-skin)" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="204" y="390" width="36" height="9" rx="4" fill="#7a3f22"/>
+  <ellipse cx="222" cy="352" rx="26" ry="32" fill="#7aa9e0"/>
+  <path d="M206 336 L204 312 M218 330 L218 306 M230 330 L232 308 M242 342 L252 326" stroke="#7aa9e0" stroke-width="11" stroke-linecap="round"/>
+  <!-- arm resting on knee (viewer right) -->
+  <path d="M452 345 Q520 430 520 540" stroke="url(#s-skin)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <rect x="502" y="500" width="36" height="9" rx="4" fill="#7a3f22"/>
+  <circle cx="522" cy="556" r="24" fill="#5a8bcb"/>
+
+  <!-- neck -->
+  <rect x="330" y="275" width="40" height="50" rx="12" fill="#5a8bcb"/>
+
+  <!-- jata bun -->
+  <ellipse cx="350" cy="95" rx="58" ry="62" fill="#3a2416"/>
+  <path d="M310 70 Q350 40 390 70 M300 100 Q350 75 400 100 M305 125 Q350 105 395 125" stroke="#5a3a22" stroke-width="6" fill="none"/>
+  <!-- crescent moon -->
+  <path d="M296 70 A34 34 0 1 0 318 128 A26 26 0 1 1 296 70 Z" fill="#f6f2dc"/>
+  <!-- rudraksha band -->
+  <path d="M290 140 Q350 125 410 140" stroke="#7a3f22" stroke-width="10" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>
+
+  <!-- head -->
+  <ellipse cx="350" cy="215" rx="88" ry="95" fill="url(#s-skin)"/>
+  <!-- hair fringe -->
+  <path d="M262 200 Q262 130 350 128 Q438 130 438 200 Q420 160 350 158 Q280 160 262 200 Z" fill="#3a2416"/>
+  <!-- earrings -->
+  <circle cx="262" cy="245" r="14" fill="none" stroke="url(#s-gold)" stroke-width="6"/>
+  <circle cx="438" cy="245" r="14" fill="none" stroke="url(#s-gold)" stroke-width="6"/>
+
+  <!-- tripundra + third eye -->
+  <path d="M308 172 L392 172 M304 182 L396 182 M308 192 L392 192" stroke="#f5f1e8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M350 168 Q358 182 350 196 Q342 182 350 168 Z" fill="#d7263d"/>
+
+  <!-- eyebrows (calm) -->
+  <path d="M296 205 Q316 198 334 204" stroke="#2a1a10" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M366 204 Q384 198 404 205" stroke="#2a1a10" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <!-- eyes: half-closed, meditative -->
+  <g id="eyes-open">
+    <path d="M298 226 Q316 214 334 226 Q316 236 298 226 Z" fill="#fff"/>
+    <path d="M366 226 Q384 214 402 226 Q384 236 366 226 Z" fill="#fff"/>
+    <circle cx="317" cy="227" r="7" fill="#2a1a10"/>
+    <circle cx="385" cy="227" r="7" fill="#2a1a10"/>
+    <path d="M296 224 Q316 212 336 224" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M364 224 Q384 212 404 224" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M298 228 Q316 238 334 228" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M366 228 Q384 238 402 228" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <path d="M350 238 Q344 258 352 262" stroke="#3f6ea8" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <g id="mouth-open">
+    <ellipse cx="350" cy="282" rx="16" ry="10" fill="#5a1f2a"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M330 280 Q350 292 370 280" stroke="#2a3f6a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

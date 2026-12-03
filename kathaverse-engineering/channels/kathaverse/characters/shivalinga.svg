@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <!-- A Shivalinga on its base, with three lines of vibhuti, a flower garland and a lamp glow. -->
+
+  <ellipse cx="300" cy="480" rx="260" ry="16" fill="#000" opacity="0.15"/>
+  <path d="M60 330 Q60 290 300 290 Q540 290 540 330 L540 380 Q540 420 300 420 Q60 420 60 380 Z" fill="#4a4a52"/>
+  <path d="M540 340 L600 350 L600 380 L540 380 Z" fill="#4a4a52"/>
+  <rect x="120" y="420" width="360" height="50" fill="#3a3a42"/>
+  <path d="M200 300 L200 140 Q200 40 300 40 Q400 40 400 140 L400 300 Z" fill="#2f2f36"/>
+  <g stroke="#f5f0e6" stroke-width="10" stroke-linecap="round"><path d="M222 130 L378 130"/><path d="M220 155 L380 155"/><path d="M222 180 L378 180"/></g>
+  <circle cx="300" cy="155" r="10" fill="#d7263d"/>
+  <path d="M206 230 Q300 300 394 230" stroke="#f08a24" stroke-width="16" stroke-dasharray="3 14" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Illustration inspired by Vyas Gufa in Mana: a small cave shrine under a layered rock overhang, saffron flags, mountains. Not a photo. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5aa2ea"/>
+      <stop offset="100%" stop-color="#e2f1ff"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9a8f84"/>
+      <stop offset="100%" stop-color="#6e655c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <path d="M0 520 L260 300 L460 440 L700 260 L940 470 L1920 380 L1920 700 L0 700 Z" fill="#9fb3d8"/>
+  <path d="M260 300 L320 360 L285 368 L260 340 L232 362 Z M700 260 L770 340 L730 348 L700 310 L670 336 Z" fill="#fff"/>
+  <!-- big layered rock (looks like stacked pages) -->
+  <path d="M620 760 Q560 520 760 360 Q960 240 1220 300 Q1460 360 1500 560 Q1520 700 1460 780 Z" fill="url(#rock)"/>
+  <g stroke="#5a524a" stroke-width="7" fill="none" opacity="0.7">
+    <path d="M700 420 Q960 330 1400 420"/><path d="M660 480 Q960 400 1450 480"/><path d="M640 540 Q960 470 1480 545"/><path d="M630 600 Q960 540 1490 610"/>
+  </g>
+  <!-- cave mouth -->
+  <path d="M820 780 Q820 620 960 600 Q1100 620 1100 780 Z" fill="#2e241c"/>
+  <!-- small shrine front -->
+  <rect x="840" y="700" width="240" height="80" fill="#f4e3c3"/>
+  <rect x="840" y="700" width="240" height="16" fill="#ff8c1a"/>
+  <rect x="930" y="725" width="60" height="55" rx="28" fill="#5a3a28"/>
+  <circle cx="960" cy="752" r="10" fill="#ffd34d"/>
+  <!-- name board -->
+  <rect x="1150" y="690" width="230" height="64" rx="8" fill="#fff8e6" stroke="#c0392b" stroke-width="5"/>
+  <text x="1265" y="733" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#8e1a2a">Vyas Gufa</text>
+  <!-- saffron flags -->
+  <g><path d="M760 520 L760 420" stroke="#7a4520" stroke-width="5"/><path d="M760 420 L815 437 L760 454 Z" fill="#ff8c1a"/>
+     <path d="M1420 560 L1420 460" stroke="#7a4520" stroke-width="5"/><path d="M1420 460 L1475 477 L1420 494 Z" fill="#ff8c1a"/></g>
+  <!-- steps and ground -->
+  <path d="M0 780 L1920 780 L1920 1080 L0 1080 Z" fill="#b5a68e"/>
+  <g fill="#cdbfa6"><rect x="860" y="780" width="200" height="30"/><rect x="840" y="810" width="240" height="30"/><rect x="820" y="840" width="280" height="30"/></g>
+  <path d="M0 900 Q960 860 1920 900 L1920 1080 L0 1080 Z" fill="#9c8f78"/>
+  <!-- the river below, far right -->
+  <path d="M1600 1080 Q1680 960 1920 920 L1920 1080 Z" fill="#3a9ad0"/>
+  <g stroke="#e8f7ff" stroke-width="4" fill="none"><path d="M1720 1030 q18 -12 36 0"/><path d="M1820 970 q18 -12 36 0"/></g>
+</svg>

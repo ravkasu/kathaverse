@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <!-- Baby Hanuman (Bal Hanuman): cheerful, chubby, with a curly tail and gold ornaments. -->
+  <defs>
+    <linearGradient id="bh-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e08a3a"/>
+      <stop offset="100%" stop-color="#c46a22"/>
+    </linearGradient>
+    <linearGradient id="bh-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="676" rx="150" ry="16" fill="#000" opacity="0.15"/>
+  <!-- curly tail -->
+  <path d="M390 560 Q520 560 520 450 Q520 370 450 380 Q410 390 430 430" stroke="url(#bh-fur)" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <circle cx="432" cy="432" r="16" fill="#c46a22"/>
+  <!-- legs -->
+  <ellipse cx="245" cy="620" rx="50" ry="56" fill="url(#bh-fur)"/>
+  <ellipse cx="355" cy="620" rx="50" ry="56" fill="url(#bh-fur)"/>
+  <ellipse cx="240" cy="662" rx="42" ry="16" fill="#f2c08a"/>
+  <ellipse cx="360" cy="662" rx="42" ry="16" fill="#f2c08a"/>
+  <path d="M205 646 L280 646 M320 646 L395 646" stroke="url(#bh-gold)" stroke-width="8" stroke-linecap="round"/>
+  <!-- body with red langot -->
+  <ellipse cx="300" cy="520" rx="120" ry="110" fill="url(#bh-fur)"/>
+  <ellipse cx="300" cy="530" rx="80" ry="80" fill="#f2c08a"/>
+  <path d="M200 570 Q300 610 400 570 L392 610 Q300 650 208 610 Z" fill="#d7263d"/>
+  <path d="M200 570 Q300 610 400 570" stroke="url(#bh-gold)" stroke-width="7" fill="none"/>
+  <!-- necklace -->
+  <path d="M220 440 Q300 490 380 440" stroke="url(#bh-gold)" stroke-width="8" fill="none"/>
+  <circle cx="300" cy="474" r="10" fill="#d7263d" stroke="#ffd447" stroke-width="3"/>
+  <!-- arms reaching up -->
+  <path d="M200 470 Q140 420 150 350" stroke="url(#bh-fur)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <path d="M400 470 Q460 420 450 350" stroke="url(#bh-fur)" stroke-width="40" stroke-linecap="round" fill="none"/>
+  <circle cx="150" cy="335" r="26" fill="#f2c08a"/>
+  <circle cx="450" cy="335" r="26" fill="#f2c08a"/>
+  <rect x="134" y="360" width="32" height="9" rx="4" fill="url(#bh-gold)"/>
+  <rect x="434" y="360" width="32" height="9" rx="4" fill="url(#bh-gold)"/>
+  <!-- head -->
+  <ellipse cx="190" cy="250" rx="34" ry="40" fill="url(#bh-fur)"/>
+  <ellipse cx="410" cy="250" rx="34" ry="40" fill="url(#bh-fur)"/>
+  <ellipse cx="194" cy="252" rx="18" ry="24" fill="#f2c08a"/>
+  <ellipse cx="406" cy="252" rx="18" ry="24" fill="#f2c08a"/>
+  <circle cx="300" cy="250" rx="0" r="125" fill="url(#bh-fur)"/>
+  <!-- face -->
+  <path d="M215 240 Q220 180 300 178 Q380 180 385 240 Q392 330 300 352 Q208 330 215 240 Z" fill="#f2c08a"/>
+  <!-- muzzle (the famous strong jaw) -->
+  <ellipse cx="300" cy="300" rx="70" ry="50" fill="#f7d3a6"/>
+  <!-- hair tuft + little crown -->
+  <path d="M280 128 Q300 100 320 128 Q310 118 300 126 Q290 118 280 128 Z" fill="#c46a22"/>
+  <path d="M250 150 Q300 130 350 150 L342 128 Q300 114 258 128 Z" fill="url(#bh-gold)"/>
+  <circle cx="300" cy="140" r="7" fill="#d7263d"/>
+  <!-- tilak -->
+  <path d="M294 186 L306 186 L304 214 L296 214 Z" fill="#ff8c1a"/>
+  <!-- eyebrows -->
+  <path d="M245 212 Q262 202 280 210" stroke="#8a4a1a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M320 210 Q338 202 355 212" stroke="#8a4a1a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="262" cy="240" rx="18" ry="22" fill="#fff"/><ellipse cx="338" cy="240" rx="18" ry="22" fill="#fff"/>
+    <circle cx="265" cy="244" r="12" fill="#3a2416"/><circle cx="341" cy="244" r="12" fill="#3a2416"/>
+    <circle cx="270" cy="238" r="4.5" fill="#fff"/><circle cx="346" cy="238" r="4.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M244 244 Q262 254 280 244" stroke="#3a2416" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M320 244 Q338 254 356 244" stroke="#3a2416" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="300" cy="278" rx="12" ry="8" fill="#8a4a1a"/>
+  <ellipse cx="236" cy="288" rx="14" ry="8" fill="#e8786a" opacity="0.4"/>
+  <ellipse cx="364" cy="288" rx="14" ry="8" fill="#e8786a" opacity="0.4"/>
+  <g id="mouth-open">
+    <path d="M264 304 Q300 346 336 304 Q300 314 264 304 Z" fill="#6b1f1f"/>
+    <ellipse cx="300" cy="326" rx="14" ry="7" fill="#e0606b"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M266 306 Q300 330 334 306" stroke="#6b1f1f" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

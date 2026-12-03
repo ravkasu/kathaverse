@@ -1,0 +1,23 @@
+Kathaverse Publisher - Terms of Service
+Last updated: 26 November 2026
+
+1. What it is
+Kathaverse Publisher is a private, internal software tool owned and used only by Ravindra Kasukurthi to publish his own original videos to his own YouTube channels, Kathaverse Studio TV (https://www.youtube.com/@Kathaversetvstudio) and Itscrazyworldtour. It is not offered, sold or distributed to anyone else.
+
+2. YouTube Terms
+The tool uses YouTube API Services. Use of the tool is subject to the YouTube Terms of Service (https://www.youtube.com/t/terms), the YouTube API Services Terms of Service (https://developers.google.com/youtube/terms/api-services-terms-of-service) and the Google Privacy Policy (https://policies.google.com/privacy).
+
+3. Allowed use
+- Upload only videos the owner created and has watched and approved.
+- Upload as private with a scheduled publish time; set episode thumbnails.
+- Read statistics for the owner's own channels only.
+- No scraping, no access to other people's channels or data, no automated engagement (likes, comments, subscriptions).
+
+4. Data
+No personal data of viewers or third parties is collected. OAuth tokens and reports stay on the owner's computer. See the Privacy Policy.
+
+5. Changes
+If the use of YouTube API Services changes, the owner will update these terms and notify YouTube as required by the Developer Policies.
+
+6. Contact
+trendyrocks23@gmail.com

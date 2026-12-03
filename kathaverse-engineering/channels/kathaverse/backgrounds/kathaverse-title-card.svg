@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#2b2f7a"/>
+      <stop offset="100%" stop-color="#0b0d2e"/>
+    </radialGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#ff6a3d"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="50%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#fff6c2"/>
+      <stop offset="60%" stop-color="#ffd34d"/>
+      <stop offset="100%" stop-color="#ff8c1a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd34d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd34d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g fill="#ffe9a8">
+    <circle cx="200" cy="150" r="4"/><circle cx="420" cy="320" r="3"/><circle cx="640" cy="120" r="5"/>
+    <circle cx="1300" cy="140" r="4"/><circle cx="1550" cy="280" r="3"/><circle cx="1760" cy="130" r="5"/>
+    <circle cx="300" cy="820" r="3"/><circle cx="1650" cy="850" r="4"/><circle cx="1100" cy="70" r="3"/>
+    <circle cx="160" cy="560" r="3"/><circle cx="1800" cy="600" r="3"/>
+  </g>
+  <circle cx="960" cy="250" r="230" fill="url(#glow)"/>
+  <g transform="translate(870 120) scale(0.45)">
+    <path d="M200 0 C245 70 255 110 200 170 C145 110 155 70 200 0 Z" fill="url(#flame)"/>
+    <g fill="url(#petal)" stroke="#ffe0b0" stroke-width="4">
+      <path d="M200 190 C240 240 240 310 200 350 C160 310 160 240 200 190 Z"/>
+      <path d="M200 350 C150 330 110 280 100 220 C150 230 190 280 200 350 Z"/>
+      <path d="M200 350 C250 330 290 280 300 220 C250 230 210 280 200 350 Z"/>
+      <path d="M200 350 C130 355 70 320 35 270 C100 265 160 300 200 350 Z"/>
+      <path d="M200 350 C270 355 330 320 365 270 C300 265 240 300 200 350 Z"/>
+    </g>
+  </g>
+</svg>

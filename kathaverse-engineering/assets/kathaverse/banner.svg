@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0f33"/>
+      <stop offset="65%" stop-color="#2b2f7a"/>
+      <stop offset="100%" stop-color="#ff8c4a"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="100%" stop-color="#ff6a3d"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="50%" cy="70%" r="60%">
+      <stop offset="0%" stop-color="#fff6c2"/>
+      <stop offset="60%" stop-color="#ffd34d"/>
+      <stop offset="100%" stop-color="#ff8c1a"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="100%" stop-color="#ffd98a"/>
+    </radialGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#ffe9a8">
+    <circle cx="300" cy="200" r="5"/><circle cx="520" cy="340" r="4"/><circle cx="760" cy="150" r="6"/>
+    <circle cx="1000" cy="260" r="3"/><circle cx="1600" cy="180" r="5"/><circle cx="1850" cy="300" r="4"/>
+    <circle cx="2100" cy="140" r="6"/><circle cx="2300" cy="380" r="4"/><circle cx="1350" cy="120" r="3"/>
+    <circle cx="420" cy="480" r="3"/><circle cx="2180" cy="520" r="3"/>
+  </g>
+  <circle cx="2050" cy="430" r="110" fill="url(#moon)" opacity="0.9"/>
+  <!-- temple silhouettes -->
+  <g fill="#120f2e" opacity="0.9">
+    <path d="M0 1440 L0 1120 L180 1120 L230 980 L260 900 L290 980 L340 1120 L520 1120 L560 1040 L600 1120 L700 1120 L700 1440 Z"/>
+    <path d="M1860 1440 L1860 1110 L1980 1110 L2030 1000 L2070 870 L2110 1000 L2160 1110 L2300 1110 L2340 1030 L2380 1110 L2560 1110 L2560 1440 Z"/>
+  </g>
+  <!-- water band -->
+  <rect y="1300" width="2560" height="140" fill="#0d0f33" opacity="0.6"/>
+  <!-- safe area content (centre 1546x423) -->
+  <g transform="translate(1100 330) scale(0.45)">
+    <path d="M400 190 C445 260 455 300 400 360 C345 300 355 260 400 190 Z" fill="url(#flame)"/>
+    <g fill="url(#petal)" stroke="#ffe0b0" stroke-width="4">
+      <path d="M400 380 C440 430 440 500 400 540 C360 500 360 430 400 380 Z"/>
+      <path d="M400 540 C350 520 310 470 300 410 C350 420 390 470 400 540 Z"/>
+      <path d="M400 540 C450 520 490 470 500 410 C450 420 410 470 400 540 Z"/>
+      <path d="M400 540 C330 545 270 510 235 460 C300 455 360 490 400 540 Z"/>
+      <path d="M400 540 C470 545 530 510 565 460 C500 455 440 490 400 540 Z"/>
+    </g>
+  </g>
+  <text x="1280" y="720" text-anchor="middle" font-family="Georgia, serif" font-size="150" font-weight="bold" fill="#ffd34d" letter-spacing="8">KATHAVERSE</text>
+  <text x="1280" y="810" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#ffe9c9" letter-spacing="3">Animated stories of gods, temples &amp; legends</text>
+  <text x="1280" y="880" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="#ffb347" letter-spacing="6">NEW EPISODE EVERY WEEK</text>
+</svg>

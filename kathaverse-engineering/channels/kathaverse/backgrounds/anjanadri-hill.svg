@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Illustration inspired by Anjanadri hill near Hampi: a boulder hill with a small white temple on top and zig-zag steps. Not a photo. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6fb4f0"/>
+      <stop offset="100%" stop-color="#f2e6c8"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4a070"/>
+      <stop offset="100%" stop-color="#9c6a44"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="160" rx="150" ry="38"/><ellipse cx="1600" cy="200" rx="170" ry="42"/></g>
+  <!-- boulder hill -->
+  <path d="M420 1080 Q560 520 960 380 Q1360 520 1500 1080 Z" fill="url(#rock)"/>
+  <g fill="#b9845a">
+    <ellipse cx="700" cy="760" rx="120" ry="80"/><ellipse cx="1200" cy="720" rx="130" ry="90"/><ellipse cx="840" cy="560" rx="90" ry="60"/>
+    <ellipse cx="1080" cy="520" rx="80" ry="55"/><ellipse cx="1330" cy="900" rx="120" ry="80"/><ellipse cx="600" cy="940" rx="120" ry="80"/>
+  </g>
+  <!-- zig-zag white steps -->
+  <path d="M960 1080 L760 960 L1160 840 L780 720 L1120 600 L900 500 L960 430" stroke="#fffaf0" stroke-width="26" fill="none" stroke-linejoin="round"/>
+  <path d="M960 1080 L760 960 L1160 840 L780 720 L1120 600 L900 500 L960 430" stroke="#d8cdb8" stroke-width="26" stroke-dasharray="3 12" fill="none"/>
+  <!-- white temple with orange flag -->
+  <rect x="890" y="330" width="140" height="100" fill="#ffffff" stroke="#e0d6c0" stroke-width="3"/>
+  <path d="M900 330 L960 250 L1020 330 Z" fill="#ffffff" stroke="#e0d6c0" stroke-width="3"/>
+  <rect x="940" y="370" width="40" height="60" rx="18" fill="#c0392b"/>
+  <path d="M960 250 L960 190" stroke="#7a4520" stroke-width="5"/><path d="M960 190 L1010 206 L960 222 Z" fill="#ff8c1a"/>
+  <!-- foreground fields -->
+  <path d="M0 960 Q960 920 1920 960 L1920 1080 L0 1080 Z" fill="#8aa050"/>
+  <g fill="#3f8a3a"><path d="M150 960 Q170 880 190 860 Q180 900 200 960 Z"/><path d="M1750 960 Q1770 880 1790 860 Q1780 900 1800 960 Z"/></g>
+</svg>

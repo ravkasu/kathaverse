@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- The southern shore of India at Rameswaram, the sea stretching towards Lanka. -->
+  <defs>
+    <linearGradient id="rs-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6fb4ea"/><stop offset="100%" stop-color="#ffe9c8"/></linearGradient>
+    <linearGradient id="rs-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2f8fc4"/><stop offset="100%" stop-color="#5fc2d8"/></linearGradient>
+    <linearGradient id="rs-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f3dcaa"/><stop offset="100%" stop-color="#e2c084"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#rs-sky)"/>
+  <circle cx="1500" cy="250" r="70" fill="#fff4c4" opacity="0.9"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="380" cy="170" rx="180" ry="36"/><ellipse cx="1100" cy="130" rx="160" ry="30"/></g>
+  <!-- far Lanka on the horizon -->
+  <path d="M1380 540 Q1500 500 1640 520 Q1760 506 1920 530 L1920 560 L1380 560 Z" fill="#7aa6a0" opacity="0.6"/>
+  <rect y="540" width="1920" height="200" fill="url(#rs-sea)"/>
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.6"><path d="M200 600 L300 600"/><path d="M700 640 L820 640"/><path d="M1200 590 L1290 590"/><path d="M1500 660 L1640 660"/><path d="M400 700 L520 700"/></g>
+  <path d="M0 720 Q480 690 960 716 Q1440 740 1920 708 L1920 1080 L0 1080 Z" fill="url(#rs-sand)"/>
+  <path d="M0 720 Q480 690 960 716 Q1440 740 1920 708" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.8"/>
+  <!-- palms -->
+  <g>
+    <path d="M140 1000 Q170 820 120 640" stroke="#8a5a2a" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <g fill="#3f8a45"><path d="M120 640 Q40 600 -20 650 Q60 630 120 650 Z"/><path d="M120 640 Q200 580 280 620 Q200 620 124 652 Z"/><path d="M120 640 Q100 560 40 540 Q110 590 116 650 Z"/><path d="M120 640 Q190 660 230 730 Q170 680 120 652 Z"/></g>
+    <path d="M1800 1000 Q1770 840 1820 680" stroke="#8a5a2a" stroke-width="24" fill="none" stroke-linecap="round"/>
+    <g fill="#3f8a45"><path d="M1820 680 Q1740 640 1680 690 Q1760 670 1820 690 Z"/><path d="M1820 680 Q1900 630 1960 660 Q1900 660 1824 692 Z"/><path d="M1820 680 Q1800 600 1740 590 Q1810 630 1816 690 Z"/></g>
+  </g>
+  <!-- piles of stones the vanaras gathered -->
+  <g fill="#9aa3ad"><ellipse cx="420" cy="880" rx="60" ry="30"/><ellipse cx="480" cy="850" rx="50" ry="26"/><ellipse cx="1420" cy="900" rx="64" ry="30"/><ellipse cx="1480" cy="870" rx="44" ry="22"/></g>
+</svg>

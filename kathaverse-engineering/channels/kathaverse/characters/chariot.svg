@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="1600" height="800">
+  <!-- Arjuna's golden chariot with four white horses and the Hanuman flag (Kapidhvaja). -->
+  <defs>
+    <linearGradient id="ch-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#c98a14"/></linearGradient>
+    <linearGradient id="ch-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b8642a"/><stop offset="100%" stop-color="#7a3d14"/></linearGradient>
+    <linearGradient id="ch-horse" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#dfe4ee"/></linearGradient>
+    <g id="horse">
+      <!-- legs -->
+      <g stroke="#cfd6e2" stroke-width="22" stroke-linecap="round">
+        <path d="M40 120 L30 250"/><path d="M80 125 L96 250"/><path d="M210 120 L200 250"/><path d="M250 118 L268 248"/>
+      </g>
+      <g fill="#5a3a22"><rect x="18" y="244" width="26" height="14" rx="4"/><rect x="86" y="244" width="26" height="14" rx="4"/><rect x="188" y="244" width="26" height="14" rx="4"/><rect x="258" y="242" width="26" height="14" rx="4"/></g>
+      <!-- tail -->
+      <path d="M20 70 Q-30 110 -10 190 Q10 130 30 90 Z" fill="#e9e2d0"/>
+      <!-- body -->
+      <ellipse cx="145" cy="90" rx="135" ry="62" fill="url(#ch-horse)" stroke="#c9d0dc" stroke-width="3"/>
+      <!-- neck and head -->
+      <path d="M230 70 Q270 -10 300 -40 L340 -20 Q300 40 280 110 Z" fill="url(#ch-horse)"/>
+      <path d="M296 -48 Q350 -60 380 -10 Q384 10 362 14 L320 0 Z" fill="url(#ch-horse)" stroke="#c9d0dc" stroke-width="3"/>
+      <circle cx="334" cy="-30" r="6" fill="#1d1410"/>
+      <path d="M300 -60 L310 -84 L318 -56 Z" fill="#f4f4f4"/>
+      <!-- mane -->
+      <path d="M292 -46 Q260 0 236 70 Q250 20 270 -10 Q262 30 250 62 Q280 0 300 -40 Z" fill="#e9e2d0"/>
+      <!-- plume, bridle, saddle cloth -->
+      <path d="M306 -60 Q296 -110 316 -130 Q326 -100 316 -60 Z" fill="#d7263d"/>
+      <path d="M300 -40 L372 -8 M318 -46 L340 6" stroke="url(#ch-gold)" stroke-width="7"/>
+      <path d="M100 40 Q150 30 200 40 L206 110 Q150 124 94 110 Z" fill="#d7263d"/>
+      <path d="M94 104 Q150 118 206 104" stroke="url(#ch-gold)" stroke-width="8" fill="none"/>
+    </g>
+  </defs>
+  <ellipse cx="800" cy="770" rx="760" ry="22" fill="#000" opacity="0.15"/>
+  <!-- flag pole with the Hanuman flag -->
+  <rect x="150" y="40" width="14" height="420" fill="url(#ch-gold)"/>
+  <path d="M164 46 L330 76 L164 150 Z" fill="#ff8c1a"/>
+  <circle cx="220" cy="96" r="24" fill="#b5651d"/><ellipse cx="220" cy="104" rx="15" ry="11" fill="#f2c79a"/>
+  <circle cx="212" cy="92" r="3.5" fill="#1d1410"/><circle cx="228" cy="92" r="3.5" fill="#1d1410"/>
+  <circle cx="157" cy="36" r="12" fill="url(#ch-gold)"/>
+  <!-- horses (back pair first, then front pair) -->
+  <use href="#horse" transform="translate(1000 420) scale(0.92)" opacity="0.92"/>
+  <use href="#horse" transform="translate(1180 410) scale(0.92)" opacity="0.92"/>
+  <use href="#horse" transform="translate(940 460)"/>
+  <use href="#horse" transform="translate(1130 452)"/>
+  <!-- yoke pole -->
+  <path d="M760 600 L1120 520" stroke="url(#ch-wood)" stroke-width="18" stroke-linecap="round"/>
+  <!-- reins from the driver's hand -->
+  <g stroke="#8a4a22" stroke-width="5" fill="none"><path d="M720 400 Q1000 440 1440 420"/><path d="M720 404 Q1000 470 1300 440"/></g>
+  <!-- chariot body: front panel covers the riders' legs -->
+  <path d="M120 430 L820 430 Q850 520 800 640 L150 640 Q110 540 120 430 Z" fill="url(#ch-gold)" stroke="#a8700e" stroke-width="6"/>
+  <path d="M150 470 L790 470" stroke="#a8700e" stroke-width="5"/>
+  <g fill="#d7263d"><circle cx="230" cy="550" r="16"/><circle cx="370" cy="550" r="16"/><circle cx="510" cy="550" r="16"/><circle cx="650" cy="550" r="16"/></g>
+  <g fill="none" stroke="#a8700e" stroke-width="5"><path d="M190 600 Q230 520 270 600"/><path d="M330 600 Q370 520 410 600"/><path d="M470 600 Q510 520 550 600"/><path d="M610 600 Q650 520 690 600"/></g>
+  <rect x="110" y="418" width="720" height="22" rx="10" fill="url(#ch-gold)" stroke="#a8700e" stroke-width="4"/>
+  <!-- wheel -->
+  <circle cx="420" cy="650" r="125" fill="none" stroke="url(#ch-wood)" stroke-width="26"/>
+  <circle cx="420" cy="650" r="125" fill="none" stroke="url(#ch-gold)" stroke-width="7"/>
+  <g stroke="url(#ch-wood)" stroke-width="11">
+    <path d="M420 525 L420 775"/><path d="M295 650 L545 650"/><path d="M332 562 L508 738"/><path d="M332 738 L508 562"/>
+  </g>
+  <circle cx="420" cy="650" r="30" fill="url(#ch-gold)" stroke="#a8700e" stroke-width="5"/>
+</svg>

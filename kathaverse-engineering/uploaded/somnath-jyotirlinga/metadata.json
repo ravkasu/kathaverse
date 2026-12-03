@@ -1,0 +1,45 @@
+{
+  "script_id": "somnath-jyotirlinga",
+  "format": "short",
+  "title": "Somnath Jyotirlinga 🔱 The Temple Rebuilt Again and Again | Gujarat #Shorts",
+  "description": "Somnath, on the Arabian Sea shore at Prabhas Patan in Gujarat, is traditionally counted as the first of the 12 Jyotirlingas. It was attacked and destroyed many times over the centuries and rebuilt each time; the present temple was completed in 1951. In its courtyard stands the Baan Stambh (arrow pillar), whose inscription says there is no land in a straight line between Somnath and the South Pole. Nearest railway station: Veraval.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #Somnath #HarHarMahadev #Gujarat #Shorts\n\nCredits:\n• Photo: YAKSH75, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Somnath_Temple_Jyotirlinga.jpg)\n• Photo: Prime Minister's Office, GODL-India, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Shree_Somnath_Temple.jpg)\n• Photo: Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_01,_Prabhas_Patan_Gujarat.jpg)\n• Photo: Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_02,_Prabhas_Patan_Gujarat.jpg)\n• Music: Shiva Invocation II by inhaleexhalestudio (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)",
+  "tags": [
+    "somnath",
+    "somnath temple",
+    "somnath jyotirlinga",
+    "gujarat temple",
+    "prabhas patan",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "duration": 32.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "music": {
+    "path": "/Users/ravindrakasukurthi/Desktop/freelances/youtube-automation-ch1/assets/music/inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "file": "inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
+    "title": "Shiva Invocation II",
+    "artist": "inhaleexhalestudio",
+    "source": "https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/",
+    "license": "Pixabay Content License (not Content ID registered, checked 2026-11-24)"
+  },
+  "built_at": "2026-11-24T16:04:46+00:00",
+  "warnings": [
+    "No footage provider key set (PEXELS_API_KEY / PIXABAY_API_KEY in .env)",
+    "section 'visit': no visual found for ['arabian sea waves', 'sea waves sunset india', 'ocean waves', 'diya lamp', 'aarti india', 'temple bells india', 'shiva lingam', 'incense temple', 'oil lamp']",
+    "section 'close': no visual found for ['arabian sea waves', 'sea waves sunset india', 'ocean waves', 'diya lamp', 'aarti india', 'temple bells india', 'shiva lingam', 'incense temple', 'oil lamp']",
+    "section 'visit': no visual left, reused a real photo from this video",
+    "section 'close': no visual left, reused a real photo from this video"
+  ],
+  "checks": []
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- A Himalayan village near Badrinath: slate-roof stone houses, snowy peaks, a rushing blue river. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5aa2ea"/>
+      <stop offset="100%" stop-color="#d8ecff"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4fb3d9"/>
+      <stop offset="100%" stop-color="#2a86c0"/>
+    </linearGradient>
+    <linearGradient id="slope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fae6a"/>
+      <stop offset="100%" stop-color="#6a8a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="300" cy="140" rx="150" ry="38"/><ellipse cx="380" cy="115" rx="80" ry="40"/><ellipse cx="1500" cy="170" rx="160" ry="40"/></g>
+  <!-- big snowy peaks -->
+  <path d="M0 560 L240 260 L420 420 L640 180 L860 440 L1040 300 L1260 470 L1460 220 L1700 430 L1920 300 L1920 700 L0 700 Z" fill="#8ea4cf"/>
+  <path d="M240 260 L300 330 L262 340 L240 310 L210 335 Z M640 180 L720 280 L670 290 L640 250 L600 285 Z M1460 220 L1530 310 L1490 318 L1460 280 L1430 305 Z M1040 300 L1090 360 L1060 365 L1040 340 L1020 358 Z" fill="#fff"/>
+  <!-- green slopes -->
+  <path d="M0 640 Q400 560 800 640 Q1200 720 1920 600 L1920 1080 L0 1080 Z" fill="url(#slope)"/>
+  <!-- stone houses with slate roofs (left) -->
+  <g>
+    <rect x="120" y="600" width="170" height="110" fill="#b8ad9c"/><path d="M100 610 L205 540 L310 610 Z" fill="#5f6472"/>
+    <rect x="185" y="645" width="40" height="65" fill="#6b4a32"/><rect x="135" y="630" width="30" height="28" fill="#3e4a5a"/>
+    <rect x="330" y="630" width="150" height="100" fill="#c4b9a6"/><path d="M312 640 L405 578 L498 640 Z" fill="#555a68"/>
+    <rect x="390" y="670" width="36" height="60" fill="#6b4a32"/>
+    <g stroke="#8a8070" stroke-width="3"><path d="M120 640 L290 640 M120 675 L290 675 M330 665 L480 665 M330 700 L480 700"/></g>
+  </g>
+  <!-- prayer flags -->
+  <path d="M290 560 Q400 600 520 570" stroke="#7a5a3a" stroke-width="3" fill="none"/>
+  <g><path d="M320 575 l18 0 l-4 24 l-14 0 z" fill="#d7263d"/><path d="M360 586 l18 0 l-4 24 l-14 0 z" fill="#ffd34d"/><path d="M400 592 l18 0 l-4 24 l-14 0 z" fill="#2e8b57"/><path d="M440 590 l18 0 l-4 24 l-14 0 z" fill="#1f5fbf"/><path d="M480 582 l18 0 l-4 24 l-14 0 z" fill="#fff"/></g>
+  <!-- river with a stone bridge (right) -->
+  <path d="M1250 1080 Q1300 860 1420 760 Q1520 680 1700 660 L1920 650 L1920 760 Q1700 760 1600 820 Q1480 900 1460 1080 Z" fill="url(#river)"/>
+  <g stroke="#e8f7ff" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M1340 960 q20 -14 40 0"/><path d="M1420 860 q20 -14 40 0"/><path d="M1560 760 q20 -14 40 0"/><path d="M1720 700 q20 -14 40 0"/><path d="M1380 1040 q20 -14 40 0"/>
+  </g>
+  <path d="M1480 740 L1640 700 L1660 730 L1500 772 Z" fill="#8a8f9e"/>
+  <!-- path / ground where characters stand -->
+  <path d="M0 860 Q600 820 1250 880 L1300 1080 L0 1080 Z" fill="#9c8a6a" opacity="0.55"/>
+  <g fill="#7f8592"><ellipse cx="900" cy="980" rx="60" ry="20"/><ellipse cx="1100" cy="940" rx="40" ry="14"/><ellipse cx="300" cy="1000" rx="50" ry="16"/></g>
+</svg>

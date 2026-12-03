@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Illustration inspired by Sabarimala: a forest hill with a golden-roofed shrine and 18 golden steps. Not a photo. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b2f7a"/>
+      <stop offset="55%" stop-color="#b05a8a"/>
+      <stop offset="100%" stop-color="#ffb26b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe680"/>
+      <stop offset="100%" stop-color="#e0a020"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffd34d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <g fill="#fff6d0"><circle cx="200" cy="120" r="3"/><circle cx="420" cy="80" r="2"/><circle cx="1500" cy="110" r="3"/><circle cx="1720" cy="70" r="2"/><circle cx="1600" cy="200" r="4"/></g>
+  <!-- distant ranges -->
+  <path d="M0 620 Q300 480 600 560 Q900 460 1200 560 Q1500 470 1920 560 L1920 800 L0 800 Z" fill="#4a3a6a"/>
+  <!-- forested hill -->
+  <path d="M260 1080 Q520 520 960 440 Q1400 520 1660 1080 Z" fill="#2f5a35"/>
+  <g fill="#244a2a"><ellipse cx="560" cy="760" rx="90" ry="70"/><ellipse cx="760" cy="640" rx="80" ry="60"/><ellipse cx="1220" cy="700" rx="90" ry="70"/><ellipse cx="1400" cy="860" rx="100" ry="80"/></g>
+  <!-- shrine glow -->
+  <circle cx="960" cy="400" r="260" fill="url(#glow)"/>
+  <!-- shrine -->
+  <rect x="860" y="380" width="200" height="110" fill="#f4e3c3"/>
+  <path d="M830 390 L960 300 L1090 390 Z" fill="url(#gold)"/>
+  <path d="M900 330 L960 280 L1020 330 Z" fill="url(#gold)"/>
+  <circle cx="960" cy="272" r="9" fill="#ffd94d"/>
+  <rect x="935" y="420" width="50" height="70" rx="20" fill="#5a3418"/>
+  <circle cx="960" cy="450" r="10" fill="#ffd447"/>
+  <!-- 18 golden steps -->
+  <g fill="url(#gold)" stroke="#b5791a" stroke-width="2">
+    <rect x="900" y="490" width="120" height="14"/><rect x="896" y="504" width="128" height="14"/><rect x="892" y="518" width="136" height="14"/>
+    <rect x="888" y="532" width="144" height="14"/><rect x="884" y="546" width="152" height="14"/><rect x="880" y="560" width="160" height="14"/>
+    <rect x="876" y="574" width="168" height="14"/><rect x="872" y="588" width="176" height="14"/><rect x="868" y="602" width="184" height="14"/>
+    <rect x="864" y="616" width="192" height="14"/><rect x="860" y="630" width="200" height="14"/><rect x="856" y="644" width="208" height="14"/>
+    <rect x="852" y="658" width="216" height="14"/><rect x="848" y="672" width="224" height="14"/><rect x="844" y="686" width="232" height="14"/>
+    <rect x="840" y="700" width="240" height="14"/><rect x="836" y="714" width="248" height="14"/><rect x="832" y="728" width="256" height="14"/>
+  </g>
+  <!-- flag -->
+  <path d="M1080 380 L1080 290" stroke="#7a4520" stroke-width="6"/><path d="M1080 290 L1136 308 L1080 326 Z" fill="#ff8c1a"/>
+  <!-- foreground path with small lamps -->
+  <path d="M0 960 Q960 900 1920 960 L1920 1080 L0 1080 Z" fill="#3a2f2a"/>
+  <g fill="#ffd34d"><circle cx="300" cy="960" r="6"/><circle cx="600" cy="940" r="6"/><circle cx="1320" cy="940" r="6"/><circle cx="1620" cy="960" r="6"/></g>
+</svg>

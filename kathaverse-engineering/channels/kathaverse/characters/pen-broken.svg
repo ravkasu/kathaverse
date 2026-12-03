@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- The reed pen snapped in two, with a little "snap" burst. -->
+  <g stroke="#ffd34d" stroke-width="6" stroke-linecap="round">
+    <path d="M150 40 L150 10"/><path d="M190 60 L215 35"/><path d="M110 60 L85 35"/><path d="M210 100 L245 95"/><path d="M90 100 L55 95"/>
+  </g>
+  <path d="M70 250 L140 160" stroke="#c9a15a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M70 250 L140 160" stroke="#e8c98f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M62 262 L58 280 L76 266 Z" fill="#3a2416"/>
+  <path d="M165 150 L240 70" stroke="#c9a15a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M165 150 L240 70" stroke="#e8c98f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M140 160 L148 150 L152 166 Z M165 150 L158 160 L172 158 Z" fill="#a8804f"/>
+</svg>

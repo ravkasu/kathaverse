@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!-- Vishvarupa: Krishna shows Arjuna his cosmic form, the whole universe inside him. Many arms, a halo of light. Drawn with respect. -->
+  <defs>
+    <radialGradient id="vr-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff6c8"/><stop offset="55%" stop-color="#ffd56a" stop-opacity="0.85"/><stop offset="100%" stop-color="#ff9d2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vr-cosmos" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b5fd0"/><stop offset="50%" stop-color="#2a2f8f"/><stop offset="100%" stop-color="#1b1756"/>
+    </linearGradient>
+    <linearGradient id="vr-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+    <linearGradient id="vr-yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd447"/><stop offset="100%" stop-color="#f0a800"/></linearGradient>
+  </defs>
+  <!-- halo with rays -->
+  <circle cx="500" cy="360" r="330" fill="url(#vr-halo)"/>
+  <g stroke="#ffe9a0" stroke-width="10" stroke-linecap="round" opacity="0.75">
+    <path d="M500 20 L500 70"/><path d="M500 650 L500 700"/><path d="M160 360 L210 360"/><path d="M790 360 L840 360"/>
+    <path d="M260 120 L295 155"/><path d="M740 120 L705 155"/><path d="M260 600 L295 565"/><path d="M740 600 L705 565"/>
+  </g>
+  <!-- legs and pitambar -->
+  <path d="M440 760 L430 960 L486 960 L494 760 Z" fill="url(#vr-cosmos)"/><path d="M560 760 L570 960 L514 960 L506 760 Z" fill="url(#vr-cosmos)"/>
+  <path d="M390 620 Q500 600 610 620 L632 800 Q500 826 368 800 Z" fill="url(#vr-yellow)"/>
+  <path d="M370 782 Q500 806 630 782 L632 802 Q500 828 368 802 Z" fill="#d7263d"/>
+  <!-- many arms: back pairs -->
+  <g stroke="url(#vr-cosmos)" stroke-width="40" stroke-linecap="round" fill="none">
+    <path d="M410 470 Q300 400 230 280"/><path d="M590 470 Q700 400 770 280"/>
+    <path d="M410 500 Q280 500 190 450"/><path d="M590 500 Q720 500 810 450"/>
+    <path d="M410 540 Q300 600 230 660"/><path d="M590 540 Q700 600 770 660"/>
+  </g>
+  <!-- what the hands hold: conch, discus, mace, lotus, and open palms -->
+  <g>
+    <circle cx="226" cy="270" r="24" fill="#3b5fd0"/>
+    <path d="M200 236 Q226 180 254 236 Q240 250 226 246 Q212 250 200 236 Z" fill="#fff8ea" stroke="#e7d8b8" stroke-width="3"/>
+    <circle cx="774" cy="270" r="24" fill="#3b5fd0"/>
+    <circle cx="774" cy="220" r="34" fill="none" stroke="url(#vr-gold)" stroke-width="10"/>
+    <g stroke="url(#vr-gold)" stroke-width="5"><path d="M774 186 L774 254"/><path d="M740 220 L808 220"/><path d="M750 196 L798 244"/><path d="M750 244 L798 196"/></g>
+    <circle cx="186" cy="450" r="24" fill="#3b5fd0"/>
+    <path d="M186 450 L150 360" stroke="url(#vr-gold)" stroke-width="12" stroke-linecap="round"/><circle cx="146" cy="346" r="24" fill="url(#vr-gold)"/>
+    <circle cx="814" cy="450" r="24" fill="#3b5fd0"/>
+    <g fill="#ff7aa8"><ellipse cx="814" cy="404" rx="12" ry="30"/><ellipse cx="796" cy="412" rx="11" ry="26" transform="rotate(-30 796 412)"/><ellipse cx="832" cy="412" rx="11" ry="26" transform="rotate(30 832 412)"/></g>
+    <circle cx="226" cy="668" r="24" fill="#3b5fd0"/><circle cx="774" cy="668" r="24" fill="#3b5fd0"/>
+  </g>
+  <!-- torso: the universe inside him -->
+  <path d="M410 440 Q500 412 590 440 L606 632 Q500 650 394 632 Z" fill="url(#vr-cosmos)"/>
+  <g fill="#fff">
+    <circle cx="450" cy="480" r="4"/><circle cx="540" cy="470" r="3"/><circle cx="500" cy="530" r="5"/><circle cx="430" cy="580" r="3"/>
+    <circle cx="570" cy="560" r="4"/><circle cx="480" cy="600" r="3"/><circle cx="560" cy="610" r="3"/><circle cx="520" cy="500" r="2.5"/>
+  </g>
+  <circle cx="470" cy="560" r="16" fill="#ffcf4a"/><circle cx="548" cy="520" r="10" fill="#7fc3ff"/><circle cx="552" cy="520" r="10" fill="none" stroke="#bfe3ff" stroke-width="3" transform="rotate(-20 548 520)"/>
+  <path d="M396 612 Q500 632 604 612 L604 636 Q500 656 396 636 Z" fill="url(#vr-gold)"/>
+  <path d="M424 446 Q500 590 576 446" stroke="#ff8c4a" stroke-width="12" stroke-dasharray="2 14" stroke-linecap="round" fill="none"/>
+  <!-- front arms in blessing -->
+  <g stroke="url(#vr-cosmos)" stroke-width="42" stroke-linecap="round" fill="none"><path d="M412 460 Q360 520 380 590"/><path d="M588 460 Q640 520 620 590"/></g>
+  <circle cx="380" cy="604" r="24" fill="#3b5fd0"/><circle cx="620" cy="604" r="24" fill="#3b5fd0"/>
+  <rect x="478" y="380" width="44" height="56" rx="14" fill="#2f4fb8"/>
+  <!-- head -->
+  <ellipse cx="402" cy="300" rx="18" ry="26" fill="#3b5fd0"/><ellipse cx="598" cy="300" rx="18" ry="26" fill="#3b5fd0"/>
+  <ellipse cx="500" cy="290" rx="100" ry="108" fill="url(#vr-cosmos)"/>
+  <path d="M402 286 Q406 210 500 204 Q594 210 598 286 Q580 236 500 232 Q420 236 402 286 Z" fill="#1d1410"/>
+  <path d="M410 226 Q500 196 590 226 L572 120 Q500 94 428 120 Z" fill="url(#vr-gold)"/>
+  <path d="M500 50 L522 112 Q500 124 478 112 Z" fill="url(#vr-gold)"/>
+  <circle cx="500" cy="170" r="15" fill="#d7263d" stroke="#fff3c0" stroke-width="4"/>
+  <path d="M540 112 Q566 70 560 30" stroke="#2e8b57" stroke-width="6" fill="none"/>
+  <ellipse cx="560" cy="40" rx="20" ry="30" fill="#2e8b57"/><ellipse cx="560" cy="44" rx="13" ry="20" fill="#d4b13a"/><ellipse cx="560" cy="48" rx="7" ry="11" fill="#1f5fbf"/>
+  <path d="M490 232 L500 258 L510 232" stroke="#fffaf0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M446 266 Q464 258 482 264" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M518 264 Q536 258 554 266" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="464" cy="290" rx="16" ry="17" fill="#fff"/><ellipse cx="536" cy="290" rx="16" ry="17" fill="#fff"/>
+    <circle cx="466" cy="292" r="9" fill="#1d1410"/><circle cx="538" cy="292" r="9" fill="#1d1410"/>
+    <circle cx="469" cy="288" r="3" fill="#fff"/><circle cx="541" cy="288" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M448 292 Q464 300 480 292" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M520 292 Q536 300 552 292" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M500 306 Q494 322 502 325" stroke="#7d95e6" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <g id="mouth-open"><path d="M478 342 Q500 368 522 342 Q500 350 478 342 Z" fill="#6b1f2a"/></g>
+  <g id="mouth-closed"><path d="M480 344 Q500 358 520 344" stroke="#6b1f2a" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+</svg>

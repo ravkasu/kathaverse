@@ -1,0 +1,200 @@
+{
+  "id": "kashi-vishwanath",
+  "format": "short",
+  "topic": "kashi vishwanath jyotirlinga varanasi",
+  "angle": "12 Jyotirlingas series: location, legend, one surprising verified fact, how to visit.",
+  "language": "en",
+  "hook": "KASHI VISHWANATH 🔱",
+  "voice": false,
+  "music_mood": "calm devotional shiva",
+  "music_file": "kalsstockmedia-free-soul-shiva-panchakshara-mantra-v1-374359.mp3",
+  "sections": [
+    {
+      "id": "hook",
+      "duration": 3.5,
+      "heading": "Hook",
+      "on_screen_text": [
+        "KASHI VISHWANATH 🔱",
+        "Shiva's home in",
+        "one of the oldest cities"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    },
+    {
+      "id": "where",
+      "duration": 5,
+      "heading": "Where",
+      "on_screen_text": [
+        "📍 Varanasi, Uttar Pradesh",
+        "On the western bank of the Ganga"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    },
+    {
+      "id": "legend",
+      "duration": 7,
+      "heading": "Legend",
+      "on_screen_text": [
+        "Shiva as Vishwanath,",
+        "the Lord of the Universe"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    },
+    {
+      "id": "fact",
+      "duration": 7,
+      "heading": "Fact",
+      "on_screen_text": [
+        "Today's temple was built in 1780",
+        "by Queen Ahilyabai Holkar",
+        "Its spires are covered in gold ✨"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    },
+    {
+      "id": "visit",
+      "duration": 5.5,
+      "heading": "Visit",
+      "on_screen_text": [
+        "A corridor opened in 2021",
+        "links the temple to the Ganga ghats"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "heading": "Close",
+      "on_screen_text": [
+        "12 Jyotirlingas series 🔱",
+        "Follow for the next one 🙏"
+      ],
+      "footage_query": [
+        "varanasi ganga",
+        "varanasi ghat",
+        "ganga aarti",
+        "diya lamp",
+        "aarti india",
+        "temple bells india",
+        "shiva lingam",
+        "incense temple",
+        "oil lamp"
+      ],
+      "photo_query": {
+        "query": "Kashi Vishwanath Temple",
+        "must_contain": "vishwanath"
+      }
+    }
+  ],
+  "title": "Kashi Vishwanath 🔱 Shiva's Golden Temple on the Ganga | Varanasi #Shorts",
+  "thumbnail_text": "Golden Temple of Kashi",
+  "description": "Kashi Vishwanath, in Varanasi on the western bank of the Ganga, is one of the 12 Jyotirlingas and one of the holiest Shiva temples in India. Lord Shiva is worshipped here as Vishwanath, the Lord of the Universe. The present temple was built in 1780 by Maharani Ahilyabai Holkar of Indore, and its spires were later covered in gold donated by Maharaja Ranjit Singh. The Kashi Vishwanath Dham corridor, opened in December 2021, connects the temple directly to the Ganga ghats.\n\nPart of our 12 Jyotirlingas series: one short, factual guide to each of Lord Shiva's 12 Jyotirlinga shrines.\n\nWhich Jyotirlinga have you visited? Tell us in the comments 🙏\n\n#Jyotirlinga #KashiVishwanath #HarHarMahadev #UttarPradesh #Shorts",
+  "tags": [
+    "kashi vishwanath",
+    "varanasi",
+    "kashi",
+    "banaras",
+    "kashi vishwanath temple",
+    "ganga ghat",
+    "jyotirlinga",
+    "12 jyotirlinga",
+    "shiva temple",
+    "mahadev",
+    "har har mahadev",
+    "india temples",
+    "hindu temple",
+    "spiritual india",
+    "temple darshan"
+  ],
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Varanasi, Ganga, built 1780 by Ahilyabai Holkar, gold from Ranjit Singh",
+      "url": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+    },
+    {
+      "claim": "Corridor opened December 2021",
+      "url": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+    },
+    {
+      "claim": "Varanasi among the oldest continuously inhabited cities",
+      "url": "https://en.wikipedia.org/wiki/Varanasi"
+    }
+  ],
+  "notes_for_reviewer": [
+    "'One of the world's oldest cities' is phrased carefully; Varanasi is widely described as one of the oldest continuously inhabited cities."
+  ],
+  "status": "ready",
+  "created_at": "2026-11-24",
+  "stock_fallback": false
+}

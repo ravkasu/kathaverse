@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Kurukshetra at dawn: a wide dusty plain, two armies far away on either side under their flags. No fighting shown. -->
+  <defs>
+    <linearGradient id="kd-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a5aa8"/><stop offset="45%" stop-color="#e98a6a"/><stop offset="80%" stop-color="#ffc77a"/><stop offset="100%" stop-color="#ffe0a8"/>
+    </linearGradient>
+    <radialGradient id="kd-sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#fff4c2"/><stop offset="40%" stop-color="#ffd36a"/><stop offset="100%" stop-color="#ffb04a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="kd-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d9a86a"/><stop offset="100%" stop-color="#a8743e"/></linearGradient>
+    <linearGradient id="kd-dust" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe2b0" stop-opacity="0"/><stop offset="100%" stop-color="#ffe2b0" stop-opacity="0.7"/></linearGradient>
+    <g id="kd-flag"><rect x="-3" y="-90" width="6" height="90" fill="#5a3a22"/><path d="M3 -90 L48 -78 L3 -62 Z"/></g>
+    <g id="kd-soldier"><rect x="-7" y="-34" width="14" height="34" rx="4"/><circle cx="0" cy="-42" r="8"/><path d="M10 -60 L10 0" stroke="#5a3a22" stroke-width="3"/></g>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#kd-sky)"/>
+  <circle cx="960" cy="610" r="260" fill="url(#kd-sun)"/>
+  <circle cx="960" cy="630" r="80" fill="#fff0b8"/>
+  <g fill="#fff" opacity="0.35"><ellipse cx="380" cy="230" rx="220" ry="26"/><ellipse cx="1520" cy="190" rx="260" ry="30"/><ellipse cx="1320" cy="300" rx="160" ry="18"/></g>
+  <g fill="#3a2a50" opacity="0.55"><path d="M0 660 Q200 600 420 640 Q640 590 900 650 L900 700 L0 700 Z"/><path d="M1020 650 Q1300 590 1520 640 Q1720 600 1920 650 L1920 700 L1020 700 Z"/></g>
+  <path d="M0 680 Q960 640 1920 680 L1920 1080 L0 1080 Z" fill="url(#kd-ground)"/>
+  <!-- left army (Pandavas) -->
+  <g fill="#3a4a7a" opacity="0.8">
+    <use href="#kd-soldier" x="60" y="700"/><use href="#kd-soldier" x="100" y="704"/><use href="#kd-soldier" x="140" y="698"/><use href="#kd-soldier" x="180" y="706"/>
+    <use href="#kd-soldier" x="220" y="700"/><use href="#kd-soldier" x="260" y="704"/><use href="#kd-soldier" x="300" y="700"/><use href="#kd-soldier" x="340" y="706"/>
+    <use href="#kd-soldier" x="380" y="702"/><use href="#kd-soldier" x="420" y="708"/><use href="#kd-soldier" x="460" y="704"/><use href="#kd-soldier" x="500" y="710"/>
+  </g>
+  <g fill="#ff8c1a"><use href="#kd-flag" x="90" y="700"/><use href="#kd-flag" x="250" y="698"/><use href="#kd-flag" x="410" y="704"/></g>
+  <!-- right army (Kauravas) -->
+  <g fill="#6a3a3a" opacity="0.8">
+    <use href="#kd-soldier" x="1420" y="710"/><use href="#kd-soldier" x="1460" y="704"/><use href="#kd-soldier" x="1500" y="708"/><use href="#kd-soldier" x="1540" y="702"/>
+    <use href="#kd-soldier" x="1580" y="706"/><use href="#kd-soldier" x="1620" y="700"/><use href="#kd-soldier" x="1660" y="704"/><use href="#kd-soldier" x="1700" y="698"/>
+    <use href="#kd-soldier" x="1740" y="704"/><use href="#kd-soldier" x="1780" y="700"/><use href="#kd-soldier" x="1820" y="706"/><use href="#kd-soldier" x="1860" y="700"/>
+  </g>
+  <g fill="#c9a227"><use href="#kd-flag" x="1480" y="704"/><use href="#kd-flag" x="1640" y="700"/><use href="#kd-flag" x="1800" y="700"/></g>
+  <!-- dust haze and ground detail -->
+  <rect x="0" y="620" width="1920" height="140" fill="url(#kd-dust)"/>
+  <g stroke="#b8844a" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M200 880 L300 876"/><path d="M700 960 L830 956"/><path d="M1300 900 L1420 904"/><path d="M1600 1000 L1720 996"/><path d="M420 1020 L520 1016"/>
+  </g>
+  <g fill="#8fa04a"><path d="M150 1000 l8 -26 l6 26 Z"/><path d="M164 1000 l10 -20 l2 20 Z"/><path d="M1750 930 l8 -24 l6 24 Z"/><path d="M1000 1040 l8 -26 l6 26 Z"/></g>
+</svg>

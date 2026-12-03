@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Gnana Pazham: the glowing golden fruit of wisdom (a mango). -->
+  <defs>
+    <radialGradient id="f-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6c2" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#ffd34d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="f-mango" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="60%" stop-color="#ffb21e"/>
+      <stop offset="100%" stop-color="#f07a12"/>
+    </linearGradient>
+  </defs>
+  <circle cx="150" cy="155" r="145" fill="url(#f-glow)"/>
+  <path d="M150 85 C215 85 225 165 190 205 C160 240 95 230 85 180 C78 140 100 85 150 85 Z" fill="url(#f-mango)"/>
+  <ellipse cx="128" cy="130" rx="18" ry="28" fill="#fff6c2" opacity="0.6" transform="rotate(-25 128 130)"/>
+  <path d="M152 88 Q156 70 162 62" stroke="#6b3f1f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M160 66 Q200 40 230 62 Q195 85 160 66 Z" fill="#3f9a4a"/>
+  <path d="M164 66 Q195 58 222 62" stroke="#2a6b30" stroke-width="2" fill="none"/>
+  <g fill="#fffbe0">
+    <path d="M60 80 L64 92 L76 96 L64 100 L60 112 L56 100 L44 96 L56 92 Z"/>
+    <path d="M240 150 L243 158 L251 161 L243 164 L240 172 L237 164 L229 161 L237 158 Z"/>
+    <path d="M215 240 L218 248 L226 251 L218 254 L215 262 L212 254 L204 251 L212 248 Z"/>
+  </g>
+</svg>

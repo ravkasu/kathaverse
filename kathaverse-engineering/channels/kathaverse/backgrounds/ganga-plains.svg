@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- The Ganga winding down from the far Himalayas across green fields of India. -->
+  <defs>
+    <linearGradient id="gp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7fc0f0"/><stop offset="100%" stop-color="#fff3d8"/></linearGradient>
+    <linearGradient id="gp-field" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9fcb62"/><stop offset="100%" stop-color="#6fa040"/></linearGradient>
+    <linearGradient id="gp-river" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a9def4"/><stop offset="100%" stop-color="#4a9fdc"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#gp-sky)"/>
+  <g fill="#fff" opacity="0.9"><ellipse cx="420" cy="160" rx="170" ry="36"/><ellipse cx="1480" cy="130" rx="190" ry="40"/></g>
+  <path d="M600 560 L760 400 L880 500 L1000 360 L1140 500 L1260 420 L1400 560 Z" fill="#a8b8cc"/>
+  <g fill="#ffffff"><path d="M760 400 L800 446 L760 440 L730 430 Z"/><path d="M1000 360 L1050 416 L1000 410 L960 404 Z"/><path d="M1260 420 L1296 460 L1258 456 L1226 452 Z"/></g>
+  <path d="M0 580 Q960 540 1920 580 L1920 1080 L0 1080 Z" fill="url(#gp-field)"/>
+  <g stroke="#88b852" stroke-width="5" opacity="0.7"><path d="M80 700 L520 680"/><path d="M60 800 L560 776"/><path d="M1360 700 L1860 720"/><path d="M1320 820 L1880 840"/></g>
+  <!-- the river: thin far away, wide in front -->
+  <path d="M990 560 Q1010 600 960 640 Q860 700 900 780 Q960 880 760 960 Q600 1030 520 1080 L1100 1080 Q1180 1000 1160 920 Q1140 840 1040 780 Q980 730 1040 660 Q1080 610 1010 560 Z" fill="url(#gp-river)"/>
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.8"><path d="M960 700 Q990 690 1010 700"/><path d="M940 860 Q1000 840 1060 856"/><path d="M760 1010 Q860 990 960 1006"/></g>
+  <!-- trees and little villages -->
+  <g fill="#3f7a45"><circle cx="300" cy="640" r="40"/><circle cx="360" cy="650" r="30"/><circle cx="1600" cy="640" r="44"/><circle cx="1660" cy="650" r="30"/><circle cx="560" cy="900" r="50"/><circle cx="1440" cy="900" r="54"/></g>
+  <g><rect x="1260" y="640" width="70" height="44" fill="#e8c890"/><path d="M1250 644 L1295 610 L1340 644 Z" fill="#b8642a"/>
+     <rect x="640" y="660" width="70" height="44" fill="#e8c890"/><path d="M630 664 L675 630 L720 664 Z" fill="#b8642a"/></g>
+</svg>

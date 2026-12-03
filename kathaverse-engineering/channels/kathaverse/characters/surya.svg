@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Surya, the Sun god: a warm, smiling sun with a golden crown. Drawn with respect. -->
+  <defs>
+    <radialGradient id="sr-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#ffb347" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff8c1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sr-face" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffe680"/>
+      <stop offset="70%" stop-color="#ffb21e"/>
+      <stop offset="100%" stop-color="#f07a12"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="295" fill="url(#sr-glow)"/>
+  <!-- rays -->
+  <g fill="#ffc83a">
+    <path d="M300 40 L320 110 L280 110 Z"/><path d="M300 560 L280 490 L320 490 Z"/>
+    <path d="M40 300 L110 280 L110 320 Z"/><path d="M560 300 L490 320 L490 280 Z"/>
+    <path d="M116 116 L176 156 L156 176 Z"/><path d="M484 484 L424 444 L444 424 Z"/>
+    <path d="M484 116 L444 176 L424 156 Z"/><path d="M116 484 L156 424 L176 444 Z"/>
+  </g>
+  <circle cx="300" cy="300" r="180" fill="url(#sr-face)"/>
+  <!-- crown -->
+  <path d="M220 160 Q300 130 380 160 L366 110 Q300 90 234 110 Z" fill="#ffd94d" stroke="#d79a1e" stroke-width="4"/>
+  <circle cx="300" cy="138" r="10" fill="#d7263d"/>
+  <!-- tilak -->
+  <path d="M292 196 L308 196 L306 226 L294 226 Z" fill="#d7263d"/>
+  <path d="M236 234 Q256 222 278 230" stroke="#a8500e" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M322 230 Q344 222 364 234" stroke="#a8500e" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="258" cy="266" rx="16" ry="19" fill="#fff"/><ellipse cx="342" cy="266" rx="16" ry="19" fill="#fff"/>
+    <circle cx="260" cy="269" r="10" fill="#5a2a0a"/><circle cx="344" cy="269" r="10" fill="#5a2a0a"/>
+    <circle cx="264" cy="264" r="3.5" fill="#fff"/><circle cx="348" cy="264" r="3.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M242 268 Q258 278 274 268" stroke="#5a2a0a" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M326 268 Q342 278 358 268" stroke="#5a2a0a" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="226" cy="318" rx="20" ry="11" fill="#f0602a" opacity="0.35"/><ellipse cx="374" cy="318" rx="20" ry="11" fill="#f0602a" opacity="0.35"/>
+  <g id="mouth-open"><path d="M260 336 Q300 384 340 336 Q300 348 260 336 Z" fill="#8e2a0a"/></g>
+  <g id="mouth-closed"><path d="M260 338 Q300 368 340 338" stroke="#8e2a0a" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+</svg>

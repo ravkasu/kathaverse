@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Sudama Mandir in Porbandar, Gujarat (illustrated): a white stone temple with a shikhara and flag, a courtyard where pigeons gather. -->
+  <defs><linearGradient id="sm-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#86c6f0"/><stop offset="100%" stop-color="#fdf3de"/></linearGradient></defs>
+
+  <rect width="1920" height="1080" fill="url(#sm-sky)"/>
+  <rect x="660" y="520" width="600" height="320" fill="#f7f2e6" stroke="#d8ccb4" stroke-width="6"/>
+  <path d="M820 520 Q960 160 1100 520 Z" fill="#efe6d2" stroke="#d8ccb4" stroke-width="6"/>
+  <g stroke="#d8ccb4" stroke-width="4"><path d="M840 520 Q960 220 1080 520" fill="none"/><path d="M860 520 Q960 250 1060 520" fill="none"/><path d="M880 520 Q960 280 1040 520" fill="none"/><path d="M900 520 Q960 310 1020 520" fill="none"/><path d="M920 520 Q960 340 1000 520" fill="none"/></g>
+  <path d="M960 200 L960 110" stroke="#b9802a" stroke-width="8"/><path d="M960 110 L1030 128 L960 146 Z" fill="#f08a24"/>
+  <rect x="900" y="660" width="120" height="180" rx="60" fill="#7a4a2a"/>
+  <rect x="720" y="600" width="60" height="100" rx="30" fill="#d8ccb4"/><rect x="800" y="600" width="60" height="100" rx="30" fill="#d8ccb4"/><rect x="1060" y="600" width="60" height="100" rx="30" fill="#d8ccb4"/><rect x="1140" y="600" width="60" height="100" rx="30" fill="#d8ccb4"/>
+  <rect y="840" width="1920" height="240" fill="#e6dcc6"/>
+  <g fill="#8a8f9a"><ellipse cx="400" cy="930" rx="16" ry="10"/><circle cx="412" cy="922" r="7"/><ellipse cx="460" cy="960" rx="16" ry="10"/><circle cx="472" cy="952" r="7"/><ellipse cx="1450" cy="940" rx="16" ry="10"/><circle cx="1462" cy="932" r="7"/><ellipse cx="1520" cy="920" rx="16" ry="10"/><circle cx="1532" cy="912" r="7"/><ellipse cx="1380" cy="980" rx="16" ry="10"/><circle cx="1392" cy="972" r="7"/></g>
+</svg>

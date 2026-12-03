@@ -1,0 +1,860 @@
+{
+  "id": "ep01-ganesha-murugan-race",
+  "series": "Kathaverse",
+  "episode": 1,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-11-25",
+  "topic": "Ganesha and Murugan's race around the world for the fruit of wisdom",
+  "angle": "Kavi, our curious explorer, lights the magic diya and lands on Mount Kailash to watch the famous race. Ends at the real Palani hill temple in Tamil Nadu, with the moral: the people who love us are our whole world.",
+  "moral": "Our parents and the people who love us are our whole world.",
+  "target_duration_s": 414,
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "ganesha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-5Hz",
+      "rate": "-5%"
+    },
+    "murugan": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+10Hz",
+      "rate": "+10%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-20Hz",
+      "rate": "-10%"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+0Hz",
+      "rate": "-5%"
+    },
+    "narada": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+5Hz",
+      "rate": "+5%"
+    }
+  },
+  "music_mood": "gentle indian flute, playful tabla, devotional",
+  "characters": [
+    "kavi",
+    "ganesha",
+    "murugan",
+    "shiva",
+    "parvati",
+    "narada",
+    "mooshika",
+    "peacock"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 16,
+      "background": "kailash-night-stars",
+      "camera": "slow push-in",
+      "characters": [
+        {
+          "id": "murugan-riding",
+          "x": 0.5,
+          "motion": "fly-across",
+          "y": 0.55,
+          "action": "flies across sky on peacock"
+        }
+      ],
+      "narration": "Two brothers. One magical fruit. And a race around the entire world. But only one of them would truly win.",
+      "on_screen_text": [
+        "Two brothers. One race. 🌍"
+      ],
+      "sfx": [
+        "whoosh",
+        "wind"
+      ],
+      "camera_motion": "push-in"
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera": "static",
+      "characters": [],
+      "narration": "",
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 1: The Race Around the World"
+      ],
+      "sfx": [
+        "chime"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 31,
+      "background": "kavi-bedroom-evening",
+      "camera": "static, slight sway",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle",
+          "action": "sits on bed, holds the brass diya"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! I'm Kavi. And this is my grandmother's magic diya. Every time I light it, it takes me inside a story. A real one!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Today I want to know something. Why do we always pray to Lord Ganesha first, before anything new? Let's find out. Ready?"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "match strike"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera": "spin zoom",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in",
+          "action": "pulled into the light, spinning"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Whoa-a-a!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic sparkle",
+        "whoosh"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s05-arrive-kailash",
+      "duration": 21,
+      "background": "kailash-day-snow-peaks",
+      "camera": "wide establishing, then pan right",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "land",
+          "action": "lands softly in snow, looks around amazed"
+        },
+        {
+          "id": "shiva",
+          "x": 0.62,
+          "motion": "idle",
+          "action": "seated calmly on tiger skin, eyes half closed"
+        },
+        {
+          "id": "parvati",
+          "x": 0.84,
+          "motion": "idle",
+          "action": "seated beside Shiva, smiling"
+        }
+      ],
+      "narration": "Kavi lands on Mount Kailash, high in the Himalayas. In the stories, this is the home of Lord Shiva and Goddess Parvati.",
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "It's so quiet up here. And so beautiful!"
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ Mount Kailash"
+      ],
+      "sfx": [
+        "soft wind",
+        "distant bells"
+      ],
+      "camera_motion": "push-in"
+    },
+    {
+      "id": "s06-meet-brothers",
+      "duration": 22,
+      "background": "kailash-day-snow-peaks",
+      "camera": "medium shot",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.1,
+          "motion": "idle",
+          "action": "peeks from behind a rock"
+        },
+        {
+          "id": "mooshika",
+          "x": 0.27,
+          "motion": "hop"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.4,
+          "motion": "idle",
+          "action": "plays with Mooshika the mouse, laughing"
+        },
+        {
+          "id": "murugan",
+          "x": 0.66,
+          "motion": "idle",
+          "action": "practises with his spear (vel), peacock beside him"
+        }
+      ],
+      "narration": "Here live their two sons. Ganesha, wise and gentle, with his little mouse friend Mooshika. And his brother Murugan, also called Kartikeya, brave and lightning fast, who rides a beautiful peacock.",
+      "on_screen_text": [
+        "🐘 Ganesha",
+        "🦚 Murugan (Kartikeya)"
+      ],
+      "sfx": [
+        "mouse squeak",
+        "peacock call"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s07-narada-arrives",
+      "duration": 29,
+      "background": "kailash-day-snow-peaks",
+      "camera": "follow Narada down from the clouds",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.72,
+          "motion": "idle",
+          "action": "opens eyes"
+        },
+        {
+          "id": "parvati",
+          "x": 0.9,
+          "motion": "idle",
+          "action": "turns to look"
+        },
+        {
+          "id": "narada",
+          "x": 0.42,
+          "motion": "float-down",
+          "action": "floats down from clouds playing his veena, holds a glowing golden fruit"
+        },
+        {
+          "id": "fruit",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "narada",
+            "dx": 0.06,
+            "dy": -0.36
+          }
+        }
+      ],
+      "narration": "One day, the sage Narada floated down from the clouds, playing his veena. In his hand was something that glowed like the sun.",
+      "dialogue": [
+        {
+          "speaker": "narada",
+          "text": "Narayana, Narayana! Lord Shiva, I bring a gift. The Gnana Pazham, the fruit of wisdom! Whoever eats it will know everything."
+        }
+      ],
+      "on_screen_text": [
+        "✨ The fruit of wisdom"
+      ],
+      "sfx": [
+        "veena strum",
+        "sparkle"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s08-one-fruit",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera": "close-up on fruit, then on both brothers",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.28,
+          "motion": "idle",
+          "action": "steps forward, curious"
+        },
+        {
+          "id": "murugan",
+          "x": 0.72,
+          "motion": "idle",
+          "action": "steps forward, eager"
+        },
+        {
+          "id": "fruit",
+          "x": 0.5,
+          "motion": "float",
+          "y": 0.42
+        }
+      ],
+      "narration": "Both brothers wanted it. But there was only one fruit, and it could not be shared.",
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "Father, may I have it?"
+        },
+        {
+          "speaker": "ganesha",
+          "text": "I would love it too, Father."
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [],
+      "camera_motion": "push-in"
+    },
+    {
+      "id": "s09-the-challenge",
+      "duration": 21,
+      "background": "kailash-day-snow-peaks",
+      "camera": "medium on Shiva and Parvati",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.13,
+          "motion": "idle"
+        },
+        {
+          "id": "shiva",
+          "x": 0.42,
+          "motion": "idle",
+          "action": "smiles, raises one hand"
+        },
+        {
+          "id": "parvati",
+          "x": 0.62,
+          "motion": "idle",
+          "action": "smiles at both sons"
+        },
+        {
+          "id": "murugan",
+          "x": 0.88,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Then let there be a contest. Whoever goes around the whole world three times and comes back first will get the fruit."
+        }
+      ],
+      "narration": "Kavi gasped. Three times around the whole world!",
+      "on_screen_text": [
+        "🌍 Around the world, 3 times!"
+      ],
+      "sfx": [
+        "drum roll"
+      ],
+      "camera_motion": "static",
+      "narration_after": true
+    },
+    {
+      "id": "s10-murugan-flies",
+      "duration": 28,
+      "background": "earth-from-sky-montage",
+      "camera": "fast tracking shots",
+      "characters": [
+        {
+          "id": "murugan-riding",
+          "x": 0.45,
+          "motion": "ride",
+          "y": 0.62,
+          "action": "zooms on peacock over oceans, deserts, forests and mountains"
+        }
+      ],
+      "narration": "Murugan didn't wait even a second. He jumped onto his peacock and shot into the sky, over oceans, over deserts, over forests and mountains.",
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "I'll be back before you know it!"
+        }
+      ],
+      "on_screen_text": [
+        "🦚 Zoom!"
+      ],
+      "sfx": [
+        "whoosh",
+        "wind rush",
+        "peacock call"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s11-kavi-worried",
+      "duration": 19,
+      "background": "kailash-day-snow-peaks",
+      "camera": "medium on Ganesha and Kavi",
+      "characters": [
+        {
+          "id": "mooshika",
+          "x": 0.4,
+          "motion": "idle",
+          "action": "looks up at Ganesha, worried"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.55,
+          "motion": "idle",
+          "eyes": "closed",
+          "action": "sits calmly, thinking, eyes closed"
+        },
+        {
+          "id": "kavi",
+          "x": 0.22,
+          "motion": "enter-left",
+          "action": "runs up, worried"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ganesha ji, aren't you going? He's already so far away! And your mouse is so tiny!"
+        }
+      ],
+      "narration": "But Ganesha just smiled, and closed his eyes, and thought.",
+      "on_screen_text": [
+        "🤔"
+      ],
+      "sfx": [],
+      "camera_motion": "static",
+      "narration_after": true
+    },
+    {
+      "id": "s12-ganesha-circles",
+      "duration": 23,
+      "background": "kailash-day-snow-peaks",
+      "camera": "overhead circling shot",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.44,
+          "motion": "idle",
+          "action": "seated, watching"
+        },
+        {
+          "id": "parvati",
+          "x": 0.6,
+          "motion": "idle",
+          "action": "seated, watching"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.52,
+          "motion": "orbit",
+          "radius": 0.3,
+          "action": "with folded hands, walks three slow circles around Shiva and Parvati"
+        }
+      ],
+      "narration": "Then he stood up, folded his hands, and slowly walked around his mother and father. Once. Twice. Three times. Then he bowed.",
+      "on_screen_text": [
+        "1️⃣",
+        "2️⃣",
+        "3️⃣"
+      ],
+      "sfx": [
+        "temple bell x3"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s13-ganesha-explains",
+      "duration": 23,
+      "background": "kailash-day-snow-peaks",
+      "camera": "close-up on Ganesha",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.25,
+          "motion": "idle",
+          "action": "listens, mouth open"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.6,
+          "motion": "idle",
+          "action": "bows, speaks softly"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "But... that's not the world!"
+        },
+        {
+          "speaker": "ganesha",
+          "text": "For me, it is, Kavi. My mother and father are my whole world. Everything I have comes from them. So going around them is going around the world."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Parents = my whole world"
+      ],
+      "sfx": [],
+      "camera_motion": "push-in"
+    },
+    {
+      "id": "s14-fruit-given",
+      "duration": 15,
+      "background": "kailash-day-snow-peaks",
+      "camera": "medium",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.3,
+          "motion": "idle",
+          "action": "receives fruit"
+        },
+        {
+          "id": "shiva",
+          "x": 0.56,
+          "motion": "idle",
+          "action": "places the glowing fruit in Ganesha's hands"
+        },
+        {
+          "id": "parvati",
+          "x": 0.78,
+          "motion": "idle",
+          "action": "smiles proudly"
+        },
+        {
+          "id": "fruit",
+          "x": 0,
+          "motion": "float",
+          "start": 2.0,
+          "attach": {
+            "to": "ganesha",
+            "dx": 0.05,
+            "dy": -0.24
+          }
+        }
+      ],
+      "narration": "Shiva and Parvati were overjoyed. Ganesha's wisdom had won the race, and the fruit of wisdom was his.",
+      "on_screen_text": [
+        "🏆 Wisdom wins"
+      ],
+      "sfx": [
+        "sparkle",
+        "soft choir"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s15-murugan-returns",
+      "duration": 23,
+      "background": "kailash-day-snow-peaks",
+      "camera": "peacock lands, then close-up on Murugan",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.3,
+          "motion": "idle",
+          "action": "holds fruit, looks kindly at brother"
+        },
+        {
+          "id": "fruit",
+          "x": 0,
+          "motion": "float",
+          "attach": {
+            "to": "ganesha",
+            "dx": 0.05,
+            "dy": -0.24
+          }
+        },
+        {
+          "id": "murugan",
+          "x": 0.72,
+          "motion": "land",
+          "action": "lands, tired and proud, then sees the fruit and becomes upset"
+        }
+      ],
+      "narration": "Some time later, Murugan landed, tired but proud. Then he saw the fruit in his brother's hands. He felt hurt. He had flown around the whole world for nothing.",
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "That's not fair..."
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "landing thump"
+      ],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s16-palani",
+      "duration": 29,
+      "background": "palani-hill-tamil-nadu",
+      "camera": "wide pan across green hills to the hilltop",
+      "characters": [
+        {
+          "id": "murugan",
+          "x": 0.56,
+          "motion": "fade-in",
+          "action": "stands alone on hilltop, dressed simply as an ascetic, holding a staff"
+        },
+        {
+          "id": "shiva",
+          "x": 0.2,
+          "motion": "fade-in",
+          "start": 4.0,
+          "action": "appears with Parvati, gentle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.36,
+          "motion": "fade-in",
+          "start": 4.0,
+          "action": "reaches out lovingly"
+        }
+      ],
+      "narration": "Murugan left Kailash and went far to the south, to a hill in Tamil Nadu. His parents followed him there. Parvati told him gently, Pazham nee. You yourself are the fruit. And from those words, the story says, the hill got its name. Palani.",
+      "on_screen_text": [
+        "📍 Palani, Tamil Nadu",
+        "Pazham nee = You are the fruit 🍊"
+      ],
+      "sfx": [
+        "birds",
+        "soft wind"
+      ],
+      "camera_motion": "pan-right"
+    },
+    {
+      "id": "s17-real-temple",
+      "duration": 28,
+      "background": "palani-temple-hilltop-illustrated",
+      "camera": "slow zoom on temple",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.18,
+          "motion": "idle",
+          "action": "stands at the foot of the hill steps, looking up"
+        }
+      ],
+      "narration": "And this hill is real! Today the Palani Murugan Temple stands on top of it, in the Dindigul district of Tamil Nadu. It is one of the six sacred homes of Lord Murugan, and millions of devotees climb it every year.",
+      "on_screen_text": [
+        "🛕 Palani Murugan Temple",
+        "One of Murugan's 6 sacred homes"
+      ],
+      "sfx": [
+        "temple bells"
+      ],
+      "camera_motion": "push-in"
+    },
+    {
+      "id": "s18-moral",
+      "duration": 36,
+      "background": "kavi-bedroom-evening",
+      "camera": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle",
+          "action": "back in room, diya glowing softly, talks to camera"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So that's why Ganesha is so special! He showed that being clever and kind is better than just being fast. And that's one reason we pray to him first, before anything new."
+        },
+        {
+          "speaker": "kavi",
+          "text": "And guess what? Our parents, our grandparents, the people who love us, they're our whole world too. Maybe today, give them a big hug?"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "The people who love us are our whole world"
+      ],
+      "sfx": [],
+      "camera_motion": "static"
+    },
+    {
+      "id": "s19-outro",
+      "duration": 17,
+      "background": "kathaverse-title-card",
+      "camera": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave",
+          "action": "waves, diya in hand"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Which story should my diya take us to next? Tell me in the comments. See you in the next Kathaverse adventure! Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ],
+      "camera_motion": "static"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep01-short-1-the-race",
+      "from_scenes": [
+        "s09-the-challenge",
+        "s10-murugan-flies"
+      ],
+      "hook": "Who wins the race around the world? 🌍",
+      "title": "Ganesha vs Murugan: who wins the race around the world? 🌍 #Shorts",
+      "description": "Lord Shiva sets a challenge: whoever goes around the whole world three times first wins the fruit of wisdom. Murugan jumps on his peacock and zooms off... but who really wins? 🦚🐘\n\n▶ Full story: Kathaverse Episode 1 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #Murugan #IndianMythology #Shorts",
+      "tags": [
+        "ganesha murugan story",
+        "fruit of wisdom",
+        "kathaverse",
+        "indian mythology",
+        "animated story",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep01-short-2-whole-world",
+      "from_scenes": [
+        "s12-ganesha-circles",
+        "s13-ganesha-explains"
+      ],
+      "hook": "He never left home… and still won 🐘",
+      "title": "Ganesha won the race without leaving home 🐘 #Shorts",
+      "description": "While Murugan flew around the world, Ganesha walked around his mother and father three times. Why? \"My parents are my whole world.\" 💛\n\n▶ Full story: Kathaverse Episode 1 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ganesha #MoralStories #IndianMythology #Shorts",
+      "tags": [
+        "ganesha story",
+        "ganesha parents",
+        "moral stories",
+        "kathaverse",
+        "animated mythology",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep01-short-3-palani",
+      "from_scenes": [
+        "s16-palani",
+        "s17-real-temple"
+      ],
+      "hook": "How did Palani hill get its name? 🛕",
+      "title": "How Palani hill got its name 🛕 Pazham Nee #Shorts",
+      "description": "After losing the race, Murugan went south to a hill in Tamil Nadu. His mother told him \"Pazham nee\": you are the fruit. That's the story behind the name Palani, home of the Palani Murugan Temple in Dindigul district. 🦚\n\n▶ Full story: Kathaverse Episode 1 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Palani #Murugan #TamilNadu #Shorts",
+      "tags": [
+        "palani",
+        "palani murugan temple",
+        "pazham nee",
+        "murugan story",
+        "tamil nadu temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Ganesha vs Murugan: The Race Around the World 🌍 | Kathaverse Episode 1 | Animated Story",
+  "thumbnail_text": "WHO WINS? 🐘🦚",
+  "description": "Two brothers, one magical fruit of wisdom, and a race around the entire world! 🌍\n\nIn Episode 1 of Kathaverse, Kavi lights his grandmother's magic diya and lands on Mount Kailash to watch Lord Ganesha and Lord Murugan (Kartikeya) race for the Gnana Pazham, the fruit of wisdom. Murugan flies around the world on his peacock... but Ganesha finds a wiser way to win. Then we visit the real Palani hill in Tamil Nadu, whose name comes from this story.\n\n💛 Today's lesson: the people who love us are our whole world.\n\n📍 Palani Murugan Temple: Dindigul district, Tamil Nadu. One of the six abodes (Arupadai Veedu) of Lord Murugan.\n\n⏱️ Chapters\n0:00 Two brothers, one race\n0:22 Meet Kavi\n1:00 Mount Kailash\n1:43 The fruit of wisdom\n2:53 Murugan flies!\n3:21 Ganesha's clever answer\n5:04 Palani, the real hill\n6:01 Today's lesson\n\nThis is a retelling of a popular traditional story, especially loved in Tamil Nadu. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every week.\n💬 Which story should Kavi's diya take us to next?\n\n#Kathaverse #Ganesha #Murugan #IndianMythology #AnimatedStory #MoralStories #Palani",
+  "tags": [
+    "kathaverse",
+    "ganesha story",
+    "ganesha and murugan",
+    "ganesha kartikeya race",
+    "fruit of wisdom story",
+    "gnana pazham",
+    "palani murugan",
+    "indian mythology for kids",
+    "animated mythology",
+    "moral stories",
+    "hindu stories",
+    "ganesh story in english"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Legend of Narada's fruit of wisdom, the race, and Palani's name from 'Pazham nee'",
+      "url": "https://en.wikipedia.org/wiki/Palani_Murugan_Temple"
+    },
+    {
+      "claim": "Palani temple is in Dindigul district, Tamil Nadu, and one of the six abodes of Murugan",
+      "url": "https://en.wikipedia.org/wiki/Palani_Murugan_Temple"
+    },
+    {
+      "claim": "Murugan is also known as Kartikeya and rides a peacock",
+      "url": "https://en.wikipedia.org/wiki/Kartikeya"
+    },
+    {
+      "claim": "Ganesha is worshipped first, as remover of obstacles",
+      "url": "https://en.wikipedia.org/wiki/Ganesha"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Story version: the Tamil (Palani) telling. Some versions have Parvati, others Shiva, say 'Pazham nee'. The description notes that versions differ.",
+    "made_for_kids is false on purpose: the channel is for families of all ages, which keeps comments and normal ads. Change it if you want the channel to be a kids' channel.",
+    "Gods are drawn respectfully: no comedy at their expense, and Ganesha's win is shown as wisdom, not trickery."
+  ],
+  "timing_note": "Scene durations are minimums. The renderer stretches a scene if its speech audio runs longer.",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "thumbnail": {
+    "background": "kailash-day-snow-peaks",
+    "text": "WHO WINS? 🐘🦚",
+    "characters": [
+      {
+        "id": "ganesha",
+        "x": 0.2,
+        "height": 0.8,
+        "bottom": 1.04
+      },
+      {
+        "id": "murugan-riding",
+        "x": 0.73,
+        "height": 0.6,
+        "bottom": 0.98
+      },
+      {
+        "id": "fruit",
+        "x": 0.47,
+        "height": 0.28,
+        "bottom": 0.66
+      }
+    ]
+  }
+}
