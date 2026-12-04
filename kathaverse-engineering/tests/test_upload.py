@@ -198,21 +198,25 @@ def test_next_slot_not_before(cfg):
     assert s == "2026-11-24T13:30:00Z"                                 # 19:00 IST, after the 18:30 episode
 
 
-def test_batch_mode_one_episode_and_three_shorts_per_day(cfg):
+def test_batch_mode_two_episodes_and_four_shorts_per_day(cfg):
     from collections import Counter
     kc, _, _ = channels.for_channel(cfg, "kathaverse")
     kc["schedule"]["batch_time"] = "14:00"
+    assert kc["schedule"]["per_day"] == {"long": 2, "short": 4}
     now = datetime(2026, 11, 25, 8, 2, tzinfo=timezone.utc)           # 13:32 IST
     counts = Counter()
     ep1 = schedule.next_batch_slot(kc, "long", counts, now=now)
     assert ep1 == "2026-11-25T08:30:00Z"                               # today 14:00 IST
     counts[(ep1, "long")] += 1
     shorts = []
-    for _ in range(4):
+    for _ in range(5):
         s = schedule.next_batch_slot(kc, "short", counts, now=now, not_before=ep1)
         counts[(s, "short")] += 1
         shorts.append(s)
-    assert shorts[:3] == [ep1] * 3 and shorts[3] == "2026-11-26T08:30:00Z"   # 4th Short spills to tomorrow
+    assert shorts[:4] == [ep1] * 4 and shorts[4] == "2026-11-26T08:30:00Z"   # 5th Short spills to tomorrow
+    ep2 = schedule.next_batch_slot(kc, "long", counts, now=now)
+    assert ep2 == ep1                                                  # 2nd episode fits today
+    counts[(ep2, "long")] += 1
     assert schedule.next_batch_slot(kc, "long", counts, now=now) == "2026-11-26T08:30:00Z"
     late = datetime(2026, 11, 25, 8, 25, tzinfo=timezone.utc)         # 13:55 IST: too close, next day
     assert schedule.next_batch_slot(kc, "long", Counter(), now=late) == "2026-11-26T08:30:00Z"
@@ -225,7 +229,7 @@ def test_main_channel_leaves_quota_for_kathaverse(tmp_path, cfg):
     # nothing waiting for Kathaverse: the travel channel may use everything
     uploader.run(tmp_path, main_cfg, lambda: None, dry_run=True, log=logs.append)
     assert any(l.startswith("WOULD") for l in logs)
-    # Kathaverse has an approved video waiting: 6,450 units are held back
+    # Kathaverse has an approved video waiting: its reserve is held back
     kc, _, _ = channels.for_channel(cfg, "kathaverse")
     put_approved(tmp_path / kc["review"]["approved_dir"] / "ep09", "ep09", "long")
     led = QuotaLedger.from_config(cfg, tmp_path)
@@ -233,12 +237,13 @@ def test_main_channel_leaves_quota_for_kathaverse(tmp_path, cfg):
         led.spend("videos.insert")                                   # 3,200 used: 6,500 left
     logs = []
     uploader.run(tmp_path, main_cfg, lambda: None, dry_run=True, log=logs.append)
-    assert any("HELD" in l and "travel-short" in l for l in logs)    # 6,500 - 6,450 < 1,600
+    assert any("HELD" in l and "travel-short" in l for l in logs)    # 6,500 left minus the Kathaverse reserve < 1,600
     # once Kathaverse has spent its share, the hold is gone
     led.tag = "kathaverse"
     for _ in range(4):
         led.spend("videos.insert")                                   # 6,400 by Kathaverse
-    assert uploader.reserved_for_priority(tmp_path, main_cfg, led) == 50
+    reserve = int(cfg["quota"]["priority"]["reserve_units"])
+    assert uploader.reserved_for_priority(tmp_path, main_cfg, led) == max(0, reserve - 6400)
 
 
 def test_retry_thumbnails_only_failed_ones(tmp_path, cfg):

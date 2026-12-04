@@ -28,7 +28,11 @@ def get_credentials(root: Path, interactive: bool = True, token_file: str | None
     secret, token = paths(root, token_file)
     creds = Credentials.from_authorized_user_file(str(token), SCOPES) if token.exists() else None
     if creds and creds.expired and creds.refresh_token:
-        creds.refresh(Request())
+        from google.auth.exceptions import RefreshError
+        try:
+            creds.refresh(Request())
+        except RefreshError:   # expired or revoked sign-in: ask again instead of crashing
+            creds = None
     if not creds or not creds.valid:
         if not interactive:
             raise RuntimeError(f"No valid {token.name}: run `python -m pipeline.upload auth` on your computer first")
