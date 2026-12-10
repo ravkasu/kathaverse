@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- The Makara star / Makaravilakku light: a soft glowing star. -->
+  <circle cx="200" cy="200" r="190" fill="#fff6c8" opacity="0.25"/><circle cx="200" cy="200" r="120" fill="#ffeb99" opacity="0.4"/>
+  <path d="M200 40 L232 168 L360 200 L232 232 L200 360 L168 232 L40 200 L168 168 Z" fill="#fff3b0"/>
+  <circle cx="200" cy="200" r="46" fill="#ffffff"/>
+</svg>

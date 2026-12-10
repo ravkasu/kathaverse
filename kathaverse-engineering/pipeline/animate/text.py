@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 from functools import lru_cache
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -13,6 +14,9 @@ EMOJI = re.compile(
     "|(?:[0-9#*]️?⃣)"
 )
 EMOJI_PX = 160
+FALLBACK_FONTS = ["/usr/share/fonts/opentype/inter/Inter-Black.otf", "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
+                  "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+FALLBACK_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 
 def runs(text: str) -> list[tuple[str, bool]]:
@@ -50,12 +54,22 @@ class TextKit:
 
     @lru_cache(maxsize=32)
     def _font(self, size: int, weight: str):
-        return ImageFont.truetype(self.cfg["path"], size, index=self.cfg.get(weight, 0))
+        if Path(self.cfg["path"]).exists():
+            return ImageFont.truetype(self.cfg["path"], size, index=self.cfg.get(weight, 0))
+        # Not on a Mac (e.g. a cloud render): use a free font that looks close to Avenir Next Heavy.
+        for alt in FALLBACK_FONTS:
+            if Path(alt).exists():
+                return ImageFont.truetype(alt, size)
+        raise OSError(f"font not found: {self.cfg['path']}")
 
     @lru_cache(maxsize=256)
     def _emoji(self, seq: str, height: int):
         try:
-            f = ImageFont.truetype(self.cfg["emoji"], EMOJI_PX)
+            path = self.cfg["emoji"] if Path(self.cfg["emoji"]).exists() else FALLBACK_EMOJI
+            try:
+                f = ImageFont.truetype(path, EMOJI_PX)
+            except OSError:              # Noto Color Emoji is a bitmap font: only size 109 loads
+                f = ImageFont.truetype(path, 109)
             im = Image.new("RGBA", (EMOJI_PX * 3, EMOJI_PX * 2), (0, 0, 0, 0))
             ImageDraw.Draw(im).text((0, 0), seq, font=f, embedded_color=True)
             box = im.getbbox()

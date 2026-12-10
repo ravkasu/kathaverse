@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- A forest ashram: thatched huts, a smoking fire-altar, cows grazing, morning light. -->
+  <defs><linearGradient id="ay-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bfe3f5"/><stop offset="100%" stop-color="#fff6e0"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#ay-sky)"/>
+  <circle cx="120" cy="560" r="180" fill="#4f9a50"/><circle cx="420" cy="520" r="150" fill="#4f9a50"/><circle cx="1560" cy="540" r="170" fill="#4f9a50"/><circle cx="1820" cy="580" r="160" fill="#4f9a50"/>
+  <path d="M0 640 Q960 600 1920 640 L1920 1080 L0 1080 Z" fill="#9cc46a"/>
+  <g transform="translate(260 560)"><rect x="0" y="40" width="220" height="140" fill="#d8b888"/><path d="M-30 50 L110 -60 L250 50 Z" fill="#b8903a"/><rect x="80" y="100" width="60" height="80" fill="#7a4a2a"/></g><g transform="translate(1380 560)"><rect x="0" y="40" width="220" height="140" fill="#d8b888"/><path d="M-30 50 L110 -60 L250 50 Z" fill="#b8903a"/><rect x="80" y="100" width="60" height="80" fill="#7a4a2a"/></g>
+  <rect x="860" y="760" width="200" height="60" fill="#a8703a"/><path d="M960 620 Q1000 700 990 760 L930 760 Q920 700 960 620 Z" fill="#ff8c3a"/>
+  <path d="M960 600 Q900 520 980 440 Q1040 380 980 300" stroke="#d0d0d0" stroke-width="22" fill="none" opacity="0.5" stroke-linecap="round"/>
+</svg>

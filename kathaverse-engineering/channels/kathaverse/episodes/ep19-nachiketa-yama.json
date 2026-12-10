@@ -1,0 +1,690 @@
+{
+  "id": "ep19-nachiketa-yama",
+  "series": "Kathaverse",
+  "episode": 19,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-10",
+  "topic": "The boy who asked Yama three questions: Nachiketa and the Katha Upanishad",
+  "angle": "Sage Vajashravas gives away only useless old cows. His son Nachiketa keeps asking whom he will be given to; the father snaps 'to Yama'. Nachiketa goes to Yama's home and waits three days. Yama grants three wishes: his father's peace, the sacred fire (Nachiketa fire), and the truth about death. Nachiketa refuses gold and palaces, and Yama teaches him about the undying Atman and choosing the good over the pleasant. Ends at Nachiketa Tal.",
+  "moral": "Keep asking good questions, and choose what's good for you, not just what's fun right now.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "nachiketa": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+32Hz",
+      "rate": "-4%"
+    },
+    "vajashravas": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-8%"
+    },
+    "yama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-16Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "nachiketa",
+    "vajashravas",
+    "yama",
+    "cow",
+    "diya-flame"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "yama-door",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "nachiketa",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A little boy waited three whole days at the door of Yama, the lord of death.",
+        "And Yama gave him three wishes!"
+      ],
+      "on_screen_text": [
+        "Three wishes from YAMA? 🤔"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 19: Nachiketa and Yama"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati told me about a boy who asked SO many questions that he went all the way to the god of death to ask them!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Asking questions is my favourite thing! Diya, take us to him!"
+        }
+      ],
+      "on_screen_text": [
+        "The boy who asked Yama? 🤔"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-yajna",
+      "duration": 26,
+      "background": "ashram-yajna",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "vajashravas",
+          "x": 0.45,
+          "motion": "idle"
+        },
+        {
+          "id": "cow",
+          "x": 0.78,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "Long ago, a sage called Vajashravas was doing a big fire ritual, and he promised to give away everything he owned. But he was giving away only his old cows, the ones too tired to give milk."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vajashravas",
+          "text": "Take these cows. Take them all!"
+        }
+      ],
+      "on_screen_text": [
+        "🔥 The great ritual"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-question",
+      "duration": 26,
+      "background": "ashram-yajna",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "nachiketa",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "vajashravas",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "His young son, Nachiketa, watched and thought: that's not really giving. So he asked his father a question, again and again."
+      ],
+      "dialogue": [
+        {
+          "speaker": "nachiketa",
+          "text": "Father, you promised to give everything. I am yours too. To whom will you give me?"
+        },
+        {
+          "speaker": "vajashravas",
+          "text": "Stop asking! I give you... to Yama, the lord of death!"
+        }
+      ],
+      "on_screen_text": [
+        "❓ \"To whom will you give me?\""
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s07-waiting",
+      "duration": 26,
+      "background": "yama-door",
+      "camera_motion": "push-in",
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "nachiketa",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Nachiketa kept his father's word. He walked all the way to Yama's home. But Yama was away! So Nachiketa sat at the door and waited, for three days and three nights, without food or water."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Three whole days? He's so patient!"
+        }
+      ],
+      "on_screen_text": [
+        "⏳ 3 days at the door"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s08-three-wishes",
+      "duration": 28,
+      "background": "yama-door",
+      "camera_motion": "push-in",
+      "light": "night",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.66,
+          "motion": "enter-left"
+        },
+        {
+          "id": "nachiketa",
+          "x": 0.32,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "When Yama came home, he was sorry he had kept a guest waiting."
+      ],
+      "dialogue": [
+        {
+          "speaker": "yama",
+          "text": "Child, you waited three nights at my door. So I will give you three wishes."
+        },
+        {
+          "speaker": "nachiketa",
+          "text": "First, let my father be calm and happy, and welcome me home."
+        },
+        {
+          "speaker": "nachiketa",
+          "text": "Second, teach me the sacred fire that helps people do good."
+        }
+      ],
+      "on_screen_text": [
+        "🌟 Three wishes"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-third-wish",
+      "duration": 30,
+      "background": "yama-door",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.66,
+          "motion": "idle"
+        },
+        {
+          "id": "nachiketa",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "diya-flame",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.9
+        }
+      ],
+      "narration": [
+        "Yama happily granted both. The fire was even named after him: the Nachiketa fire! Then came the third wish."
+      ],
+      "dialogue": [
+        {
+          "speaker": "nachiketa",
+          "text": "Third, tell me: what happens to us after we die?"
+        },
+        {
+          "speaker": "yama",
+          "text": "Ask for anything else! Gold, horses, palaces, a hundred years of fun!"
+        },
+        {
+          "speaker": "nachiketa",
+          "text": "Toys and gold don't last, Lord Yama. I want to know the truth."
+        }
+      ],
+      "on_screen_text": [
+        "🔥 The Nachiketa fire",
+        "💰 Gold? No thanks!"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10-truth",
+      "duration": 30,
+      "background": "yama-door",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.62,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "nachiketa",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Yama smiled. He was proud of this wise little boy, so he taught him the biggest secret."
+      ],
+      "dialogue": [
+        {
+          "speaker": "yama",
+          "text": "There is a part of you, your Atman, that is never born and never dies. It is like a light that never goes out."
+        },
+        {
+          "speaker": "yama",
+          "text": "And in life, there is the pleasant, and there is the good. The wise choose the good."
+        }
+      ],
+      "on_screen_text": [
+        "🪔 Your inner light never goes out",
+        "✅ Choose the good"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "nachiketa-tal",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Nachiketa Tal, a peaceful lake in the forests near Uttarkashi, in Uttarakhand. It's named after Nachiketa, and there's a small temple on its bank.",
+        "Nachiketa's story is told in the Katha Upanishad, one of India's oldest books of wisdom, more than two thousand years old!"
+      ],
+      "on_screen_text": [
+        "📍 Nachiketa Tal, Uttarakhand",
+        "📜 Katha Upanishad",
+        "🌲 A forest lake"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Nachiketa chose to learn the truth instead of taking gold and palaces. And Yama was so proud of him!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "So keep asking good questions. And when you have to choose, pick what's good for you, not just what's fun right now!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Choose what's good, not just what's fun"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Shanti! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Three wishes from Yama"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-yajna",
+      "title": "The great ritual"
+    },
+    {
+      "scene": "s06-question",
+      "title": "\"To whom will you give me?\""
+    },
+    {
+      "scene": "s07-waiting",
+      "title": "Three days at the door"
+    },
+    {
+      "scene": "s08-three-wishes",
+      "title": "Three wishes"
+    },
+    {
+      "scene": "s09-third-wish",
+      "title": "The hardest question"
+    },
+    {
+      "scene": "s10-truth",
+      "title": "The light that never goes out"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Nachiketa Tal"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep19-short-1-gold",
+      "parts": [
+        {
+          "scene": "s09-third-wish",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "hook": "He said NO to gold 💰",
+      "title": "A boy said no to gold and palaces... to learn the truth 💰 Nachiketa #shorts #viral",
+      "description": "Yama offered Nachiketa gold, horses and palaces. He said: toys and gold don't last, tell me the truth! 💰\n\n▶ Full story: Kathaverse Episode 19 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Nachiketa #Yama #Shorts",
+      "tags": [
+        "nachiketa story",
+        "nachiketa and yama",
+        "katha upanishad for kids",
+        "moral stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep19-short-2-three-days",
+      "parts": [
+        {
+          "scene": "s07-waiting",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s08-three-wishes",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "3 days at the door of YAMA ⏳",
+      "title": "He waited 3 days at Yama's door ⏳ Nachiketa #shorts #viral",
+      "description": "Nachiketa waited three days and nights at Yama's door, so Yama gave him three wishes! ⏳\n\n▶ Full story: Kathaverse Episode 19 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Nachiketa #Shorts",
+      "tags": [
+        "nachiketa",
+        "yama story",
+        "three wishes",
+        "upanishad stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep19-short-3-good",
+      "parts": [
+        {
+          "scene": "s10-truth",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Pleasant or GOOD? Choose wisely ✅",
+      "title": "Yama's best advice: choose the good, not just the fun ✅ #shorts #viral",
+      "description": "Yama told Nachiketa: there's the pleasant, and there's the good. The wise choose the good. ✅\n\n▶ Full story: Kathaverse Episode 19 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #KathaUpanishad #Shorts",
+      "tags": [
+        "shreyas preyas",
+        "katha upanishad",
+        "life lessons for kids",
+        "nachiketa",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Said NO to Gold to Ask Yama the Biggest Question! 🤔 | Nachiketa | Kathaverse Episode 19",
+  "thumbnail_text": "3 WISHES FROM YAMA?! 🤔",
+  "thumbnail": {
+    "background": "yama-door",
+    "text": "3 WISHES FROM YAMA?! 🤔",
+    "characters": [
+      {
+        "id": "nachiketa",
+        "x": 0.28,
+        "height": 0.62,
+        "bottom": 1.0
+      },
+      {
+        "id": "yama",
+        "x": 0.74,
+        "height": 0.8,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "A boy waited three days at Yama's door. Then he got three wishes! 🤔\n\nIn Episode 19 of Kathaverse, Kavi's magic diya takes him to young Nachiketa, who asks his father one question too many and ends up at the door of Yama, the lord of death. After waiting three days, Nachiketa gets three wishes, and for the last one he refuses gold and palaces to learn the truth. Yama teaches him about the inner light that never goes out, and why the wise choose the good over the merely pleasant. Then we visit Nachiketa Tal in Uttarakhand.\n\n💛 Today's lesson: keep asking good questions, and choose what's good for you, not just what's fun right now.\n\n📍 Nachiketa Tal, near Uttarkashi, Uttarakhand.\n\n⏱️ Chapters\n0:00 Three wishes from Yama\n\nThis is a simple retelling for children of the story of Nachiketa from the Katha Upanishad.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Nachiketa #Yama #KathaUpanishad #Uttarakhand #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "nachiketa",
+    "nachiketa and yama",
+    "katha upanishad",
+    "nachiketa story for kids",
+    "yama story",
+    "nachiketa tal",
+    "upanishad stories",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Nachiketa, Vajashravas, three days at Yama's door, three boons, the Nachiketa fire, shreyas vs preyas (Katha Upanishad)",
+      "url": "https://en.wikipedia.org/wiki/Katha_Upanishad"
+    },
+    {
+      "claim": "Nachiketa",
+      "url": "https://en.wikipedia.org/wiki/Nachiketa"
+    },
+    {
+      "claim": "Nachiketa Tal lake near Uttarkashi, named after Nachiketa, with a small temple",
+      "url": "https://www.euttaranchal.com/tourism/nachiketa-tal-lake.php"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Death is handled gently: Yama is kind and the focus is curiosity and wise choices.",
+    "Yama reuses the Ep 13 art; Nachiketa is a recolour of the Markandeya art."
+  ]
+}

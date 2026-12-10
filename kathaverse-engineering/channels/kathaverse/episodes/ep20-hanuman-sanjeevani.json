@@ -1,0 +1,742 @@
+{
+  "id": "ep20-hanuman-sanjeevani",
+  "series": "Kathaverse",
+  "episode": 20,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-10",
+  "topic": "Why did Hanuman carry a mountain? Hanuman and the Sanjeevani herb",
+  "angle": "In the battle at Lanka, Lakshmana is struck by a magic arrow and falls into a deep sleep. The healer Sushena says only the Sanjeevani herb from Dronagiri in the Himalayas can save him before sunrise. Hanuman flies north, cannot tell which glowing herb is Sanjeevani, and carries the whole mountain back. Lakshmana wakes; Rama hugs Hanuman. Ends at Dronagiri village, where some villagers are still cross with Hanuman.",
+  "moral": "When someone needs help, don't give up; if you can't find the answer, find a clever way.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "rama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+4Hz",
+      "rate": "-8%"
+    },
+    "hanuman": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "+0%"
+    },
+    "sushena": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "rama",
+    "lakshmana",
+    "lakshmana-resting",
+    "hanuman",
+    "sushena",
+    "dronagiri"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "herb-mountains",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.5,
+          "motion": "fly-across",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "dronagiri",
+          "x": 0.5,
+          "motion": "idle",
+          "attach": {
+            "to": "hanuman",
+            "dx": 0.04,
+            "dy": -0.68
+          }
+        }
+      ],
+      "narration": [
+        "Hanuman, flying through the night sky, holding a whole mountain in one hand!",
+        "Why did he need it?"
+      ],
+      "on_screen_text": [
+        "Hanuman carried a MOUNTAIN ⛰️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 20: Hanuman and the Sanjeevani Mountain"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! In Paati's picture, Hanuman is flying with a whole MOUNTAIN in his hand! Who carries a mountain?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "And why? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Hanuman carried a MOUNTAIN? ⛰️"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-battle",
+      "duration": 24,
+      "background": "lanka-camp",
+      "camera_motion": "drift",
+      "light": "night",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "rama",
+          "x": 0.45,
+          "motion": "idle"
+        },
+        {
+          "id": "lakshmana",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, Lord Rama and his brother Lakshmana went to Lanka to bring Sita home. A big battle was going on, and the Vanara army camped by the sea."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "It's Rama and Lakshmana! And there's the sea, where the squirrel helped build the bridge!"
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Rama and Lakshmana"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "wind",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-fallen",
+      "duration": 26,
+      "background": "lanka-camp",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "lakshmana-resting",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.96
+        },
+        {
+          "id": "rama",
+          "x": 0.24,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then a powerful magic arrow struck Lakshmana, and he fell into a deep, deep sleep. He would not wake up. Rama held his brother's hand, very worried."
+      ],
+      "dialogue": [
+        {
+          "speaker": "rama",
+          "text": "Lakshmana, my brother, please wake up!"
+        }
+      ],
+      "on_screen_text": [
+        "😟 Lakshmana won't wake up"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s07-sushena",
+      "duration": 28,
+      "background": "lanka-camp",
+      "camera_motion": "push-in",
+      "light": "night",
+      "characters": [
+        {
+          "id": "sushena",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "hanuman",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The wise healer Sushena looked at Lakshmana."
+      ],
+      "dialogue": [
+        {
+          "speaker": "sushena",
+          "text": "Only one medicine can help: the Sanjeevani herb. It grows on Dronagiri mountain, far, far away in the Himalayas. And it must be here before sunrise!"
+        },
+        {
+          "speaker": "hanuman",
+          "text": "Before sunrise? Then I'll go right now!"
+        }
+      ],
+      "on_screen_text": [
+        "🌿 The Sanjeevani herb",
+        "⏰ Before sunrise!"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s08-flight",
+      "duration": 22,
+      "background": "sky-dusk",
+      "camera_motion": "pan-right",
+      "light": "dusk",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.5,
+          "motion": "fly-across",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Hanuman grew huge, leapt into the sky, and flew north, over rivers, forests and cities, faster than the wind!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Fly, Hanuman, fly!"
+        }
+      ],
+      "on_screen_text": [
+        "💨 Faster than the wind"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.5
+        },
+        {
+          "name": "magic whoosh",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s09-which-herb",
+      "duration": 26,
+      "background": "herb-mountains",
+      "camera_motion": "push-in",
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.4,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "He reached Dronagiri. But oh no! The whole mountain was glowing with hundreds of plants. Which one was Sanjeevani?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "hanuman",
+          "text": "They all look the same! And there's no time to ask!"
+        },
+        {
+          "speaker": "hanuman",
+          "text": "I know! I'll take the whole mountain!"
+        }
+      ],
+      "on_screen_text": [
+        "🤔 Which herb?!"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10-mountain",
+      "duration": 28,
+      "background": "herb-mountains",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "dronagiri",
+          "x": 0.5,
+          "motion": "idle",
+          "attach": {
+            "to": "hanuman",
+            "dx": 0.04,
+            "dy": -0.68
+          }
+        }
+      ],
+      "narration": [
+        "He lifted the entire mountain in one hand and flew all the way back to Lanka. Sushena found the herb, and just before sunrise, Lakshmana opened his eyes!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He brought the WHOLE mountain! That's so clever!"
+        }
+      ],
+      "on_screen_text": [
+        "⛰️ The whole mountain!"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 3.0
+        },
+        {
+          "name": "chime",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-hug",
+      "duration": 22,
+      "background": "lanka-camp",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "rama",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "lakshmana",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "hanuman",
+          "x": 0.72,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Rama hugged Hanuman tightly."
+      ],
+      "dialogue": [
+        {
+          "speaker": "rama",
+          "text": "Hanuman, you are as dear to me as my own brother."
+        }
+      ],
+      "on_screen_text": [
+        "💛 \"Dear as a brother\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "dronagiri-village",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.45
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Dronagiri village, high in the Chamoli hills of Uttarakhand, below the Dunagiri peak. People believe this is the mountain Hanuman took the herb from.",
+        "And here's a fun fact: some villagers there are still a little cross with Hanuman for taking their mountain, so they don't worship him! Everywhere else in India, he's a hero."
+      ],
+      "on_screen_text": [
+        "📍 Dronagiri, Uttarakhand",
+        "⛰️ Dunagiri peak",
+        "😄 Still a bit cross!"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "birds",
+          "at": 16.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hanuman didn't know which herb to pick, so he brought the whole mountain! He never gave up, and he got back in time."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when someone needs help, don't give up. If you can't find the answer, find a clever way!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Never give up on a friend"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Hanuman! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Hanuman carried a mountain?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-battle",
+      "title": "The battle at Lanka"
+    },
+    {
+      "scene": "s06-fallen",
+      "title": "Lakshmana won't wake up"
+    },
+    {
+      "scene": "s07-sushena",
+      "title": "The Sanjeevani herb"
+    },
+    {
+      "scene": "s08-flight",
+      "title": "Hanuman flies north"
+    },
+    {
+      "scene": "s09-which-herb",
+      "title": "Which herb?"
+    },
+    {
+      "scene": "s10-mountain",
+      "title": "The whole mountain"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Dronagiri village"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep20-short-1-mountain",
+      "parts": [
+        {
+          "scene": "s09-which-herb",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s10-mountain",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Hanuman carried a WHOLE mountain ⛰️",
+      "title": "Hanuman couldn't find the herb... so he took the whole mountain ⛰️ #shorts #viral",
+      "description": "Which glowing herb was Sanjeevani? Hanuman had no time to check, so he carried the whole mountain! ⛰️\n\n▶ Full story: Kathaverse Episode 20 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Hanuman #Sanjeevani #Shorts",
+      "tags": [
+        "hanuman sanjeevani",
+        "hanuman carrying mountain",
+        "hanuman stories for kids",
+        "sanjeevani booti",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep20-short-2-sunrise",
+      "parts": [
+        {
+          "scene": "s07-sushena",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Before SUNRISE or it's too late ⏰",
+      "title": "The race to save Lakshmana before sunrise ⏰ #shorts #viral",
+      "description": "Lakshmana wouldn't wake up. Only the Sanjeevani herb, far away in the Himalayas, could help, and only before sunrise! ⏰\n\n▶ Full story: Kathaverse Episode 20 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ramayana #Hanuman #Shorts",
+      "tags": [
+        "lakshmana shakti",
+        "sanjeevani",
+        "ramayana for kids",
+        "hanuman",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep20-short-3-village",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The village that's still CROSS with Hanuman 😄",
+      "title": "The village that doesn't worship Hanuman 😄 Dronagiri #shorts #viral",
+      "description": "In Dronagiri, Uttarakhand, some villagers are still cross with Hanuman for taking their mountain! 😄\n\n▶ Full story: Kathaverse Episode 20 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Dronagiri #Uttarakhand #Shorts",
+      "tags": [
+        "dronagiri village",
+        "dunagiri",
+        "uttarakhand",
+        "hanuman fun facts",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Hanuman Carried a Whole Mountain! ⛰️ | Hanuman and the Sanjeevani | Kathaverse Episode 20",
+  "thumbnail_text": "A WHOLE MOUNTAIN?! ⛰️",
+  "thumbnail": {
+    "background": "herb-mountains",
+    "text": "A WHOLE MOUNTAIN?! ⛰️",
+    "characters": [
+      {
+        "id": "hanuman",
+        "x": 0.34,
+        "height": 0.78,
+        "bottom": 1.04
+      },
+      {
+        "id": "dronagiri",
+        "x": 0.74,
+        "height": 0.5,
+        "bottom": 0.55
+      }
+    ]
+  },
+  "description": "Why did Hanuman fly with a whole mountain? ⛰️\n\nIn Episode 20 of Kathaverse, Kavi's magic diya takes him to the battle at Lanka, where Lakshmana falls into a deep sleep and won't wake up. Only the Sanjeevani herb can save him, and it grows far away in the Himalayas. Hanuman flies north, can't tell which glowing herb is the right one, and carries the whole mountain back before sunrise! Then we visit Dronagiri village in Uttarakhand, where some villagers are still cross with Hanuman.\n\n💛 Today's lesson: when someone needs help, don't give up. If you can't find the answer, find a clever way!\n\n📍 Dronagiri village, Chamoli district, Uttarakhand, below the Dunagiri peak.\n\n⏱️ Chapters\n0:00 Hanuman carried a mountain?\n\nThis is a simple retelling for children of the Sanjeevani episode from the Ramayana (Yuddha Kanda). Versions differ across regions.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Hanuman #Sanjeevani #Ramayana #Dronagiri #Uttarakhand #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "hanuman sanjeevani",
+    "hanuman carrying mountain",
+    "sanjeevani booti",
+    "lakshmana",
+    "ramayana for kids",
+    "dronagiri",
+    "dunagiri",
+    "hanuman stories",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Hanuman brings the Sanjeevani mountain to revive Lakshmana; healer Sushena",
+      "url": "https://en.wikipedia.org/wiki/Hanuman"
+    },
+    {
+      "claim": "Dunagiri / Dronagiri, Chamoli, Uttarakhand, linked to the Sanjeevani legend",
+      "url": "https://en.wikipedia.org/wiki/Dunagiri_(mountain)"
+    },
+    {
+      "claim": "Dronagiri villagers traditionally do not worship Hanuman for carrying off their mountain",
+      "url": "https://scroll.in/article/812802/scroll_in"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Lakshmana is shown asleep (no injury). The fight is not shown.",
+    "Hanuman holding the mountain uses the attach feature (dronagiri above hanuman's hand); check position in the preview."
+  ]
+}

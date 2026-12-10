@@ -481,6 +481,66 @@
       "svg": "characters/kaliya.svg",
       "height": 0.62,
       "kind": "standing"
+    },
+    "shani": {
+      "svg": "characters/shani.svg",
+      "height": 0.62,
+      "kind": "standing"
+    },
+    "vavar": {
+      "svg": "characters/vavar.svg",
+      "height": 0.64,
+      "kind": "standing"
+    },
+    "lakshmana": {
+      "svg": "characters/lakshmana.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "lakshmana-resting": {
+      "svg": "characters/lakshmana-resting.svg",
+      "height": 0.26,
+      "kind": "object"
+    },
+    "nachiketa": {
+      "svg": "characters/nachiketa.svg",
+      "height": 0.44,
+      "kind": "standing"
+    },
+    "vajashravas": {
+      "svg": "characters/vajashravas.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "sushena": {
+      "svg": "characters/sushena.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "dronagiri": {
+      "svg": "characters/dronagiri.svg",
+      "height": 0.36,
+      "kind": "prop"
+    },
+    "kite": {
+      "svg": "characters/kite.svg",
+      "height": 0.22,
+      "kind": "prop"
+    },
+    "til-laddoo": {
+      "svg": "characters/til-laddoo.svg",
+      "height": 0.14,
+      "kind": "prop"
+    },
+    "makara-jyothi": {
+      "svg": "characters/makara-jyothi.svg",
+      "height": 0.22,
+      "kind": "prop"
+    },
+    "diya-flame": {
+      "svg": "characters/diya-flame.svg",
+      "height": 0.18,
+      "kind": "object"
     }
   },
   "backgrounds": {
@@ -662,6 +722,42 @@
     "srirangam": {
       "svg": "backgrounds/srirangam.svg",
       "ground": 0.9
+    },
+    "konark": {
+      "svg": "backgrounds/konark.svg",
+      "ground": 0.9
+    },
+    "lanka-camp": {
+      "svg": "backgrounds/lanka-camp.svg",
+      "ground": 0.9
+    },
+    "herb-mountains": {
+      "svg": "backgrounds/herb-mountains.svg",
+      "ground": 0.92
+    },
+    "dronagiri-village": {
+      "svg": "backgrounds/dronagiri-village.svg",
+      "ground": 0.92
+    },
+    "yama-door": {
+      "svg": "backgrounds/yama-door.svg",
+      "ground": 0.9
+    },
+    "nachiketa-tal": {
+      "svg": "backgrounds/nachiketa-tal.svg",
+      "ground": 0.92
+    },
+    "ashram-yajna": {
+      "svg": "backgrounds/ashram-yajna.svg",
+      "ground": 0.9
+    },
+    "erumeli": {
+      "svg": "backgrounds/erumeli.svg",
+      "ground": 0.9
+    },
+    "makaravilakku-night": {
+      "svg": "backgrounds/makaravilakku-night.svg",
+      "ground": 0.92
     }
   },
   "hashtags_first": [

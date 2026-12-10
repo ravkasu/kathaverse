@@ -1,0 +1,713 @@
+{
+  "id": "ep17-surya-shani-sankranti",
+  "series": "Kathaverse",
+  "episode": 17,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-10",
+  "topic": "Why do we share til-gud and fly kites on Makar Sankranti? Surya visits his son Shani",
+  "angle": "Surya rides his seven-horse chariot. He and his son Shani quarrel and stop speaking; years later Surya goes north to visit Shani's house, Makara. Shani has only black sesame to offer and Surya calls it the sweetest gift. That is why on Makar Sankranti people share til-gud, speak sweetly, fly kites and celebrate the harvest (Pongal). Ends at the Konark Sun Temple.",
+  "moral": "If you've had a fight, make up: share something sweet and speak sweet words.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "surya": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+6Hz",
+      "rate": "-4%"
+    },
+    "shani": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-14Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "surya",
+    "shani",
+    "chariot",
+    "til-laddoo",
+    "kite",
+    "cow"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "konark",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dawn",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "surya",
+          "x": 0.72,
+          "motion": "fade-in",
+          "glow": "#ffe08a",
+          "y": 0.5
+        }
+      ],
+      "narration": [
+        "Once a year, the Sun turns north and the days start getting longer.",
+        "And it all began with a father visiting his son!"
+      ],
+      "on_screen_text": [
+        "The Sun turns NORTH today ☀️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 17: Surya and Shani"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati made til laddoos and says on Makar Sankranti we must speak only sweet words. And everyone flies kites!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Why sweets? Why kites? And what does the Sun have to do with it? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Why do we fly kites? 🪁"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-chariot",
+      "duration": 26,
+      "background": "sky-clouds",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "land"
+        },
+        {
+          "id": "chariot",
+          "x": 0.55,
+          "motion": "ride"
+        },
+        {
+          "id": "surya",
+          "x": 0.42,
+          "motion": "float",
+          "y": 0.5
+        }
+      ],
+      "narration": [
+        "Every single day, Surya, the Sun, rides across the sky in a golden chariot pulled by seven horses, one for each colour of the rainbow, and one for each day of the week."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Seven horses! So that's how the Sun gets across the sky so fast!"
+        }
+      ],
+      "on_screen_text": [
+        "☀️ Surya's chariot",
+        "🐎 7 horses"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-shani",
+      "duration": 26,
+      "background": "sky-dusk",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "surya",
+          "x": 0.3,
+          "motion": "float",
+          "glow": "#ffe08a",
+          "y": 0.55
+        },
+        {
+          "id": "shani",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Surya had a son called Shani. Shani was quiet and slow and serious, and Surya was bright and fast. They didn't understand each other, and they argued. Soon they stopped talking altogether."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shani",
+          "text": "Father never listens to me."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Oh no. A dad and his son, not talking?"
+        }
+      ],
+      "on_screen_text": [
+        "😔 Not talking"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-visit",
+      "duration": 26,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "surya",
+          "x": 0.36,
+          "motion": "enter-left",
+          "glow": "#ffe08a",
+          "y": 0.55
+        },
+        {
+          "id": "shani",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "But a long time later, Surya missed his son. So on one special day, he turned his chariot north and went to visit Shani's home, a house the stars call Makara."
+      ],
+      "dialogue": [
+        {
+          "speaker": "surya",
+          "text": "Shani, my son. I have come to see you."
+        },
+        {
+          "speaker": "shani",
+          "text": "Father? You came, all this way?"
+        }
+      ],
+      "on_screen_text": [
+        "🏠 Surya visits Shani"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.5
+        },
+        {
+          "name": "chime",
+          "at": 5.0
+        }
+      ]
+    },
+    {
+      "id": "s08-sesame",
+      "duration": 26,
+      "background": "sky-clouds",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "shani",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "til-laddoo",
+          "x": 0.52,
+          "motion": "idle",
+          "y": 0.86
+        },
+        {
+          "id": "surya",
+          "x": 0.7,
+          "motion": "float",
+          "glow": "#ffe08a",
+          "y": 0.55
+        }
+      ],
+      "narration": [
+        "Shani's house was simple. He had nothing grand to give. So he offered his father a little bowl of black sesame seeds, with all his heart."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shani",
+          "text": "It's all I have, Father. Please take it."
+        },
+        {
+          "speaker": "surya",
+          "text": "This is the sweetest gift in the world, because it comes from you. Let's never stop talking again."
+        }
+      ],
+      "on_screen_text": [
+        "🖤 A bowl of sesame",
+        "💛 \"The sweetest gift\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-sankranti",
+      "duration": 24,
+      "background": "vrindavan-village",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "hop"
+        },
+        {
+          "id": "kite",
+          "x": 0.5,
+          "motion": "float",
+          "y": 0.3
+        },
+        {
+          "id": "kite",
+          "x": 0.8,
+          "motion": "float",
+          "y": 0.2
+        }
+      ],
+      "narration": [
+        "That's why on Makar Sankranti, when the Sun moves into Makara, families share til and gud, sesame and jaggery, and say: eat this sweet, and speak sweet words! The days start getting longer, the harvest is ready, and everyone flies kites into the bright, sunny sky."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Til gul ghya, god god bola! Eat sweet, talk sweet!"
+        }
+      ],
+      "on_screen_text": [
+        "🪁 Kites up high!",
+        "🍬 Til + gud = sweet words"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 2.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s10-pongal",
+      "duration": 22,
+      "background": "vrindavan-village",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "cow",
+          "x": 0.3,
+          "motion": "idle",
+          "y": 0.95
+        },
+        {
+          "id": "kavi",
+          "x": 0.62,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "In Tamil Nadu, it's Pongal! Families cook sweet rice until it bubbles over the pot, and thank the Sun, the rain and the cows for the harvest."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Pongalo Pongal! Thank you, Sun! Thank you, cows!"
+        }
+      ],
+      "on_screen_text": [
+        "🍚 Pongal!",
+        "🙏 Thank you, Sun"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 2.0
+        },
+        {
+          "name": "chime",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "konark",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dawn",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Konark, near the sea in Odisha. The whole Sun Temple is carved like Surya's giant stone chariot, with twenty-four huge wheels and seven horses. It is a UNESCO World Heritage Site.",
+        "The wheels are so precise that people say they work like sundials: the shadows on the spokes tell the time of day!"
+      ],
+      "on_screen_text": [
+        "📍 Konark Sun Temple, Odisha",
+        "🛞 24 stone wheels",
+        "🕰️ A wheel that tells time"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Surya and Shani were cross with each other for a long time. But one visit, and a little bowl of sesame, made them family again."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So if you've had a fight with someone, go and say sorry, share something sweet, and speak sweet words!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Share sweets, speak sweetly"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Happy Sankranti! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "The Sun turns north"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-chariot",
+      "title": "Surya's seven horses"
+    },
+    {
+      "scene": "s06-shani",
+      "title": "A father and son who stopped talking"
+    },
+    {
+      "scene": "s07-visit",
+      "title": "Surya visits Shani"
+    },
+    {
+      "scene": "s08-sesame",
+      "title": "A bowl of sesame"
+    },
+    {
+      "scene": "s09-sankranti",
+      "title": "Til-gud and kites"
+    },
+    {
+      "scene": "s10-pongal",
+      "title": "Pongal"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Konark Sun Temple"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep17-short-1-kites",
+      "parts": [
+        {
+          "scene": "s09-sankranti",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why do we fly KITES on Sankranti? 🪁",
+      "title": "Why do we fly kites on Makar Sankranti? 🪁 #shorts #viral",
+      "description": "The Sun turns north, the days get longer, and the sky fills with kites! Plus: why we say 'eat sweet, talk sweet'. 🪁\n\n▶ Full story: Kathaverse Episode 17 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #MakarSankranti #Uttarayan #Shorts",
+      "tags": [
+        "makar sankranti",
+        "why fly kites on sankranti",
+        "uttarayan",
+        "til gul",
+        "sankranti for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep17-short-2-sesame",
+      "parts": [
+        {
+          "scene": "s07-visit",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s08-sesame",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "The Sun's sweetest gift 🖤",
+      "title": "Surya and Shani made up with a bowl of sesame 🖤 #shorts #viral",
+      "description": "Surya and his son Shani stopped talking... until one visit and a little bowl of sesame made them family again. 🖤\n\n▶ Full story: Kathaverse Episode 17 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Surya #Shani #Shorts",
+      "tags": [
+        "surya shani story",
+        "shani dev story",
+        "makar sankranti story",
+        "til significance",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep17-short-3-konark",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "A temple that is a giant CHARIOT 🛞",
+      "title": "The temple wheels that tell the time 🛞 Konark #shorts #viral",
+      "description": "Konark Sun Temple is carved like Surya's chariot: 24 stone wheels, 7 horses, and wheels that work like sundials! 🛞\n\n▶ Full story: Kathaverse Episode 17 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Konark #Odisha #Shorts",
+      "tags": [
+        "konark sun temple",
+        "konark wheel sundial",
+        "odisha",
+        "unesco india",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Do We Fly Kites on Sankranti? 🪁 | Surya and Shani | Kathaverse Episode 17",
+  "thumbnail_text": "WHY KITES? 🪁",
+  "thumbnail": {
+    "background": "konark",
+    "text": "WHY KITES? 🪁",
+    "characters": [
+      {
+        "id": "surya",
+        "x": 0.26,
+        "height": 0.62,
+        "bottom": 0.8
+      },
+      {
+        "id": "kite",
+        "x": 0.76,
+        "height": 0.6,
+        "bottom": 0.8
+      }
+    ]
+  },
+  "description": "Why do we share til-gud and fly kites on Makar Sankranti? 🪁\n\nIn Episode 17 of Kathaverse, Kavi's magic diya takes him into the sky with Surya, the Sun, and his seven-horse chariot. Surya and his son Shani haven't spoken for years, until Surya turns north to visit Shani's home, Makara. Shani has only a bowl of black sesame to give, and Surya calls it the sweetest gift in the world. That's why we share til-gud, speak sweet words and fly kites on Makar Sankranti. Then we visit the Konark Sun Temple in Odisha.\n\n💛 Today's lesson: if you've had a fight with someone, share something sweet and speak sweet words.\n\n📍 Konark Sun Temple, Puri district, Odisha (UNESCO World Heritage Site).\n\n⏱️ Chapters\n0:00 The Sun turns north\n\nThis is a simple retelling for children of a popular Makar Sankranti tradition about Surya visiting his son Shani. Versions differ across regions.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #MakarSankranti #Pongal #Uttarayan #Surya #Konark #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "makar sankranti",
+    "makar sankranti story",
+    "why fly kites on sankranti",
+    "til gul",
+    "pongal",
+    "uttarayan",
+    "surya shani story",
+    "konark sun temple",
+    "indian festivals for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Surya rides a chariot drawn by seven horses",
+      "url": "https://en.wikipedia.org/wiki/Surya"
+    },
+    {
+      "claim": "Makar Sankranti marks the Sun's entry into Makara (Capricorn) and the start of longer days; til-gud, kites, Pongal",
+      "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+    },
+    {
+      "claim": "Konark Sun Temple: chariot of Surya with 24 wheels and 7 horses; wheels used as sundials; UNESCO site",
+      "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The Surya-Shani visit is a popular Sankranti tradition rather than a single scripture; told as a family story.",
+    "Publish before 14 Jan (Sankranti/Pongal) for search traffic.",
+    "Shani is drawn calm and kind (recoloured king art); no scary depictions."
+  ]
+}

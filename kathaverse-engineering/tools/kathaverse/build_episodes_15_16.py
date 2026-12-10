@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build_episodes import MUSIC, ch, episode, frame, male, female, scene, short  # noqa: E402
 
-mc = MUSIC["calm"][1]
+mc = MUSIC["original"][1]
 EPS = []
 
 # =====================================================================================  EPISODE 15
@@ -62,7 +62,7 @@ EPS.append(episode(15, "vaikuntha-ekadashi", "2026-12-03",
     "The demon Mura drives the gods out; Vishnu fights him for years, then rests in the Himavati cave. Mura sneaks in to attack the sleeping Vishnu, and a radiant goddess born from Vishnu's power defeats him. Vishnu names her Ekadashi and blesses her day. Explains the Vaikuntha gate and visits Srirangam's Paramapada Vasal.",
     "It's okay to rest when you're tired, and there's more strength inside you than you think.",
     {"asura": male("-18Hz", "-5%"), "vishnu": male("-8Hz", "-12%"), "ekadashi": female("+2Hz", "-3%")},
-    "calm", ["kavi", "asura", "vishnu", "ekadashi"],
+    "original", ["kavi", "asura", "vishnu", "ekadashi"],
     head + story + [place] + tail,
     [{"scene": "s01-cold-open", "title": "A door that opens once a year"}, {"scene": "s03-kavi-room", "title": "Kavi's question"},
      {"scene": "s05-mura", "title": "The demon Mura"}, {"scene": "s06-vishnu-fights", "title": "The longest battle"},
@@ -154,7 +154,7 @@ EPS.append(episode(16, "krishna-kaliya", "2026-12-03",
     "The serpent Kaliya poisons part of the Yamuna. When the boys' ball falls in, Krishna jumps from the kadamba tree, faces Kaliya, climbs onto his hoods and dances until Kaliya tires. Kaliya and his family ask forgiveness; Krishna spares him and sends him to the sea, and the river is clean again. Ends at Kaliya Ghat, Vrindavan, with a keep-rivers-clean message.",
     "Be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry.",
     {"krishna": male("+28Hz", "+0%"), "kaliya": male("-16Hz", "-8%")},
-    "calm", ["kavi", "krishna", "kaliya", "cow", "poison-cloud", "fruit"],
+    "original", ["kavi", "krishna", "kaliya", "cow", "poison-cloud", "fruit"],
     head + story + [place] + tail,
     [{"scene": "s01-cold-open", "title": "Dancing on a snake?"}, {"scene": "s03-kavi-room", "title": "Kavi's question"},
      {"scene": "s05-river", "title": "Playing by the Yamuna"}, {"scene": "s06-poison", "title": "The poisoned river"},
