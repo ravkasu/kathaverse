@@ -1,0 +1,32 @@
+{
+  "id": "ep15-short-2-door",
+  "parts": [
+    {
+      "scene": "s10b-gates",
+      "lines": [
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "s11-real-place",
+      "lines": [
+        1,
+        1
+      ]
+    }
+  ],
+  "hook": "A door that opens ONCE a year 🚪",
+  "title": "The temple door that opens once a year 🚪 Vaikuntha Ekadashi #shorts #viral",
+  "description": "On Vaikuntha Ekadashi, temples open the Gate of Heaven before sunrise. Thousands walk through at Srirangam! 🚪\n\n▶ Full story: Kathaverse Episode 15 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #VaikunthaEkadashi #Srirangam #Shorts",
+  "tags": [
+    "vaikuntha ekadashi",
+    "vaikunta dwaram",
+    "paramapada vasal",
+    "srirangam",
+    "mukkoti ekadashi",
+    "kathaverse",
+    "shorts"
+  ],
+  "episode_id": "ep15-vaikuntha-ekadashi"
+}
