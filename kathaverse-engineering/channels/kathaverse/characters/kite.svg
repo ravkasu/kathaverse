@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <!-- A Makar Sankranti kite (patang): bright diamond kite with a ribboned tail. -->
+  <path d="M200 30 L340 200 L200 380 L60 200 Z" fill="#ff5a5f"/>
+  <path d="M200 30 L340 200 L200 200 Z" fill="#ffd447"/><path d="M60 200 L200 380 L200 200 Z" fill="#ffd447"/>
+  <path d="M200 30 L200 380 M60 200 L340 200" stroke="#7a3f22" stroke-width="6"/>
+  <path d="M200 380 Q160 440 210 480 Q260 520 200 580" stroke="#7a3f22" stroke-width="4" fill="none"/>
+  <path d="M190 450 l-30 -12 l6 26 Z M220 520 l30 -12 l-6 26 Z" fill="#2f7fd8"/>
+</svg>

@@ -6,6 +6,8 @@ from pathlib import Path
 MUSIC = {
     "calm": ("goldensoundlabs-whispers-in-the-breeze-451080.mp3",
              "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)"),
+    "original": ("kathaverse-original-diya-drone.mp3",
+                 "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)"),
     "shiva": ("inhaleexhalestudio-shiva-invocation-ii-546651.mp3",
               "Music: Shiva Invocation II by inhaleexhalestudio, Pixabay Content License (https://pixabay.com/music/meditationspiritual-shiva-invocation-ii-546651/)"),
 }

@@ -1,0 +1,67 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.778
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.778,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.778,
+    "duration": 16.73
+  },
+  {
+    "scene": "s04-portal",
+    "start": 33.508,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-yajna",
+    "start": 40.508,
+    "duration": 26.0
+  },
+  {
+    "scene": "s06-question",
+    "start": 66.508,
+    "duration": 26.8
+  },
+  {
+    "scene": "s07-waiting",
+    "start": 93.308,
+    "duration": 26.0
+  },
+  {
+    "scene": "s08-three-wishes",
+    "start": 119.308,
+    "duration": 28.0
+  },
+  {
+    "scene": "s09-third-wish",
+    "start": 147.308,
+    "duration": 31.854
+  },
+  {
+    "scene": "s10-truth",
+    "start": 179.162,
+    "duration": 30.0
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 209.162,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-moral",
+    "start": 239.162,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 261.162,
+    "duration": 14.0
+  }
+]

@@ -15,3 +15,8 @@ Calm, instrumental, no vocals works best under on-screen text.
 - Krishna Flute Music (echoes_of_lumen, 597586): Content ID registered.
 - Om Namah Shivaya (emand_edroff, 475721): track page not found, licence unverified.
 - Spirits In The Head (NickyPe, 126936): upbeat, wrong mood for devotional content.
+
+## Original
+| file | title | artist | source | licence |
+|---|---|---|---|---|
+| kathaverse-original-diya-drone.mp3 | Diya Drone | Kathaverse Studio | made by `tools/kathaverse/make_music.py` (numpy + FFmpeg, 10 Dec 2026) | Original, owned by the channel; committed to git |

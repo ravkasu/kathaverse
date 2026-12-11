@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <!-- Shani, son of Surya: dark-blue skin, deep blue clothes, silver crown. Gentle and calm, drawn with respect. -->
+  <defs>
+    <linearGradient id="kg-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6ebf5"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="868" rx="160" ry="16" fill="#000" opacity="0.12"/>
+  <!-- legs/feet -->
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#3c4f86"/>
+  <path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#3c4f86"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#3c4f86"/>
+  <ellipse cx="338" cy="850" rx="30" ry="12" fill="#3c4f86"/>
+  <!-- kasavu mundu (white with gold border) -->
+  <path d="M210 470 Q300 455 390 470 L410 800 Q300 815 190 800 Z" fill="#24305c"/>
+  <path d="M192 780 Q300 796 408 780 L410 800 Q300 815 190 800 Z" fill="url(#kg-gold)"/>
+  <path d="M296 470 L300 800" stroke="url(#kg-gold)" stroke-width="10"/>
+  <!-- torso with gold-bordered shawl -->
+  <path d="M225 270 Q300 250 375 270 L388 480 Q300 494 212 480 Z" fill="#3c4f86"/>
+  <path d="M225 272 L262 266 L390 470 L360 484 Z" fill="#24305c"/>
+  <path d="M258 266 L270 266 L392 462 L382 470 Z" fill="url(#kg-gold)"/>
+  <path d="M208 466 Q300 486 392 466 L392 488 Q300 506 208 488 Z" fill="url(#kg-gold)"/>
+  <!-- necklaces -->
+  <path d="M250 285 Q300 345 350 285" stroke="url(#kg-gold)" stroke-width="10" fill="none"/>
+  <path d="M258 288 Q300 370 342 288" stroke="url(#kg-gold)" stroke-width="5" fill="none"/>
+  <circle cx="300" cy="352" r="11" fill="#8fa0d0" stroke="#c8d0e0" stroke-width="3"/>
+  <!-- arms -->
+  <path d="M228 285 Q180 360 200 450" stroke="#3c4f86" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="182" y="420" width="34" height="10" rx="4" fill="url(#kg-gold)"/>
+  <circle cx="202" cy="462" r="22" fill="#2f3f6e"/>
+  <path d="M372 285 Q430 340 420 420" stroke="#3c4f86" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="402" y="392" width="34" height="10" rx="4" fill="url(#kg-gold)"/>
+  <circle cx="420" cy="432" r="22" fill="#2f3f6e"/>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#2f3f6e"/>
+  <!-- head -->
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#3c4f86"/>
+  <ellipse cx="374" cy="170" rx="14" ry="20" fill="#3c4f86"/>
+  <circle cx="224" cy="194" r="8" fill="url(#kg-gold)"/>
+  <circle cx="376" cy="194" r="8" fill="url(#kg-gold)"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#3c4f86"/>
+  <path d="M226 155 Q230 100 300 96 Q370 100 374 155 Q360 120 300 118 Q240 120 226 155 Z" fill="#1d1410"/>
+  <!-- crown (kireedam) -->
+  <path d="M232 112 Q300 92 368 112 L356 60 Q300 44 244 60 Z" fill="url(#kg-gold)"/>
+  <path d="M300 0 L320 50 Q300 62 280 50 Z" fill="url(#kg-gold)"/>
+  <circle cx="300" cy="84" r="10" fill="#8fa0d0" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="262" cy="90" r="6" fill="#7f8fbf"/><circle cx="338" cy="90" r="6" fill="#7f8fbf"/>
+  <!-- sandal tilak -->
+  <path d="M294 122 L306 122 L305 142 L295 142 Z" fill="#f4d7a1"/>
+  <path d="M254 146 Q270 138 286 144" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 144 Q330 138 346 146" stroke="#1d1410" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="14" fill="#fff"/>
+    <circle cx="272" cy="166" r="8" fill="#2a1a10"/><circle cx="332" cy="166" r="8" fill="#2a1a10"/>
+    <circle cx="275" cy="162" r="3" fill="#fff"/><circle cx="335" cy="162" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M258 166 Q270 174 282 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 166 Q330 174 342 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 176 Q294 192 302 195" stroke="#8a522b" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- royal moustache -->
+  <path d="M268 206 Q300 192 332 206 Q346 200 352 190 Q346 214 320 212 Q300 206 280 212 Q254 214 248 190 Q254 200 268 206 Z" fill="#1d1410"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</svg>

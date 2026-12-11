@@ -20,22 +20,24 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 12 | Ganesha and the Moon | Why We Don't Look at the Moon on Ganesh Chaturthi 🌙 | Never laugh when someone falls; help them up. And when you make a mistake, say sorry. | Siddhivinayak Temple, Mumbai | The Moon laughed at Ganesha... big mistake 🌕<br>Why don't we look at the Moon on Ganesh Chaturthi? 🌙<br>How many modaks can Ganesha eat? 🍡 | Written, not rendered yet |
 | 13 | Markandeya and Lord Shiva | The Boy Who Stays 16 Forever! 🔱 | When you are scared, be brave, hold on to love and faith. Every day is a gift. | Thirukadaiyur, Tamil Nadu | He hugged the Shivalinga... and Shiva appeared 🔱<br>Wise but 16 years, or long life but not wise? 🤔<br>The temple where grandparents celebrate 60th birthdays 🎂 | Written, not rendered yet |
 | 14 | Krishna and Sudama | Krishna's Best Gift Was a Handful of Rice! 🍚 | The size of a gift doesn't matter, the love does. Never forget your true friends, rich or poor. | Sudama Mandir, Porbandar, Gujarat | Krishna's favourite gift was a handful of rice 🍚<br>The king ran out barefoot to hug his poor friend 🤗<br>There's a temple just for Krishna's best friend 📍 Porbandar | Written, not rendered yet |
-| 15 | Vaikuntha Ekadashi | The Door That Opens Once a Year! 🚪 | It's okay to rest when you're tired, and there's more strength inside you than you think. | Srirangam, Tamil Nadu | A goddess burst out of sleeping Vishnu ✨<br>The temple door that opens once a year 🚪<br>Why is it called 'Ekadashi'? 🌙 | Written, not rendered yet |
-| 16 | Krishna and Kaliya | Little Krishna Danced on a Giant Snake! 🐍 | Be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry. | Kaliya Ghat, Vrindavan | Little Krishna danced on a giant snake 🐍<br>"It belongs to everyone!" Krishna vs Kaliya 💧<br>The ghat where Krishna jumped into the Yamuna 📍 | Written, not rendered yet |
+| 15 | Vaikuntha Ekadashi | The Door That Opens Once a Year! 🚪 | It's okay to rest when you're tired, and there's more strength inside you than you think. | Srirangam, Tamil Nadu | A goddess burst out of sleeping Vishnu ✨<br>The temple door that opens once a year 🚪<br>Why is it called 'Ekadashi'? 🌙 | Rendered 10 Dec, waiting for review |
+| 16 | Krishna and Kaliya | Little Krishna Danced on a Giant Snake! 🐍 | Be brave for your friends, keep our rivers clean, and give a second chance to someone who says sorry. | Kaliya Ghat, Vrindavan | Little Krishna danced on a giant snake 🐍<br>"It belongs to everyone!" Krishna vs Kaliya 💧<br>The ghat where Krishna jumped into the Yamuna 📍 | Rendered 10 Dec, waiting for review |
+| 17 | Surya and Shani (Makar Sankranti) | Why Do We Fly Kites on Sankranti? 🪁 | If you've had a fight, make up: share something sweet and speak sweet words. | Konark Sun Temple, Odisha | Why do we fly kites on Makar Sankranti? 🪁<br>Surya and Shani made up with a bowl of sesame 🖤<br>The temple wheels that tell the time 🛞 Konark | Rendered 10 Dec, waiting for review |
+| 18 | Ayyappa and Vavar (Makaravilakku) | Ayyappa's Best Friend Was a Warrior from the Sea! 🤝 | Be friends with people who are different from you; a true friend can come from anywhere. | Erumeli (Vavar mosque) and Sabarimala, Kerala | Ayyappa's best friend was a warrior from across the sea 🤝<br>What is Makara Jyothi? ✨<br>Why Sabarimala pilgrims visit a mosque first 🕌 | Rendered 10 Dec, waiting for review |
+| 19 | Nachiketa and Yama | He Said NO to Gold to Ask Yama the Biggest Question! 🤔 | Keep asking good questions; choose what's good, not just what's fun. | Nachiketa Tal, Uttarakhand | A boy said no to gold and palaces 💰<br>He waited 3 days at Yama's door ⏳<br>Choose the good, not just the fun ✅ | Rendered 10 Dec, waiting for review |
+| 20 | Hanuman and the Sanjeevani mountain | Hanuman Carried a Whole Mountain! ⛰️ | When someone needs help, don't give up; find a clever way. | Dronagiri village, Uttarakhand | Hanuman took the whole mountain ⛰️<br>The race to save Lakshmana before sunrise ⏰<br>The village that doesn't worship Hanuman 😄 | Rendered 10 Dec, waiting for review |
 
-## Planned next (Episode 17 onward)
+## Planned next (Episode 21 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 17 | Surya, the Sun's chariot and Makar Sankranti / Pongal | Sankranti on 14 Jan; "Why do we fly kites?" | Konark Sun Temple, Odisha |
-| 18 | Ayyappa and Makaravilakku | Sabarimala season peaks mid-January (Ep 3 was the most searched topic) | Sabarimala, Kerala |
-| 19 | Nachiketa and Yama's three wishes | A brave kid asks the biggest questions | Kathopanishad (story); Varanasi |
-| 20 | Hanuman lifts the Sanjeevani mountain | "Hanuman carried a whole mountain!" | Dronagiri, Uttarakhand |
 | 21 | Ekalavya, the student who learned alone | Respect and determination | Khandawa / Gurugram (Eklavya temple) |
 | 22 | Savitri and Satyavan | Clever and brave; Vat Purnima | Vat Savitri tradition |
 | 23 | Parvati's tapas and Shiva | Maha Shivaratri (Feb) | Kedarnath |
 | 24 | Shravan Kumar, the kind son | Caring for parents | Ayodhya region |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
+
+Music from Episode 15 on: the channel's own original track `assets/music/kathaverse-original-diya-drone.mp3` (made by `tools/kathaverse/make_music.py`), so no third-party licence or Content ID risk.

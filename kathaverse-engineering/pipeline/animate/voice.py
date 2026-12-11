@@ -18,9 +18,13 @@ def probe_duration(path: Path) -> float:
 
 
 async def _say(text: str, cfg: dict, path: Path) -> None:
+    import os
     import edge_tts
+    # Cloud sandboxes reach the voice service only through an HTTPS proxy; aiohttp ignores
+    # HTTPS_PROXY unless it is passed in. On a Mac without a proxy this is None.
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     await edge_tts.Communicate(text, cfg["voice"], rate=cfg.get("rate", "+0%"),
-                               pitch=cfg.get("pitch", "+0Hz")).save(str(path))
+                               pitch=cfg.get("pitch", "+0Hz"), proxy=proxy).save(str(path))
 
 
 def line_path(out_dir: Path, scene_id: str, i: int, text: str, cfg: dict) -> Path:

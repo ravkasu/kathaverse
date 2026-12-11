@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- The Nachiketa fire: a small sacred fire in a square fire-altar. -->
+  <rect x="40" y="200" width="220" height="70" fill="#a8703a" stroke="#7a4a22" stroke-width="6"/>
+  <path d="M150 40 Q210 120 190 190 L110 190 Q90 120 150 40 Z" fill="#ff8c3a"/>
+  <path d="M150 90 Q185 140 172 190 L128 190 Q115 140 150 90 Z" fill="#ffd447"/>
+</svg>
