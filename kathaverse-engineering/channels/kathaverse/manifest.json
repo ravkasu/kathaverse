@@ -541,6 +541,46 @@
       "svg": "characters/diya-flame.svg",
       "height": 0.18,
       "kind": "object"
+    },
+    "ekalavya": {
+      "svg": "characters/ekalavya.svg",
+      "height": 0.54,
+      "kind": "standing"
+    },
+    "drona": {
+      "svg": "characters/drona.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "drona-statue": {
+      "svg": "characters/drona-statue.svg",
+      "height": 0.5,
+      "kind": "object"
+    },
+    "dog": {
+      "svg": "characters/dog.svg",
+      "height": 0.24,
+      "kind": "animal"
+    },
+    "satyavan": {
+      "svg": "characters/satyavan.svg",
+      "height": 0.57,
+      "kind": "standing"
+    },
+    "satyavan-resting": {
+      "svg": "characters/satyavan-resting.svg",
+      "height": 0.34,
+      "kind": "object"
+    },
+    "savitri": {
+      "svg": "characters/savitri.svg",
+      "height": 0.58,
+      "kind": "standing"
+    },
+    "banyan": {
+      "svg": "characters/banyan.svg",
+      "height": 0.62,
+      "kind": "prop"
     }
   },
   "backgrounds": {
@@ -758,6 +798,26 @@
     "makaravilakku-night": {
       "svg": "backgrounds/makaravilakku-night.svg",
       "ground": 0.92
+    },
+    "archery-school": {
+      "svg": "backgrounds/archery-school.svg",
+      "ground": 0.9
+    },
+    "ekalavya-forest": {
+      "svg": "backgrounds/ekalavya-forest.svg",
+      "ground": 0.92
+    },
+    "eklavya-temple": {
+      "svg": "backgrounds/eklavya-temple.svg",
+      "ground": 0.9
+    },
+    "banyan-forest": {
+      "svg": "backgrounds/banyan-forest.svg",
+      "ground": 0.92
+    },
+    "great-banyan": {
+      "svg": "backgrounds/great-banyan.svg",
+      "ground": 0.9
     }
   },
   "hashtags_first": [
