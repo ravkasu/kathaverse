@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- The sacred wedding fire in a stone havan kund, like the fire that still burns at Triyuginarayan. -->
+  <ellipse cx="300" cy="560" rx="240" ry="26" fill="#000" opacity="0.15"/>
+  <path d="M90 420 L510 420 L470 560 L130 560 Z" fill="#8a8478"/>
+  <path d="M90 420 L510 420 L500 450 L100 450 Z" fill="#a8a294"/>
+  <path d="M150 470 L450 470 M170 510 L430 510" stroke="#6f6a60" stroke-width="6"/>
+  <path d="M200 420 Q190 280 300 150 Q330 240 380 260 Q420 330 400 420 Z" fill="#ff8c1a"/>
+  <path d="M240 420 Q236 320 300 230 Q320 300 350 320 Q370 370 360 420 Z" fill="#ffc83d"/>
+  <path d="M275 420 Q272 360 300 310 Q320 360 325 420 Z" fill="#fff3b0"/>
+  <path d="M180 420 L260 380 M420 420 L340 380" stroke="#5a3a1f" stroke-width="18" stroke-linecap="round"/>
+</svg>

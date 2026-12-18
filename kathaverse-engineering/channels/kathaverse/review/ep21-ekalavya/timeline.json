@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 12.146
+  },
+  {
+    "scene": "s02-title",
+    "start": 12.146,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 18.146,
+    "duration": 20.354
+  },
+  {
+    "scene": "s04-portal",
+    "start": 38.5,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-school",
+    "start": 45.5,
+    "duration": 29.07
+  },
+  {
+    "scene": "s06-request",
+    "start": 74.57,
+    "duration": 31.902
+  },
+  {
+    "scene": "s07-statue",
+    "start": 106.472,
+    "duration": 23.402
+  },
+  {
+    "scene": "s08-practice",
+    "start": 129.874,
+    "duration": 20.0
+  },
+  {
+    "scene": "s09-dog",
+    "start": 149.874,
+    "duration": 24.482
+  },
+  {
+    "scene": "s10-meeting",
+    "start": 174.356,
+    "duration": 25.854
+  },
+  {
+    "scene": "s10b-dakshina",
+    "start": 200.21,
+    "duration": 31.422
+  },
+  {
+    "scene": "s10c-remembered",
+    "start": 231.632,
+    "duration": 33.472
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 265.104,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-moral",
+    "start": 295.104,
+    "duration": 23.378
+  },
+  {
+    "scene": "s13-outro",
+    "start": 318.482,
+    "duration": 14.0
+  }
+]
