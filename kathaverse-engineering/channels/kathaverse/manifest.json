@@ -581,6 +581,46 @@
       "svg": "characters/banyan.svg",
       "height": 0.62,
       "kind": "prop"
+    },
+    "parvati-tapas": {
+      "svg": "characters/parvati-tapas.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "brahmachari": {
+      "svg": "characters/brahmachari.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "wedding-fire": {
+      "svg": "characters/wedding-fire.svg",
+      "height": 0.3,
+      "kind": "prop"
+    },
+    "shravan": {
+      "svg": "characters/shravan.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "shravan-father": {
+      "svg": "characters/shravan-father.svg",
+      "height": 0.46,
+      "kind": "seated"
+    },
+    "shravan-mother": {
+      "svg": "characters/shravan-mother.svg",
+      "height": 0.54,
+      "kind": "standing"
+    },
+    "kavad": {
+      "svg": "characters/kavad.svg",
+      "height": 0.52,
+      "kind": "prop"
+    },
+    "water-pot": {
+      "svg": "characters/water-pot.svg",
+      "height": 0.16,
+      "kind": "prop"
     }
   },
   "backgrounds": {
@@ -817,6 +857,14 @@
     },
     "great-banyan": {
       "svg": "backgrounds/great-banyan.svg",
+      "ground": 0.9
+    },
+    "triyuginarayan": {
+      "svg": "backgrounds/triyuginarayan.svg",
+      "ground": 0.9
+    },
+    "shravan-kshetra": {
+      "svg": "backgrounds/shravan-kshetra.svg",
       "ground": 0.9
     }
   },
