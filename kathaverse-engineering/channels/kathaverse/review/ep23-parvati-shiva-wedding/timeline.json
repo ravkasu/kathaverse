@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 20.738
+  },
+  {
+    "scene": "s04-portal",
+    "start": 36.738,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-princess",
+    "start": 43.738,
+    "duration": 32.152
+  },
+  {
+    "scene": "s06-shiva",
+    "start": 75.89,
+    "duration": 20.0
+  },
+  {
+    "scene": "s07-tapas",
+    "start": 95.89,
+    "duration": 33.4
+  },
+  {
+    "scene": "s08-stranger",
+    "start": 129.29,
+    "duration": 23.32
+  },
+  {
+    "scene": "s09-answer",
+    "start": 152.61,
+    "duration": 29.296
+  },
+  {
+    "scene": "s10-reveal",
+    "start": 181.906,
+    "duration": 25.528
+  },
+  {
+    "scene": "s10b-wedding",
+    "start": 207.434,
+    "duration": 23.81
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 231.244,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-moral",
+    "start": 261.244,
+    "duration": 23.402
+  },
+  {
+    "scene": "s13-outro",
+    "start": 284.646,
+    "duration": 14.0
+  }
+]
