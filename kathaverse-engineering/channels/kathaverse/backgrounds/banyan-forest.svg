@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- A deep green forest of banyan trees with hanging roots, a little hermitage hut, afternoon light. -->
+  <defs><linearGradient id="bf-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#cde8c0"/><stop offset="100%" stop-color="#fff8e0"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#bf-sky)"/>
+  <ellipse cx="200" cy="260" rx="300" ry="135" fill="#3f7a3a"/><path d="M20.0 290 L20.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M140.0 290 L140.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M290.0 290 L290.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M395.0 290 L395.0 760" stroke="#8a6a48" stroke-width="8"/><ellipse cx="1000" cy="200" rx="340" ry="153" fill="#2f6a3a"/><path d="M796.0 230 L796.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M932.0 230 L932.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M1102.0 230 L1102.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M1221.0 230 L1221.0 760" stroke="#8a6a48" stroke-width="8"/><ellipse cx="1750" cy="270" rx="300" ry="135" fill="#3f7a3a"/><path d="M1570.0 300 L1570.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M1690.0 300 L1690.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M1840.0 300 L1840.0 760" stroke="#8a6a48" stroke-width="8"/><path d="M1945.0 300 L1945.0 760" stroke="#8a6a48" stroke-width="8"/>
+  <path d="M0 740 Q960 690 1920 740 L1920 1080 L0 1080 Z" fill="#7fae5a"/>
+  <g transform="translate(1320 600)"><rect x="0" y="40" width="260" height="160" fill="#d8b888"/><path d="M-30 50 L130 -60 L290 50 Z" fill="#b8903a"/><rect x="100" y="110" width="60" height="90" fill="#7a4a2a"/></g>
+</svg>

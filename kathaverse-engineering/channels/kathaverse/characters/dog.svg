@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <!-- A friendly brown village dog, facing right, mouth open as if barking. Unhurt. -->
+  <ellipse cx="250" cy="380" rx="190" ry="14" fill="#000" opacity="0.15"/>
+  <path d="M90 170 Q40 120 60 80" stroke="#a8703a" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <rect x="120" y="270" width="34" height="110" rx="14" fill="#8a5a2a"/><rect x="300" y="270" width="34" height="110" rx="14" fill="#8a5a2a"/>
+  <ellipse cx="230" cy="220" rx="150" ry="80" fill="#a8703a"/>
+  <rect x="160" y="270" width="34" height="110" rx="14" fill="#a8703a"/><rect x="340" y="270" width="34" height="110" rx="14" fill="#a8703a"/>
+  <ellipse cx="230" cy="250" rx="90" ry="40" fill="#e8c890"/>
+  <ellipse cx="380" cy="150" rx="80" ry="70" fill="#a8703a"/>
+  <path d="M340 90 Q320 30 360 50 Q372 80 366 110 Z" fill="#6a4320"/>
+  <path d="M430 160 Q490 150 480 180 L470 200 Q440 210 420 200 Z" fill="#e8c890"/>
+  <circle cx="478" cy="162" r="11" fill="#1d1410"/>
+  <g id="mouth-open"><path d="M430 196 Q460 230 476 200" fill="#8a2a2a"/></g>
+  <g id="mouth-closed"><path d="M432 198 Q456 206 474 198" stroke="#6a4320" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="eyes-open"><circle cx="400" cy="130" r="10" fill="#1d1410"/><circle cx="403" cy="127" r="3" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M390 132 Q400 140 410 132" stroke="#1d1410" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <path d="M310 200 Q340 214 360 200" stroke="#c0392b" stroke-width="10" fill="none"/>
+</svg>

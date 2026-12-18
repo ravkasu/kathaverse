@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" width="900" height="800">
+  <!-- A great banyan (vat) tree: wide canopy, hanging aerial roots, sacred threads tied round the trunk. -->
+  <ellipse cx="450" cy="785" rx="400" ry="14" fill="#000" opacity="0.15"/>
+  <path d="M380 790 Q400 560 360 420 L540 420 Q500 560 520 790 Z" fill="#7a5a3a"/>
+  <g stroke="#8a6a48" stroke-width="12" fill="none" stroke-linecap="round">
+    <path d="M150 330 L150 790"/><path d="M240 360 L236 790"/><path d="M660 360 L664 790"/><path d="M750 330 L750 790"/>
+    <path d="M300 380 L300 600"/><path d="M600 380 L600 620"/>
+  </g>
+  <ellipse cx="450" cy="250" rx="430" ry="170" fill="#3f7a3a"/>
+  <ellipse cx="300" cy="200" rx="200" ry="120" fill="#4f9a48"/><ellipse cx="600" cy="200" rx="200" ry="120" fill="#4f9a48"/>
+  <ellipse cx="450" cy="140" rx="200" ry="100" fill="#5fae55"/>
+  <g stroke="#ffffff" stroke-width="6"><path d="M372 600 Q450 620 528 600"/></g>
+  <g stroke="#d7263d" stroke-width="6"><path d="M374 620 Q450 640 526 620"/></g>
+  <g stroke="#ffd447" stroke-width="6"><path d="M376 640 Q450 660 524 640"/></g>
+</svg>
