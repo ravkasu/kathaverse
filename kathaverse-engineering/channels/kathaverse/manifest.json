@@ -621,6 +621,56 @@
       "svg": "characters/water-pot.svg",
       "height": 0.16,
       "kind": "prop"
+    },
+    "andal": {
+      "svg": "characters/andal.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "periyalvar": {
+      "svg": "characters/periyalvar.svg",
+      "height": 0.58,
+      "kind": "standing"
+    },
+    "garland": {
+      "svg": "characters/garland.svg",
+      "height": 0.3,
+      "kind": "prop"
+    },
+    "tulsi": {
+      "svg": "characters/tulsi.svg",
+      "height": 0.36,
+      "kind": "object"
+    },
+    "gajendra": {
+      "svg": "characters/gajendra.svg",
+      "height": 0.5,
+      "kind": "animal"
+    },
+    "gajendra-lotus": {
+      "svg": "characters/gajendra-lotus.svg",
+      "height": 0.5,
+      "kind": "animal"
+    },
+    "elephant-herd": {
+      "svg": "characters/elephant-herd.svg",
+      "height": 0.38,
+      "kind": "animal"
+    },
+    "crocodile": {
+      "svg": "characters/crocodile.svg",
+      "height": 0.22,
+      "kind": "animal"
+    },
+    "chakra": {
+      "svg": "characters/chakra.svg",
+      "height": 0.26,
+      "kind": "prop"
+    },
+    "gandharva": {
+      "svg": "characters/gandharva.svg",
+      "height": 0.62,
+      "kind": "standing"
     }
   },
   "backgrounds": {
@@ -865,6 +915,22 @@
     },
     "shravan-kshetra": {
       "svg": "backgrounds/shravan-kshetra.svg",
+      "ground": 0.9
+    },
+    "srivilliputhur": {
+      "svg": "backgrounds/srivilliputhur.svg",
+      "ground": 0.9
+    },
+    "flower-garden": {
+      "svg": "backgrounds/flower-garden.svg",
+      "ground": 0.9
+    },
+    "trikuta-lake": {
+      "svg": "backgrounds/trikuta-lake.svg",
+      "ground": 0.9
+    },
+    "sonepur-ghat": {
+      "svg": "backgrounds/sonepur-ghat.svg",
       "ground": 0.9
     }
   },

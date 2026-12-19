@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.25
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.25,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.25,
+    "duration": 19.61
+  },
+  {
+    "scene": "s04-portal",
+    "start": 35.86,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-king",
+    "start": 42.86,
+    "duration": 33.4
+  },
+  {
+    "scene": "s06-splash",
+    "start": 76.26,
+    "duration": 20.0
+  },
+  {
+    "scene": "s07-grab",
+    "start": 96.26,
+    "duration": 20.0
+  },
+  {
+    "scene": "s08-pull",
+    "start": 116.26,
+    "duration": 31.37
+  },
+  {
+    "scene": "s09-lotus",
+    "start": 147.63,
+    "duration": 29.032
+  },
+  {
+    "scene": "s10-vishnu",
+    "start": 176.662,
+    "duration": 21.866
+  },
+  {
+    "scene": "s10b-chakra",
+    "start": 198.528,
+    "duration": 20.0
+  },
+  {
+    "scene": "s10c-free",
+    "start": 218.528,
+    "duration": 42.654
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 261.182,
+    "duration": 36.986
+  },
+  {
+    "scene": "s12-moral",
+    "start": 298.168,
+    "duration": 23.498
+  },
+  {
+    "scene": "s13-outro",
+    "start": 321.666,
+    "duration": 14.0
+  }
+]

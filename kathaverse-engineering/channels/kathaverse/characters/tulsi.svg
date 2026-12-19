@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="500" height="700">
+  <!-- A tulsi (holy basil) plant growing in a square painted stand, as in Indian homes and temple gardens. -->
+  <ellipse cx="250" cy="680" rx="200" ry="16" fill="#000" opacity="0.12"/>
+  <path d="M110 420 L390 420 L370 680 L130 680 Z" fill="#f4e6c8" stroke="#c8a870" stroke-width="6"/>
+  <path d="M110 420 L390 420 L384 460 L116 460 Z" fill="#d7263d"/>
+  <circle cx="250" cy="560" r="34" fill="none" stroke="#d7263d" stroke-width="8"/><circle cx="250" cy="560" r="10" fill="#ffb03a"/>
+  <g stroke="#3f7a2a" stroke-width="8" fill="none"><path d="M250 420 L250 140"/><path d="M250 340 Q190 300 160 240"/>
+    <path d="M250 300 Q310 260 340 200"/><path d="M250 230 Q200 200 190 150"/></g>
+  <g fill="#4f9a3a">
+    <ellipse cx="160" cy="232" rx="34" ry="20"/><ellipse cx="200" cy="280" rx="34" ry="20"/><ellipse cx="300" cy="250" rx="34" ry="20"/>
+    <ellipse cx="342" cy="196" rx="34" ry="20"/><ellipse cx="190" cy="146" rx="32" ry="18"/><ellipse cx="250" cy="120" rx="30" ry="40"/>
+    <ellipse cx="290" cy="320" rx="32" ry="18"/><ellipse cx="214" cy="372" rx="32" ry="18"/><ellipse cx="286" cy="390" rx="30" ry="16"/>
+  </g>
+  <g fill="#8a3a6a"><ellipse cx="250" cy="80" rx="8" ry="22"/><ellipse cx="190" cy="124" rx="6" ry="16"/><ellipse cx="344" cy="174" rx="6" ry="16"/></g>
+</svg>

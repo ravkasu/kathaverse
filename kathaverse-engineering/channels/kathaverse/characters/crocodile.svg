@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+  <!-- The crocodile (makara) in the lake, cartoon style, side view facing left, half in the water. Not scary: rounded snout, no blood. -->
+  <ellipse cx="450" cy="380" rx="420" ry="14" fill="#000" opacity="0.1"/>
+  <path d="M880 250 Q800 230 720 250 Q640 210 520 210 L300 220 Q200 200 110 236 Q60 250 40 270 Q90 300 200 296 L300 300 Q520 320 700 300 Q800 300 880 250 Z" fill="#5f8a4a"/>
+  <path d="M40 270 Q90 300 200 296 L300 300 Q520 320 700 300 Q780 296 860 262 Q760 320 520 336 Q300 336 200 318 Q90 316 40 270 Z" fill="#c8d28a"/>
+  <g fill="#4a7038"><path d="M360 214 l20 -28 l20 26 Z"/><path d="M440 212 l20 -28 l20 26 Z"/><path d="M520 212 l20 -26 l20 26 Z"/>
+    <path d="M600 216 l18 -24 l18 24 Z"/><path d="M680 230 l16 -20 l16 22 Z"/></g>
+  <path d="M60 262 L200 262" stroke="#3f5f30" stroke-width="5"/>
+  <g fill="#fffaf0"><path d="M80 262 l8 10 l8 -10 Z"/><path d="M120 262 l8 10 l8 -10 Z"/><path d="M160 262 l8 10 l8 -10 Z"/></g>
+  <circle cx="230" cy="214" r="26" fill="#5f8a4a"/>
+  <g id="eyes-open"><circle cx="230" cy="210" r="14" fill="#ffe680"/><ellipse cx="226" cy="210" rx="4" ry="10" fill="#1d1410"/></g>
+  <g id="eyes-closed"><path d="M216 212 Q230 220 244 212" stroke="#1d1410" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <circle cx="66" cy="246" r="6" fill="#3f5f30"/>
+  <path d="M300 300 L280 350 L320 350 Z M620 304 L600 352 L640 352 Z" fill="#4a7038"/>
+  <!-- water line over the lower body -->
+  <path d="M0 300 Q60 290 120 300 Q180 310 240 300 Q300 290 360 300 Q420 310 480 300 Q540 290 600 300 Q660 310 720 300 Q780 290 840 300 Q870 305 900 300 L900 400 L0 400 Z" fill="#3a8ab0" opacity="0.75"/>
+</svg>

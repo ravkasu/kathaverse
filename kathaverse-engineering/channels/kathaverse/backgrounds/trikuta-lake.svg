@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Mount Trikuta, the three-peaked mountain, and its lotus lake in a green forest (illustrated, from the Bhagavata Purana). -->
+  <defs><linearGradient id="tk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8ccaf0"/><stop offset="100%" stop-color="#eaf6ee"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#tk-sky)"/>
+  <path d="M300 640 L620 200 L800 420 L960 120 L1120 420 L1300 220 L1620 640 Z" fill="#7a9a7a"/>
+  <path d="M580 250 L620 200 L660 252 Z M920 170 L960 120 L1000 172 Z M1260 270 L1300 220 L1340 272 Z" fill="#f4f0e0"/>
+  <path d="M0 600 Q300 520 620 600 Q960 680 1300 590 Q1640 520 1920 600 L1920 720 L0 720 Z" fill="#3f8a3a"/>
+  <g fill="#2f6a2f"><circle cx="120" cy="560" r="90"/><circle cx="300" cy="580" r="70"/><circle cx="1650" cy="560" r="90"/><circle cx="1830" cy="580" r="80"/></g>
+  <path d="M0 700 Q960 670 1920 700 L1920 1080 L0 1080 Z" fill="#4a9ac0"/>
+  <path d="M0 760 Q960 730 1920 760 L1920 1080 L0 1080 Z" fill="#3a8ab0"/>
+  <g stroke="#bfe4f4" stroke-width="5" stroke-linecap="round"><path d="M200 800 L300 800"/><path d="M800 860 L920 860"/><path d="M1400 820 L1500 820"/><path d="M500 960 L600 960"/><path d="M1600 980 L1720 980"/></g>
+  <g fill="#3f8a3a"><ellipse cx="260" cy="740" rx="60" ry="16"/><ellipse cx="1500" cy="750" rx="60" ry="16"/><ellipse cx="1760" cy="900" rx="70" ry="18"/><ellipse cx="140" cy="950" rx="70" ry="18"/></g>
+  <g fill="#ff8fb0"><path d="M260 736 Q240 700 260 680 Q280 700 260 736 Z"/><path d="M1500 746 Q1480 710 1500 690 Q1520 710 1500 746 Z"/><path d="M1760 896 Q1740 860 1760 840 Q1780 860 1760 896 Z"/><path d="M140 946 Q120 910 140 890 Q160 910 140 946 Z"/></g>
+</svg>
