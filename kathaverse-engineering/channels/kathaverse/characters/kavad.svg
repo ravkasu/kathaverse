@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <!-- A kavad: a bamboo pole carried on the shoulder, with a big woven basket at each end. -->
+  <ellipse cx="600" cy="680" rx="560" ry="16" fill="#000" opacity="0.1"/>
+  <path d="M40 120 Q600 70 1160 120" stroke="#b8904a" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <path d="M140 110 L80 420 M140 110 L240 420 M1060 110 L960 420 M1060 110 L1160 420" stroke="#7a5a2a" stroke-width="6"/>
+  <g fill="#c89a5a" stroke="#8a6230" stroke-width="6">
+    <path d="M40 420 L280 420 L250 640 L70 640 Z"/><path d="M920 420 L1160 420 L1130 640 L950 640 Z"/>
+  </g>
+  <path d="M60 480 L270 480 M64 540 L262 540 M68 600 L256 600 M940 480 L1150 480 M944 540 L1142 540 M948 600 L1136 600" stroke="#8a6230" stroke-width="5"/>
+</svg>

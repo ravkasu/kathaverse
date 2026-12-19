@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+  <!-- Gajendra, the gentle king of the elephants: grey, with a red and gold royal cloth and a gold headpiece. Side view facing right. -->
+  <ellipse cx="420" cy="682" rx="360" ry="16" fill="#000" opacity="0.15"/>
+  <path d="M120 330 Q90 380 100 440" stroke="#7a8392" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M96 436 L90 470 L110 466 Z" fill="#4a505c"/>
+  <path d="M190 440 L180 670 L260 670 L270 460 Z" fill="#7a8392"/>
+  <path d="M290 450 L290 670 L360 670 L370 460 Z" fill="#8d96a6"/>
+  <path d="M120 360 Q120 200 330 170 Q560 150 650 240 Q700 330 640 440 Q560 500 330 490 Q140 480 120 360 Z" fill="#9aa3b2"/>
+  <path d="M520 450 L520 670 L590 670 L600 440 Z" fill="#8d96a6"/>
+  <path d="M600 430 L610 670 L680 670 L670 420 Z" fill="#7a8392"/>
+  <g fill="#e8e2d6"><ellipse cx="220" cy="670" rx="44" ry="12"/><ellipse cx="325" cy="670" rx="40" ry="12"/><ellipse cx="555" cy="670" rx="40" ry="12"/><ellipse cx="645" cy="670" rx="40" ry="12"/></g>
+  <!-- royal cloth on the back: Gajendra is the king of the elephants -->
+  <path d="M300 170 Q420 150 520 170 L540 330 Q420 350 300 330 Z" fill="#c0392b"/>
+  <path d="M300 320 Q420 340 540 320 L542 340 Q420 362 300 342 Z" fill="#ffd447"/>
+  <circle cx="420" cy="250" r="26" fill="#ffd447"/><circle cx="420" cy="250" r="12" fill="#c0392b"/>
+  <ellipse cx="660" cy="220" rx="110" ry="100" fill="#9aa3b2"/>
+  <path d="M560 150 Q470 180 480 300 Q500 360 580 330 Q600 240 560 150 Z" fill="#8a93a2"/>
+  <path d="M566 176 Q500 200 508 290 Q524 320 568 306" stroke="#c6a0a8" stroke-width="10" fill="none" opacity="0.6"/>
+  <path d="M620 140 Q680 110 730 150 L690 168 Q660 150 620 164 Z" fill="#ffd447"/>
+  <path d="M720 270 Q780 320 770 420 Q764 500 800 540" stroke="#8d96a6" stroke-width="64" fill="none" stroke-linecap="round"/><path d="M800 540 Q820 556 836 540" stroke="#8d96a6" stroke-width="36" fill="none" stroke-linecap="round"/>
+  <path d="M700 300 Q760 320 790 300" stroke="#fffaf0" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <g id="eyes-open"><ellipse cx="640" cy="230" rx="13" ry="15" fill="#fff"/><circle cx="644" cy="232" r="8" fill="#1d1410"/><circle cx="647" cy="228" r="3" fill="#fff"/></g>
+  <g id="eyes-closed"><path d="M626 230 Q640 240 654 230" stroke="#1d1410" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="mouth-closed"><path d="M680 300 Q694 310 708 300" stroke="#5a4a50" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+  <g id="mouth-open"><path d="M676 296 Q694 330 712 296 Q694 304 676 296 Z" fill="#8a3a4a"/></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Guru Drona's archery school (illustrated): a sunny training ground, straw targets, a thatched hall, trees. -->
+  <defs><linearGradient id="as-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8d8f5"/><stop offset="100%" stop-color="#fff6e0"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#as-sky)"/>
+  <rect x="76" y="420" width="28" height="340" fill="#6a4a2a"/><circle cx="90" cy="420" r="150" fill="#2f6a3a"/><rect x="316" y="380" width="28" height="380" fill="#6a4a2a"/><circle cx="330" cy="380" r="130" fill="#3f7a3a"/><rect x="1586" y="400" width="28" height="360" fill="#6a4a2a"/><circle cx="1600" cy="400" r="140" fill="#3f7a3a"/><rect x="1826" y="430" width="28" height="330" fill="#6a4a2a"/><circle cx="1840" cy="430" r="160" fill="#2f6a3a"/>
+  <path d="M0 640 Q960 610 1920 640 L1920 1080 L0 1080 Z" fill="#c8b070"/>
+  <g transform="translate(620 430)"><rect x="0" y="80" width="680" height="200" fill="#e8d0a0" stroke="#a8803a" stroke-width="6"/>
+    <path d="M-60 90 L340 -40 L740 90 Z" fill="#b8903a"/><rect x="40" y="90" width="24" height="190" fill="#8a5a2a"/><rect x="200" y="90" width="24" height="190" fill="#8a5a2a"/><rect x="360" y="90" width="24" height="190" fill="#8a5a2a"/><rect x="520" y="90" width="24" height="190" fill="#8a5a2a"/><rect x="680" y="90" width="24" height="190" fill="#8a5a2a"/></g>
+  <g><circle cx="1420" cy="760" r="90" fill="#f4f0e6"/><circle cx="1420" cy="760" r="68" fill="#d7263d"/><circle cx="1420" cy="760" r="45" fill="#f4f0e6"/><circle cx="1420" cy="760" r="22" fill="#d7263d"/><rect x="1410" y="850" width="20" height="90" fill="#8a5a2a"/></g>
+  <g><circle cx="1720" cy="740" r="70" fill="#f4f0e6"/><circle cx="1720" cy="740" r="52" fill="#d7263d"/><circle cx="1720" cy="740" r="35" fill="#f4f0e6"/><circle cx="1720" cy="740" r="18" fill="#d7263d"/><rect x="1712" y="810" width="16" height="80" fill="#8a5a2a"/></g>
+  <path d="M0 960 Q960 930 1920 960 L1920 1080 L0 1080 Z" fill="#b89a5a"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Triyuginarayan temple, Rudraprayag, Uttarakhand (illustrated): a grey stone temple in the Kedarnath style, snowy peaks behind, the eternal fire in front. -->
+  <defs><linearGradient id="ty-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8cc4ee"/><stop offset="100%" stop-color="#eaf4fb"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#ty-sky)"/>
+  <path d="M0 560 L260 260 L420 420 L640 180 L880 460 L1120 220 L1360 440 L1600 200 L1920 520 L1920 700 L0 700 Z" fill="#c9d6e4"/>
+  <path d="M220 310 L260 260 L300 310 L270 300 Z M600 230 L640 180 L690 240 L650 225 Z M1080 270 L1120 220 L1165 275 L1125 262 Z M1560 250 L1600 200 L1650 255 L1608 242 Z" fill="#ffffff"/>
+  <path d="M0 640 Q480 560 960 620 Q1440 680 1920 600 L1920 760 L0 760 Z" fill="#4f8a4a"/>
+  <path d="M0 700 Q960 660 1920 700 L1920 1080 L0 1080 Z" fill="#b8b0a0"/>
+  <g transform="translate(780 260)">
+    <path d="M60 520 L60 260 L180 40 L300 260 L300 520 Z" fill="#9a9488" stroke="#7a7468" stroke-width="6"/>
+    <path d="M100 260 L180 90 L260 260 Z" fill="#a8a294"/>
+    <path d="M90 300 L270 300 M90 360 L270 360 M90 420 L270 420" stroke="#7a7468" stroke-width="5"/>
+    <path d="M180 40 L180 -10" stroke="#c8a040" stroke-width="10"/><circle cx="180" cy="-18" r="12" fill="#e0b850"/>
+    <rect x="140" y="420" width="80" height="100" rx="40" fill="#3a3028"/>
+    <path d="M300 520 L420 520 L420 380 L300 330 Z" fill="#8a8478" stroke="#7a7468" stroke-width="6"/>
+    <path d="M60 520 L-60 520 L-60 380 L60 330 Z" fill="#8a8478" stroke="#7a7468" stroke-width="6"/>
+  </g>
+  <g transform="translate(1260 700)">
+    <rect x="0" y="40" width="200" height="60" fill="#7a7468"/>
+    <path d="M60 40 Q60 -40 100 -80 Q130 -20 140 40 Z" fill="#ff8c1a"/><path d="M80 40 Q82 -10 100 -36 Q118 0 120 40 Z" fill="#ffd447"/>
+  </g>
+  <path d="M1520 560 L1540 760 M1600 560 L1620 760" stroke="#5a4a3a" stroke-width="10"/>
+  <path d="M1500 560 L1560 470 L1620 560 Z M1580 560 L1640 470 L1700 560 Z" fill="#2f6a3a"/>
+</svg>
