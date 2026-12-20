@@ -28,21 +28,23 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 20 | Hanuman and the Sanjeevani mountain | Hanuman Carried a Whole Mountain! ⛰️ | When someone needs help, don't give up; find a clever way. | Dronagiri village, Uttarakhand | Hanuman took the whole mountain ⛰️<br>The race to save Lakshmana before sunrise ⏰<br>The village that doesn't worship Hanuman 😄 | Rendered 10 Dec, waiting for review |
 | 21 | Ekalavya, the student who learned alone | He Learned Archery From a STATUE! 🏹 | Keep practising and respect your teachers; everyone deserves a fair chance to learn. | Ekalavya temple, Khandsa, Gurugram, Haryana | No teacher? He learned archery from a clay statue 🗿<br>7 arrows and the dog wasn't even scratched 🐕<br>The only temple for Ekalavya is in Gurugram 📍 | Live on YouTube 19 Dec |
 | 22 | Savitri and Satyavan | She Out-Talked YAMA to Save Her Husband! 🌳 | Stay calm, think clearly and speak kindly; never give up on the people you love. | The Great Banyan, Howrah (Vat Savitri tradition) | She tricked Yama with one clever wish 🧠<br>A princess followed Yama into the night 🌙<br>Why do women tie threads on banyan trees? 🌳 | Live on YouTube 19 Dec |
-| 23 | Parvati never gave up (Shiva and Parvati's wedding) | She Prayed in the SNOW for Years! ❄️ | If something truly matters, keep going; stand up for the people you love. | Triyuginarayan temple, Rudraprayag, Uttarakhand | A stranger insulted Shiva... and it was Shiva himself 😮<br>Why is Parvati called Aparna? 🍃<br>A fire burning since Shiva and Parvati's wedding 🔥 | Rendered 18 Dec; zip in project files, ready to upload |
-| 24 | Shravan Kumar | He CARRIED His Parents Across India! 🧺 | Love and help your parents and grandparents; think before you act. | Shravan Kshetra, Ambedkar Nagar, Uttar Pradesh | He carried his blind parents across India 🧺<br>Why King Dasharatha should have looked first 🏹<br>The real place of Shravan Kumar's story 📍 | Rendered 18 Dec; zip in project files, ready to upload |
-| 25 | Andal, the girl who sang for Vishnu | She Wore GOD'S Garland! 🌸 | Put your whole heart into what you love; what you give with love is the best gift. | Srivilliputhur Andal temple, Virudhunagar, Tamil Nadu | She wore God's garland first 🌸<br>Who wrote the Margazhi songs? 🎶<br>Andal's garden is still there 🛕 | Rendered 19 Dec; zip in project files, ready to upload |
-| 26 | Gajendra Moksha | The Elephant Who Called for HELP! 🐘 | It's okay to ask for help when you're stuck, and be quick to help others. | Kaunhara Ghat, Hajipur and Hariharnath temple, Sonepur, Bihar | He held up one lotus and called for help 🪷<br>The crocodile was really a musician 🎶<br>Where the elephant fought the crocodile 📍 | Rendered 19 Dec; zip in project files, ready to upload |
+| 23 | Parvati never gave up (Shiva and Parvati's wedding) | She Prayed in the SNOW for Years! ❄️ | If something truly matters, keep going; stand up for the people you love. | Triyuginarayan temple, Rudraprayag, Uttarakhand | A stranger insulted Shiva... and it was Shiva himself 😮<br>Why is Parvati called Aparna? 🍃<br>A fire burning since Shiva and Parvati's wedding 🔥 | Uploaded 20 Dec; goes live 21 Dec 9:00 IST |
+| 24 | Shravan Kumar | He CARRIED His Parents Across India! 🧺 | Love and help your parents and grandparents; think before you act. | Shravan Kshetra, Ambedkar Nagar, Uttar Pradesh | He carried his blind parents across India 🧺<br>Why King Dasharatha should have looked first 🏹<br>The real place of Shravan Kumar's story 📍 | Uploaded 20 Dec; goes live 21 Dec 9:00 IST |
+| 25 | Andal, the girl who sang for Vishnu | She Wore GOD'S Garland! 🌸 | Put your whole heart into what you love; what you give with love is the best gift. | Srivilliputhur Andal temple, Virudhunagar, Tamil Nadu | She wore God's garland first 🌸<br>Who wrote the Margazhi songs? 🎶<br>Andal's garden is still there 🛕 | Uploaded 20 Dec; goes live 22 Dec 9:00 IST |
+| 26 | Gajendra Moksha | The Elephant Who Called for HELP! 🐘 | It's okay to ask for help when you're stuck, and be quick to help others. | Kaunhara Ghat, Hajipur and Hariharnath temple, Sonepur, Bihar | He held up one lotus and called for help 🪷<br>The crocodile was really a musician 🎶<br>Where the elephant fought the crocodile 📍 | Uploaded 20 Dec; goes live 22 Dec 9:00 IST |
+| 27 | Kannappa, the hunter who loved Shiva | He Offered God His EYE! 👁️ | You don't need to be perfect to be good; a big, true heart matters most. | Srikalahasti temple, Tirupati district, Andhra Pradesh | Why did a hunter offer Shiva his EYE? 👁️<br>Spider, snake, elephant... what's the secret? 🕷️ | Rendered 20 Dec; zip in project files, ready to upload |
+| 28 | Ganesha and Kubera's feast | He Ate the WHOLE Feast! 🍛 | Share with love, not to show off; kindness is worth more than gold. | Kuber Bhandari temple, Karnali, Vadodara district, Gujarat | Who ate the richest god's WHOLE feast? 🍛<br>What finally filled Ganesha's tummy? 🍚 | Rendered 20 Dec; zip in project files, ready to upload |
 
-## Planned next (Episode 27 onward)
+## Planned next (Episode 29 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 27 | Kannappa, the hunter who gave his eyes | Pure devotion over rules | Srikalahasti, Andhra Pradesh |
-| 28 | Ganesha eats Kubera's feast | Pride vs. humility, funny | Kubera temple / Shiva at Kailash |
 | 29 | Bhishma's promise and the bed of arrows | Uttarayana (mid-Jan), keeping your word | Bhishma Kund (Narkatari), Kurukshetra, Haryana |
 | 30 | Lord Rama and Shabari's berries | Love matters more than perfect manners | Shabari Dham, Dang, Gujarat |
+| 31 | Murugan teaches Shiva the meaning of Om | "A child taught his own father?" Respect for learning | Swamimalai, Tamil Nadu |
+| 32 | Hanuman's tail and proud Bhima | "Bhima couldn't lift a monkey's tail!" Humility | Hanuman Chatti, near Badrinath, Uttarakhand |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
 

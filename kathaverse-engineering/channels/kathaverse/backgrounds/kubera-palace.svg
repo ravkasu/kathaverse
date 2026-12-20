@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Kubera's golden palace hall in Alaka (illustrated): gold pillars, jewelled arches, piles of treasure. -->
+  <rect width="1920" height="1080" fill="#fff1c8"/>
+  <rect x="0" y="0" width="1920" height="140" fill="#e0a020"/>
+  <g fill="#ffd447" stroke="#c8880a" stroke-width="6">
+    <path d="M160 760 L160 260 Q360 120 560 260 L560 760" fill="#fff6dc"/><path d="M760 760 L760 260 Q960 100 1160 260 L1160 760" fill="#fff6dc"/><path d="M1360 760 L1360 260 Q1560 120 1760 260 L1760 760" fill="#fff6dc"/>
+  </g>
+  <g fill="#e0a020" stroke="#a8700a" stroke-width="5"><rect x="100" y="140" width="70" height="620"/><rect x="580" y="140" width="70" height="620"/><rect x="1060" y="140" width="70" height="620" opacity="0"/>
+    <rect x="1270" y="140" width="70" height="620"/><rect x="1750" y="140" width="70" height="620"/></g>
+  <g fill="#d7263d"><circle cx="360" cy="190" r="18"/><circle cx="960" cy="170" r="20"/><circle cx="1560" cy="190" r="18"/></g>
+  <g fill="#3fb4a0"><circle cx="300" cy="230" r="10"/><circle cx="420" cy="230" r="10"/><circle cx="900" cy="214" r="10"/><circle cx="1020" cy="214" r="10"/><circle cx="1500" cy="230" r="10"/><circle cx="1620" cy="230" r="10"/></g>
+  <path d="M0 760 L1920 760 L1920 1080 L0 1080 Z" fill="#e8c070"/>
+  <g stroke="#d0a050" stroke-width="4"><path d="M0 860 L1920 860"/><path d="M0 970 L1920 970"/><path d="M300 760 L200 1080 M800 760 L760 1080 M1300 760 L1340 1080 M1700 760 L1800 1080"/></g>
+  <g fill="#ffe27a" stroke="#c8880a" stroke-width="3">
+    <circle cx="240" cy="740" r="18"/><circle cx="270" cy="730" r="18"/><circle cx="300" cy="742" r="18"/><circle cx="256" cy="710" r="18"/><circle cx="286" cy="708" r="18"/>
+    <circle cx="1640" cy="740" r="18"/><circle cx="1670" cy="728" r="18"/><circle cx="1700" cy="742" r="18"/><circle cx="1656" cy="706" r="18"/>
+  </g>
+  <g fill="#c86ad0"><path d="M340 744 l14 -24 l14 24 Z"/><path d="M1600 744 l14 -24 l14 24 Z"/></g>
+</svg>

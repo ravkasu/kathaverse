@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <!-- A small, friendly cartoon spider (Sri) with its web: one of the three devotees of Srikalahasti. Not scary. -->
+  <g stroke="#c8d0dc" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M200 10 L200 120"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="100"/><circle cx="200" cy="200" r="50"/>
+    <path d="M50 200 L350 200 M200 50 L200 350 M94 94 L306 306 M306 94 L94 306"/>
+  </g>
+  <g stroke="#3a3040" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M170 200 Q120 160 100 190"/><path d="M168 214 Q110 210 96 240"/><path d="M172 228 Q130 250 120 280"/><path d="M176 190 Q140 140 150 120"/>
+    <path d="M230 200 Q280 160 300 190"/><path d="M232 214 Q290 210 304 240"/><path d="M228 228 Q270 250 280 280"/><path d="M224 190 Q260 140 250 120"/>
+  </g>
+  <ellipse cx="200" cy="230" rx="44" ry="50" fill="#5a4a6a"/>
+  <circle cx="200" cy="180" r="34" fill="#6a5a7a"/>
+  <g id="eyes-open"><circle cx="188" cy="176" r="10" fill="#fff"/><circle cx="212" cy="176" r="10" fill="#fff"/><circle cx="190" cy="178" r="5" fill="#1d1410"/><circle cx="214" cy="178" r="5" fill="#1d1410"/></g>
+  <g id="eyes-closed"><path d="M180 178 Q188 184 196 178 M204 178 Q212 184 220 178" stroke="#1d1410" stroke-width="4" fill="none"/></g>
+  <path d="M190 196 Q200 204 210 196" stroke="#ffd0e0" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

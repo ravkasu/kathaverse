@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- The forest hill at Kalahasti long ago (illustrated): a rocky hill, tall trees and a small open stone shrine (the Shivalinga is drawn as a character). -->
+  <defs><linearGradient id="kf-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9fd6c8"/><stop offset="100%" stop-color="#f2f0d8"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#kf-sky)"/>
+  <path d="M200 700 Q500 260 900 300 Q1300 240 1700 700 Z" fill="#a08a6a"/>
+  <path d="M600 420 Q800 340 1000 360 M1100 360 Q1300 330 1450 460" stroke="#8a7458" stroke-width="10" fill="none"/>
+  <path d="M0 640 Q960 590 1920 640 L1920 1080 L0 1080 Z" fill="#5f9a4a"/>
+  <path d="M0 780 Q960 740 1920 780 L1920 1080 L0 1080 Z" fill="#4f8a3a"/>
+  <g fill="#6a4a2a"><rect x="130" y="300" width="40" height="420"/><rect x="1730" y="280" width="44" height="440"/><rect x="420" y="420" width="30" height="280"/></g>
+  <g fill="#2f6a2f"><circle cx="150" cy="300" r="140"/><circle cx="60" cy="400" r="100"/><circle cx="260" cy="380" r="100"/>
+    <circle cx="1750" cy="280" r="150"/><circle cx="1880" cy="400" r="110"/><circle cx="1620" cy="380" r="100"/><circle cx="435" cy="420" r="90"/></g>
+  <g transform="translate(1180 470)">
+    <rect x="0" y="0" width="22" height="200" fill="#9a8a72"/><rect x="238" y="0" width="22" height="200" fill="#9a8a72"/>
+    <path d="M-30 0 L290 0 L260 -50 L0 -50 Z" fill="#b8a888"/>
+    <path d="M60 200 L200 200 L200 214 L60 214 Z" fill="#8a7a62"/>
+  </g>
+  <g fill="#ff8fb0"><circle cx="600" cy="800" r="10"/><circle cx="640" cy="820" r="10"/><circle cx="1500" cy="860" r="10"/></g>
+  <g fill="#ffd447"><circle cx="620" cy="790" r="6"/><circle cx="1520" cy="850" r="6"/><circle cx="300" cy="900" r="8"/></g>
+</svg>

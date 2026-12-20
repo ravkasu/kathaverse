@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+  <!-- The same golden table after Ganesha's meal: empty banana leaves and a few crumbs. -->
+  <ellipse cx="450" cy="486" rx="430" ry="12" fill="#000" opacity="0.12"/>
+  <rect x="40" y="300" width="820" height="60" rx="10" fill="#e0a020" stroke="#a8700a" stroke-width="6"/>
+  <path d="M80 360 L100 480 M820 360 L800 480 M450 360 L450 480" stroke="#a8700a" stroke-width="18"/>
+  <g fill="#3f9a3a"><ellipse cx="170" cy="296" rx="120" ry="22"/><ellipse cx="450" cy="296" rx="130" ry="22"/><ellipse cx="730" cy="296" rx="120" ry="22"/></g>
+  <g fill="#fffaf0"><circle cx="160" cy="292" r="4"/><circle cx="440" cy="290" r="4"/><circle cx="720" cy="292" r="4"/></g>
+</svg>

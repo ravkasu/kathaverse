@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Kuber Bhandari temple at Karnali on the Narmada, Vadodara district, Gujarat (illustrated): a white shikhara temple with
+       saffron flags on the high bank, ghat steps, the wide Narmada and a small ferry boat. -->
+  <defs><linearGradient id="kb-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8ec8ee"/><stop offset="100%" stop-color="#fff0d4"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#kb-sky)"/>
+  <path d="M0 560 Q700 520 1920 570 L1920 640 L0 640 Z" fill="#8ab06a"/>
+  <path d="M900 600 L1920 600 L1920 760 L800 760 Z" fill="#e6d2a8"/>
+  <g transform="translate(1280 180)">
+    <rect x="-180" y="260" width="360" height="160" fill="#faf4e6" stroke="#c8a870" stroke-width="6"/>
+    <path d="M-110 260 Q-110 60 0 0 Q110 60 110 260 Z" fill="#fff8ea" stroke="#c8a870" stroke-width="6"/>
+    <path d="M-70 260 Q-70 100 0 40 Q70 100 70 260" stroke="#e0c088" stroke-width="5" fill="none"/>
+    <path d="M0 0 L0 -70" stroke="#8a5a2a" stroke-width="6"/><path d="M0 -70 L70 -54 L0 -38 Z" fill="#f08a24"/>
+    <path d="M-150 260 Q-150 190 -110 170 L-110 260 Z M150 260 Q150 190 110 170 L110 260 Z" fill="#fff8ea" stroke="#c8a870" stroke-width="5"/>
+    <rect x="-40" y="320" width="80" height="100" rx="40" fill="#7a2a20"/>
+  </g>
+  <g stroke="#c8b08a" stroke-width="6"><path d="M860 640 L1920 640"/><path d="M840 690 L1920 690"/><path d="M820 740 L1920 740"/></g>
+  <path d="M0 760 Q960 730 1920 770 L1920 1080 L0 1080 Z" fill="#5a9cc0"/>
+  <path d="M0 640 L860 640 L800 760 L0 760 Z" fill="#6aaed0"/>
+  <g stroke="#d0ecf6" stroke-width="5" stroke-linecap="round"><path d="M160 700 L280 700"/><path d="M500 880 L620 880"/><path d="M1300 900 L1420 900"/><path d="M200 980 L320 980"/></g>
+  <g transform="translate(420 800)"><path d="M0 0 L260 0 L220 44 L40 44 Z" fill="#7a4a2a"/><path d="M60 0 L60 -50 L200 -50 L200 0" fill="none" stroke="#5a3a1a" stroke-width="6"/>
+    <path d="M50 -50 L210 -50 L190 -70 L70 -70 Z" fill="#e0453a"/></g>
+  <g fill="#3f8a3a"><circle cx="1800" cy="520" r="90"/><circle cx="880" cy="540" r="60"/></g>
+</svg>
