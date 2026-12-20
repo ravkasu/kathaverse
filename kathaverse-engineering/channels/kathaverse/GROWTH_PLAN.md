@@ -1,4 +1,80 @@
-# Kathaverse: plan to reach YouTube Partner Program in 1-2 months
+# Kathaverse growth plan (reworked 20 Dec 2026)
+
+Owner's goal (20 Dec 2026): earn money from the channel by the end of January 2027.
+
+## Where the channel stands (Studio, 20 Dec 2026)
+
+| What | Now | Needed |
+|---|---|---|
+| Subscribers | 14 | 500 (fan funding tier), 1,000 (ad revenue tier) |
+| Public uploads, last 90 days | 3+ (done) | 3 |
+| Shorts views, last 90 days | 493 qualified | 3M (fan funding) or 10M (ad revenue) |
+| Watch hours, last 12 months | 7 | 3,000 (fan funding) or 4,000 (ad revenue) |
+| 2-Step Verification | **off** | required to apply |
+
+Last 28 days: 3.2k views, 13.6 watch hours, 1.9k of the views from Shorts.
+Shorts: **69.8% swiped away**, 30.2% stayed. Best Short: "Why is Ayyappa called Manikandan?" (318 views).
+Several Shorts got 0 views (e.g. the Pole Star one): YouTube showed them to a few people,
+they swiped, and it stopped showing them.
+
+## Honest timeline
+
+To reach 3M Shorts views in 90 days we need about 33,000 Shorts views a day. Today it's about 70.
+Only one or more viral Shorts can close that gap, and nobody can promise one. After the
+thresholds are met, YouTube's review usually takes 2-4 weeks, then AdSense setup.
+**YouTube money from Kathaverse by 31 Jan 2027 is very unlikely (well under 1 in 10).**
+A realistic target: a first viral Short in January, the 500-subscriber tier in Feb-Mar 2027.
+
+Faster money: **Itscrazyworldtour** (7.3k subscribers, past Shorts with millions of views)
+may already be close to, or over, the bar. Check its Earn tab first.
+
+## What changes now
+
+1. **New Short format ("fullbleed", pipeline/animate/shorts.py).** The old Short spent the
+   first second on a static title card above a small square picture: that's the swipe.
+   Now the picture fills the whole screen, the first frame is already moving (punch-in zoom
+   and a hit sound), and the hook is a big **question** that the Short answers. No channel
+   label, no 3-second end card (a small "Full story: Episode N" pill only at the very end, so
+   it loops). Captions are 3 big words at a time.
+2. **Cold opens.** Each Short starts on its most dramatic spoken line, not on narration.
+3. **2 stronger Shorts a day instead of 4**, at 12:00 and 19:00 IST (batch_times in
+   config.yaml), and **1 episode a day** at 9:00 IST instead of 2. Fewer, better uploads also
+   look less "mass-produced" to YPP reviewers.
+4. **Titles that make people curious**, not summaries. Shorts keep "#shorts #viral" (owner's rule).
+5. **Audience: the whole family.** Indian mythology Shorts are watched by adults and teens
+   far more than by small children. New titles and tags drop "for kids". Videos stay set to
+   *not made for kids* only while that is honestly true; YouTube can override it (Studio shows
+   "Made for kids (set by YouTube)"), which turns off comments, the notification bell and most
+   recommendations. Check this in Studio and fix the content, not just the label, if it happens.
+
+## Hindi and Telugu
+
+- YouTube's multi-language audio is open to all creators (since Sep 2025): one video, extra
+  audio tracks. Views all count on the same video, so this is better than separate channels.
+- Step 1 (free, now): in Studio > Settings > Upload defaults > Advanced, check whether
+  **auto-dubbing** is offered for this channel; if so, turn it on for Hindi.
+- Step 2 (after the new Short format proves itself): our own Hindi and Telugu tracks with
+  edge-tts voices (hi-IN-SwaraNeural / MadhurNeural, te-IN-ShrutiNeural / MohanNeural). Claude
+  writes the translated lines; the pipeline renders a dub-only audio track fitted to each
+  scene's timing. Uploading a track is done in Studio (the Data API can't), about 1 min per video.
+
+## Weekly check (from analytics)
+
+Subscribers, Shorts views last 90 days, "stayed to watch" % (target: over 50%),
+top 3 Shorts and their hooks. Keep what works, drop what doesn't.
+
+## Decisions log
+
+- 2026-11-25: Publishing daily at 2:00 pm IST, 1 episode + 3 Shorts together.
+- 2026-12-03: 2 episodes + 4 Shorts a day, all at 9:00 IST.
+- 2026-12-20: Owner: "whatever you want you do, I want money before January end." Reworked to
+  1 episode (9:00) + 2 Shorts (12:00, 19:00) a day, full-bleed question-hook Shorts, 2 per episode.
+  Ep 23-26 Shorts re-cut and re-rendered in the new format.
+
+---
+
+## Earlier plan (25 Nov 2026), kept for reference
+
 
 Goal: monetization eligibility by about 25 Jan 2027 (started 25 Nov 2026).
 

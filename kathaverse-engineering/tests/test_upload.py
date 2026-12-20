@@ -202,7 +202,8 @@ def test_batch_mode_two_episodes_and_four_shorts_per_day(cfg):
     from collections import Counter
     kc, _, _ = channels.for_channel(cfg, "kathaverse")
     kc["schedule"]["batch_time"] = "14:00"
-    assert kc["schedule"]["per_day"] == {"long": 2, "short": 4}
+    kc["schedule"]["per_day"] = {"long": 2, "short": 4}               # the old 2 + 4 plan, one time a day
+    kc["schedule"].pop("batch_times", None)
     now = datetime(2026, 11, 25, 8, 2, tzinfo=timezone.utc)           # 13:32 IST
     counts = Counter()
     ep1 = schedule.next_batch_slot(kc, "long", counts, now=now)
@@ -220,6 +221,26 @@ def test_batch_mode_two_episodes_and_four_shorts_per_day(cfg):
     assert schedule.next_batch_slot(kc, "long", counts, now=now) == "2026-11-26T08:30:00Z"
     late = datetime(2026, 11, 25, 8, 25, tzinfo=timezone.utc)         # 13:55 IST: too close, next day
     assert schedule.next_batch_slot(kc, "long", Counter(), now=late) == "2026-11-26T08:30:00Z"
+
+
+def test_batch_mode_spreads_two_shorts_over_the_day(cfg):
+    from collections import Counter
+    kc, _, _ = channels.for_channel(cfg, "kathaverse")
+    assert kc["schedule"]["per_day"] == {"long": 1, "short": 2}
+    assert kc["schedule"]["batch_times"]["short"] == ["12:00", "19:00"]
+    now = datetime(2026, 12, 20, 8, 5, tzinfo=timezone.utc)            # 13:35 IST
+    counts = Counter()
+    ep = schedule.next_batch_slot(kc, "long", counts, now=now)
+    assert ep == "2026-12-21T03:30:00Z"                                # tomorrow 9:00 IST
+    counts[(ep, "long")] += 1
+    assert schedule.next_batch_slot(kc, "long", counts, now=now) == "2026-12-22T03:30:00Z"
+    got = []
+    for _ in range(3):
+        s = schedule.next_batch_slot(kc, "short", counts, now=now, not_before=ep)
+        counts[(s, "short")] += 1
+        got.append(s)
+    # 12:00 and 19:00 IST on the episode's day, then the next day's lunch slot
+    assert got == ["2026-12-21T06:30:00Z", "2026-12-21T13:30:00Z", "2026-12-22T06:30:00Z"]
 
 
 def test_main_channel_leaves_quota_for_kathaverse(tmp_path, cfg):

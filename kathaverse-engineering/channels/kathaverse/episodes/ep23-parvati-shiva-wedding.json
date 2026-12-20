@@ -625,7 +625,7 @@
         {
           "scene": "s08-stranger",
           "lines": [
-            0,
+            1,
             2
           ]
         },
@@ -637,38 +637,15 @@
           ]
         }
       ],
-      "hook": "The stranger was SHIVA all along 😮",
-      "title": "A stranger insulted Shiva... and it was Shiva himself 😮 Parvati #shorts #viral",
-      "description": "An old sage told Parvati to forget Shiva. She stood up for him, and the sage turned out to be Shiva, testing her! 😮\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShivaParvati #Mahashivratri #Shorts",
+      "hook": "Who insulted Shiva to her FACE? 😮",
+      "title": "He insulted Shiva to her face... then he started to GLOW 😮 Parvati",
+      "description": "A stranger told Parvati that Shiva wasn't good enough for her. She didn't move. Then the stranger began to glow... 😮\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Shiva #Shorts",
       "tags": [
-        "shiva parvati story",
-        "parvati tapasya",
-        "shiva in disguise",
-        "mahashivratri story",
+        "parvati shiva story",
+        "parvati tapas",
         "shiva parvati marriage",
-        "kathaverse",
-        "shorts"
-      ]
-    },
-    {
-      "id": "ep23-short-2-aparna",
-      "parts": [
-        {
-          "scene": "s07-tapas",
-          "lines": [
-            0,
-            2
-          ]
-        }
-      ],
-      "hook": "She didn't eat even a LEAF 🍃",
-      "title": "Why is Parvati called Aparna? 🍃 #shorts #viral",
-      "description": "Parvati prayed for years in fire and ice, first eating leaves, then nothing at all. That's why she's called Aparna! 🍃\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Aparna #Shorts",
-      "tags": [
-        "aparna meaning",
-        "parvati names",
-        "parvati tapasya story",
-        "goddess parvati for kids",
+        "shiva test parvati",
+        "hindu mythology",
         "kathaverse",
         "shorts"
       ]
@@ -684,15 +661,15 @@
           ]
         }
       ],
-      "hook": "This fire has burned since Shiva's WEDDING 🔥",
-      "title": "A fire burning since Shiva and Parvati's wedding 🔥 Triyuginarayan #shorts #viral",
-      "description": "At Triyuginarayan in Uttarakhand, people believe the fire from Shiva and Parvati's wedding still burns today! 🔥\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Triyuginarayan #Kedarnath #Shorts",
+      "hook": "A fire burning for THREE ages? 🔥",
+      "title": "This fire has burned since Shiva's wedding? 🔥 Triyuginarayan",
+      "description": "At Triyuginarayan near Kedarnath, a fire has been kept burning since Shiva and Parvati's wedding, people say, through three great ages. 🔥\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Triyuginarayan #Kedarnath #Shorts",
       "tags": [
         "triyuginarayan temple",
+        "akhand dhuni",
         "shiva parvati wedding place",
         "kedarnath",
         "uttarakhand temples",
-        "eternal flame temple",
         "kathaverse",
         "shorts"
       ]
@@ -758,5 +735,30 @@
     "The disguise is shown as an old white-bearded sage (Shiva Purana says a young brahmachari; versions differ).",
     "Good to re-share the Shorts before Mahashivaratri (Feb/March).",
     "Parvati-tapas is Parvati in ochre bark-cloth with eyes closed; the sage is a recolour of Vyasa."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep23-short-2-aparna",
+      "parts": [
+        {
+          "scene": "s07-tapas",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "She didn't eat even a LEAF 🍃",
+      "title": "Why is Parvati called Aparna? 🍃 #shorts #viral",
+      "description": "Parvati prayed for years in fire and ice, first eating leaves, then nothing at all. That's why she's called Aparna! 🍃\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Aparna #Shorts",
+      "tags": [
+        "aparna meaning",
+        "parvati names",
+        "parvati tapasya story",
+        "goddess parvati for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    }
   ]
 }

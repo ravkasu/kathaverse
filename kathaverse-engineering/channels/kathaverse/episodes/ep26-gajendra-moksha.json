@@ -684,7 +684,7 @@
         {
           "scene": "s09-lotus",
           "lines": [
-            0,
+            1,
             2
           ]
         },
@@ -696,14 +696,14 @@
           ]
         }
       ],
-      "hook": "He held up ONE lotus and called for help 🪷",
-      "title": "The elephant who called Vishnu for help 🐘 Gajendra Moksha #shorts #viral",
+      "hook": "Who saved the elephant from the crocodile? 🐘",
+      "title": "The elephant who called Vishnu for help 🐘 Gajendra Moksha",
       "description": "Stuck in a crocodile's jaws, the elephant king Gajendra held up one lotus and called to Vishnu. And Vishnu came running! 🪷\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #GajendraMoksha #Vishnu #Shorts",
       "tags": [
         "gajendra moksha",
         "gajendra moksha story",
         "elephant and crocodile story",
-        "vishnu stories for kids",
+        "vishnu stories",
         "bhagavatam stories",
         "kathaverse",
         "shorts"
@@ -716,42 +716,18 @@
           "scene": "s10c-free",
           "lines": [
             0,
-            1
+            2
           ]
         }
       ],
-      "hook": "The crocodile was really a MUSICIAN 🎶",
-      "title": "The crocodile wasn't really a crocodile 😮 #shorts #viral",
+      "hook": "Was the crocodile REALLY a crocodile? 😮",
+      "title": "The crocodile wasn't really a crocodile 😮 Gajendra Moksha",
       "description": "The crocodile that caught Gajendra was really Huhu, a heavenly musician under a curse. Vishnu set him free too! 🎶\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #GajendraMoksha #Gandharva #Shorts",
       "tags": [
         "huhu gandharva",
         "gajendra moksha crocodile",
         "vishnu chakra",
-        "bhagavata purana for kids",
-        "kathaverse",
-        "shorts"
-      ]
-    },
-    {
-      "id": "ep26-short-3-place",
-      "parts": [
-        {
-          "scene": "s11-real-place",
-          "lines": [
-            0,
-            1
-          ]
-        }
-      ],
-      "hook": "Where the elephant fought the crocodile 📍",
-      "title": "Where the elephant and crocodile fought 📍 Sonepur, Bihar #shorts #viral",
-      "description": "Where the Gandak meets the Ganga in Bihar, people say Gajendra fought the crocodile. The ghat's name means 'who lost?' 📍\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Sonepur #Bihar #Shorts",
-      "tags": [
-        "sonepur",
-        "hariharnath temple",
-        "kaunhara ghat",
-        "sonepur mela",
-        "bihar temples",
+        "bhagavata purana",
         "kathaverse",
         "shorts"
       ]
@@ -817,5 +793,31 @@
     "The thousand-year struggle is from popular tellings; the Purana just says it was very long.",
     "Vishnu rushing ahead of Garuda is a well-loved detail from the Bhagavata tellings; Garuda isn't drawn.",
     "Elephants, crocodile, chakra and backgrounds are new flat SVGs; Huhu is a recolour of Narada (gandharvas are heavenly musicians, so he keeps the veena)."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep26-short-3-place",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where the elephant fought the crocodile 📍",
+      "title": "Where the elephant and crocodile fought 📍 Sonepur, Bihar #shorts #viral",
+      "description": "Where the Gandak meets the Ganga in Bihar, people say Gajendra fought the crocodile. The ghat's name means 'who lost?' 📍\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Sonepur #Bihar #Shorts",
+      "tags": [
+        "sonepur",
+        "hariharnath temple",
+        "kaunhara ghat",
+        "sonepur mela",
+        "bihar temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
   ]
 }

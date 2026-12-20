@@ -1,11 +1,18 @@
 """Vertical Shorts (1080x1920) cut from an episode's scenes.
 
-Each scene is drawn at 16:9 without captions, then a 1080x1080 window follows whoever is
-speaking (auto-reframe). Hook on top, big captions low on the picture, all inside the area
-YouTube's buttons and title don't cover.
+Layout "fullbleed" (from 20 Dec 2026). Analytics showed 70% of viewers swiping away at once
+from the old layout (a static title card over a small square picture), so now:
+- the scene is drawn 1920 px tall and a 1080x1920 window follows whoever is speaking
+  (auto-reframe), filling the whole screen;
+- the very first frame is already moving: a quick punch-in zoom, a hit sound and the hook
+  question in big letters, which fades out after a couple of seconds;
+- no channel label, no 3-second end card: a small "Full story" pill only in the last moment,
+  so the Short loops cleanly;
+- big 3-word captions sit above YouTube's title and buttons.
 """
 from __future__ import annotations
 
+import re
 import subprocess
 from pathlib import Path
 
@@ -16,9 +23,14 @@ from .text import TextKit, chunk_words
 from .timeline import subtitle_cues
 
 SW, SH = 1080, 1920
-VIDEO_Y = 500          # top of the 1080x1080 picture (hook above, YouTube's title/buttons below)
-END_CARD = 3.0         # seconds of "full story" banner at the end
-SMOOTH = 0.08          # reframe follow speed per frame
+LAYOUT = "fullbleed"   # written into each Short's metadata so old-layout Shorts can be told apart
+HOOK_SECS = 2.6        # hook question on screen for the first seconds
+PUNCH_SECS = 0.9       # punch-in zoom at the very start (movement in the first second)
+PUNCH_ZOOM = 0.16
+END_PILL = 1.6         # "Full story" pill in the last moment only
+SMOOTH = 0.10          # reframe follow speed per frame
+CAPTION_Y = 1180       # above YouTube's title/description overlay
+HOOK_Y = 250
 
 
 def crop_target(poses: list, lines: list[dict], t_abs: float, W: int) -> float:
@@ -89,44 +101,73 @@ def short_sfx(parts: list[dict], cues: list[dict]) -> list[dict]:
     return out
 
 
+def hook_rows(hook: str, max_words: int = 3) -> list[str]:
+    """Split the hook into short, balanced rows (3 words or fewer each)."""
+    words = hook.split()
+    n = max(1, -(-len(words) // max_words))
+    per = -(-len(words) // n)
+    return [" ".join(words[i:i + per]) for i in range(0, len(words), per)]
+
+
+def punch(t: float) -> float:
+    """Zoom factor for the opening punch-in: 1+PUNCH_ZOOM at t=0 easing to 1.0."""
+    if t >= PUNCH_SECS:
+        return 1.0
+    u = t / PUNCH_SECS
+    return 1.0 + PUNCH_ZOOM * (1 - u) ** 3
+
+
+def episode_no(short_id: str) -> int | None:
+    m = re.match(r"ep(\d+)", short_id)
+    return int(m.group(1)) if m else None
+
+
 class ShortComposer:
     def __init__(self, short: dict, manifest: dict, total: float):
         self.short, self.total = short, total
         self.text = TextKit(manifest["font"])
-        bg = Image.new("RGBA", (SW, SH), (11, 13, 46, 255))
-        d = ImageDraw.Draw(bg)
-        for y in range(SH):                       # night-blue gradient like the channel art
-            k = y / SH
-            d.line([(0, y), (SW, y)], fill=(int(11 + 32 * k), int(13 + 34 * k), int(46 + 76 * k), 255))
-        self.bg = bg
-        words = short["hook"].split()
-        half = (len(words) + 1) // 2
-        rows = [" ".join(words[:half]), " ".join(words[half:])] if len(words) > 4 else [short["hook"]]
-        self.hook = [self.text.fit(r, 84, SW - 100, color=(255, 211, 77, 255), stroke=4,
-                                   stroke_color=(40, 20, 0, 255)) for r in rows if r]
-        self.label = self.text.line("KATHAVERSE", 34, color=(255, 233, 201, 255), weight="bold")
+        self.hook = [self.text.fit(r, 104, SW - 90, color=(255, 214, 64, 255), stroke=9,
+                                   stroke_color=(25, 10, 0, 255)) for r in hook_rows(short["hook"])]
+        shade = Image.new("L", (1, 760))
+        for y in range(760):
+            shade.putpixel((0, y), int(150 * (1 - y / 760) ** 1.5))
+        self.shade = Image.new("RGBA", (SW, 760), (0, 0, 0, 0))
+        self.shade.putalpha(shade.resize((SW, 760)))
+        n = episode_no(short["id"])
+        self.end = self.text.pill(self.text.fit(f"▶ Full story: Episode {n}" if n else "▶ Full story on Kathaverse",
+                                                50, SW - 200), fill=(215, 38, 61, 235))
+        self._cap = {}
+
+    def caption(self, text: str) -> Image.Image:
+        if text not in self._cap:
+            self._cap[text] = self.text.fit(text, 82, SW - 240, stroke=8)
+        return self._cap[text]
 
     def compose(self, picture: Image.Image, t: float, cues: list[dict], on_screen: str | None) -> Image.Image:
-        frame = self.bg.copy()
-        frame.alpha_composite(self.label, ((SW - self.label.width) // 2, 196))
-        y = 240
-        for row in self.hook:
-            frame.alpha_composite(row, ((SW - row.width) // 2, y))
-            y += row.height + 4
-        frame.alpha_composite(picture.convert("RGBA"), (0, VIDEO_Y))
-        end = t > self.total - END_CARD
-        if on_screen and not end:
-            pill = self.text.pill(self.text.fit(on_screen, 50, SW - 160))
-            frame.alpha_composite(pill, ((SW - pill.width) // 2, VIDEO_Y + 30))
+        frame = picture.convert("RGBA")
+        if t < HOOK_SECS:
+            a = 1.0 if t < HOOK_SECS - 0.35 else (HOOK_SECS - t) / 0.35
+            pop = 1.0 + 0.10 * max(0.0, 1 - t / 0.18)            # tiny pop on the first frames
+            layer = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+            layer.alpha_composite(self.shade, (0, 0))
+            y = HOOK_Y
+            for row in self.hook:
+                im = row if pop == 1.0 else row.resize((int(row.width * pop), int(row.height * pop)))
+                layer.alpha_composite(im, ((SW - im.width) // 2, y))
+                y += int(row.height * 0.92)
+            if a < 1:
+                layer.putalpha(layer.getchannel("A").point(lambda v: int(v * a)))
+            frame.alpha_composite(layer)
+        elif t > self.total - END_PILL:
+            frame.alpha_composite(self.end, ((SW - self.end.width) // 2, HOOK_Y))
+        elif on_screen:
+            pill = self.text.pill(self.text.fit(on_screen, 52, SW - 180))
+            frame.alpha_composite(pill, ((SW - pill.width) // 2, HOOK_Y))
         for cue in cues:
             if cue["start"] <= t < cue["end"]:
-                for k, part in enumerate(chunk_words(cue["text"], 4)[:2]):
-                    im = self.text.fit(part, 66, SW - 100, stroke=6)
-                    frame.alpha_composite(im, ((SW - im.width) // 2, VIDEO_Y + 830 + k * 88))
-        if end:
-            card = self.text.pill(self.text.fit("👉 Full story on Kathaverse", 54, SW - 160),
-                                  fill=(215, 38, 61, 230))
-            frame.alpha_composite(card, ((SW - card.width) // 2, VIDEO_Y + 30))
+                im = self.caption(cue["text"])
+                frame.alpha_composite(im, ((SW - im.width) // 2, CAPTION_Y))
+                break
         return frame.convert("RGB")
 
 
@@ -135,9 +176,12 @@ def encode_short(job: dict) -> str:
     manifest, root, fps = job["manifest"], Path(job["root"]), job["fps"]
     parts = job["parts"]
     lines = short_lines(parts)
-    cues = subtitle_cues(lines, lambda s: chunk_words(s, 8))
+    cues = subtitle_cues(lines, lambda s: chunk_words(s, 3))
     comp = ShortComposer(job["short"], manifest, total(parts))
-    W, H = manifest["frame"]["width"], manifest["frame"]["height"]   # scene drawn at 16:9, 1080 high
+    W0, H0 = manifest["frame"]["width"], manifest["frame"]["height"]
+    H = SH                                  # draw the 16:9 scene 1920 px tall, then cut a 1080-wide window
+    W = round(W0 * H / H0)
+    win = SW
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{SW}x{SH}",
            "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
            "-pix_fmt", "yuv420p", job["out"]]
@@ -150,15 +194,22 @@ def encode_short(job: dict) -> str:
             cx = None
             for i in range(int(round((p["t1"] - p["t0"]) * fps))):
                 t = p["t0"] + i / fps
+                ts = p["offset"] + t - p["t0"]                # time inside the Short
                 t_abs = it["start"] + t
                 target = crop_target(r.poses(t, it["duration"]), it["lines"], t_abs, W)
                 cx = target if cx is None else cx + (target - cx) * SMOOTH
-                x0 = clamp_crop(cx, W, H)
-                picture = r.frame(t, overlays=False).crop((x0, 0, x0 + H, H))
-                if picture.size != (SW, SW):
-                    picture = picture.resize((SW, SW), Image.BILINEAR)
+                x0 = clamp_crop(cx, W, win)
+                full = r.frame(t, overlays=False, fade=False)   # hard cuts, never a black first frame
+                z = punch(ts)
+                if z > 1.0:                                   # punch-in around the window's centre
+                    w, h = win / z, H / z
+                    xc = x0 + win / 2
+                    picture = full.resize((SW, SH), Image.BILINEAR,
+                                          box=(xc - w / 2, (H - h) / 2, xc + w / 2, (H + h) / 2))
+                else:
+                    picture = full.crop((x0, 0, x0 + win, H))
                 label = items[min(int(t // (it["duration"] / len(items))), len(items) - 1)] if items else None
-                proc.stdin.write(comp.compose(picture, p["offset"] + t - p["t0"], cues, label).tobytes())
+                proc.stdin.write(comp.compose(picture, ts, cues, label).tobytes())
     finally:
         proc.stdin.close()
         err = proc.stderr.read()

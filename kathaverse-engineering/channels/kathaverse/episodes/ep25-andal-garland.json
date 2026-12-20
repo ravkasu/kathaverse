@@ -685,7 +685,7 @@
         {
           "scene": "s07-garland",
           "lines": [
-            0,
+            1,
             2
           ]
         },
@@ -693,19 +693,19 @@
           "scene": "s09-dream",
           "lines": [
             0,
-            1
+            2
           ]
         }
       ],
-      "hook": "She wore GOD'S garland first 🌸",
-      "title": "She wore the garland meant for God... and God loved it 🌸 Andal #shorts #viral",
-      "description": "Little Kodhai secretly wore every garland before it went to Lord Vishnu. Then Vishnu said: that's the one I want! 🌸\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Andal #Margazhi #Shorts",
+      "hook": "Why did God want HER garland? 🌸",
+      "title": "She wore God's garland first... and God wanted only that one 🌸 Andal",
+      "description": "Every day Kodhai secretly wore the temple garland first. When her father found out, Lord Vishnu came in a dream with a surprise. 🌸\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Andal #Margazhi #Shorts",
       "tags": [
         "andal story",
-        "andal garland story",
-        "soodi kodutha sudarkodi",
-        "andal for kids",
-        "vishnu stories",
+        "andal garland",
+        "soodikodutha sudarkodi",
+        "srivilliputhur andal",
+        "margazhi",
         "kathaverse",
         "shorts"
       ]
@@ -716,44 +716,27 @@
         {
           "scene": "s10b-songs",
           "lines": [
-            0,
-            2
+            2,
+            3
           ]
-        }
-      ],
-      "hook": "Who wrote the Margazhi songs? 🎶",
-      "title": "The girl who wrote the Tiruppavai 🎶 Margazhi #shorts #viral",
-      "description": "Every Margazhi morning, people sing the Tiruppavai: 30 songs written by Andal, a girl who loved Vishnu! 🎶\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Tiruppavai #Margazhi #Shorts",
-      "tags": [
-        "tiruppavai",
-        "margazhi",
-        "andal tiruppavai",
-        "margazhi month",
-        "tamil devotional for kids",
-        "kathaverse",
-        "shorts"
-      ]
-    },
-    {
-      "id": "ep25-short-3-temple",
-      "parts": [
+        },
         {
-          "scene": "s11-real-place",
+          "scene": "s10b-songs",
           "lines": [
             0,
             1
           ]
         }
       ],
-      "hook": "Andal's garden is still there 🛕",
-      "title": "Where Andal lived: Srivilliputhur 🛕 #shorts #viral",
-      "description": "In Srivilliputhur, Tamil Nadu, the Andal temple's tower is about 59 m tall, and Andal's garden is still there! 🛕\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Srivilliputhur #Andal #Shorts",
+      "hook": "Who wrote the songs of Margazhi? 🎶",
+      "title": "The girl who wrote the Tiruppavai, sung every Margazhi morning 🎶 Andal",
+      "description": "Thirty songs, one for each morning of Margazhi, written by a young girl over 1,000 years ago. They are still sung today. 🎶\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Tiruppavai #Margazhi #Andal #Shorts",
       "tags": [
-        "srivilliputhur",
-        "andal temple",
-        "srivilliputhur andal temple",
-        "tamil nadu temples",
-        "divya desam",
+        "tiruppavai",
+        "margazhi",
+        "andal tiruppavai",
+        "margazhi month",
+        "andal",
         "kathaverse",
         "shorts"
       ]
@@ -819,5 +802,31 @@
     "Andal's merging into Ranganatha at Srirangam is told gently as 'became one with the Lord she loved', with no death.",
     "Good to post during Margazhi (mid-Dec to mid-Jan) for search traffic: 'Tiruppavai', 'Margazhi'.",
     "Andal is a recolour of Savitri (green saree, pink blouse) with her green parrot; Periyalvar is Sudama with a yellow shawl, Vaishnava namam and a flower basket."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep25-short-3-temple",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Andal's garden is still there 🛕",
+      "title": "Where Andal lived: Srivilliputhur 🛕 #shorts #viral",
+      "description": "In Srivilliputhur, Tamil Nadu, the Andal temple's tower is about 59 m tall, and Andal's garden is still there! 🛕\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Srivilliputhur #Andal #Shorts",
+      "tags": [
+        "srivilliputhur",
+        "andal temple",
+        "srivilliputhur andal temple",
+        "tamil nadu temples",
+        "divya desam",
+        "kathaverse",
+        "shorts"
+      ]
+    }
   ]
 }

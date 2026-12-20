@@ -667,30 +667,6 @@
   ],
   "shorts": [
     {
-      "id": "ep24-short-1-kavad",
-      "parts": [
-        {
-          "scene": "s07-kavad",
-          "lines": [
-            0,
-            2
-          ]
-        }
-      ],
-      "hook": "He carried his parents ACROSS India 🧺",
-      "title": "He carried his blind parents across India 🧺 Shravan Kumar #shorts #viral",
-      "description": "Shravan Kumar put his blind parents in two baskets on a bamboo pole, and carried them to every holy place! 🧺\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Kavad #Shorts",
-      "tags": [
-        "shravan kumar story",
-        "shravan kumar for kids",
-        "kavad yatra story",
-        "love your parents",
-        "ramayana stories",
-        "kathaverse",
-        "shorts"
-      ]
-    },
-    {
       "id": "ep24-short-2-look",
       "parts": [
         {
@@ -708,38 +684,44 @@
           ]
         }
       ],
-      "hook": "He shot WITHOUT looking 🏹",
-      "title": "Why King Dasharatha should have looked first 🏹 #shorts #viral",
-      "description": "Dasharatha shot an arrow at a sound in the dark, thinking it was a deer. It was Shravan Kumar. Always look first! 🏹\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Dasharatha #Ramayana #Shorts",
+      "hook": "Why did the king shoot WITHOUT looking? 🏹",
+      "title": "The arrow that changed the Ramayana 🏹 King Dasharatha and Shravan Kumar",
+      "description": "Young King Dasharatha could hit a target just by its sound. One night he shot without looking... and it wasn't a deer. 🏹\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Dasharatha #Shorts",
       "tags": [
+        "shravan kumar story",
         "dasharatha shravan kumar",
-        "think before you act",
-        "ramayana for kids",
-        "shravan kumar death",
+        "shabdabhedi baan",
+        "ramayana stories",
         "kathaverse",
         "shorts"
       ]
     },
     {
-      "id": "ep24-short-3-place",
+      "id": "ep24-short-1-kavad",
       "parts": [
         {
-          "scene": "s11-real-place",
+          "scene": "s07-kavad",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "scene": "s07-kavad",
           "lines": [
             0,
             1
           ]
         }
       ],
-      "hook": "Where Shravan Kumar's story happened 📍",
-      "title": "The real place of Shravan Kumar's story 📍 #shorts #viral",
-      "description": "Shravan Kshetra in Ambedkar Nagar, UP, near Ayodhya: people believe Shravan Kumar's story happened right here! 📍\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Ayodhya #Shorts",
+      "hook": "Could YOU carry your parents across India? 🧺",
+      "title": "He carried his blind parents across India on his shoulders 🧺 Shravan Kumar",
+      "description": "Shravan Kumar put his blind parents in two baskets on a bamboo pole and carried them to every holy place they wished to see. 🧺\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Shorts",
       "tags": [
-        "shravan kshetra",
-        "ambedkar nagar",
-        "shravan kumar temple",
-        "ayodhya",
-        "uttar pradesh temples",
+        "shravan kumar",
+        "shravan kumar kavad",
+        "story of shravan kumar",
+        "respect parents story",
         "kathaverse",
         "shorts"
       ]
@@ -801,5 +783,31 @@
     "The parents' grief and curse are told gently and linked to Rama's exile, so children see consequences, not horror.",
     "The river is named Saryu in narration (Valmiki); Shravan Kshetra tradition places it by the Tamsa. Versions differ.",
     "Shravan is a recolour of Nachiketa; his parents are recolours of Vyasa and the Pandalam queen, eyes always closed."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep24-short-3-place",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where Shravan Kumar's story happened 📍",
+      "title": "The real place of Shravan Kumar's story 📍 #shorts #viral",
+      "description": "Shravan Kshetra in Ambedkar Nagar, UP, near Ayodhya: people believe Shravan Kumar's story happened right here! 📍\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Ayodhya #Shorts",
+      "tags": [
+        "shravan kshetra",
+        "ambedkar nagar",
+        "shravan kumar temple",
+        "ayodhya",
+        "uttar pradesh temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
   ]
 }

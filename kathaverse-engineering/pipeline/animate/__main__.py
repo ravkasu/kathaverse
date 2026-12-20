@@ -163,8 +163,10 @@ def render_shorts(ep, manifest, root, items, envelopes, music, work, fps, worker
         for (s, parts), silent in zip(metas, pool.map(shorts.encode_short, jobs)):
             total = shorts.total(parts)
             mix = out_dir / f"{s['id']}.m4a"
+            hit = [{"path": str(sfx.render("thump", REPO / "assets" / "sfx")), "start": 0.0}]   # hook hit at frame 0
             p = subprocess.run(render.mix_args(total, music, shorts.short_lines(parts), str(mix),
-                                               sfx=shorts.short_sfx(parts, fx or [])), capture_output=True)
+                                               sfx=hit + shorts.short_sfx(parts, fx or []),
+                                               music_fade_in=0, music_fade_out=0.6), capture_output=True)
             if p.returncode != 0:
                 raise RuntimeError(p.stderr.decode(errors="ignore")[-800:])
             final = render.mux(Path(silent), mix, out_dir / f"{s['id']}.mp4")

@@ -2,7 +2,7 @@
 # Kathaverse daily release loop (IST). Start once and leave it running:
 #   nohup zsh schedule/kathaverse_daily.sh >> schedule/schedule.log 2>&1 &
 # Every day:
-#   13:35 IST (just after YouTube's daily quota resets): upload up to 2 episodes + 4 Shorts from
+#   13:35 IST (just after YouTube's daily quota resets): upload up to 1 episode + 2 Shorts from
 #             channels/kathaverse/approved/, private, set to go public next day 9:00 am IST.
 #   09:05 IST: rebuild and publish the website with the videos that just went live.
 # It only uploads what is in approved/, so nothing you haven't approved goes out.
