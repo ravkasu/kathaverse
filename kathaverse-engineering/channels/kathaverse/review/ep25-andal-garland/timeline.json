@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 24.986
+  },
+  {
+    "scene": "s04-portal",
+    "start": 40.986,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-tulsi",
+    "start": 47.986,
+    "duration": 32.632
+  },
+  {
+    "scene": "s06-love",
+    "start": 80.618,
+    "duration": 29.584
+  },
+  {
+    "scene": "s07-garland",
+    "start": 110.202,
+    "duration": 25.408
+  },
+  {
+    "scene": "s08-caught",
+    "start": 135.61,
+    "duration": 27.328
+  },
+  {
+    "scene": "s09-dream",
+    "start": 162.938,
+    "duration": 20.896
+  },
+  {
+    "scene": "s10-andal",
+    "start": 183.834,
+    "duration": 33.194
+  },
+  {
+    "scene": "s10b-songs",
+    "start": 217.028,
+    "duration": 39.03
+  },
+  {
+    "scene": "s10c-srirangam",
+    "start": 256.058,
+    "duration": 23.306
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 279.364,
+    "duration": 34.226
+  },
+  {
+    "scene": "s12-moral",
+    "start": 313.59,
+    "duration": 22.97
+  },
+  {
+    "scene": "s13-outro",
+    "start": 336.56,
+    "duration": 14.0
+  }
+]

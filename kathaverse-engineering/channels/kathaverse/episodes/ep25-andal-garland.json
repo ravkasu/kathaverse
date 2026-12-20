@@ -1,0 +1,823 @@
+{
+  "id": "ep25-andal-garland",
+  "series": "Kathaverse",
+  "episode": 25,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-19",
+  "topic": "Andal, the girl who wore the Lord's garland and wrote the Tiruppavai (Margazhi)",
+  "angle": "Vishnuchittar, a garland-maker at Srivilliputhur, finds a baby girl under a tulsi plant and names her Kodhai. She grows up loving Vishnu and secretly wears each garland before it goes to the temple. When her father finds out and makes a fresh one, Vishnu tells him in a dream that he wants only the garland Kodhai has worn. She becomes Andal (Soodi Kodutha Sudarkodi) and her father Periyalvar. She writes the Tiruppavai, sung every Margazhi dawn, and is taken to Srirangam, where she becomes one with Lord Ranganatha. Ends at the Srivilliputhur Andal temple.",
+  "moral": "Put your whole heart into what you love; what you give with love is the best gift.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "andal": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+14Hz",
+      "rate": "+0%"
+    },
+    "periyalvar": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "-8%"
+    },
+    "vishnu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-8%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "andal",
+    "periyalvar",
+    "baby",
+    "tulsi",
+    "garland",
+    "vishnu"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "flower-garden",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "andal",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "garland",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.42
+        }
+      ],
+      "narration": [
+        "A little girl wore the garland meant for God!",
+        "And then God said: that's the one I want!"
+      ],
+      "on_screen_text": [
+        "She wore GOD'S garland? 🌸"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 25: Andal, the Girl Who Sang for Vishnu"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! This month, Paati wakes up super early, before the sun, and sings a special song. She says it's the month of Margazhi, and the songs were written by a girl only a little older than me!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "A girl wrote songs that people still sing, more than a thousand years later? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Who wrote Paati's song? 🎶"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-tulsi",
+      "duration": 20,
+      "background": "flower-garden",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "periyalvar",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "tulsi",
+          "x": 0.64,
+          "motion": "idle"
+        },
+        {
+          "id": "baby",
+          "x": 0.8,
+          "motion": "idle",
+          "y": 0.84,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Long ago, in the town of Srivilliputhur in Tamil Nadu, lived a kind old man called Vishnuchittar. Every day he grew flowers in the temple garden and made garlands for Lord Vishnu.",
+        "One morning, under a tulsi plant, he found a tiny baby girl, smiling up at him!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "periyalvar",
+          "text": "A baby, under the holy tulsi! You must be a gift from the Lord. I'll call you Kodhai."
+        }
+      ],
+      "on_screen_text": [
+        "🌿 Found under a tulsi plant",
+        "👶 Baby Kodhai"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-love",
+      "duration": 20,
+      "background": "srivilliputhur",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "periyalvar",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "andal",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Kodhai grew up listening to her father's stories about Lord Vishnu. She loved those stories so much that she began to love Vishnu with all her heart, and she wanted to marry no one else."
+      ],
+      "dialogue": [
+        {
+          "speaker": "andal",
+          "text": "Appa, tell me again how Krishna played the flute! I want to hear it every single day."
+        },
+        {
+          "speaker": "periyalvar",
+          "text": "Ha ha! Kodhai, you love him even more than I do!"
+        }
+      ],
+      "on_screen_text": [
+        "📖 Stories every night",
+        "💙 She loved Lord Vishnu"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-garland",
+      "duration": 20,
+      "background": "flower-garden",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "andal",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "garland",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.42
+        }
+      ],
+      "narration": [
+        "Every day, before her father took the garland to the temple, Kodhai did something secret. She put it on herself first, and looked at her reflection in a well."
+      ],
+      "dialogue": [
+        {
+          "speaker": "andal",
+          "text": "Do I look pretty enough for the Lord? I hope he likes this garland as much as I do!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Uh oh! That garland is for the temple!"
+        }
+      ],
+      "on_screen_text": [
+        "🌸 A secret every day",
+        "🪞 Is it pretty enough?"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s08-caught",
+      "duration": 20,
+      "background": "flower-garden",
+      "camera_motion": "drift",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "periyalvar",
+          "x": 0.34,
+          "motion": "enter-left"
+        },
+        {
+          "id": "andal",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day, Vishnuchittar saw a long hair in the garland, and he found out. He was very upset."
+      ],
+      "dialogue": [
+        {
+          "speaker": "periyalvar",
+          "text": "Kodhai! A garland that someone has worn can't be offered to God. Now I'll have to make a fresh one."
+        },
+        {
+          "speaker": "andal",
+          "text": "I'm sorry, Appa. I only wanted to make sure it was perfect for him."
+        }
+      ],
+      "on_screen_text": [
+        "😟 Found out!",
+        "🙏 \"I'm sorry, Appa\""
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-dream",
+      "duration": 20,
+      "background": "temple-sanctum",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "periyalvar",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "That night, Lord Vishnu came to Vishnuchittar in a dream."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "Why did you bring me a new garland today? I want the one that Kodhai wears first. It smells of her love."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Whoa! God WANTED her garland!"
+        }
+      ],
+      "on_screen_text": [
+        "🌙 A dream",
+        "💐 \"I want HER garland\""
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10-andal",
+      "duration": 20,
+      "background": "srivilliputhur",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "periyalvar",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "andal",
+          "x": 0.64,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "garland",
+          "x": 0.64,
+          "motion": "idle",
+          "y": 0.42
+        }
+      ],
+      "narration": [
+        "From then on, the garland Kodhai wore went to the Lord every day. People called her Soodi Kodutha Sudarkodi, the shining girl who wore the garland and then gave it. And they gave her a new name: Andal, the one who rules over the Lord's heart. Her father became known as Periyalvar, the great saint."
+      ],
+      "dialogue": [
+        {
+          "speaker": "periyalvar",
+          "text": "My little Kodhai. You've taught your old father what true love for God looks like."
+        }
+      ],
+      "on_screen_text": [
+        "👑 Andal",
+        "🌸 She wore it, then gave it"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-songs",
+      "duration": 20,
+      "background": "srivilliputhur",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "andal",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Andal also wrote beautiful songs in Tamil. In the Tiruppavai, thirty songs, she wakes up her friends before dawn in the month of Margazhi, and they all go together to sing for Krishna.",
+        "Even today, in Margazhi, the Tiruppavai is sung every morning in temples and homes, one song for each day."
+      ],
+      "dialogue": [
+        {
+          "speaker": "andal",
+          "text": "Wake up, friends! The birds are singing, the sky is turning pink. Come, let's go sing for the Lord!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "That's Paati's song! Andal wrote it!"
+        }
+      ],
+      "on_screen_text": [
+        "🎶 Tiruppavai: 30 songs",
+        "🌅 Sung every Margazhi dawn"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-srirangam",
+      "duration": 20,
+      "background": "srirangam",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "andal",
+          "x": 0.4,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "vishnu",
+          "x": 0.66,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        }
+      ],
+      "narration": [
+        "The stories say that when Andal grew up, she was taken in a grand procession to Srirangam, to Lord Ranganatha, a form of Vishnu. There, in the temple, she became one with the Lord she loved. Her wish came true."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "She loved him her whole life, and he loved her back!"
+        }
+      ],
+      "on_screen_text": [
+        "🛕 Srirangam",
+        "💙 Her wish came true"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "srivilliputhur",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Srivilliputhur, in Virudhunagar district of Tamil Nadu, about 80 kilometres from Madurai. The Andal temple there has one of the tallest temple towers in Tamil Nadu, about 59 metres high.",
+        "Andal's garden, the Nandavanam, is still there, and every day the garland Andal wears in the temple is sent to Lord Vishnu. And in Margazhi, the whole town wakes up to the Tiruppavai!"
+      ],
+      "on_screen_text": [
+        "📍 Srivilliputhur, Tamil Nadu",
+        "🛕 A tower about 59 m tall",
+        "🌸 Andal's garden is still there"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Andal loved with her whole heart, and she wasn't shy about it. She put all that love into her songs, and people still sing them every morning in Margazhi."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So whatever you love, friends, put your whole heart into it. And remember: what you give with love is the best gift of all!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Give with your whole heart"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namo Narayanaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "God's garland"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-tulsi",
+      "title": "A baby under the tulsi"
+    },
+    {
+      "scene": "s06-love",
+      "title": "Kodhai loves Vishnu"
+    },
+    {
+      "scene": "s07-garland",
+      "title": "The secret garland"
+    },
+    {
+      "scene": "s08-caught",
+      "title": "Found out!"
+    },
+    {
+      "scene": "s09-dream",
+      "title": "Vishnu's dream"
+    },
+    {
+      "scene": "s10-andal",
+      "title": "Andal"
+    },
+    {
+      "scene": "s10b-songs",
+      "title": "The Tiruppavai"
+    },
+    {
+      "scene": "s10c-srirangam",
+      "title": "Srirangam"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Srivilliputhur, Tamil Nadu"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep25-short-1-garland",
+      "parts": [
+        {
+          "scene": "s07-garland",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-dream",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "She wore GOD'S garland first 🌸",
+      "title": "She wore the garland meant for God... and God loved it 🌸 Andal #shorts #viral",
+      "description": "Little Kodhai secretly wore every garland before it went to Lord Vishnu. Then Vishnu said: that's the one I want! 🌸\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Andal #Margazhi #Shorts",
+      "tags": [
+        "andal story",
+        "andal garland story",
+        "soodi kodutha sudarkodi",
+        "andal for kids",
+        "vishnu stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep25-short-2-tiruppavai",
+      "parts": [
+        {
+          "scene": "s10b-songs",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Who wrote the Margazhi songs? 🎶",
+      "title": "The girl who wrote the Tiruppavai 🎶 Margazhi #shorts #viral",
+      "description": "Every Margazhi morning, people sing the Tiruppavai: 30 songs written by Andal, a girl who loved Vishnu! 🎶\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Tiruppavai #Margazhi #Shorts",
+      "tags": [
+        "tiruppavai",
+        "margazhi",
+        "andal tiruppavai",
+        "margazhi month",
+        "tamil devotional for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep25-short-3-temple",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Andal's garden is still there 🛕",
+      "title": "Where Andal lived: Srivilliputhur 🛕 #shorts #viral",
+      "description": "In Srivilliputhur, Tamil Nadu, the Andal temple's tower is about 59 m tall, and Andal's garden is still there! 🛕\n\n▶ Full story: Kathaverse Episode 25 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Srivilliputhur #Andal #Shorts",
+      "tags": [
+        "srivilliputhur",
+        "andal temple",
+        "srivilliputhur andal temple",
+        "tamil nadu temples",
+        "divya desam",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "She Wore GOD'S Garland! 🌸 | Andal and the Tiruppavai | Kathaverse Episode 25",
+  "thumbnail_text": "SHE WORE GOD'S GARLAND! 🌸",
+  "thumbnail": {
+    "background": "flower-garden",
+    "text": "SHE WORE GOD'S GARLAND! 🌸",
+    "characters": [
+      {
+        "id": "andal",
+        "x": 0.3,
+        "height": 0.7,
+        "bottom": 1.02
+      },
+      {
+        "id": "vishnu",
+        "x": 0.74,
+        "height": 0.66,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "Why did Lord Vishnu want a garland that someone had already worn? 🌸\n\nIn Episode 25 of Kathaverse, Kavi's magic diya takes him to Srivilliputhur in Tamil Nadu, where a garland-maker finds a baby girl under a tulsi plant. Little Kodhai loves Lord Vishnu so much that she secretly wears every garland before it goes to the temple. When her father finds out, Vishnu himself says that hers is the garland he wants! She becomes Andal, writes the Tiruppavai that people sing every Margazhi morning, and we visit her temple and garden, which are still there today.\n\n💛 Today's lesson: put your whole heart into what you love; what you give with love is the best gift of all.\n\n📍 Srivilliputhur Andal temple, Virudhunagar district, Tamil Nadu, about 80 km from Madurai. Its rajagopuram is about 59 m (192 ft) tall. Busiest in Margazhi (mid-December to mid-January) and at the Aadi Pooram festival.\n\n⏱️ Chapters\n0:00 God's garland\n\nThis is a simple retelling for children of the life of Andal, one of the twelve Alvars, from the Sri Vaishnava tradition (Divya Prabandham and temple history). Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Andal #Tiruppavai #Margazhi #Srivilliputhur #Vishnu #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "andal story",
+    "andal story for kids",
+    "tiruppavai",
+    "margazhi",
+    "srivilliputhur andal temple",
+    "soodi kodutha sudarkodi",
+    "periyalvar",
+    "vishnu stories for kids",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Andal: found by Periyalvar under a tulsi plant, named Kodhai; wore the garlands first; Vishnu asked for her garland in a dream; wrote Tiruppavai and Nachiar Tirumoli, sung in Margazhi",
+      "url": "https://en.wikipedia.org/wiki/Andal"
+    },
+    {
+      "claim": "Srivilliputhur Andal temple, Virudhunagar district: the garland story, the Tiruppavai in Margazhi, rajagopuram about 192 ft (59 m)",
+      "url": "https://en.wikipedia.org/wiki/Srivilliputhur_Andal_Temple"
+    },
+    {
+      "claim": "Srivilliputhur Andal temple, Tamil Nadu Tourism",
+      "url": "https://tamilnadutourism.tn.gov.in/destinations/srivilliputhur-andal-temple"
+    },
+    {
+      "claim": "Srivilliputtur Andal temple, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/srivilliputtur-andal-temple"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The claim that the tower is the Tamil Nadu state emblem is left out: it's disputed.",
+    "Andal's merging into Ranganatha at Srirangam is told gently as 'became one with the Lord she loved', with no death.",
+    "Good to post during Margazhi (mid-Dec to mid-Jan) for search traffic: 'Tiruppavai', 'Margazhi'.",
+    "Andal is a recolour of Savitri (green saree, pink blouse) with her green parrot; Periyalvar is Sudama with a yellow shawl, Vaishnava namam and a flower basket."
+  ]
+}

@@ -26,17 +26,23 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 18 | Ayyappa and Vavar (Makaravilakku) | Ayyappa's Best Friend Was a Warrior from the Sea! 🤝 | Be friends with people who are different from you; a true friend can come from anywhere. | Erumeli (Vavar mosque) and Sabarimala, Kerala | Ayyappa's best friend was a warrior from across the sea 🤝<br>What is Makara Jyothi? ✨<br>Why Sabarimala pilgrims visit a mosque first 🕌 | Rendered 10 Dec, waiting for review |
 | 19 | Nachiketa and Yama | He Said NO to Gold to Ask Yama the Biggest Question! 🤔 | Keep asking good questions; choose what's good, not just what's fun. | Nachiketa Tal, Uttarakhand | A boy said no to gold and palaces 💰<br>He waited 3 days at Yama's door ⏳<br>Choose the good, not just the fun ✅ | Rendered 10 Dec, waiting for review |
 | 20 | Hanuman and the Sanjeevani mountain | Hanuman Carried a Whole Mountain! ⛰️ | When someone needs help, don't give up; find a clever way. | Dronagiri village, Uttarakhand | Hanuman took the whole mountain ⛰️<br>The race to save Lakshmana before sunrise ⏰<br>The village that doesn't worship Hanuman 😄 | Rendered 10 Dec, waiting for review |
+| 21 | Ekalavya, the student who learned alone | He Learned Archery From a STATUE! 🏹 | Keep practising and respect your teachers; everyone deserves a fair chance to learn. | Ekalavya temple, Khandsa, Gurugram, Haryana | No teacher? He learned archery from a clay statue 🗿<br>7 arrows and the dog wasn't even scratched 🐕<br>The only temple for Ekalavya is in Gurugram 📍 | Live on YouTube 19 Dec |
+| 22 | Savitri and Satyavan | She Out-Talked YAMA to Save Her Husband! 🌳 | Stay calm, think clearly and speak kindly; never give up on the people you love. | The Great Banyan, Howrah (Vat Savitri tradition) | She tricked Yama with one clever wish 🧠<br>A princess followed Yama into the night 🌙<br>Why do women tie threads on banyan trees? 🌳 | Live on YouTube 19 Dec |
+| 23 | Parvati never gave up (Shiva and Parvati's wedding) | She Prayed in the SNOW for Years! ❄️ | If something truly matters, keep going; stand up for the people you love. | Triyuginarayan temple, Rudraprayag, Uttarakhand | A stranger insulted Shiva... and it was Shiva himself 😮<br>Why is Parvati called Aparna? 🍃<br>A fire burning since Shiva and Parvati's wedding 🔥 | Rendered 18 Dec; zip in project files, ready to upload |
+| 24 | Shravan Kumar | He CARRIED His Parents Across India! 🧺 | Love and help your parents and grandparents; think before you act. | Shravan Kshetra, Ambedkar Nagar, Uttar Pradesh | He carried his blind parents across India 🧺<br>Why King Dasharatha should have looked first 🏹<br>The real place of Shravan Kumar's story 📍 | Rendered 18 Dec; zip in project files, ready to upload |
+| 25 | Andal, the girl who sang for Vishnu | She Wore GOD'S Garland! 🌸 | Put your whole heart into what you love; what you give with love is the best gift. | Srivilliputhur Andal temple, Virudhunagar, Tamil Nadu | She wore God's garland first 🌸<br>Who wrote the Margazhi songs? 🎶<br>Andal's garden is still there 🛕 | Rendered 19 Dec; zip in project files, ready to upload |
+| 26 | Gajendra Moksha | The Elephant Who Called for HELP! 🐘 | It's okay to ask for help when you're stuck, and be quick to help others. | Kaunhara Ghat, Hajipur and Hariharnath temple, Sonepur, Bihar | He held up one lotus and called for help 🪷<br>The crocodile was really a musician 🎶<br>Where the elephant fought the crocodile 📍 | Rendered 19 Dec; zip in project files, ready to upload |
 
-## Planned next (Episode 21 onward)
+## Planned next (Episode 27 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 21 | Ekalavya, the student who learned alone | Respect and determination | Khandawa / Gurugram (Eklavya temple) |
-| 22 | Savitri and Satyavan | Clever and brave; Vat Purnima | Vat Savitri tradition |
-| 23 | Parvati's tapas and Shiva | Maha Shivaratri (Feb) | Kedarnath |
-| 24 | Shravan Kumar, the kind son | Caring for parents | Ayodhya region |
+| 27 | Kannappa, the hunter who gave his eyes | Pure devotion over rules | Srikalahasti, Andhra Pradesh |
+| 28 | Ganesha eats Kubera's feast | Pride vs. humility, funny | Kubera temple / Shiva at Kailash |
+| 29 | Bhishma's promise and the bed of arrows | Uttarayana (mid-Jan), keeping your word | Bhishma Kund (Narkatari), Kurukshetra, Haryana |
+| 30 | Lord Rama and Shabari's berries | Love matters more than perfect manners | Shabari Dham, Dang, Gujarat |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
 

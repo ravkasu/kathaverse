@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Where the Gandak meets the Ganga, Sonepur and Hajipur, Bihar (illustrated): the Hariharnath temple on the bank, ghat steps, two rivers meeting, boats. -->
+  <defs><linearGradient id="sp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9fd0f0"/><stop offset="100%" stop-color="#ffeccc"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#sp-sky)"/>
+  <path d="M0 560 L1920 560 L1920 1080 L0 1080 Z" fill="#7cb0c8"/>
+  <path d="M0 800 Q300 770 560 800 L420 1080 L0 1080 Z" fill="#e8d8b0"/>
+  <path d="M700 560 L1000 560 L760 1080 L460 1080 Z" fill="#9ac4d6"/>
+  <path d="M0 560 Q480 540 900 560 L900 600 Q480 580 0 600 Z" fill="#c8d8a0"/>
+  <g stroke="#e0f0f8" stroke-width="5" stroke-linecap="round"><path d="M200 680 L300 680"/><path d="M1400 650 L1500 650"/><path d="M640 820 L720 820"/></g>
+  <g transform="translate(1320 220)">
+    <rect x="0" y="180" width="320" height="220" fill="#f6efe0" stroke="#c8a870" stroke-width="6"/>
+    <path d="M60 180 Q60 40 160 0 Q260 40 260 180 Z" fill="#f9e8c8" stroke="#c8a870" stroke-width="6"/>
+    <path d="M100 180 Q100 80 160 40 Q220 80 220 180" stroke="#e0b060" stroke-width="5" fill="none"/>
+    <path d="M160 0 L160 -60" stroke="#8a5a2a" stroke-width="6"/><path d="M160 -60 L220 -44 L160 -28 Z" fill="#f08a24"/>
+    <rect x="120" y="280" width="80" height="120" rx="40" fill="#7a2a20"/>
+    <path d="M-40 400 L360 400 L380 440 L-60 440 Z" fill="#e8dcc0"/>
+  </g>
+  <path d="M1100 1080 L1220 640 L1920 640 L1920 1080 Z" fill="#e6d2a8"/>
+  <g stroke="#c8b08a" stroke-width="6"><path d="M1190 740 L1920 740"/><path d="M1162 840 L1920 840"/><path d="M1134 940 L1920 940"/><path d="M1108 1040 L1920 1040"/></g>
+  <g transform="translate(420 640)"><path d="M0 0 L240 0 L200 40 L40 40 Z" fill="#7a4a2a"/><path d="M120 0 L120 -110" stroke="#5a3a1a" stroke-width="6"/><path d="M124 -104 L200 -20 L124 -20 Z" fill="#fff6e0"/></g>
+  <g transform="translate(140 900)"><path d="M0 0 L200 0 L170 34 L30 34 Z" fill="#8a5a3a"/></g>
+  <circle cx="1700" cy="150" r="60" fill="#fff3c0"/>
+</svg>

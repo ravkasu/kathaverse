@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Lord Vishnu's Sudarshana chakra: a shining golden spinning disc. -->
+  <circle cx="200" cy="200" r="190" fill="#fff3b0" opacity="0.45"/>
+  <circle cx="200" cy="200" r="150" fill="#ffc83d" stroke="#d79a1e" stroke-width="10"/>
+  <circle cx="200" cy="200" r="110" fill="#ffe27a"/>
+  <g stroke="#d79a1e" stroke-width="10" stroke-linecap="round">
+    <path d="M200 100 L200 300"/><path d="M100 200 L300 200"/><path d="M130 130 L270 270"/><path d="M270 130 L130 270"/>
+  </g>
+  <circle cx="200" cy="200" r="30" fill="#d79a1e"/>
+  <g fill="#ffc83d"><path d="M200 30 l14 24 l-28 0 Z"/><path d="M370 200 l-24 14 l0 -28 Z"/><path d="M200 370 l-14 -24 l28 0 Z"/><path d="M30 200 l24 -14 l0 28 Z"/>
+    <path d="M320 80 l-6 27 l-20 -20 Z"/><path d="M320 320 l-27 -6 l20 -20 Z"/><path d="M80 320 l6 -27 l20 20 Z"/><path d="M80 80 l27 6 l-20 20 Z"/></g>
+</svg>

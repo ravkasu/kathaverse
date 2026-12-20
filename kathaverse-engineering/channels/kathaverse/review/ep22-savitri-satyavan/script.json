@@ -1,0 +1,828 @@
+{
+  "id": "ep22-savitri-satyavan",
+  "series": "Kathaverse",
+  "episode": 22,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-13",
+  "topic": "How Savitri won Satyavan back from Yama with kind, clever words (Vat Savitri)",
+  "angle": "King Ashwapati lets his daughter Savitri choose her husband. She picks Satyavan, a forest prince caring for his blind father. Narada warns he will live only a year; Savitri keeps her choice. On the last day Satyavan falls into a deep sleep under a banyan tree and Yama takes his life. Savitri follows, makes friends with Yama through seven steps and kind words, and wins wishes: her father-in-law's sight and kingdom, children for her father, and children of her own with Satyavan, which means Yama must return his life. Ends at the Great Banyan, Howrah, and the Vat Savitri tradition.",
+  "moral": "Stay calm, think clearly and speak kindly; never give up on the people you love.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "-6%"
+    },
+    "savitri": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+6Hz",
+      "rate": "-2%"
+    },
+    "satyavan": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+10Hz",
+      "rate": "-4%"
+    },
+    "narada": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+8Hz",
+      "rate": "+4%"
+    },
+    "yama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-16Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "king",
+    "savitri",
+    "satyavan",
+    "satyavan-resting",
+    "narada",
+    "yama",
+    "banyan"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "moonlit-path",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.66,
+          "motion": "fade-in"
+        },
+        {
+          "id": "savitri",
+          "x": 0.34,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A princess followed Yama, the lord of death, through the night.",
+        "And with just her words, she won!"
+      ],
+      "on_screen_text": [
+        "She out-talked YAMA? 🌙"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 22: Savitri and Satyavan"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Today Amma and her friends tied red and yellow threads around the big banyan tree near our house. Paati says it's for Savitri, the princess who was cleverer than Yama himself!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Cleverer than Yama? How? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Cleverer than YAMA? 🌳"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-princess",
+      "duration": 20,
+      "background": "pandalam-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "king",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "savitri",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, King Ashwapati had a brave, wise daughter called Savitri. When she grew up, he did something unusual for those days."
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "Savitri, travel the land, and choose for yourself the person you wish to marry."
+        },
+        {
+          "speaker": "savitri",
+          "text": "Thank you, Father. I will choose someone good and kind."
+        }
+      ],
+      "on_screen_text": [
+        "👑 Princess Savitri"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-satyavan",
+      "duration": 20,
+      "background": "banyan-forest",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "savitri",
+          "x": 0.3,
+          "motion": "enter-left"
+        },
+        {
+          "id": "satyavan",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Deep in a forest, she met Satyavan, a prince whose blind father had lost his kingdom. They lived in a little hut, and Satyavan cut wood and gathered fruit to take care of his parents."
+      ],
+      "dialogue": [
+        {
+          "speaker": "satyavan",
+          "text": "Welcome to our home. It's very simple, but it's full of love."
+        },
+        {
+          "speaker": "savitri",
+          "text": "He is honest, and he loves his parents. He's the one."
+        }
+      ],
+      "on_screen_text": [
+        "🌳 Prince Satyavan",
+        "💛 Honest and kind"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-narada",
+      "duration": 20,
+      "background": "pandalam-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "narada",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "king",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "savitri",
+          "x": 0.76,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "When she came home, the wise sage Narada was visiting. He had a warning."
+      ],
+      "dialogue": [
+        {
+          "speaker": "narada",
+          "text": "Satyavan is good in every way. But his life will end in just one year."
+        },
+        {
+          "speaker": "king",
+          "text": "Savitri, my dear, choose someone else!"
+        },
+        {
+          "speaker": "savitri",
+          "text": "I have chosen with my heart, Father. I will not change my mind."
+        }
+      ],
+      "on_screen_text": [
+        "⏳ Only one year"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "wind",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s08-year",
+      "duration": 20,
+      "background": "banyan-forest",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "savitri",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "satyavan",
+          "x": 0.62,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So Savitri married Satyavan and lived happily in the forest, caring for his parents. She kept Narada's warning in her heart, and as the last day came near, she fasted and prayed for three days."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "She knew, but she stayed so brave."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 Three days of prayer"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s09-sleep",
+      "duration": 20,
+      "background": "banyan-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.6
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "banyan",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "satyavan-resting",
+          "x": 0.56,
+          "motion": "idle",
+          "y": 0.98
+        },
+        {
+          "id": "savitri",
+          "x": 0.82,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "On that day, she went with Satyavan into the forest. While cutting wood, he suddenly felt very tired. He rested his head in Savitri's lap, under a banyan tree, and fell into a deep, deep sleep."
+      ],
+      "dialogue": [
+        {
+          "speaker": "satyavan",
+          "text": "Savitri, I feel so tired. Let me rest, just for a moment."
+        }
+      ],
+      "on_screen_text": [
+        "🌳 Under the banyan tree"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10-yama",
+      "duration": 20,
+      "background": "moonlit-path",
+      "camera_motion": "push-in",
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.66,
+          "motion": "enter-left"
+        },
+        {
+          "id": "savitri",
+          "x": 0.32,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then Yama, the lord of death, came quietly, took Satyavan's life with him, and began to walk away. But Savitri got up and followed him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "yama",
+          "text": "Go home, child. No one can follow me."
+        },
+        {
+          "speaker": "savitri",
+          "text": "Wherever my husband goes, I go. And they say, walk seven steps with someone and you become friends. So now we're friends, Lord Yama!"
+        }
+      ],
+      "on_screen_text": [
+        "🌙 She followed Yama",
+        "👣 Seven steps = friends"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-wishes",
+      "duration": 20,
+      "background": "moonlit-path",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.66,
+          "motion": "idle"
+        },
+        {
+          "id": "savitri",
+          "x": 0.32,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Yama liked her kind, wise words, so he gave her wishes, anything but Satyavan's life. She asked for her father-in-law's sight and kingdom, and children for her own father. Then came her last wish."
+      ],
+      "dialogue": [
+        {
+          "speaker": "savitri",
+          "text": "Let me be the mother of Satyavan's children, many brave sons."
+        },
+        {
+          "speaker": "yama",
+          "text": "Granted! Wait... oh."
+        },
+        {
+          "speaker": "kavi",
+          "text": "She can't have Satyavan's children if Satyavan's gone! She tricked Yama with his own wish!"
+        }
+      ],
+      "on_screen_text": [
+        "🌟 Three wishes",
+        "🧠 The clever last wish"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-return",
+      "duration": 20,
+      "background": "banyan-forest",
+      "camera_motion": "pull-out",
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "yama",
+          "x": 0.24,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "savitri",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "satyavan",
+          "x": 0.74,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Yama laughed a big, warm laugh. And Satyavan opened his eyes, as if waking up from a nap. When they got home, his father could see again, and soon their kingdom came back too."
+      ],
+      "dialogue": [
+        {
+          "speaker": "yama",
+          "text": "Clever Savitri! I always keep my word. Satyavan is yours again."
+        },
+        {
+          "speaker": "satyavan",
+          "text": "Savitri? I had the strangest dream!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Satyavan wakes up!"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "birds",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "great-banyan",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Today, on Vat Savitri day in early summer, women across India tie threads around banyan trees and pray for long lives for their families, because the banyan lives for hundreds of years.",
+        "Like the Great Banyan in Howrah, near Kolkata: one single tree that looks like a whole forest, held up by thousands of roots! Its main trunk was removed in 1925, and the tree still lives on."
+      ],
+      "on_screen_text": [
+        "📍 The Great Banyan, Howrah",
+        "🌳 One tree = a whole forest",
+        "🧵 Vat Savitri"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "chime",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Savitri didn't fight Yama. She used kind words, a calm mind and one clever idea, and she never gave up on the person she loved."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when things get tough, stay calm, think clearly and speak kindly. Kind, clever words can be the strongest power of all!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Stay calm, think clearly, speak kindly"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Bye, friends! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "She out-talked Yama"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-princess",
+      "title": "Princess Savitri"
+    },
+    {
+      "scene": "s06-satyavan",
+      "title": "Satyavan of the forest"
+    },
+    {
+      "scene": "s07-narada",
+      "title": "Narada's warning"
+    },
+    {
+      "scene": "s08-year",
+      "title": "One brave year"
+    },
+    {
+      "scene": "s09-sleep",
+      "title": "Under the banyan tree"
+    },
+    {
+      "scene": "s10-yama",
+      "title": "Following Yama"
+    },
+    {
+      "scene": "s10b-wishes",
+      "title": "The clever last wish"
+    },
+    {
+      "scene": "s10c-return",
+      "title": "Satyavan wakes up"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "The Great Banyan and Vat Savitri"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep22-short-1-trick",
+      "parts": [
+        {
+          "scene": "s10b-wishes",
+          "lines": [
+            1,
+            3
+          ]
+        }
+      ],
+      "hook": "She TRICKED Yama with one wish 🧠",
+      "title": "She tricked Yama with one clever wish 🧠 Savitri #shorts #viral",
+      "description": "Yama said: any wish except Satyavan's life. So Savitri asked to be the mother of Satyavan's children! 🧠\n\n▶ Full story: Kathaverse Episode 22 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Savitri #Yama #Shorts",
+      "tags": [
+        "savitri satyavan",
+        "savitri and yama",
+        "savitri story for kids",
+        "clever stories",
+        "mahabharata stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep22-short-2-follow",
+      "parts": [
+        {
+          "scene": "s10-yama",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "She followed YAMA into the night 🌙",
+      "title": "A princess followed Yama into the night 🌙 Savitri #shorts #viral",
+      "description": "No one can follow Yama. But Savitri did, and with seven steps and kind words, she made him her friend! 🌙\n\n▶ Full story: Kathaverse Episode 22 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Savitri #Shorts",
+      "tags": [
+        "savitri",
+        "yama story",
+        "vat savitri katha",
+        "brave women in mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep22-short-3-banyan",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "One tree that looks like a FOREST 🌳",
+      "title": "Why do women tie threads on banyan trees? 🌳 Vat Savitri #shorts #viral",
+      "description": "On Vat Savitri, women tie threads around banyan trees. And the Great Banyan in Howrah is one tree that looks like a forest! 🌳\n\n▶ Full story: Kathaverse Episode 22 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #VatSavitri #GreatBanyan #Shorts",
+      "tags": [
+        "vat savitri",
+        "vat purnima",
+        "great banyan tree kolkata",
+        "banyan tree facts",
+        "howrah botanical garden",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "She Out-Talked YAMA to Save Her Husband! 🌳 | Savitri and Satyavan | Kathaverse Episode 22",
+  "thumbnail_text": "SHE TRICKED YAMA?! 🧠",
+  "thumbnail": {
+    "background": "moonlit-path",
+    "text": "SHE TRICKED YAMA?! 🧠",
+    "characters": [
+      {
+        "id": "savitri",
+        "x": 0.28,
+        "height": 0.74,
+        "bottom": 1.02
+      },
+      {
+        "id": "yama",
+        "x": 0.74,
+        "height": 0.8,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "How did a princess win her husband back from Yama, the lord of death? 🌳\n\nIn Episode 22 of Kathaverse, Kavi's magic diya takes him to Princess Savitri, who chooses Satyavan, a kind prince living in the forest, even after the sage Narada warns he has only a year to live. When Yama comes for Satyavan, Savitri follows him into the night and, with kind words and one very clever wish, wins Satyavan back. Then we learn why women tie threads around banyan trees on Vat Savitri, and visit the Great Banyan in Howrah, one tree that looks like a whole forest.\n\n💛 Today's lesson: stay calm, think clearly and speak kindly, and never give up on the people you love.\n\n📍 The Great Banyan, Acharya Jagadish Chandra Bose Indian Botanic Garden, Shibpur, Howrah, West Bengal. Vat Savitri / Vat Purnima is kept across India in the month of Jyeshtha (May-June).\n\n⏱️ Chapters\n0:00 She out-talked Yama\n\nThis is a simple retelling for children of the story of Savitri and Satyavan from the Mahabharata (Vana Parva). Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Savitri #Satyavan #VatSavitri #Yama #Mahabharata #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "savitri and satyavan",
+    "savitri satyavan story",
+    "vat savitri",
+    "vat purnima",
+    "savitri and yama",
+    "savitri story for kids",
+    "great banyan tree",
+    "banyan tree",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Savitri chooses Satyavan; Narada's one-year warning; she follows Yama and wins boons including Satyavan's life (Mahabharata, Vana Parva)",
+      "url": "https://en.wikipedia.org/wiki/Savitri_and_Satyavan"
+    },
+    {
+      "claim": "Vat Purnima / Vat Savitri: married women tie threads round a banyan tree in Jyeshtha, in memory of Savitri",
+      "url": "https://en.wikipedia.org/wiki/Vat_Purnima"
+    },
+    {
+      "claim": "The Great Banyan, Howrah: about 250+ years old, ~3,772 aerial roots, main trunk removed in 1925 after fungal infection",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Banyan"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Satyavan is shown asleep (eyes closed, no injury); Yama is calm and kind, as in Ep 13 and 19.",
+    "Off-season for Vat Savitri (May-June): worth re-sharing the Shorts then.",
+    "Savitri is a recolour of Anjana; Satyavan is Arjuna's art without bow, quiver or crown, with an axe."
+  ]
+}

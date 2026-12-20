@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+  <!-- Gajendra's family: a mother elephant and two calves, worried, side view facing right. -->
+  <ellipse cx="500" cy="585" rx="460" ry="14" fill="#000" opacity="0.12"/>
+  <g transform="translate(40 60)">
+    <path d="M110 330 L110 520 L170 520 L170 340 Z M380 330 L380 520 L440 520 L440 330 Z" fill="#8d96a6"/>
+    <path d="M80 280 Q80 140 260 130 Q440 120 470 220 Q480 330 400 360 Q260 390 120 360 Q80 340 80 280 Z" fill="#a4adbb"/>
+    <ellipse cx="480" cy="200" rx="80" ry="74" fill="#a4adbb"/>
+    <path d="M410 150 Q350 180 360 260 Q390 290 430 270 Z" fill="#949dac"/>
+    <path d="M540 230 Q580 300 560 380 Q556 420 584 440" stroke="#a4adbb" stroke-width="44" fill="none" stroke-linecap="round"/>
+    <circle cx="500" cy="190" r="9" fill="#1d1410"/>
+  </g>
+  <g transform="translate(560 250) scale(0.55)">
+    <path d="M110 330 L110 520 L170 520 L170 340 Z M380 330 L380 520 L440 520 L440 330 Z" fill="#9aa3b2"/>
+    <path d="M80 280 Q80 140 260 130 Q440 120 470 220 Q480 330 400 360 Q260 390 120 360 Q80 340 80 280 Z" fill="#b2bac6"/>
+    <ellipse cx="480" cy="200" rx="80" ry="74" fill="#b2bac6"/>
+    <path d="M410 150 Q350 180 360 260 Q390 290 430 270 Z" fill="#a4adbb"/>
+    <path d="M540 230 Q580 300 560 380 Q556 420 584 440" stroke="#b2bac6" stroke-width="44" fill="none" stroke-linecap="round"/>
+    <circle cx="500" cy="190" r="10" fill="#1d1410"/>
+  </g>
+  <g transform="translate(-20 330) scale(0.45)">
+    <path d="M110 330 L110 520 L170 520 L170 340 Z M380 330 L380 520 L440 520 L440 330 Z" fill="#9aa3b2"/>
+    <path d="M80 280 Q80 140 260 130 Q440 120 470 220 Q480 330 400 360 Q260 390 120 360 Q80 340 80 280 Z" fill="#b2bac6"/>
+    <ellipse cx="480" cy="200" rx="80" ry="74" fill="#b2bac6"/>
+    <path d="M540 230 Q580 300 560 380 Q556 420 584 440" stroke="#b2bac6" stroke-width="44" fill="none" stroke-linecap="round"/>
+    <circle cx="500" cy="190" r="10" fill="#1d1410"/>
+  </g>
+</svg>
