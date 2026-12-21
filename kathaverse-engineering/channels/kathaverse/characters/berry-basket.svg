@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- A woven leaf basket full of small red and orange wild ber fruit (jujube), the berries Shabari picked for Rama. -->
+  <ellipse cx="200" cy="270" rx="150" ry="18" fill="#000" opacity="0.15"/>
+  <g fill="#c0392b" stroke="#8a1f14" stroke-width="3">
+    <circle cx="120" cy="120" r="26"/><circle cx="170" cy="100" r="26"/><circle cx="225" cy="98" r="26"/><circle cx="278" cy="118" r="26"/>
+    <circle cx="146" cy="78" r="24"/><circle cx="200" cy="66" r="24"/><circle cx="252" cy="78" r="24"/>
+  </g>
+  <g fill="#f08a24" stroke="#b8600c" stroke-width="3"><circle cx="196" cy="118" r="24"/><circle cx="250" cy="130" r="22"/><circle cx="140" cy="130" r="22"/></g>
+  <g fill="#fff" opacity="0.6"><circle cx="112" cy="112" r="6"/><circle cx="162" cy="92" r="6"/><circle cx="218" cy="90" r="6"/><circle cx="192" cy="58" r="5"/><circle cx="188" cy="110" r="6"/></g>
+  <path d="M70 130 L330 130 L300 260 L100 260 Z" fill="#b8864a" stroke="#7a5228" stroke-width="5"/>
+  <g stroke="#8a6030" stroke-width="5"><path d="M80 170 L320 170"/><path d="M90 210 L310 210"/></g>
+  <g stroke="#d8a868" stroke-width="4"><path d="M130 130 L140 260"/><path d="M200 130 L200 260"/><path d="M270 130 L260 260"/></g>
+  <path d="M290 100 Q320 80 330 60 Q300 70 290 100 Z" fill="#4f8a3a"/>
+</svg>

@@ -1,0 +1,849 @@
+{
+  "id": "ep30-murugan-om-swamimalai",
+  "series": "Kathaverse",
+  "episode": 30,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-21",
+  "topic": "How little Murugan taught Lord Shiva the meaning of Om (Swamimalai)",
+  "angle": "Young Murugan asks Brahma how he creates; Brahma says with the Vedas, which begin with Om, but can't explain what Om means. Murugan tells him to sit and think and stop creating until he knows. When the gods complain, Shiva asks Murugan if he knows; Murugan says a lesson must be asked for properly, so Shiva sits like a student and Murugan whispers the meaning. Shiva names him Swaminatha, teacher of the Lord, and Brahma is set free. Ends at the Swaminatha Swamy temple, Swamimalai, with its 60 steps.",
+  "moral": "Respect learning and your teachers; anyone, even a child, can teach you something new.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "murugan": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+28Hz",
+      "rate": "+4%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-10%"
+    },
+    "brahma": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-6%"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "murugan",
+    "peacock",
+    "brahma",
+    "shiva",
+    "parvati",
+    "om"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "murugan",
+          "x": 0.36,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "shiva",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "A little boy taught his own father... and his father was Lord Shiva!",
+        "What did he whisper in Shiva's ear?"
+      ],
+      "on_screen_text": [
+        "A child taught SHIVA? 🕉️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 30: Murugan Teaches Shiva the Meaning of Om"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Today I taught Paati how to send a video call on her phone. Paati laughed and said: you're my little Swaminatha!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Swaminatha? Paati says it means a little boy who taught Lord Shiva himself! How can a child teach Shiva? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "A child taught SHIVA? 🕉️"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-kailash",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "murugan",
+          "x": 0.46,
+          "motion": "idle"
+        },
+        {
+          "id": "peacock",
+          "x": 0.74,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, on snowy Mount Kailash, lived Lord Shiva and Goddess Parvati with their son, young Murugan. Murugan was brave and quick, he rode a beautiful peacock, and most of all, he loved to learn."
+      ],
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "Mother says the best question is the one nobody has asked yet!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Murugan! And his peacock! So shiny!"
+        }
+      ],
+      "on_screen_text": [
+        "🦚 Young Murugan",
+        "🏔️ Mount Kailash"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-brahma",
+      "duration": 20,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.5
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "brahma",
+          "x": 0.6,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "murugan",
+          "x": 0.26,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day, Lord Brahma, the creator, who makes every living thing, came to visit Kailash. Murugan ran up to him with a question."
+      ],
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "Lord Brahma, you create everything! How do you do it?"
+        },
+        {
+          "speaker": "brahma",
+          "text": "With the Vedas, little one, the holy words. And every Veda begins with one sound: Om."
+        }
+      ],
+      "on_screen_text": [
+        "🪷 Lord Brahma, the creator",
+        "📜 The Vedas begin with Om"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-question",
+      "duration": 20,
+      "background": "sky-clouds",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "murugan",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "brahma",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then Murugan asked the smallest, biggest question of all."
+      ],
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "Then what does Om mean?"
+        },
+        {
+          "speaker": "brahma",
+          "text": "Om means... well... it's... um. Hmm."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Uh oh! Even Brahma doesn't know!"
+        }
+      ],
+      "on_screen_text": [
+        "🤔 \"What does Om mean?\"",
+        "😳 \"Um... hmm...\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s08-timeout",
+      "duration": 20,
+      "background": "temple-sanctum",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "brahma",
+          "x": 0.6,
+          "motion": "idle"
+        },
+        {
+          "id": "murugan",
+          "x": 0.28,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Murugan was surprised. How could anyone create the world without knowing its very first sound? So he told Brahma to sit and think about it, and not make anything new until he knew the answer."
+      ],
+      "dialogue": [
+        {
+          "speaker": "murugan",
+          "text": "Please sit here and think, Lord Brahma, until you know what Om means."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ha ha! Brahma got a time-out!"
+        }
+      ],
+      "on_screen_text": [
+        "⏸️ No new creating!",
+        "🧘 \"Sit and think\""
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s09-shiva",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "pull-out",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "murugan",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.86,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Soon, the gods came to Lord Shiva. Without Brahma, nothing new was being made! So Shiva called his son."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Murugan, let Brahma go. But tell me, do YOU know what Om means?"
+        },
+        {
+          "speaker": "murugan",
+          "text": "Yes, Father! But a lesson must be asked for properly. A teacher speaks, and a student sits and listens."
+        }
+      ],
+      "on_screen_text": [
+        "🔱 \"Do YOU know what Om means?\"",
+        "📚 \"A student sits and listens\""
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10-student",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.5
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.56,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "murugan",
+          "x": 0.3,
+          "motion": "hop",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "And Lord Shiva, the greatest of all the gods, smiled. He sat down like a student, and bent his head close to listen to his little son."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Then teach me, my little teacher. I'm listening."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Shiva is the student, and Murugan is the teacher!"
+        }
+      ],
+      "on_screen_text": [
+        "🙇 Shiva became the student",
+        "🧒 Murugan became the teacher"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-om",
+      "duration": 20,
+      "background": "kailash-night-stars",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "om",
+          "x": 0.5,
+          "motion": "rise",
+          "y": 0.6,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Murugan whispered the meaning of Om into his father's ear. What exactly he said is a secret between them. But the stories say Om is the sound of everything: the earth, the sky, the stars, and all of us, all together in one sound."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ommm. It feels so calm when you say it. Try it with me, friends. Ommm."
+        }
+      ],
+      "on_screen_text": [
+        "🕉️ Om",
+        "🌌 The sound of everything"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-swaminatha",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "murugan",
+          "x": 0.32,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "shiva",
+          "x": 0.6,
+          "motion": "idle"
+        },
+        {
+          "id": "brahma",
+          "x": 0.86,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Shiva was so proud. And Brahma was set free, a little wiser than before."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "From today, you will be called Swaminatha, the teacher of the Lord!"
+        },
+        {
+          "speaker": "brahma",
+          "text": "Thank you, little teacher. I'll never stop learning."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Swaminatha! Now I know why Paati calls me that!"
+        }
+      ],
+      "on_screen_text": [
+        "🏆 Swaminatha: teacher of the Lord",
+        "😊 Brahma learned too"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "swamimalai",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Swamimalai is about 9 kilometres from Kumbakonam in Tamil Nadu, near the Kaveri river. The Swaminatha Swamy temple is one of the six special homes of Lord Murugan, called the Arupadai Veedu.",
+        "Murugan's shrine is on top of a little hill, and Shiva's shrine is at the bottom, like a student looking up to his teacher. And to reach Murugan, you climb 60 steps. Each step is named after one of the 60 years of the Tamil calendar!"
+      ],
+      "on_screen_text": [
+        "📍 Swamimalai, near Kumbakonam, Tamil Nadu",
+        "🛕 One of Murugan's six homes",
+        "🪜 60 steps, 60 Tamil years"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        },
+        {
+          "name": "chime",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Murugan was little, but he knew something even Brahma didn't. And Shiva, the greatest of all, sat down like a student to learn it."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, respect learning, and respect your teachers. Anyone, even a child, can teach you something new. And it's never too late to learn!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Respect learning, from anyone"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Vetrivel Muruganukku Arogara! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "A child taught Shiva?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-kailash",
+      "title": "Young Murugan"
+    },
+    {
+      "scene": "s06-brahma",
+      "title": "Brahma visits"
+    },
+    {
+      "scene": "s07-question",
+      "title": "\"What does Om mean?\""
+    },
+    {
+      "scene": "s08-timeout",
+      "title": "Brahma's time-out"
+    },
+    {
+      "scene": "s09-shiva",
+      "title": "Shiva asks"
+    },
+    {
+      "scene": "s10-student",
+      "title": "Shiva the student"
+    },
+    {
+      "scene": "s10b-om",
+      "title": "The sound of everything"
+    },
+    {
+      "scene": "s10c-swaminatha",
+      "title": "Swaminatha"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Swamimalai, Tamil Nadu"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep30-short-1-teacher",
+      "parts": [
+        {
+          "scene": "s09-shiva",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10-student",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s10c-swaminatha",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "How did a little boy teach SHIVA? 🕉️",
+      "title": "Lord Shiva sat down like a student... and his little son taught him 🕉️ Murugan",
+      "description": "Shiva asked: do YOU know what Om means? Little Murugan said yes, but a student must sit and listen. And Shiva did! 🕉️\n\n▶ Full story: Kathaverse Episode 30 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Murugan #Shiva #Swamimalai #Shorts",
+      "tags": [
+        "murugan story",
+        "swaminatha",
+        "murugan teaches shiva",
+        "meaning of om",
+        "swamimalai",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep30-short-2-timeout",
+      "parts": [
+        {
+          "scene": "s07-question",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "scene": "s08-timeout",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Why did Brahma get a TIME-OUT? 😮",
+      "title": "The creator of the world couldn't answer one tiny question 😮 Murugan and Brahma",
+      "description": "\"What does Om mean?\" Even Lord Brahma, the creator, didn't know. So little Murugan gave him a time-out! 😮\n\n▶ Full story: Kathaverse Episode 30 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Murugan #Brahma #Om #Shorts",
+      "tags": [
+        "murugan and brahma",
+        "murugan brahma om story",
+        "meaning of om",
+        "kartikeya story",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Taught Lord SHIVA! 🕉️ | Murugan and the Meaning of Om | Kathaverse Episode 30",
+  "thumbnail_text": "HE TAUGHT LORD SHIVA! 🕉️",
+  "thumbnail": {
+    "background": "kailash-day-snow-peaks",
+    "text": "HE TAUGHT LORD SHIVA! 🕉️",
+    "characters": [
+      {
+        "id": "murugan",
+        "x": 0.3,
+        "height": 0.72,
+        "bottom": 1.02
+      },
+      {
+        "id": "shiva",
+        "x": 0.72,
+        "height": 0.7,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "How can a little boy teach Lord Shiva himself? 🕉️\n\nIn Episode 30 of Kathaverse, Kavi's magic diya takes him to Mount Kailash, where young Murugan asks Lord Brahma one small, giant question: what does Om mean? When even the creator can't answer, Murugan gives him a time-out! Then Lord Shiva himself sits down like a student to learn from his little son, and Murugan gets a new name: Swaminatha. Then we climb the 60 steps of the Swamimalai temple in Tamil Nadu.\n\n💛 Today's lesson: respect learning and respect your teachers; anyone, even a child, can teach you something new.\n\n📍 Swaminatha Swamy temple, Swamimalai, Thanjavur district, Tamil Nadu, about 9 km from Kumbakonam, near the Kaveri. One of Murugan's six abodes (Arupadai Veedu). 60 steps, each named after a year of the 60-year Tamil calendar.\n\n⏱️ Chapters\n0:00 A child taught Shiva?\n\nThis is a simple, gentle retelling for children of the Swamimalai legend of Murugan (Swaminatha) and the meaning of the Pranava, Om. In the traditional story Murugan imprisons Brahma; here he asks him to sit and think. Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Murugan #Shiva #Swamimalai #Om #TamilNadu #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "murugan story",
+    "murugan teaches shiva om",
+    "swaminatha swamy",
+    "swamimalai temple",
+    "meaning of om",
+    "murugan brahma story",
+    "kartikeya story",
+    "arupadai veedu",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Swaminatha Swamy temple, Swamimalai: Murugan asked Brahma the meaning of Om, imprisoned him when he couldn't explain, then taught it to Shiva and was called Swaminatha; Murugan's shrine on the hillock, Shiva's at the foot; 60 steps named after the 60 Tamil years; one of the six abodes",
+      "url": "https://en.wikipedia.org/wiki/Swaminatha_Swamy_Temple"
+    },
+    {
+      "claim": "Swamimalai: 9 km from Kumbakonam, fourth of the six Arupadaiveedu, 60 steps named after the 60 Tamil years, Swaminatha means teacher of Shiva",
+      "url": "https://www.trawell.in/tamilnadu/kumbakonam/swamimalai"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Brahma's imprisonment is softened into 'sit and think, no new creating' (Kavi calls it a time-out); the description says so.",
+    "What Murugan whispered is kept a secret, as in the stories; the 'sound of everything' line is a simple, common explanation of Om, not a quote.",
+    "Brahma is Vyasa's seated figure in red and gold on a pink lotus, with a crown and three of his four faces showing; the Om sign is drawn as strokes. Swamimalai background is new; Kailash, Murugan, Shiva, Parvati and the peacock are reused."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep30-short-3-steps",
+      "idea": "A temple with a step for every year? 🪜 Swamimalai",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

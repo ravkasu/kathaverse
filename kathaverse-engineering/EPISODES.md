@@ -34,17 +34,19 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 26 | Gajendra Moksha | The Elephant Who Called for HELP! 🐘 | It's okay to ask for help when you're stuck, and be quick to help others. | Kaunhara Ghat, Hajipur and Hariharnath temple, Sonepur, Bihar | He held up one lotus and called for help 🪷<br>The crocodile was really a musician 🎶<br>Where the elephant fought the crocodile 📍 | Uploaded 20 Dec; goes live 22 Dec 9:00 IST |
 | 27 | Kannappa, the hunter who loved Shiva | He Offered God His EYE! 👁️ | You don't need to be perfect to be good; a big, true heart matters most. | Srikalahasti temple, Tirupati district, Andhra Pradesh | Why did a hunter offer Shiva his EYE? 👁️<br>Spider, snake, elephant... what's the secret? 🕷️ | Rendered 20 Dec; zip in project files, ready to upload |
 | 28 | Ganesha and Kubera's feast | He Ate the WHOLE Feast! 🍛 | Share with love, not to show off; kindness is worth more than gold. | Kuber Bhandari temple, Karnali, Vadodara district, Gujarat | Who ate the richest god's WHOLE feast? 🍛<br>What finally filled Ganesha's tummy? 🍚 | Rendered 20 Dec; zip in project files, ready to upload |
+| 29 | Rama and Shabari's berries | Lord Rama Ate BITTEN Berries! 🍒 | Love matters more than perfect manners; wait for good things with a happy heart. | Shabari Dham, Subir, Dang district, Gujarat | Why did Rama eat BITTEN berries? 🍒<br>She waited her WHOLE life for one guest? ⏳ | Rendered 21 Dec; zip in project files, ready to upload |
+| 30 | Murugan teaches Shiva the meaning of Om | He Taught Lord SHIVA! 🕉️ | Respect learning and your teachers; anyone, even a child, can teach you something new. | Swaminatha Swamy temple, Swamimalai, Tamil Nadu | How did a little boy teach SHIVA? 🕉️<br>Why did Brahma get a TIME-OUT? 😮 | Rendered 21 Dec; zip in project files, ready to upload |
 
-## Planned next (Episode 29 onward)
+## Planned next (Episode 31 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 29 | Bhishma's promise and the bed of arrows | Uttarayana (mid-Jan), keeping your word | Bhishma Kund (Narkatari), Kurukshetra, Haryana |
-| 30 | Lord Rama and Shabari's berries | Love matters more than perfect manners | Shabari Dham, Dang, Gujarat |
-| 31 | Murugan teaches Shiva the meaning of Om | "A child taught his own father?" Respect for learning | Swamimalai, Tamil Nadu |
+| 31 | Bhishma's promise and the bed of arrows | Uttarayana (mid-Jan), keeping your word; told gently | Bhishma Kund (Narkatari), Kurukshetra, Haryana |
 | 32 | Hanuman's tail and proud Bhima | "Bhima couldn't lift a monkey's tail!" Humility | Hanuman Chatti, near Badrinath, Uttarakhand |
+| 33 | Annapurna: why Shiva asked Parvati for food | "Even Shiva needed food!" Never waste food | Annapurna Devi temple, Varanasi, Uttar Pradesh |
+| 34 | Lord Jagannath's big eyes and the unfinished idols | "Why does Jagannath have no hands?" Patience | Jagannath temple, Puri, Odisha |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
 
