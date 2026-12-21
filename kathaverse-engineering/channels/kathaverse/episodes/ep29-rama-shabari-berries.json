@@ -733,13 +733,6 @@
           ]
         },
         {
-          "scene": "s08-tasting",
-          "lines": [
-            0,
-            1
-          ]
-        },
-        {
           "scene": "s10b-sweet",
           "lines": [
             1,
@@ -767,13 +760,20 @@
           "scene": "s09-arrive",
           "lines": [
             1,
-            2
+            1
           ]
         },
         {
           "scene": "s07-waiting",
           "lines": [
             0,
+            0
+          ]
+        },
+        {
+          "scene": "s09-arrive",
+          "lines": [
+            2,
             2
           ]
         }
