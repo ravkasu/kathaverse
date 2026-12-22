@@ -31,7 +31,7 @@ flowchart TD
     subgraph PUBLISH["5 · Publish"]
         E1[pipeline.upload --channel kathaverse run<br/>YouTube Data API, OAuth, private +<br/>scheduled 9:00 am IST · quota ledger]
         E2[uploaded/ + YouTube IDs]
-        E3[pipeline.site.publish kathaverse<br/>rebuilds the site from live videos]
+        E3[pipeline.site_guard kathaverse<br/>rebuilds the site from live videos,<br/>refuses a much smaller one]
         E4[GitHub Pages<br/>ravkasu.github.io/kathaverse]
     end
 

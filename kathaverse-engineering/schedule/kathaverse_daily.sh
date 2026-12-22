@@ -20,7 +20,7 @@ while true; do
   fi
   if [ "$now" -ge 0905 ] && [ "$now" -lt 1335 ] && [ "$last_site" != "$today" ]; then
     echo "=== $(TZ=Asia/Kolkata date '+%d %b %H:%M IST') site ==="
-    $PY -m pipeline.site.publish kathaverse
+    $PY -m pipeline.site_guard kathaverse
     last_site=$today
   fi
   sleep 300

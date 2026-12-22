@@ -61,6 +61,7 @@ python -m pipeline.upload --channel kathaverse auth        # once: sign in as th
 python -m pipeline.upload --channel kathaverse run         # Shorts always publish after their episode
 python -m pipeline.site kathaverse                         # website of approved/uploaded videos -> site/kathaverse/
 python -m pipeline.site.serve kathaverse                   # preview it at http://localhost:8790
+python -m pipeline.site_guard kathaverse                   # publish it; refuses an empty or much smaller site
 python -m pipeline.analytics --channel kathaverse          # stats + monetization progress -> reports/kathaverse/
 ```
 
