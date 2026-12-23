@@ -196,8 +196,12 @@ def encode_short(job: dict) -> str:
                 t = p["t0"] + i / fps
                 ts = p["offset"] + t - p["t0"]                # time inside the Short
                 t_abs = it["start"] + t
+                if cx is None:                                # start already framed on the first speaker
+                    first = next((ln["start"] for ln in it["lines"] if ln["start"] >= t_abs - 0.01), t_abs)
+                    look = first - it["start"] + 0.05
+                    cx = crop_target(r.poses(look, it["duration"]), it["lines"], it["start"] + look, W)
                 target = crop_target(r.poses(t, it["duration"]), it["lines"], t_abs, W)
-                cx = target if cx is None else cx + (target - cx) * SMOOTH
+                cx = cx + (target - cx) * SMOOTH
                 x0 = clamp_crop(cx, W, win)
                 full = r.frame(t, overlays=False, fade=False)   # hard cuts, never a black first frame
                 z = punch(ts)

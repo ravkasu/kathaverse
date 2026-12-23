@@ -11,13 +11,13 @@
     "gajendra moksha",
     "gajendra moksha story",
     "elephant and crocodile story",
-    "vishnu stories for kids",
+    "vishnu stories",
     "bhagavatam stories",
     "kathaverse"
   ],
   "contains_synthetic_media": false,
   "made_for_kids": false,
-  "duration": 49.8,
+  "duration": 37.06,
   "resolution": [
     1080,
     1920
@@ -26,6 +26,7 @@
     "file": "kathaverse-original-diya-drone.mp3",
     "credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)"
   },
-  "built_at": "2026-12-19T07:07:39+00:00",
+  "built_at": "2026-12-20T06:08:39+00:00",
+  "short_layout": "fullbleed",
   "checks": []
 }
