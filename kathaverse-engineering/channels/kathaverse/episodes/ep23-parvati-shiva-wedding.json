@@ -1,0 +1,764 @@
+{
+  "id": "ep23-parvati-shiva-wedding",
+  "series": "Kathaverse",
+  "episode": 23,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-18",
+  "topic": "How Parvati won Shiva through years of tapas, and the wedding at Triyuginarayan (Mahashivaratri)",
+  "angle": "Parvati, daughter of Himavan, loves Shiva, who is lost in meditation on Kailash. She goes into the mountains and does years of tapas through summer fires and winter ice, eating only leaves and then nothing (Aparna). A white-bearded wandering sage mocks Shiva; Parvati calmly defends him. The sage is Shiva in disguise, testing her; he accepts her. They marry with Vishnu giving Parvati away and Brahma as priest, around a sacred fire. Ends at Triyuginarayan, where that fire is said to burn still. Mahashivaratri is celebrated as their wedding night in many traditions.",
+  "moral": "If something truly matters, keep going and never give up; and stand up for the people you love.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "-6%"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "-4%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-12Hz",
+      "rate": "-10%"
+    },
+    "brahmachari": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "king",
+    "parvati",
+    "parvati-tapas",
+    "shiva",
+    "brahmachari",
+    "vishnu",
+    "wedding-fire"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kailash-night-stars",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "parvati-tapas",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A princess prayed in the snow for years and years.",
+        "And then a stranger came to test her!"
+      ],
+      "on_screen_text": [
+        "Who came to TEST her? ❄️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 23: Parvati Never Gave Up"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati says on Mahashivaratri people stay awake all night praying to Shiva. And she says it's also the night Shiva and Parvati got married!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "But how did Parvati marry Shiva, if he was always meditating? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Shiva's wedding? 💍"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-princess",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "king",
+          "x": 0.44,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, Himavan, the king of the Himalaya mountains, had a daughter called Parvati. Ever since she was a little girl, she loved Lord Shiva, who sat in deep meditation on Mount Kailash."
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "Parvati, Shiva doesn't notice anyone. He just meditates, all day and all night."
+        },
+        {
+          "speaker": "parvati",
+          "text": "Then I'll show him how much I care, Father. I'll pray just as hard as he does."
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ Princess Parvati",
+        "🕉️ She loved Shiva"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-shiva",
+      "duration": 20,
+      "background": "kailash-night-stars",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        }
+      ],
+      "narration": [
+        "But Shiva was far away in his thoughts. He had been sad and alone for a very long time, and he sat still as a mountain, eyes closed, not noticing the world at all."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's so still. It's like he's made of stone!"
+        }
+      ],
+      "on_screen_text": [
+        "🧘 Lost in meditation"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-tapas",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "push-in",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "parvati-tapas",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "So Parvati left her palace and went high into the mountains to do tapas, deep prayer. In the burning summer she sat among fires, in the freezing winter she sat in icy water. First she ate only fruit, then only leaves, and then nothing at all.",
+        "That's why people call her Aparna, the one who didn't even eat a leaf!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "In the snow? For years? I can't even sit still for one hour!"
+        }
+      ],
+      "on_screen_text": [
+        "❄️ Years of tapas",
+        "🍃 Aparna: not even a leaf"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s08-stranger",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "brahmachari",
+          "x": 0.3,
+          "motion": "enter-left"
+        },
+        {
+          "id": "parvati",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day, a wandering sage with a white beard came to her and smiled."
+      ],
+      "dialogue": [
+        {
+          "speaker": "brahmachari",
+          "text": "Young lady, why are you suffering like this? For Shiva? He lives in a cremation ground, wears snakes and ashes, and has no palace at all!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Hey! That's so rude!"
+        }
+      ],
+      "on_screen_text": [
+        "👴 A strange visitor",
+        "🤔 \"Why Shiva?\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-answer",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.62,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "brahmachari",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.7,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Parvati opened her eyes. She was not scared, and she did not shout. She spoke calmly and firmly."
+      ],
+      "dialogue": [
+        {
+          "speaker": "parvati",
+          "text": "You don't know him. Shiva needs no palace and no gold. He is kind, he is wise, and he protects the whole world. Please don't speak about him like that."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Yes! You tell him, Parvati!"
+        }
+      ],
+      "on_screen_text": [
+        "💪 She stood up for him"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10-reveal",
+      "duration": 20,
+      "background": "kailash-night-stars",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.36,
+          "motion": "rise",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "parvati",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And then the old sage began to glow. His white beard vanished, and there sat Lord Shiva himself! It was a test, and Parvati had passed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Parvati, no one has ever prayed with such a strong heart. You have won my heart too."
+        },
+        {
+          "speaker": "kavi",
+          "text": "It was SHIVA all along?!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ It was Shiva!",
+        "💛 Test passed"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-wedding",
+      "duration": 20,
+      "background": "triyuginarayan",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.18,
+          "motion": "idle"
+        },
+        {
+          "id": "shiva",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "wedding-fire",
+          "x": 0.86,
+          "motion": "idle",
+          "y": 0.98
+        }
+      ],
+      "narration": [
+        "And so Shiva and Parvati were married, in a temple in the Himalaya. The stories say Lord Vishnu gave Parvati away, like a brother, and Lord Brahma was the priest. They walked around a sacred fire, as couples do at Indian weddings even today."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "The whole universe came to the wedding!"
+        }
+      ],
+      "on_screen_text": [
+        "💍 The divine wedding",
+        "🔥 Around the sacred fire"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "triyuginarayan",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Triyuginarayan temple, in Rudraprayag, Uttarakhand, near Kedarnath. People believe this is where Shiva and Parvati were married.",
+        "And the fire in front of the temple has been kept burning ever since, through three great ages! Pilgrims take a little of its ash home as a blessing, and many couples come here to get married too."
+      ],
+      "on_screen_text": [
+        "📍 Triyuginarayan, Uttarakhand",
+        "🔥 A fire that never goes out",
+        "💍 Couples marry here"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Parvati wanted something with all her heart. It was hard, and it took years, but she never gave up, and she never let anyone talk her out of it."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So if something really matters to you, keep going, friends. And always stand up for the people you love, even when they're not there!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Never give up on what matters"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namah Shivaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Prayers in the snow"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-princess",
+      "title": "Princess Parvati"
+    },
+    {
+      "scene": "s06-shiva",
+      "title": "Shiva lost in meditation"
+    },
+    {
+      "scene": "s07-tapas",
+      "title": "Years of tapas"
+    },
+    {
+      "scene": "s08-stranger",
+      "title": "A strange visitor"
+    },
+    {
+      "scene": "s09-answer",
+      "title": "Parvati stands firm"
+    },
+    {
+      "scene": "s10-reveal",
+      "title": "It was Shiva!"
+    },
+    {
+      "scene": "s10b-wedding",
+      "title": "The divine wedding"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Triyuginarayan, Uttarakhand"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep23-short-1-test",
+      "parts": [
+        {
+          "scene": "s08-stranger",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10-reveal",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Who insulted Shiva to her FACE? 😮",
+      "title": "He insulted Shiva to her face... then he started to GLOW 😮 Parvati",
+      "description": "A stranger told Parvati that Shiva wasn't good enough for her. She didn't move. Then the stranger began to glow... 😮\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Shiva #Shorts",
+      "tags": [
+        "parvati shiva story",
+        "parvati tapas",
+        "shiva parvati marriage",
+        "shiva test parvati",
+        "hindu mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep23-short-3-fire",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "A fire burning for THREE ages? 🔥",
+      "title": "This fire has burned since Shiva's wedding? 🔥 Triyuginarayan",
+      "description": "At Triyuginarayan near Kedarnath, a fire has been kept burning since Shiva and Parvati's wedding, people say, through three great ages. 🔥\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Triyuginarayan #Kedarnath #Shorts",
+      "tags": [
+        "triyuginarayan temple",
+        "akhand dhuni",
+        "shiva parvati wedding place",
+        "kedarnath",
+        "uttarakhand temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "She Prayed in the SNOW for Years! ❄️ | Parvati and Shiva | Kathaverse Episode 23",
+  "thumbnail_text": "SHE NEVER GAVE UP! ❄️",
+  "thumbnail": {
+    "background": "kailash-day-snow-peaks",
+    "text": "SHE NEVER GAVE UP! ❄️",
+    "characters": [
+      {
+        "id": "parvati-tapas",
+        "x": 0.3,
+        "height": 0.6,
+        "bottom": 1.0
+      },
+      {
+        "id": "shiva",
+        "x": 0.74,
+        "height": 0.62,
+        "bottom": 1.0
+      }
+    ]
+  },
+  "description": "How did Parvati win the heart of Lord Shiva, who never even opened his eyes? ❄️\n\nIn Episode 23 of Kathaverse, Kavi's magic diya takes him to the Himalaya, where Princess Parvati prays for years in fire and snow to reach Lord Shiva. Then a strange old sage comes to talk her out of it, and Parvati stands up for Shiva, calm and brave. But who was that sage really? Then we see the divine wedding, and visit Triyuginarayan temple in Uttarakhand, where people say the wedding fire still burns. A story for Mahashivaratri!\n\n💛 Today's lesson: if something truly matters to you, keep going and never give up, and always stand up for the people you love.\n\n📍 Triyuginarayan temple, Rudraprayag district, Uttarakhand, about 5 km from Sonprayag on the way to Kedarnath. Gaurikund nearby is linked to Parvati's tapas.\n\n⏱️ Chapters\n0:00 Prayers in the snow\n\nThis is a simple retelling for children of the story of Parvati's tapas and her marriage to Shiva, as told in the Shiva Purana and Kalidasa's Kumarasambhava. Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Shiva #Parvati #Mahashivratri #Triyuginarayan #Kedarnath #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "shiva parvati story",
+    "shiva parvati marriage",
+    "parvati tapasya",
+    "mahashivratri story",
+    "mahashivratri for kids",
+    "triyuginarayan temple",
+    "aparna",
+    "shiva story for kids",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Parvati's tapas, the name Aparna, and Shiva testing her in disguise as a brahmachari (Shiva Purana; Kumarasambhava canto 5)",
+      "url": "https://en.wikipedia.org/wiki/Parvati"
+    },
+    {
+      "claim": "Triyuginarayan temple, Rudraprayag: believed site of the wedding of Shiva and Parvati, with Vishnu and Brahma; the fire (akhand dhuni) said to burn for three yugas",
+      "url": "https://en.wikipedia.org/wiki/Triyuginarayan_Temple"
+    },
+    {
+      "claim": "Triyuginarayan, official Kedarnath area places to visit",
+      "url": "https://shrikedarnathcharitabletrust.uk.gov.in/Placestovisit/Triyuginarayan"
+    },
+    {
+      "claim": "Mahashivaratri, observed in many traditions as the night of Shiva and Parvati's marriage",
+      "url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Kamadeva's burning is left out to keep the story gentle and short.",
+    "The disguise is shown as an old white-bearded sage (Shiva Purana says a young brahmachari; versions differ).",
+    "Good to re-share the Shorts before Mahashivaratri (Feb/March).",
+    "Parvati-tapas is Parvati in ochre bark-cloth with eyes closed; the sage is a recolour of Vyasa."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep23-short-2-aparna",
+      "parts": [
+        {
+          "scene": "s07-tapas",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "She didn't eat even a LEAF 🍃",
+      "title": "Why is Parvati called Aparna? 🍃 #shorts #viral",
+      "description": "Parvati prayed for years in fire and ice, first eating leaves, then nothing at all. That's why she's called Aparna! 🍃\n\n▶ Full story: Kathaverse Episode 23 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Aparna #Shorts",
+      "tags": [
+        "aparna meaning",
+        "parvati names",
+        "parvati tapasya story",
+        "goddess parvati for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ]
+}

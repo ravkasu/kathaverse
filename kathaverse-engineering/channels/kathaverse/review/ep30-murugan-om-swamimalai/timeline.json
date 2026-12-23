@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.682
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.682,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.682,
+    "duration": 23.138
+  },
+  {
+    "scene": "s04-portal",
+    "start": 39.82,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-kailash",
+    "start": 46.82,
+    "duration": 27.808
+  },
+  {
+    "scene": "s06-brahma",
+    "start": 74.628,
+    "duration": 26.896
+  },
+  {
+    "scene": "s07-question",
+    "start": 101.524,
+    "duration": 20.0
+  },
+  {
+    "scene": "s08-timeout",
+    "start": 121.524,
+    "duration": 26.92
+  },
+  {
+    "scene": "s09-shiva",
+    "start": 148.444,
+    "duration": 28.408
+  },
+  {
+    "scene": "s10-student",
+    "start": 176.852,
+    "duration": 22.72
+  },
+  {
+    "scene": "s10b-om",
+    "start": 199.572,
+    "duration": 28.442
+  },
+  {
+    "scene": "s10c-swaminatha",
+    "start": 228.014,
+    "duration": 25.686
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 253.7,
+    "duration": 37.25
+  },
+  {
+    "scene": "s12-moral",
+    "start": 290.95,
+    "duration": 23.81
+  },
+  {
+    "scene": "s13-outro",
+    "start": 314.76,
+    "duration": 14.0
+  }
+]

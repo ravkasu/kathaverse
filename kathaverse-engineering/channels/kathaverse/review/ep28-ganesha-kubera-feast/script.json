@@ -1,0 +1,871 @@
+{
+  "id": "ep28-ganesha-kubera-feast",
+  "series": "Kathaverse",
+  "episode": 28,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-20",
+  "topic": "Ganesha eats Kubera's feast: how the god of wealth learned humility",
+  "angle": "Kubera, the god of wealth, invites Shiva and Parvati to a grand feast to show off his riches. Shiva sends little Ganesha instead, on condition that Kubera feeds him as much as he wants. Ganesha eats the whole feast and all the stores and is still hungry. Kubera runs to Kailash; Shiva explains that food given with pride can't satisfy anyone and gives him a small bowl of puffed rice to offer with humility. Kubera apologises, Ganesha eats one handful and is full. Ends at the Kuber Bhandari temple, Karnali, on the Narmada in Gujarat.",
+  "moral": "Share with love, not to show off; kindness is worth more than gold.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "kubera": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-4Hz",
+      "rate": "-2%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-10%"
+    },
+    "ganesha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+30Hz",
+      "rate": "+4%"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "kubera",
+    "shiva",
+    "parvati",
+    "ganesha",
+    "mooshika",
+    "feast",
+    "feast-empty",
+    "puffed-rice"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kubera-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.26,
+          "motion": "fade-in"
+        },
+        {
+          "id": "feast-empty",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "He ate the whole feast... and he was STILL hungry!",
+        "The richest god in the world ran out of food!"
+      ],
+      "on_screen_text": [
+        "Who ate the WHOLE feast? 🍛"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 28: Ganesha and Kubera's Feast"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Today Paati gave Ganesha just a little bowl of puffed rice and said it makes him happier than a whole palace of food. A whole palace?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "How can a little bowl be better than a giant feast? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Why a tiny bowl? 🍚"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-kubera",
+      "duration": 20,
+      "background": "kubera-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "kubera",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, in a golden city called Alaka, lived Kubera, the god of wealth. He had more gold, jewels and treasure than anyone in all the worlds. And he liked everyone to know it!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kubera",
+          "text": "Look at my palace! Golden pillars, diamond doors, rooms full of treasure. Nobody is as rich as me!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Wow, everything is made of gold! Even the floor!"
+        }
+      ],
+      "on_screen_text": [
+        "💰 Kubera, god of wealth",
+        "✨ The golden city of Alaka"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-invite",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "push-in",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "kubera",
+          "x": 0.3,
+          "motion": "enter-left"
+        },
+        {
+          "id": "shiva",
+          "x": 0.58,
+          "motion": "idle"
+        },
+        {
+          "id": "parvati",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day, Kubera had an idea. He would hold the grandest feast ever, and invite Lord Shiva and Goddess Parvati, so they could see how rich he was. So he flew all the way to Mount Kailash."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kubera",
+          "text": "Lord Shiva, please come to my feast! I'll serve you food on golden plates, more food than you've ever seen!"
+        },
+        {
+          "speaker": "shiva",
+          "text": "Thank you, Kubera. We can't come, but our son Ganesha will. Only, feed him as much as he wants."
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ Mount Kailash",
+        "🍽️ The grandest feast ever"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-arrive",
+      "duration": 20,
+      "background": "kubera-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.36,
+          "motion": "hop"
+        },
+        {
+          "id": "mooshika",
+          "x": 0.18,
+          "motion": "idle"
+        },
+        {
+          "id": "kubera",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So little Ganesha came to Kubera's palace, riding on his mouse, Mooshika. Kubera laughed to himself. How much could one little boy eat?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kubera",
+          "text": "Welcome, Ganesha! Eat as much as you like. I have enough food for a thousand people!"
+        },
+        {
+          "speaker": "ganesha",
+          "text": "Thank you, Kubera! I'm very, very hungry."
+        }
+      ],
+      "on_screen_text": [
+        "🐘 Little Ganesha",
+        "🐭 And Mooshika"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s08-eat",
+      "duration": 20,
+      "background": "kubera-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "feast",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Ganesha sat down and began to eat. Rice, dal, sweets, fruit, laddoos, modaks. One plate, ten plates, a hundred plates! The cooks ran back and forth, and the feast was gone in minutes."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "Mmm, delicious! Is there some more?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ha ha! He ate it ALL!"
+        }
+      ],
+      "on_screen_text": [
+        "🍛 One plate, ten, a hundred!",
+        "😋 \"Is there some more?\""
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 4.0
+        },
+        {
+          "name": "pop",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s09-more",
+      "duration": 20,
+      "background": "kubera-palace",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "ganesha",
+          "x": 0.2,
+          "motion": "idle"
+        },
+        {
+          "id": "feast-empty",
+          "x": 0.54,
+          "motion": "idle"
+        },
+        {
+          "id": "kubera",
+          "x": 0.87,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Kubera's cooks cooked everything in the kitchen, then everything in the store rooms. Soon there was nothing left. And Ganesha was still hungry!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganesha",
+          "text": "I'm STILL hungry, Kubera! You promised I could eat as much as I want. Hmm, those golden plates look crunchy..."
+        },
+        {
+          "speaker": "kubera",
+          "text": "Not my golden plates! Stop, stop! I have nothing left!"
+        }
+      ],
+      "on_screen_text": [
+        "🫙 Nothing left!",
+        "😮 \"Still hungry!\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10-run",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "pull-out",
+      "light": "dawn",
+      "particles": "snow",
+      "characters": [
+        {
+          "id": "kubera",
+          "x": 0.3,
+          "motion": "enter-left"
+        },
+        {
+          "id": "shiva",
+          "x": 0.6,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Kubera ran all the way back to Mount Kailash and fell at Lord Shiva's feet."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kubera",
+          "text": "Lord, please help me! Ganesha has eaten everything I have, and he's still hungry!"
+        },
+        {
+          "speaker": "shiva",
+          "text": "Kubera, you gave him food to show how rich you are. Food given with pride can never fill anyone up."
+        }
+      ],
+      "on_screen_text": [
+        "🏃 Kubera ran to Kailash",
+        "🔱 \"Food given with pride never fills\""
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "wind",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-rice",
+      "duration": 20,
+      "background": "kailash-day-snow-peaks",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.4,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "puffed-rice",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.8,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Then Shiva gave Kubera something very small: a little bowl of puffed rice."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Give him this, Kubera. But this time, give it with humility and with love."
+        },
+        {
+          "speaker": "kubera",
+          "text": "Just this tiny bowl? For Ganesha?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "That's Paati's bowl! The one she gives Ganesha!"
+        }
+      ],
+      "on_screen_text": [
+        "🍚 One little bowl",
+        "💛 Given with love"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-sorry",
+      "duration": 20,
+      "background": "kubera-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kubera",
+          "x": 0.66,
+          "motion": "idle"
+        },
+        {
+          "id": "ganesha",
+          "x": 0.34,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "puffed-rice",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.82
+        }
+      ],
+      "narration": [
+        "Kubera went back and gave Ganesha the bowl with folded hands. Ganesha ate one handful, and he smiled a big, happy smile. He was full at last!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kubera",
+          "text": "Ganesha, I'm sorry. I wanted to show off, not to share. Please accept this, with my love."
+        },
+        {
+          "speaker": "ganesha",
+          "text": "Ahh, now that was delicious. Thank you, Kubera. I'm full!"
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"I'm sorry\"",
+        "😊 Full at last!"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "temple bell",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "kuber-bhandari",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.45
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.56,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go somewhere special! At Karnali village, on the banks of the Narmada river, about 60 kilometres from Vadodara in Gujarat, is the Kuber Bhandari temple. Here Lord Shiva is worshipped as Kuber Bhandari, the keeper of the treasure.",
+        "People come by boat across the Narmada to pray here, especially at Diwali and Dhanteras. The temple stories say Shiva once gave food and water to every tired traveller here, because sharing is the real treasure!"
+      ],
+      "on_screen_text": [
+        "📍 Karnali, Vadodara district, Gujarat",
+        "🌊 On the Narmada river",
+        "🛕 Kuber Bhandari temple"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Kubera had all the gold in the world, but he gave his feast to show off. Shiva gave one little bowl, with love. And only the bowl given with love filled Ganesha up."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, when you share, share with love, not to show off. And remember: being kind is worth more than all the gold in the world!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Share with love, not to show off"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ganapati Bappa Morya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Who ate the whole feast?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-kubera",
+      "title": "Kubera, god of wealth"
+    },
+    {
+      "scene": "s06-invite",
+      "title": "The invitation"
+    },
+    {
+      "scene": "s07-arrive",
+      "title": "Little Ganesha arrives"
+    },
+    {
+      "scene": "s08-eat",
+      "title": "The feast"
+    },
+    {
+      "scene": "s09-more",
+      "title": "Still hungry!"
+    },
+    {
+      "scene": "s10-run",
+      "title": "Kubera runs to Kailash"
+    },
+    {
+      "scene": "s10b-rice",
+      "title": "One little bowl"
+    },
+    {
+      "scene": "s10c-sorry",
+      "title": "Full at last"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Kuber Bhandari, Gujarat"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep28-short-1-feast",
+      "parts": [
+        {
+          "scene": "s09-more",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s08-eat",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Who ate the richest god's WHOLE feast? 🍛",
+      "title": "He ate the whole feast and was STILL hungry 😮 Ganesha and Kubera",
+      "description": "Kubera, the richest god of all, threw a giant feast to show off. Little Ganesha ate every bite... and asked for more! 🍛\n\n▶ Full story: Kathaverse Episode 28 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ganesha #Kubera #Shorts",
+      "tags": [
+        "ganesha and kubera",
+        "ganesha kubera story",
+        "ganesha stories",
+        "kubera story",
+        "ganesha appetite",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep28-short-2-rice",
+      "parts": [
+        {
+          "scene": "s10-run",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "scene": "s10b-rice",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s10c-sorry",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "What finally filled Ganesha's tummy? 🍚",
+      "title": "A whole palace of food couldn't fill him. One tiny bowl did 🍚 Ganesha",
+      "description": "Food given with pride never fills anyone up. One small bowl of puffed rice, given with love, did. 🍚\n\n▶ Full story: Kathaverse Episode 28 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ganesha #Kubera #Shorts",
+      "tags": [
+        "ganesha puffed rice",
+        "ganesha kubera feast",
+        "kubera pride",
+        "ganesha stories",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Ate the WHOLE Feast! 🍛 | Ganesha and Kubera | Kathaverse Episode 28",
+  "thumbnail_text": "HE ATE THE WHOLE FEAST! 🍛",
+  "thumbnail": {
+    "background": "kubera-palace",
+    "text": "HE ATE THE WHOLE FEAST! 🍛",
+    "characters": [
+      {
+        "id": "ganesha",
+        "x": 0.3,
+        "height": 0.7,
+        "bottom": 1.02
+      },
+      {
+        "id": "kubera",
+        "x": 0.74,
+        "height": 0.7,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "The richest god in the world threw a giant feast. Who ate all of it? 🍛\n\nIn Episode 28 of Kathaverse, Kavi's magic diya takes him to Alaka, the golden city of Kubera, the god of wealth. Kubera throws the grandest feast ever, just to show off, and Lord Shiva sends little Ganesha. Ganesha eats everything, the whole feast and every store room, and he's STILL hungry! How can one tiny bowl of puffed rice do what a palace of food couldn't? Then we visit the Kuber Bhandari temple on the Narmada in Gujarat.\n\n💛 Today's lesson: share with love, not to show off; kindness is worth more than all the gold in the world.\n\n📍 Kuber Bhandari temple, Karnali village near Chanod, Dabhoi taluka, Vadodara district, Gujarat, on the Narmada, about 60 km from Vadodara. Busiest at Dhanteras, Diwali, Navratri, Kartik Purnima and on Amavasya.\n\n⏱️ Chapters\n0:00 Who ate the whole feast?\n\nThis is a simple retelling for children of a well-loved folk story of Ganesha and Kubera (told in Amar Chitra Katha and many collections; no single scripture). Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Ganesha #Kubera #KuberBhandari #Gujarat #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "ganesha and kubera",
+    "ganesha kubera story",
+    "ganesha stories",
+    "kubera story",
+    "kuber bhandari temple",
+    "karnali kuber bhandari",
+    "ganesha puffed rice",
+    "lord ganesha",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "How Kubera Learnt Humility (Amar Chitra Katha): Kubera's feast, Ganesha sent by Shiva and Parvati, eats everything, Shiva gives puffed rice to be offered with humility",
+      "url": "https://amarchitrakatha.com/mythologies/how-kubera-learnt-humility"
+    },
+    {
+      "claim": "Kuber Bhandari Shiva temple at Karnali, Vadodara district: on the Narmada, ~60 km from Vadodara, reached by boat; legends; Dhanteras, Diwali, Navratri, Kartik Purnima",
+      "url": "https://blog.yatradham.org/kuber-bhandari-temple-gujarat/"
+    },
+    {
+      "claim": "Kubera temple at Karnali near Vadodara",
+      "url": "https://www.hindu-blog.com/2015/02/kubera-temple-at-karnali-near-vadodara.html"
+    },
+    {
+      "claim": "Kubera, god of wealth, and his city Alaka",
+      "url": "https://en.wikipedia.org/wiki/Kubera"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Folk story, not scripture: the description says so. Ganesha nibbling at golden plates is a playful touch (he only says they 'look crunchy').",
+    "The Karnali temple legend line (Shiva giving food and water to travellers) is from the temple's own story; told as 'the temple stories say'.",
+    "Kubera is a recolour of the Pandalam king in gold with a pot of coins; feast, empty feast, puffed rice and both backgrounds are new flat SVGs. Kailash, Shiva, Parvati, Ganesha and Mooshika are reused."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep28-short-3-temple",
+      "idea": "A Shiva temple called Kuber Bhandari? 💰 Karnali, Gujarat",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

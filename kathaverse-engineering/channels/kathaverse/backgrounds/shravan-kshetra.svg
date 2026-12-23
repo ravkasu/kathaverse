@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Shravan Kshetra, Ambedkar Nagar, Uttar Pradesh (illustrated): a small white temple with a saffron flag beside a quiet green pond, mango trees, fields. -->
+  <defs><linearGradient id="sk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a6d6f2"/><stop offset="100%" stop-color="#fff2d6"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#sk-sky)"/>
+  <path d="M0 640 Q960 600 1920 640 L1920 1080 L0 1080 Z" fill="#9cc25a"/>
+  <path d="M0 700 L1920 690 M0 760 L1920 750" stroke="#86ac48" stroke-width="6"/>
+  <g transform="translate(1080 300)">
+    <rect x="0" y="180" width="320" height="230" fill="#fbf6ea" stroke="#d8ccb4" stroke-width="6"/>
+    <path d="M40 180 L160 0 L280 180 Z" fill="#f4ecd8" stroke="#d8ccb4" stroke-width="6"/>
+    <path d="M160 0 L160 -80" stroke="#8a5a2a" stroke-width="6"/><path d="M160 -80 L220 -60 L160 -40 Z" fill="#f08a24"/>
+    <rect x="120" y="280" width="80" height="130" rx="40" fill="#c0392b"/>
+    <rect x="-30" y="410" width="380" height="20" fill="#e8dcc0" stroke="#c8b890" stroke-width="3"/>
+  </g>
+  <ellipse cx="560" cy="860" rx="420" ry="110" fill="#5a9ab8"/><ellipse cx="560" cy="850" rx="360" ry="80" fill="#7ab8d0"/>
+  <path d="M260 840 L320 840 M700 880 L780 880 M480 900 L540 900" stroke="#e8f4fa" stroke-width="5" stroke-linecap="round"/>
+  <rect x="140" y="440" width="40" height="260" fill="#6a4a2a"/><circle cx="160" cy="420" r="150" fill="#3f7a3a"/>
+  <rect x="1660" y="420" width="40" height="280" fill="#6a4a2a"/><circle cx="1680" cy="400" r="170" fill="#4f8a44"/>
+</svg>

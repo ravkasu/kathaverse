@@ -299,3 +299,18 @@ def test_check_catches_short_line_range_past_scene_end():
           "shorts": [{"id": "sh", "parts": [{"scene": "s1", "lines": [1, 2]}]}]}
     errs = check(ep, {"backgrounds": {"bg": {}}, "characters": {}})
     assert errs == ["short sh: scene s1 has no lines 1-2"]
+
+
+def test_fullbleed_short_helpers():
+    rows = shorts.hook_rows("Was the crocodile REALLY a crocodile? 😮")
+    assert " ".join(rows) == "Was the crocodile REALLY a crocodile? 😮" and all(len(r.split()) <= 3 for r in rows)
+    assert shorts.punch(0) == pytest.approx(1 + shorts.PUNCH_ZOOM)        # moving from the first frame
+    assert shorts.punch(shorts.PUNCH_SECS) == 1.0
+    assert shorts.episode_no("ep26-short-1-help") == 26
+
+
+def test_new_episodes_have_two_question_hook_shorts():
+    for f in sorted((Path(__file__).resolve().parents[1] / "channels/kathaverse/episodes").glob("ep2[3-6]-*.json")):
+        ep = json.loads(f.read_text())
+        assert len(ep["shorts"]) == 2, f.name
+        assert all("?" in s["hook"] for s in ep["shorts"]), f.name

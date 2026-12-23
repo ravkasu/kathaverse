@@ -1,0 +1,813 @@
+{
+  "id": "ep24-shravan-kumar",
+  "series": "Kathaverse",
+  "episode": 24,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-18",
+  "topic": "Shravan Kumar, who carried his blind parents on a pilgrimage in a kavad",
+  "angle": "Shravan cares for his blind, elderly parents. They wish to go on pilgrimage, so he carries them in two baskets on a bamboo kavad across the land. At a river near Ayodhya he fetches water; young King Dasharatha, hunting by sound in the dark, mistakes the gurgle for a deer and shoots. Shravan's last wish is that the water reach his parents. Dasharatha carries it and confesses; the grieving father says Dasharatha too will one day suffer separation from his son, which comes true when Rama is exiled. Shravan is remembered as the ideal son; kavad pilgrims remember him. Ends at Shravan Kshetra, Ambedkar Nagar.",
+  "moral": "Love and help your parents and grandparents; and think before you act.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "shravan": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+18Hz",
+      "rate": "-2%"
+    },
+    "shravan-father": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "-12%"
+    },
+    "shravan-mother": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "-6Hz",
+      "rate": "-10%"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-2Hz",
+      "rate": "-4%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "shravan",
+    "shravan-father",
+    "shravan-mother",
+    "kavad",
+    "water-pot",
+    "king",
+    "bow"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "ganga-plains",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shravan",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavad",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.8
+        }
+      ],
+      "narration": [
+        "A boy carried his parents on his shoulders, all across India.",
+        "Just because they wished to see the holy places!"
+      ],
+      "on_screen_text": [
+        "He CARRIED his parents? 🧺"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 24: Shravan Kumar"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Today I saw people walking on the road with poles on their shoulders and pots of Ganga water hanging from them. Paati says it's called a kavad, and it all started with a boy called Shravan!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Who was Shravan, and why did he carry a kavad? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "What is a KAVAD? 🧺"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-family",
+      "duration": 20,
+      "background": "sudama-hut",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "shravan-father",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan-mother",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan",
+          "x": 0.84,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, in a little hut, lived a boy called Shravan Kumar with his old mother and father. They were both blind, and Shravan took care of everything: cooking, cleaning, and fetching water."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shravan-mother",
+          "text": "Shravan, my son, you work so hard for us."
+        },
+        {
+          "speaker": "shravan",
+          "text": "It's not work, Maa. You took care of me when I was little. Now it's my turn."
+        }
+      ],
+      "on_screen_text": [
+        "🏡 Shravan Kumar",
+        "💛 He cared for his parents"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-wish",
+      "duration": 20,
+      "background": "sudama-hut",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "shravan-father",
+          "x": 0.38,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day his father told him a wish."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shravan-father",
+          "text": "Before we grow too old, your mother and I wish to visit the holy places. But how can two blind people travel so far?"
+        },
+        {
+          "speaker": "shravan",
+          "text": "Don't worry, Father. I will take you there myself."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 A pilgrimage wish"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-kavad",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "shravan",
+          "x": 0.5,
+          "motion": "hop"
+        },
+        {
+          "id": "kavad",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.8
+        }
+      ],
+      "narration": [
+        "Shravan made a kavad: a long bamboo pole with a big basket at each end. He sat his mother in one basket and his father in the other, lifted the pole onto his shoulders, and began to walk.",
+        "Over hills and rivers, through heat and rain, he carried them from one holy place to the next."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's carrying BOTH of them? On his shoulders? All the way?"
+        }
+      ],
+      "on_screen_text": [
+        "🧺 The kavad",
+        "👣 Step by step, all across the land"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 2.0
+        },
+        {
+          "name": "birds",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s08-river",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "shravan",
+          "x": 0.5,
+          "motion": "enter-left"
+        },
+        {
+          "id": "water-pot",
+          "x": 0.7,
+          "motion": "idle",
+          "y": 0.96
+        }
+      ],
+      "narration": [
+        "One evening, near the Saryu river, his parents were thirsty. Shravan set the kavad down in the shade and went to the river with a clay pot to fetch them water."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shravan",
+          "text": "Wait here, Maa, Father. I'll be right back with cool water."
+        }
+      ],
+      "on_screen_text": [
+        "🌊 Fetching water"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-arrow",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.4,
+        "y": 0.55
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "bow",
+          "x": 0.42,
+          "motion": "idle",
+          "y": 0.8
+        }
+      ],
+      "narration": [
+        "At that same time, young King Dasharatha of Ayodhya was hunting in the forest. He was proud that he could hit a target just by its sound. In the dark, he heard a gurgling sound by the river, and thought it was a deer drinking water. Without looking, he let his arrow fly."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "No! Wait! Look first!"
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Shooting by sound",
+        "⚠️ He didn't look first"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s10-sorry",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "pull-out",
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "king",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan",
+          "x": 0.68,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "But it wasn't a deer. It was Shravan, filling his pot. Dasharatha ran to the river and was heartbroken. With his last words, Shravan thought only about his parents."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shravan",
+          "text": "Please, take this water to my mother and father. They are thirsty, and they are waiting for me."
+        },
+        {
+          "speaker": "king",
+          "text": "What have I done? I am so sorry. I will take it to them."
+        }
+      ],
+      "on_screen_text": [
+        "💔 It wasn't a deer"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-curse",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "close-up",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan-father",
+          "x": 0.56,
+          "motion": "idle"
+        },
+        {
+          "id": "shravan-mother",
+          "x": 0.78,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Dasharatha carried the water to the old parents and told them the truth. They were filled with grief. The father said that one day Dasharatha too would feel the pain of being apart from his son.",
+        "And many years later, it came true: when his son Rama went away to the forest for fourteen years, Dasharatha remembered Shravan."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So that's why King Dasharatha was so sad in the Ramayana!"
+        }
+      ],
+      "on_screen_text": [
+        "🌧️ A father's grief",
+        "📜 The start of the Ramayana's sorrow"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 15.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-remembered",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shravan",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavad",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.8
+        }
+      ],
+      "narration": [
+        "But Shravan was never forgotten. Even today, when someone takes great care of their parents, people in India call them a Shravan Kumar. And every year, millions of pilgrims carry kavads of holy water, remembering the boy who carried his parents."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's a hero, and he didn't even fight anyone!"
+        }
+      ],
+      "on_screen_text": [
+        "🌟 \"A true Shravan Kumar\"",
+        "🧺 The kavad lives on"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "shravan-kshetra",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Shravan Kshetra, in Ambedkar Nagar district of Uttar Pradesh, not far from Ayodhya. People believe this is the place where Shravan Kumar died, and where King Dasharatha's arrow flew.",
+        "There's a temple for Shravan here, beside a quiet pond, and every year a big fair is held in his memory."
+      ],
+      "on_screen_text": [
+        "📍 Shravan Kshetra, Ambedkar Nagar, UP",
+        "🛕 A temple for Shravan",
+        "🎪 A fair in his memory"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Shravan's parents couldn't see, and they were old. So he carried them, step by step, all across the land, because he loved them."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So help your parents and grandparents, friends, in big ways and small ones. And think before you act, like King Dasharatha wished he had!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Love and help your parents"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Love your parents, friends! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "He carried his parents"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-family",
+      "title": "Shravan and his parents"
+    },
+    {
+      "scene": "s06-wish",
+      "title": "A pilgrimage wish"
+    },
+    {
+      "scene": "s07-kavad",
+      "title": "The kavad"
+    },
+    {
+      "scene": "s08-river",
+      "title": "Fetching water"
+    },
+    {
+      "scene": "s09-arrow",
+      "title": "An arrow in the dark"
+    },
+    {
+      "scene": "s10-sorry",
+      "title": "\"Take the water to them\""
+    },
+    {
+      "scene": "s10b-curse",
+      "title": "A father's grief"
+    },
+    {
+      "scene": "s10c-remembered",
+      "title": "A true Shravan Kumar"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Shravan Kshetra, Uttar Pradesh"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep24-short-2-look",
+      "parts": [
+        {
+          "scene": "s09-arrow",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10-sorry",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why did the king shoot WITHOUT looking? 🏹",
+      "title": "The arrow that changed the Ramayana 🏹 King Dasharatha and Shravan Kumar",
+      "description": "Young King Dasharatha could hit a target just by its sound. One night he shot without looking... and it wasn't a deer. 🏹\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Dasharatha #Shorts",
+      "tags": [
+        "shravan kumar story",
+        "dasharatha shravan kumar",
+        "shabdabhedi baan",
+        "ramayana stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep24-short-1-kavad",
+      "parts": [
+        {
+          "scene": "s07-kavad",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "scene": "s07-kavad",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Could YOU carry your parents across India? 🧺",
+      "title": "He carried his blind parents across India on his shoulders 🧺 Shravan Kumar",
+      "description": "Shravan Kumar put his blind parents in two baskets on a bamboo pole and carried them to every holy place they wished to see. 🧺\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Shorts",
+      "tags": [
+        "shravan kumar",
+        "shravan kumar kavad",
+        "story of shravan kumar",
+        "respect parents story",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He CARRIED His Parents Across India! 🧺 | Shravan Kumar | Kathaverse Episode 24",
+  "thumbnail_text": "HE CARRIED THEM?! 🧺",
+  "thumbnail": {
+    "background": "ganga-plains",
+    "text": "HE CARRIED THEM?! 🧺",
+    "characters": [
+      {
+        "id": "shravan",
+        "x": 0.5,
+        "height": 0.74,
+        "bottom": 1.02
+      },
+      {
+        "id": "kavad",
+        "x": 0.5,
+        "height": 0.52,
+        "bottom": 0.84
+      }
+    ]
+  },
+  "description": "Why do people in India still say \"be a Shravan Kumar\"? 🧺\n\nIn Episode 24 of Kathaverse, Kavi's magic diya takes him to Shravan Kumar, a boy who carried his blind parents in two baskets on a bamboo kavad, all the way to the holy places they wished to see. But one evening by the river, young King Dasharatha shoots an arrow in the dark without looking first, and a story begins that echoes all through the Ramayana. Then we visit Shravan Kshetra in Ambedkar Nagar, Uttar Pradesh, near Ayodhya.\n\n💛 Today's lesson: love and help your parents and grandparents, and always think before you act.\n\n📍 Shravan Kshetra (Shravan Dham), Ambedkar Nagar district, Uttar Pradesh, about 60 km from Ayodhya, on the Tamsa river. A fair is held there every year.\n\n⏱️ Chapters\n0:00 He carried his parents\n\nThis is a simple retelling for children of the story of Shravan Kumar, told by Dasharatha in the Ramayana (Ayodhya Kanda). Versions differ, and the sad part is told gently.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #ShravanKumar #Ramayana #Dasharatha #Kavad #Ayodhya #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "shravan kumar",
+    "shravan kumar story",
+    "shravan kumar story for kids",
+    "shravan kumar kavad",
+    "dasharatha",
+    "ramayana for kids",
+    "kanwar yatra",
+    "love your parents",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Shravana Kumara carries his blind parents in a kavad; Dasharatha shoots him by sound; the parents' curse (Ramayana, Ayodhya Kanda)",
+      "url": "https://en.wikipedia.org/wiki/Shravana_Kumara"
+    },
+    {
+      "claim": "Shravan Kshetra, Ambedkar Nagar, Uttar Pradesh: believed place of Shravan Kumar's death, with a temple and annual fair",
+      "url": "https://en.wikipedia.org/wiki/Shravan_Kshetra"
+    },
+    {
+      "claim": "Kanwar Yatra: pilgrims carry Ganga water in a kavad",
+      "url": "https://en.wikipedia.org/wiki/Kanwar_Yatra"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The arrow is never shown hitting Shravan: we see the bow and hear a whoosh, then Shravan glowing as he says his last words. No blood.",
+    "The parents' grief and curse are told gently and linked to Rama's exile, so children see consequences, not horror.",
+    "The river is named Saryu in narration (Valmiki); Shravan Kshetra tradition places it by the Tamsa. Versions differ.",
+    "Shravan is a recolour of Nachiketa; his parents are recolours of Vyasa and the Pandalam queen, eyes always closed."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep24-short-3-place",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where Shravan Kumar's story happened 📍",
+      "title": "The real place of Shravan Kumar's story 📍 #shorts #viral",
+      "description": "Shravan Kshetra in Ambedkar Nagar, UP, near Ayodhya: people believe Shravan Kumar's story happened right here! 📍\n\n▶ Full story: Kathaverse Episode 24 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #ShravanKumar #Ayodhya #Shorts",
+      "tags": [
+        "shravan kshetra",
+        "ambedkar nagar",
+        "shravan kumar temple",
+        "ayodhya",
+        "uttar pradesh temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ]
+}

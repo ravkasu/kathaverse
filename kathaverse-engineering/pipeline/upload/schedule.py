@@ -62,15 +62,24 @@ def next_batch_slot(cfg: dict, fmt: str, counts: Counter, now: datetime | None =
     up to schedule.per_day[format] videos of each format. A Short may share its episode's time."""
     sch = cfg["schedule"]
     tz = ZoneInfo(sch["timezone"])
-    hh, mm = map(int, sch["batch_time"].split(":"))
-    cap = int(sch["per_day"]["short" if fmt == "short" else "long"])
+    key = "short" if fmt == "short" else "long"
+    cap = int(sch["per_day"][key])
+    # Optional schedule.batch_times: {short: ["12:00", "19:00"]} spreads a format over the day
+    # (the day's cap split evenly over its times); otherwise everything goes at batch_time.
+    times = sorted((sch.get("batch_times") or {}).get(key) or [sch["batch_time"]])
+    per_time = -(-cap // len(times))
     now = (now or datetime.now(timezone.utc)).astimezone(tz)
     for d in range(days_ahead):
         day = (now + timedelta(days=d)).date()
-        slot = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
-        iso = slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        if slot - now < min_lead or (not_before and iso < not_before):
-            continue
-        if counts[(iso, fmt)] < cap:
-            return iso
+        day_slots = []
+        for t in times:
+            hh, mm = map(int, t.split(":"))
+            slot = datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz)
+            day_slots.append((slot, slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
+        used = sum(counts[(iso, fmt)] for _, iso in day_slots)
+        for slot, iso in day_slots:
+            if slot - now < min_lead or (not_before and iso < not_before):
+                continue
+            if used < cap and counts[(iso, fmt)] < per_time:
+                return iso
     raise RuntimeError(f"No free {fmt} batch slot in the next {days_ahead} days")

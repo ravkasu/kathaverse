@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+  <!-- Lord Brahma, the creator: four faces (three seen), golden crown, red and gold robe, seated on a pink lotus, holding the Vedas. Drawn with respect. -->
+  <defs>
+    <linearGradient id="v-robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0453a"/>
+      <stop offset="100%" stop-color="#b8102a"/>
+    </linearGradient>
+    <linearGradient id="v-mat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb8cc"/>
+      <stop offset="100%" stop-color="#e88aa8"/>
+    </linearGradient>
+  </defs>
+  <!-- mat -->
+  <ellipse cx="350" cy="640" rx="300" ry="46" fill="url(#v-mat)"/>
+  <g fill="#ffe0ea"><ellipse cx="160" cy="635" rx="16" ry="8"/><ellipse cx="270" cy="655" rx="14" ry="7"/><ellipse cx="430" cy="652" rx="16" ry="8"/><ellipse cx="540" cy="634" rx="14" ry="7"/></g>
+
+  <!-- crossed legs in saffron robe -->
+  <path d="M150 565 Q350 505 550 565 Q580 625 520 645 L180 645 Q120 625 150 565 Z" fill="url(#v-robe)"/>
+  <path d="M250 560 Q262 600 240 640 M450 560 Q438 600 460 640" stroke="#8a0a1a" stroke-width="5" fill="none"/>
+  <ellipse cx="270" cy="592" rx="40" ry="15" fill="#e0a86a"/>
+  <ellipse cx="430" cy="592" rx="40" ry="15" fill="#e0a86a"/>
+
+  <!-- torso: robe over one shoulder -->
+  <path d="M245 335 Q350 305 455 335 L468 545 Q350 568 232 545 Z" fill="#e0a86a"/>
+  <path d="M245 338 L300 330 L468 540 Q400 560 330 562 L240 450 Z" fill="url(#v-robe)"/>
+  <!-- rudraksha mala -->
+  <path d="M285 345 Q350 440 415 345" stroke="#7a3f22" stroke-width="10" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>
+
+  <!-- arm raised, teaching (viewer left) -->
+  <path d="M252 350 Q180 430 210 468" stroke="#e0a86a" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <path d="M210 468 Q232 440 228 384" stroke="#e0a86a" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <ellipse cx="228" cy="356" rx="24" ry="30" fill="#e0a86a"/>
+  <path d="M213 340 L211 318 M225 334 L225 312 M236 336 L240 318" stroke="#e0a86a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="246" cy="350" r="10" fill="#e0a86a"/>
+  <!-- arm resting on knee with a palm-leaf book (viewer right) -->
+  <path d="M448 350 Q515 430 510 535" stroke="#e0a86a" stroke-width="38" stroke-linecap="round" fill="none"/>
+  <rect x="470" y="520" width="90" height="34" rx="6" fill="#e8c98f" stroke="#e88aa8" stroke-width="3"/>
+  <path d="M478 530 L552 530 M478 538 L552 538 M478 546 L540 546" stroke="#e88aa8" stroke-width="2"/>
+  <circle cx="512" cy="548" r="22" fill="#d0985a"/>
+
+  <!-- neck -->
+  <rect x="332" y="280" width="36" height="48" rx="12" fill="#d0985a"/>
+
+  <!-- long white hair behind -->
+  <path d="M262 170 Q230 300 250 380 L300 360 Q280 280 300 210 Z" fill="#f2f2f0"/>
+  <path d="M438 170 Q470 300 450 380 L400 360 Q420 280 400 210 Z" fill="#f2f2f0"/>
+
+  <!-- side faces -->
+  <g><ellipse cx="262" cy="214" rx="58" ry="74" fill="#d0985a"/><path d="M214 236 Q224 310 262 330 Q296 300 300 240 Q262 262 214 236 Z" fill="#f2f2f0"/>
+     <circle cx="242" cy="212" r="7" fill="#2a1a10"/><path d="M214 150 L224 104 L246 130 L262 96 L278 130 L296 108 L304 150 Z" fill="#ffd447" stroke="#c8960a" stroke-width="4"/></g>
+  <g><ellipse cx="438" cy="214" rx="58" ry="74" fill="#d0985a"/><path d="M486 236 Q476 310 438 330 Q404 300 400 240 Q438 262 486 236 Z" fill="#f2f2f0"/>
+     <circle cx="458" cy="212" r="7" fill="#2a1a10"/><path d="M486 150 L476 104 L454 130 L438 96 L422 130 L404 108 L396 150 Z" fill="#ffd447" stroke="#c8960a" stroke-width="4"/></g>
+  <!-- head -->
+  <ellipse cx="350" cy="205" rx="82" ry="90" fill="#e0a86a"/>
+  <!-- hair bun (jata) -->
+  
+  
+  
+  <path d="M270 190 Q272 128 350 124 Q428 128 430 190 Q412 150 350 148 Q288 150 270 190 Z" fill="#f2f2f0"/>
+
+  <!-- golden crown -->
+  <path d="M286 150 L296 70 L322 104 L350 52 L378 104 L404 70 L414 150 Z" fill="#ffd447" stroke="#c8960a" stroke-width="5"/>
+  <circle cx="350" cy="122" r="10" fill="#d7263d"/>
+  <!-- tripundra -->
+  <path d="M312 170 L388 170 M308 180 L392 180 M312 190 L388 190" stroke="#fffdf5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="350" cy="180" r="5" fill="#d7263d"/>
+
+  <!-- bushy white eyebrows -->
+  <path d="M296 204 Q316 192 336 202" stroke="#f2f2f0" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M364 202 Q384 192 404 204" stroke="#f2f2f0" stroke-width="9" stroke-linecap="round" fill="none"/>
+
+  <g id="eyes-open">
+    <ellipse cx="318" cy="222" rx="12" ry="12" fill="#fff"/>
+    <ellipse cx="382" cy="222" rx="12" ry="12" fill="#fff"/>
+    <circle cx="320" cy="224" r="7" fill="#2a1a10"/>
+    <circle cx="384" cy="224" r="7" fill="#2a1a10"/>
+    <circle cx="322" cy="221" r="2.5" fill="#fff"/>
+    <circle cx="386" cy="221" r="2.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M306 224 Q318 232 330 224" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M370 224 Q382 232 394 224" stroke="#2a1a10" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M350 232 Q343 250 352 254" stroke="#9a6438" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <!-- long white beard -->
+  <path d="M272 230 Q270 330 350 400 Q430 330 428 230 Q410 280 350 282 Q290 280 272 230 Z" fill="#f2f2f0"/>
+  <path d="M320 300 Q330 350 350 380 M380 300 Q370 350 350 380 M350 290 L350 370" stroke="#d6d6d2" stroke-width="4" fill="none"/>
+  <!-- moustache -->
+  <path d="M316 268 Q350 254 384 268 Q366 274 350 268 Q334 274 316 268 Z" fill="#e6e6e2"/>
+
+  <g id="mouth-open">
+    <ellipse cx="350" cy="280" rx="14" ry="9" fill="#5a1f1f"/>
+  </g>
+  <g id="mouth-closed">
+    <path d="M336 280 Q350 286 364 280" stroke="#5a1f1f" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

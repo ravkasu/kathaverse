@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Srivilliputhur Andal temple, Virudhunagar, Tamil Nadu (illustrated): the very tall many-tiered rajagopuram, temple walls and the tank. -->
+  <defs><linearGradient id="sv-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7cc0ec"/><stop offset="100%" stop-color="#fff0d0"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#sv-sky)"/>
+  <path d="M0 720 L1920 720 L1920 1080 L0 1080 Z" fill="#e6c79a"/>
+  <rect x="0" y="600" width="1920" height="140" fill="#f0e2c4"/>
+  <path d="M0 600 L1920 600" stroke="#c8a870" stroke-width="10"/>
+  <g stroke="#d84a3a" stroke-width="14"><path d="M0 640 L780 640 M1140 640 L1920 640"/></g>
+  <g stroke="#fff6e8" stroke-width="14"><path d="M0 668 L780 668 M1140 668 L1920 668"/></g>
+  <g transform="translate(960 0)">
+    <path d="M-200 740 L-200 600 L200 600 L200 740 Z" fill="#efe1c2" stroke="#b8925a" stroke-width="6"/>
+    <rect x="-60" y="620" width="120" height="120" rx="60" fill="#5a3a24"/>
+    <path d="M-190 600 L-150 120 L150 120 L190 600 Z" fill="#f2e4c4" stroke="#b8925a" stroke-width="6"/>
+    <g stroke="#b8925a" stroke-width="5" fill="none">
+      <path d="M-186 552 L186 552"/><path d="M-182 504 L182 504"/><path d="M-178 456 L178 456"/><path d="M-174 408 L174 408"/>
+      <path d="M-170 360 L170 360"/><path d="M-166 312 L166 312"/><path d="M-162 264 L162 264"/><path d="M-158 216 L158 216"/><path d="M-154 168 L154 168"/>
+    </g>
+    <g fill="#e8a24a"><rect x="-120" y="520" width="30" height="28"/><rect x="-15" y="520" width="30" height="28"/><rect x="90" y="520" width="30" height="28"/>
+      <rect x="-110" y="376" width="28" height="26"/><rect x="-14" y="376" width="28" height="26"/><rect x="82" y="376" width="28" height="26"/>
+      <rect x="-96" y="232" width="26" height="24"/><rect x="-13" y="232" width="26" height="24"/><rect x="70" y="232" width="26" height="24"/></g>
+    <g fill="#5fae9a"><rect x="-70" y="448" width="24" height="24"/><rect x="46" y="448" width="24" height="24"/>
+      <rect x="-60" y="304" width="22" height="22"/><rect x="38" y="304" width="22" height="22"/><rect x="-11" y="160" width="22" height="22"/></g>
+    <path d="M-170 120 Q-170 60 0 50 Q170 60 170 120 Z" fill="#f2e4c4" stroke="#b8925a" stroke-width="6"/>
+    <g fill="#e0b040"><circle cx="-110" cy="40" r="14"/><circle cx="-55" cy="32" r="14"/><circle cx="0" cy="28" r="16"/><circle cx="55" cy="32" r="14"/><circle cx="110" cy="40" r="14"/></g>
+  </g>
+  <rect x="320" y="420" width="220" height="180" fill="#f2e4c4" stroke="#b8925a" stroke-width="6"/>
+  <path d="M300 420 L430 300 L560 420 Z" fill="#e8d6b0" stroke="#b8925a" stroke-width="6"/>
+  <rect x="1400" y="440" width="200" height="160" fill="#f2e4c4" stroke="#b8925a" stroke-width="6"/>
+  <path d="M1380 440 L1500 340 L1620 440 Z" fill="#e8d6b0" stroke="#b8925a" stroke-width="6"/>
+  <path d="M120 600 L140 380 M1780 600 L1800 380" stroke="#6a4a2a" stroke-width="14"/>
+  <path d="M60 400 Q140 300 220 400 Q140 360 60 400 Z M1720 400 Q1800 300 1880 400 Q1800 360 1720 400 Z" fill="#3f8a3a"/>
+  <ellipse cx="420" cy="900" rx="360" ry="70" fill="#5a9ab8"/><ellipse cx="420" cy="892" rx="310" ry="50" fill="#7ab8d0"/>
+</svg>

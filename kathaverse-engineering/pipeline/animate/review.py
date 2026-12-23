@@ -128,6 +128,9 @@ def metadata(ep: dict, item: dict, video: Path, channel: str, first_tags: list[s
         "music": {"file": ep.get("music_file"), "credit": ep.get("music_credit")} if ep.get("music_file") else None,
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
+    if item["format"] == "short":
+        from .shorts import LAYOUT          # lets the Mac tell new-layout Shorts from old ones
+        meta["short_layout"] = LAYOUT
     meta["checks"] = checks(meta)
     return meta
 

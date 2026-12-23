@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- The sacred syllable Om, glowing gold on a soft halo. Drawn as strokes. -->
+  <defs><radialGradient id="om-glow"><stop offset="0%" stop-color="#fff3b0" stop-opacity="0.95"/><stop offset="100%" stop-color="#ffd447" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="200" cy="200" r="190" fill="url(#om-glow)"/>
+  <circle cx="200" cy="210" r="130" fill="#fff8de" stroke="#e0a020" stroke-width="8"/>
+  <g stroke="#c0600c" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 150 Q140 118 172 132 Q196 148 176 182 Q164 198 146 200 Q186 196 198 232 Q206 274 162 284 Q126 288 112 260"/>
+    <path d="M190 210 Q224 176 252 200 Q278 228 262 268 Q248 300 276 302 Q300 302 304 270"/>
+    <path d="M236 128 Q262 150 296 120"/>
+  </g>
+  <path d="M228 106 Q264 132 304 100" stroke="#c0600c" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="268" cy="82" r="12" fill="#c0600c"/>
+</svg>

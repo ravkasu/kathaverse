@@ -581,6 +581,166 @@
       "svg": "characters/banyan.svg",
       "height": 0.62,
       "kind": "prop"
+    },
+    "parvati-tapas": {
+      "svg": "characters/parvati-tapas.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "brahmachari": {
+      "svg": "characters/brahmachari.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "wedding-fire": {
+      "svg": "characters/wedding-fire.svg",
+      "height": 0.3,
+      "kind": "prop"
+    },
+    "shravan": {
+      "svg": "characters/shravan.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "shravan-father": {
+      "svg": "characters/shravan-father.svg",
+      "height": 0.46,
+      "kind": "seated"
+    },
+    "shravan-mother": {
+      "svg": "characters/shravan-mother.svg",
+      "height": 0.54,
+      "kind": "standing"
+    },
+    "kavad": {
+      "svg": "characters/kavad.svg",
+      "height": 0.52,
+      "kind": "prop"
+    },
+    "water-pot": {
+      "svg": "characters/water-pot.svg",
+      "height": 0.16,
+      "kind": "prop"
+    },
+    "andal": {
+      "svg": "characters/andal.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "periyalvar": {
+      "svg": "characters/periyalvar.svg",
+      "height": 0.58,
+      "kind": "standing"
+    },
+    "garland": {
+      "svg": "characters/garland.svg",
+      "height": 0.3,
+      "kind": "prop"
+    },
+    "tulsi": {
+      "svg": "characters/tulsi.svg",
+      "height": 0.36,
+      "kind": "object"
+    },
+    "gajendra": {
+      "svg": "characters/gajendra.svg",
+      "height": 0.5,
+      "kind": "animal"
+    },
+    "gajendra-lotus": {
+      "svg": "characters/gajendra-lotus.svg",
+      "height": 0.5,
+      "kind": "animal"
+    },
+    "elephant-herd": {
+      "svg": "characters/elephant-herd.svg",
+      "height": 0.38,
+      "kind": "animal"
+    },
+    "crocodile": {
+      "svg": "characters/crocodile.svg",
+      "height": 0.22,
+      "kind": "animal"
+    },
+    "chakra": {
+      "svg": "characters/chakra.svg",
+      "height": 0.26,
+      "kind": "prop"
+    },
+    "gandharva": {
+      "svg": "characters/gandharva.svg",
+      "height": 0.62,
+      "kind": "standing"
+    },
+    "kannappa": {
+      "svg": "characters/kannappa.svg",
+      "height": 0.58,
+      "kind": "standing"
+    },
+    "priest": {
+      "svg": "characters/priest.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "shivalinga-eyes": {
+      "svg": "characters/shivalinga-eyes.svg",
+      "height": 0.28,
+      "kind": "object"
+    },
+    "spider": {
+      "svg": "characters/spider.svg",
+      "height": 0.24,
+      "kind": "animal"
+    },
+    "elephant": {
+      "svg": "characters/elephant.svg",
+      "height": 0.46,
+      "kind": "animal"
+    },
+    "kubera": {
+      "svg": "characters/kubera.svg",
+      "height": 0.6,
+      "kind": "standing"
+    },
+    "feast": {
+      "svg": "characters/feast.svg",
+      "height": 0.36,
+      "kind": "object"
+    },
+    "feast-empty": {
+      "svg": "characters/feast-empty.svg",
+      "height": 0.36,
+      "kind": "object"
+    },
+    "puffed-rice": {
+      "svg": "characters/puffed-rice.svg",
+      "height": 0.18,
+      "kind": "prop"
+    },
+    "shabari": {
+      "svg": "characters/shabari.svg",
+      "height": 0.54,
+      "kind": "standing"
+    },
+    "matanga": {
+      "svg": "characters/matanga.svg",
+      "height": 0.5,
+      "kind": "seated"
+    },
+    "berry-basket": {
+      "svg": "characters/berry-basket.svg",
+      "height": 0.2,
+      "kind": "object"
+    },
+    "brahma": {
+      "svg": "characters/brahma.svg",
+      "height": 0.52,
+      "kind": "seated"
+    },
+    "om": {
+      "svg": "characters/om.svg",
+      "height": 0.34,
+      "kind": "prop"
     }
   },
   "backgrounds": {
@@ -817,6 +977,54 @@
     },
     "great-banyan": {
       "svg": "backgrounds/great-banyan.svg",
+      "ground": 0.9
+    },
+    "triyuginarayan": {
+      "svg": "backgrounds/triyuginarayan.svg",
+      "ground": 0.9
+    },
+    "shravan-kshetra": {
+      "svg": "backgrounds/shravan-kshetra.svg",
+      "ground": 0.9
+    },
+    "srivilliputhur": {
+      "svg": "backgrounds/srivilliputhur.svg",
+      "ground": 0.9
+    },
+    "flower-garden": {
+      "svg": "backgrounds/flower-garden.svg",
+      "ground": 0.9
+    },
+    "trikuta-lake": {
+      "svg": "backgrounds/trikuta-lake.svg",
+      "ground": 0.9
+    },
+    "sonepur-ghat": {
+      "svg": "backgrounds/sonepur-ghat.svg",
+      "ground": 0.9
+    },
+    "kalahasti-forest": {
+      "svg": "backgrounds/kalahasti-forest.svg",
+      "ground": 0.9
+    },
+    "srikalahasti": {
+      "svg": "backgrounds/srikalahasti.svg",
+      "ground": 0.9
+    },
+    "kubera-palace": {
+      "svg": "backgrounds/kubera-palace.svg",
+      "ground": 0.9
+    },
+    "kuber-bhandari": {
+      "svg": "backgrounds/kuber-bhandari.svg",
+      "ground": 0.7
+    },
+    "shabari-dham": {
+      "svg": "backgrounds/shabari-dham.svg",
+      "ground": 0.9
+    },
+    "swamimalai": {
+      "svg": "backgrounds/swamimalai.svg",
       "ground": 0.9
     }
   },

@@ -153,6 +153,7 @@ channels:
       # Batch mode: each day's videos all go public together at 9:00 am IST (from 27 Nov 2026).
       # Uploaded the afternoon before (after the 1:30 pm IST quota reset).
       batch_time: "09:00"
-      per_day: {long: 2, short: 4}   # from 3 Dec 2026: 2 episodes + 4 Shorts a day
+      per_day: {long: 1, short: 2}   # from 21 Dec 2026: 1 episode + 2 stronger Shorts a day (was 2 + 4)
+      batch_times: {short: ["12:00", "19:00"]}   # Shorts spread out: lunch and evening, IST
       short_publish_times: ["09:00"]
       long_publish_times: ["09:00"]

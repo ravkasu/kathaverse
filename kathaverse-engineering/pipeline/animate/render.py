@@ -137,7 +137,7 @@ class SceneRenderer:
                                    color=(255, 245, 210, 255) if cue["speaker"] == "narrator" else (255, 255, 255, 255))
                 frame.alpha_composite(im, ((W - im.width) // 2, int(H * 0.86)))
 
-    def frame(self, t: float, overlays: bool = True) -> Image.Image:
+    def frame(self, t: float, overlays: bool = True, fade: bool = True) -> Image.Image:
         dur, t_abs = self.item["duration"], self.item["start"] + t
         frame = self.bg_frame(t, dur).convert("RGBA")
         for c, p in self.poses(t, dur):
@@ -151,7 +151,7 @@ class SceneRenderer:
             frame = frame.resize((self.W, self.H), Image.BILINEAR, box=(x0, y0, x0 + w, y0 + h))
         if overlays:
             self.overlays(frame, t, t_abs, dur)
-        if t < FADE_IN:
+        if fade and t < FADE_IN:
             frame = Image.blend(Image.new("RGBA", frame.size, (0, 0, 0, 255)), frame, t / FADE_IN)
         return frame.convert("RGB")
 
@@ -186,7 +186,8 @@ def concat(parts: list[str], out: Path) -> Path:
 
 
 def mix_args(total: float, music: str | None, lines: list[dict], out: str, music_volume: float = 0.22,
-             sfx: list[dict] | None = None, sfx_volume: float = 0.55) -> list[str]:
+             sfx: list[dict] | None = None, sfx_volume: float = 0.55, music_fade_in: float = 1.5,
+             music_fade_out: float = 3.0) -> list[str]:
     """Voices placed at their times, music looped underneath and ducked while anyone speaks,
     sound effects on top."""
     inputs, graph = [], []
@@ -194,7 +195,8 @@ def mix_args(total: float, music: str | None, lines: list[dict], out: str, music
     if music:
         inputs += ["-stream_loop", "-1", "-i", music]
         graph.append(f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume={music_volume},"
-                     f"afade=t=in:d=1.5,afade=t=out:st={max(total - 3, 0):.2f}:d=3[mus]")
+                     + (f"afade=t=in:d={music_fade_in}," if music_fade_in > 0 else "") +
+                     f"afade=t=out:st={max(total - music_fade_out, 0):.2f}:d={music_fade_out}[mus]")
     labels = []
     for i, ln in enumerate(lines):
         idx = (1 if music else 0) + i

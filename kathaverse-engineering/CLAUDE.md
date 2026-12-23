@@ -47,3 +47,13 @@ One file per video in `queue/scripts/<id>.json`, with: `id`, `format` (`short` |
 `topic`, `hook`, `sections` (each with `narration`, `on_screen_text`, `footage_query`,
 `duration`), `voice` (bool), `title`, `description`, `tags`, `contains_synthetic_media`,
 and `sources` for facts. The exact schema is defined in Phase 3.
+
+## Kathaverse Shorts (from 20 Dec 2026, overrides older notes and prompts)
+
+- Exactly **2 Shorts per episode** (a third idea can go under "extra_shorts"; it isn't rendered).
+- Each Short opens on its most dramatic spoken line (cold open), never on slow narration.
+- Its `hook` is a **question** (about 8 words or fewer) that the Short answers, e.g.
+  "Was the crocodile REALLY a crocodile? 😮". 20-40 s long.
+- Titles make people curious; avoid "for kids" in new titles and tags.
+- Publishing: 1 episode a day at 9:00 IST, Shorts at 12:00 and 19:00 IST (config.yaml).
+- Plan, numbers and reasons: channels/kathaverse/GROWTH_PLAN.md.

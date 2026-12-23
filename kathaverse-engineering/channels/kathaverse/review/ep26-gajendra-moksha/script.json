@@ -1,0 +1,821 @@
+{
+  "id": "ep26-gajendra-moksha",
+  "series": "Kathaverse",
+  "episode": 26,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-19",
+  "topic": "Gajendra Moksha: the elephant king, the crocodile, and Vishnu who came running",
+  "angle": "Gajendra, king of the elephants on Mount Trikuta, plays in a lotus lake with his family. A crocodile seizes his leg; his family can't free him and the struggle lasts a very long time (a thousand years in the stories). Exhausted, Gajendra lifts a single lotus and calls on Vishnu. Vishnu comes at once on Garuda, rushing ahead of him, and the Sudarshana chakra frees Gajendra. The crocodile is revealed as the gandharva Huhu, freed from a curse; Gajendra (once King Indradyumna) is taken to Vaikuntha. Ends at the Gandak-Ganga confluence: Kaunhara Ghat, Hajipur and the Hariharnath temple and Mela at Sonepur.",
+  "moral": "It's okay to ask for help when you're stuck, and be quick to help others.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "gajendra": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-16Hz",
+      "rate": "-10%"
+    },
+    "vishnu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-8%"
+    },
+    "gandharva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+6Hz",
+      "rate": "+2%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "gajendra",
+    "gajendra-lotus",
+    "elephant-herd",
+    "crocodile",
+    "vishnu",
+    "chakra",
+    "gandharva"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "trikuta-lake",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "gajendra-lotus",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "The strongest elephant in the world was stuck!",
+        "So he held up one little lotus, and called for help."
+      ],
+      "on_screen_text": [
+        "Who SAVED the elephant? 🐘"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 26: Gajendra, the Elephant King"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! In Paati's prayer room there's a picture of an elephant holding up a lotus, and Lord Vishnu flying down from the sky to help him."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Why was the elephant in trouble, and why did Vishnu come so fast? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Who saved the elephant? 🐘"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-king",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "gajendra",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "elephant-herd",
+          "x": 0.82,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, on a mountain with three peaks called Trikuta, lived Gajendra, the king of the elephants. He was huge and strong, and he looked after his big elephant family. Every day he picked lotus flowers from the lake to offer to Lord Vishnu."
+      ],
+      "dialogue": [
+        {
+          "speaker": "gajendra",
+          "text": "What a hot day! Come, family, let's cool off in the lake and pick some lotuses."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Wow, he's the biggest elephant I've ever seen!"
+        }
+      ],
+      "on_screen_text": [
+        "⛰️ Mount Trikuta",
+        "🐘 Gajendra, king of elephants"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-splash",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "gajendra",
+          "x": 0.45,
+          "motion": "hop"
+        },
+        {
+          "id": "elephant-herd",
+          "x": 0.78,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Gajendra and his family splashed in the cool water. They sprayed water with their trunks and trumpeted with joy."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "I want to splash too! This looks so fun!"
+        }
+      ],
+      "on_screen_text": [
+        "💦 Splash time!"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s07-grab",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.65
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "gajendra",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "crocodile",
+          "x": 0.7,
+          "motion": "enter-left",
+          "y": 0.99
+        }
+      ],
+      "narration": [
+        "But deep in the lake lived a crocodile. Suddenly, it grabbed Gajendra's leg in its strong jaws and would not let go!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "gajendra",
+          "text": "Let go! Let go of my leg!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Oh no! A crocodile!"
+        }
+      ],
+      "on_screen_text": [
+        "🐊 A crocodile!",
+        "😨 It won't let go"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s08-pull",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "gajendra",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "crocodile",
+          "x": 0.62,
+          "motion": "idle",
+          "y": 0.99
+        },
+        {
+          "id": "elephant-herd",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Gajendra pulled towards the shore, and the crocodile pulled back into the water. His family tried to help, but they couldn't. They pulled and pulled, for a very, very long time. The stories say it went on for a thousand years! In the water, the crocodile was stronger, and slowly Gajendra grew tired."
+      ],
+      "dialogue": [
+        {
+          "speaker": "gajendra",
+          "text": "I'm the strongest elephant of all... but I can't do this alone."
+        }
+      ],
+      "on_screen_text": [
+        "💪 Pulling and pulling",
+        "⏳ For a very long time"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-lotus",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.4
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "gajendra-lotus",
+          "x": 0.42,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "At last, Gajendra stopped fighting. He picked one pink lotus from the water, lifted it high with his trunk, and called out to Lord Vishnu with all his heart."
+      ],
+      "dialogue": [
+        {
+          "speaker": "gajendra",
+          "text": "O Lord Narayana, I can't save myself. You are the one who helps everyone. Please, help me!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "He's asking for help! Come on, Vishnu!"
+        }
+      ],
+      "on_screen_text": [
+        "🪷 One lotus",
+        "🙏 \"Please help me!\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10-vishnu",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.68,
+          "motion": "float-down",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "gajendra-lotus",
+          "x": 0.3,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Lord Vishnu heard him at once. He didn't even wait. He jumped onto Garuda, his giant eagle, and flew down from Vaikuntha so fast that he left Garuda behind and rushed ahead on his own!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "I'm here, Gajendra! I'm here."
+        }
+      ],
+      "on_screen_text": [
+        "⚡ Vishnu came running!",
+        "🦅 Faster than Garuda"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-chakra",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "close-up",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.7,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "chakra",
+          "x": 0.5,
+          "motion": "spin-in",
+          "y": 0.5
+        },
+        {
+          "id": "gajendra",
+          "x": 0.28,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Vishnu sent his shining Sudarshana chakra spinning through the air. In a flash of golden light, the crocodile's jaws opened, and Gajendra was free!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's FREE! Yay, Gajendra!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ The Sudarshana chakra",
+        "🐘 Free at last!"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-free",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "drift",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "gajendra-lotus",
+          "x": 0.3,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "vishnu",
+          "x": 0.56,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "gandharva",
+          "x": 0.82,
+          "motion": "rise"
+        }
+      ],
+      "narration": [
+        "And then a surprise! The crocodile wasn't really a crocodile. He was Huhu, a heavenly musician, who had been under a curse. The chakra's light set him free too, and he bowed to Vishnu.",
+        "And Gajendra? Vishnu told him that he had once been a king who loved him, and took him home to Vaikuntha. Gajendra offered his lotus, at last."
+      ],
+      "dialogue": [
+        {
+          "speaker": "gandharva",
+          "text": "Thank you, Lord! I'm free of my curse at last!"
+        },
+        {
+          "speaker": "gajendra",
+          "text": "Thank you for coming, Lord. Here is my lotus, for you."
+        }
+      ],
+      "on_screen_text": [
+        "🎶 Huhu the gandharva",
+        "🪷 The lotus, offered at last"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "sonepur-ghat",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! In Bihar, where the Gandak river meets the holy Ganga, people believe this is where Gajendra and the crocodile fought. The ghat at Hajipur is called Kaunhara, which means 'who lost?'",
+        "Across the river, in Sonepur, is the Hariharnath temple, and every November the huge Sonepur Mela is held here, one of the biggest animal fairs in India. And the picture of the elephant and the crocodile is everywhere, even on Hajipur railway station!"
+      ],
+      "on_screen_text": [
+        "📍 Sonepur and Hajipur, Bihar",
+        "🌊 Where the Gandak meets the Ganga",
+        "🎪 The Sonepur Mela"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Gajendra was big and strong, but even he couldn't do everything alone. When he was stuck, he wasn't too proud to ask for help, and help came."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when you're stuck, friends, it's okay to ask for help. And when someone calls out to you, be quick to help them, just like Vishnu!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "It's okay to ask for help"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namo Narayanaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "The elephant who called for help"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-king",
+      "title": "Gajendra, king of elephants"
+    },
+    {
+      "scene": "s06-splash",
+      "title": "Splash time"
+    },
+    {
+      "scene": "s07-grab",
+      "title": "The crocodile"
+    },
+    {
+      "scene": "s08-pull",
+      "title": "Pulling and pulling"
+    },
+    {
+      "scene": "s09-lotus",
+      "title": "One lotus"
+    },
+    {
+      "scene": "s10-vishnu",
+      "title": "Vishnu came running"
+    },
+    {
+      "scene": "s10b-chakra",
+      "title": "Free!"
+    },
+    {
+      "scene": "s10c-free",
+      "title": "A surprise"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Sonepur and Hajipur, Bihar"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep26-short-1-help",
+      "parts": [
+        {
+          "scene": "s09-lotus",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s10-vishnu",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "He held up ONE lotus and called for help 🪷",
+      "title": "The elephant who called Vishnu for help 🐘 Gajendra Moksha #shorts #viral",
+      "description": "Stuck in a crocodile's jaws, the elephant king Gajendra held up one lotus and called to Vishnu. And Vishnu came running! 🪷\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #GajendraMoksha #Vishnu #Shorts",
+      "tags": [
+        "gajendra moksha",
+        "gajendra moksha story",
+        "elephant and crocodile story",
+        "vishnu stories for kids",
+        "bhagavatam stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep26-short-2-crocodile",
+      "parts": [
+        {
+          "scene": "s10c-free",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The crocodile was really a MUSICIAN 🎶",
+      "title": "The crocodile wasn't really a crocodile 😮 #shorts #viral",
+      "description": "The crocodile that caught Gajendra was really Huhu, a heavenly musician under a curse. Vishnu set him free too! 🎶\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #GajendraMoksha #Gandharva #Shorts",
+      "tags": [
+        "huhu gandharva",
+        "gajendra moksha crocodile",
+        "vishnu chakra",
+        "bhagavata purana for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep26-short-3-place",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where the elephant fought the crocodile 📍",
+      "title": "Where the elephant and crocodile fought 📍 Sonepur, Bihar #shorts #viral",
+      "description": "Where the Gandak meets the Ganga in Bihar, people say Gajendra fought the crocodile. The ghat's name means 'who lost?' 📍\n\n▶ Full story: Kathaverse Episode 26 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Sonepur #Bihar #Shorts",
+      "tags": [
+        "sonepur",
+        "hariharnath temple",
+        "kaunhara ghat",
+        "sonepur mela",
+        "bihar temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "The Elephant Who Called for HELP! 🐘 | Gajendra Moksha | Kathaverse Episode 26",
+  "thumbnail_text": "WHO SAVED THE ELEPHANT? 🐘",
+  "thumbnail": {
+    "background": "trikuta-lake",
+    "text": "WHO SAVED THE ELEPHANT? 🐘",
+    "characters": [
+      {
+        "id": "gajendra-lotus",
+        "x": 0.3,
+        "height": 0.62,
+        "bottom": 1.0
+      },
+      {
+        "id": "vishnu",
+        "x": 0.76,
+        "height": 0.66,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "The strongest elephant in the world was stuck. Who came to save him? 🐘\n\nIn Episode 26 of Kathaverse, Kavi's magic diya takes him to Mount Trikuta, where Gajendra, the king of the elephants, is splashing in a lotus lake with his family. Then a crocodile grabs his leg and won't let go! When even his family can't help, Gajendra lifts up one lotus and calls to Lord Vishnu, who comes running so fast he leaves Garuda behind. Then a surprise about the crocodile, and a visit to Sonepur and Hajipur in Bihar, where the Gandak meets the Ganga.\n\n💛 Today's lesson: it's okay to ask for help when you're stuck, and be quick to help others when they call.\n\n📍 Kaunhara Ghat, Hajipur (Vaishali district) and the Hariharnath temple, Sonepur (Saran district), Bihar, where the Gandak meets the Ganga. The Sonepur (Harihar Kshetra) Mela starts on Kartik Purnima in November.\n\n⏱️ Chapters\n0:00 The elephant who called for help\n\nThis is a simple, gentle retelling for children of Gajendra Moksha from the Bhagavata Purana (Book 8). Versions differ; the place in Bihar is a local tradition.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #GajendraMoksha #Vishnu #Elephant #Sonepur #Bihar #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "gajendra moksha",
+    "gajendra moksha story",
+    "gajendra moksha for kids",
+    "elephant and crocodile story",
+    "vishnu stories for kids",
+    "sudarshana chakra",
+    "sonepur mela",
+    "hariharnath temple",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Gajendra Moksha, Bhagavata Purana Book 8: Trikuta, the lotus lake, the crocodile, the lotus offering, the Sudarshana chakra; Gajendra was King Indradyumna and the crocodile the gandharva Huhu",
+      "url": "https://en.wikipedia.org/wiki/Gajendra_Moksha"
+    },
+    {
+      "claim": "Kaunhara Ghat, Hajipur: named for the Gaja-Graah fight at the Gandak-Ganga confluence; the scene is shown on Hajipur station and at the Sonepur fair entrance",
+      "url": "https://en.wikipedia.org/wiki/Kaunhara_Ghat"
+    },
+    {
+      "claim": "Vaishali district (Government of Bihar): Kaunhara Ghat and the Gaja-Graah legend",
+      "url": "https://vaishali.nic.in/?p=35559"
+    },
+    {
+      "claim": "Sonpur: Hariharnath temple, Sonepur (Harihar Kshetra) Mela on Kartik Purnima",
+      "url": "https://en.wikipedia.org/wiki/Sonpur,_Bihar"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The crocodile is never killed on screen: the chakra's light opens its jaws and frees Huhu from his curse (the Purana says the chakra beheaded it).",
+    "The thousand-year struggle is from popular tellings; the Purana just says it was very long.",
+    "Vishnu rushing ahead of Garuda is a well-loved detail from the Bhagavata tellings; Garuda isn't drawn.",
+    "Elephants, crocodile, chakra and backgrounds are new flat SVGs; Huhu is a recolour of Narada (gandharvas are heavenly musicians, so he keeps the veena)."
+  ]
+}

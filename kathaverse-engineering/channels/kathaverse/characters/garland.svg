@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <!-- A long temple flower garland: jasmine, marigold and tulsi leaves, tied with a red thread. -->
+  <path d="M90 60 Q60 380 250 560 Q440 380 410 60" stroke="#3f8a3a" stroke-width="10" fill="none"/>
+  <g fill="#fff6e0" stroke="#e8dcc0" stroke-width="2">
+    <circle cx="92" cy="100" r="18"/><circle cx="90" cy="180" r="18"/><circle cx="100" cy="260" r="18"/><circle cx="120" cy="340" r="18"/>
+    <circle cx="408" cy="100" r="18"/><circle cx="410" cy="180" r="18"/><circle cx="400" cy="260" r="18"/><circle cx="380" cy="340" r="18"/>
+  </g>
+  <g fill="#ffa21f"><circle cx="90" cy="140" r="20"/><circle cx="94" cy="220" r="20"/><circle cx="108" cy="300" r="20"/><circle cx="140" cy="410" r="22"/>
+    <circle cx="410" cy="140" r="20"/><circle cx="406" cy="220" r="20"/><circle cx="392" cy="300" r="20"/><circle cx="360" cy="410" r="22"/></g>
+  <g fill="#ff6f8f"><circle cx="160" cy="450" r="20"/><circle cx="340" cy="450" r="20"/><circle cx="200" cy="500" r="20"/><circle cx="300" cy="500" r="20"/></g>
+  <circle cx="250" cy="540" r="26" fill="#ffa21f"/>
+  <path d="M236 566 L230 598 M264 566 L270 598" stroke="#d7263d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M70 60 L110 60 M390 60 L430 60" stroke="#d7263d" stroke-width="10" stroke-linecap="round"/>
+</svg>
