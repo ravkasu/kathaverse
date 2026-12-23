@@ -3,7 +3,7 @@
 cd "$(dirname "$0")/.." || exit 1   # kathaverse-engineering/ inside your clone of the repo
 PY=.venv/bin/python
 up() { $PY -m pipeline.upload --channel kathaverse run --no-browser "$@"; }
-site() { $PY -m pipeline.site.publish kathaverse; }
+site() { $PY -m pipeline.site_guard kathaverse; }
 wait_until() { while [ "$(TZ=Asia/Kolkata date +%Y%m%d%H%M)" -lt "$1" ]; do sleep 60; done; echo "=== $(TZ=Asia/Kolkata date '+%d %b %H:%M IST') ==="; }
 
 wait_until 202611301335; up --only ep07 --limit 4   # Ep 7 + 3 Shorts -> 1 Dec 9:00
