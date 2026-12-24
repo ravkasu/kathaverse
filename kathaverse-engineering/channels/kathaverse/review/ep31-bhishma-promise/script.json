@@ -1,0 +1,937 @@
+{
+  "id": "ep31-bhishma-promise",
+  "series": "Kathaverse",
+  "episode": 31,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-24",
+  "topic": "Bhishma's great promise, the bed of arrows and the spring at Bhishma Kund (Kurukshetra)",
+  "angle": "Prince Devavrata, son of King Shantanu and the river Ganga, finds out why his father is sad: Satyavati's father will only agree to the wedding if her son becomes king. Devavrata gives up the throne and promises never to marry, and is named Bhishma. His father gives him the boon of choosing his last day. Years later he has to stand against his beloved Arjuna. He rests on a bed of arrows with a pillow of three arrows, Arjuna's arrow brings up water, and he teaches Yudhishthira while waiting for Uttarayana. Ends at Bhishma Kund, Narkatari, Kurukshetra.",
+  "moral": "Think carefully before you promise, and once you promise, keep it.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "devavrata": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+10Hz",
+      "rate": "+0%"
+    },
+    "ganga": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+2Hz",
+      "rate": "-6%"
+    },
+    "shantanu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-6%"
+    },
+    "fisher-chief": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-2Hz",
+      "rate": "+2%"
+    },
+    "bhishma": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-14Hz",
+      "rate": "-12%"
+    },
+    "bhishma-resting": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-14Hz",
+      "rate": "-14%"
+    },
+    "arjuna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+6Hz",
+      "rate": "-2%"
+    },
+    "yudhishthira": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+0Hz",
+      "rate": "-4%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "bhishma",
+    "ganga",
+    "devavrata",
+    "shantanu",
+    "fisher-chief",
+    "satyavati",
+    "arjuna",
+    "bhishma-resting",
+    "arrow-spring",
+    "yudhishthira",
+    "krishna-sarathi"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "bhishma",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#e8f0ff"
+        }
+      ],
+      "narration": [
+        "His promise was so big that flowers fell from the sky!",
+        "And one day, he would rest on a bed made of arrows. Who was he?"
+      ],
+      "on_screen_text": [
+        "A bed made of ARROWS? 🏹"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 31: Bhishma's Promise"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! I promised Paati I'd water her tulsi plant every single day. But today my friends are playing cricket, and I almost forgot!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Paati says a promise is a promise. And she says nobody in the whole world kept a promise like Bhishma did. Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "The biggest promise ever 🤝"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-prince",
+      "duration": 20,
+      "background": "ganga-plains",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "ganga",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "devavrata",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, in the kingdom of Hastinapura, there was a young prince called Devavrata. His father was King Shantanu, and his mother was Ganga, the river goddess herself."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ganga",
+          "text": "My son, you have learned the bow, and you have learned the Vedas. Now go, and take care of your father."
+        },
+        {
+          "speaker": "devavrata",
+          "text": "I will, Mother. I'll always take care of him."
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Prince Devavrata",
+        "🌊 Son of the river Ganga"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "birds",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-sad-king",
+      "duration": 20,
+      "background": "hastinapura-court",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "shantanu",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "devavrata",
+          "x": 0.32,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Everyone loved Devavrata, and one day he would be king. But then his father became very quiet and very sad."
+      ],
+      "dialogue": [
+        {
+          "speaker": "devavrata",
+          "text": "Father, what's wrong? You don't smile any more."
+        },
+        {
+          "speaker": "shantanu",
+          "text": "It's nothing, my son. Nothing at all."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Hmm. When grown-ups say it's nothing, it's always something!"
+        }
+      ],
+      "on_screen_text": [
+        "😔 The king is sad",
+        "🤔 \"It's nothing, my son\""
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-fisher-chief",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "fisher-chief",
+          "x": 0.66,
+          "motion": "idle"
+        },
+        {
+          "id": "satyavati",
+          "x": 0.86,
+          "motion": "idle"
+        },
+        {
+          "id": "devavrata",
+          "x": 0.3,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Devavrata found out the secret. His father wanted to marry Satyavati, who lived by the river. But her father, the chief of the fishermen, had one condition."
+      ],
+      "dialogue": [
+        {
+          "speaker": "fisher-chief",
+          "text": "Only my daughter's son can be the next king. Not you, Prince."
+        },
+        {
+          "speaker": "devavrata",
+          "text": "Is that all? Then I give up the throne. Her son will be king."
+        }
+      ],
+      "on_screen_text": [
+        "🛶 The fisher chief's condition",
+        "👑 \"I give up the throne\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "wind",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s08-vow",
+      "duration": 20,
+      "background": "yamuna-bank",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.5
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "devavrata",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "fisher-chief",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "But the chief was still worried. What if, one day, Devavrata's own children wanted the throne?"
+      ],
+      "dialogue": [
+        {
+          "speaker": "devavrata",
+          "text": "Then hear my promise! I will never be king. I will never marry. And I will protect this kingdom all my life."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Never? Not ever? That's the biggest promise I've ever heard!"
+        }
+      ],
+      "on_screen_text": [
+        "🤝 \"I will never be king\"",
+        "🤝 \"I will never marry\""
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "temple bell",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s09-bhishma",
+      "duration": 20,
+      "background": "hastinapura-court",
+      "camera_motion": "pull-out",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "shantanu",
+          "x": 0.64,
+          "motion": "idle"
+        },
+        {
+          "id": "devavrata",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Flowers fell from the sky, and the gods called out one word: Bhishma! It means, the one who made a tremendous promise. And his father gave him a very special gift."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shantanu",
+          "text": "My son, nobody has ever loved a father so much. I give you a boon. Your last day will come only when you choose it."
+        }
+      ],
+      "on_screen_text": [
+        "🌸 \"Bhishma!\"",
+        "🎁 A father's special boon"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10-grandfather",
+      "duration": 20,
+      "background": "hastinapura-court",
+      "camera_motion": "drift",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "bhishma",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "arjuna",
+          "x": 0.7,
+          "motion": "idle"
+        },
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Years and years went by. Bhishma's hair turned white, and everyone called him Grandfather. He taught the little princes, and he loved Arjuna dearly. But he had promised to protect the throne. So when a great war came, he had to stand on one side, and his dear Arjuna stood on the other."
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "Grandfather, how can I fight you? I used to sit on your lap!"
+        },
+        {
+          "speaker": "bhishma",
+          "text": "Do your duty, my child. My blessings are always with you."
+        }
+      ],
+      "on_screen_text": [
+        "👴 Grandfather Bhishma",
+        "💔 On two different sides"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "drum",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-arrows",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "bhishma-resting",
+          "x": 0.4,
+          "motion": "idle",
+          "glow": "#e8f0ff"
+        },
+        {
+          "id": "arjuna",
+          "x": 0.82,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "On the tenth day, Bhishma put down his bow, and Arjuna's arrows brought him down. But he never touched the ground. The arrows held him up, like a bed. Everyone stopped fighting. Both sides came and stood around him with folded hands."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhishma-resting",
+          "text": "My head needs a pillow. Not a soft one. Arjuna, you know what a warrior needs."
+        },
+        {
+          "speaker": "arjuna",
+          "text": "Yes, Grandfather. Three arrows, to hold up your head."
+        }
+      ],
+      "on_screen_text": [
+        "🏹 A bed of arrows",
+        "🙏 Both sides stood together"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-water",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "bhishma-resting",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "arrow-spring",
+          "x": 0.68,
+          "motion": "rise"
+        },
+        {
+          "id": "arjuna",
+          "x": 0.87,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then Bhishma was thirsty. People ran to bring him cool water in golden cups. But he looked only at Arjuna. So Arjuna shot one arrow into the earth, and whoosh! Sweet, clear water sprang up, right to Bhishma's lips."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhishma-resting",
+          "text": "Ahh. This water tastes like my mother, Ganga."
+        },
+        {
+          "speaker": "kavi",
+          "text": "They say it really was her! She came to give her son a drink."
+        }
+      ],
+      "on_screen_text": [
+        "💧 One arrow into the earth",
+        "🌊 Mother Ganga came!"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 8.0
+        },
+        {
+          "name": "sparkle",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s10d-uttarayana",
+      "duration": 20,
+      "background": "kurukshetra-dawn",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "bhishma-resting",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "yudhishthira",
+          "x": 0.72,
+          "motion": "idle"
+        },
+        {
+          "id": "krishna-sarathi",
+          "x": 0.87,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Bhishma could choose his last day, so he waited, for many weeks, until the sun turned north again. That time is called Uttarayana, and it's when we celebrate Makar Sankranti! While he waited, he taught Yudhishthira how to be a good king."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhishma-resting",
+          "text": "Always speak the truth, my child. And take care of your people, like a mother takes care of her little ones."
+        },
+        {
+          "speaker": "yudhishthira",
+          "text": "I promise, Grandfather."
+        },
+        {
+          "speaker": "kavi",
+          "text": "And when the sun turned north, Bhishma smiled at Krishna, and said goodbye."
+        }
+      ],
+      "on_screen_text": [
+        "☀️ Uttarayana: the sun turns north",
+        "📜 Lessons for a good king"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "bhishma-kund",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! In Haryana, in the village of Narkatari, near Thanesar in Kurukshetra, there's a water tank called Bhishma Kund. People believe this is where Arjuna's arrow brought the water up from the earth.",
+        "Next to the tank is a small temple that remembers Grandfather Bhishma. And every year, in the bright days after Uttarayana, people still remember him on a day called Bhishma Ashtami."
+      ],
+      "on_screen_text": [
+        "📍 Bhishma Kund, Narkatari, Kurukshetra",
+        "💧 Where the water sprang up",
+        "🗓️ Bhishma Ashtami"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Bhishma made a very big promise for his father, and he kept it all his life, even when it was hard."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, think carefully before you promise. And once you promise, keep it! Now I have to run. Paati's tulsi is waiting for me!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Think before you promise, then keep it"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Krishna! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "A bed made of arrows?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's promise"
+    },
+    {
+      "scene": "s05-prince",
+      "title": "Prince Devavrata, son of Ganga"
+    },
+    {
+      "scene": "s06-sad-king",
+      "title": "The sad king"
+    },
+    {
+      "scene": "s07-fisher-chief",
+      "title": "The fisher chief's condition"
+    },
+    {
+      "scene": "s08-vow",
+      "title": "The biggest promise"
+    },
+    {
+      "scene": "s09-bhishma",
+      "title": "The name Bhishma"
+    },
+    {
+      "scene": "s10-grandfather",
+      "title": "Grandfather Bhishma"
+    },
+    {
+      "scene": "s10b-arrows",
+      "title": "The bed of arrows"
+    },
+    {
+      "scene": "s10c-water",
+      "title": "Arjuna brings water"
+    },
+    {
+      "scene": "s10d-uttarayana",
+      "title": "Waiting for Uttarayana"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Bhishma Kund, Kurukshetra"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep31-short-1-promise",
+      "parts": [
+        {
+          "scene": "s08-vow",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s09-bhishma",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "Why did this prince say NO to being king? 👑",
+      "title": "He gave up a whole kingdom with one promise 👑 The story of Bhishma",
+      "description": "Prince Devavrata was going to be king. Then he made one promise for his father, and got a new name: Bhishma. 👑\n\n▶ Full story: Kathaverse Episode 31 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Bhishma #Mahabharata #Shorts",
+      "tags": [
+        "bhishma story",
+        "bhishma pratigya",
+        "bhishma vow",
+        "devavrata",
+        "mahabharata stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep31-short-2-water",
+      "parts": [
+        {
+          "scene": "s10b-arrows",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s10c-water",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Can ONE arrow bring water? 💧",
+      "title": "He was resting on arrows and asked for water... look what Arjuna did 💧 Bhishma",
+      "description": "People ran with golden cups, but Bhishma looked only at Arjuna. One arrow into the earth, and water sprang up! 💧\n\n▶ Full story: Kathaverse Episode 31 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Bhishma #Arjuna #Mahabharata #Shorts",
+      "tags": [
+        "bhishma bed of arrows",
+        "arjuna arrow water",
+        "bhishma kund",
+        "mahabharata",
+        "kurukshetra",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "A Bed Made of ARROWS! 🏹 | Bhishma's Promise | Kathaverse Episode 31",
+  "thumbnail_text": "A BED OF ARROWS? 🏹",
+  "thumbnail": {
+    "background": "kurukshetra-dawn",
+    "text": "A BED OF ARROWS? 🏹",
+    "characters": [
+      {
+        "id": "bhishma",
+        "x": 0.3,
+        "height": 0.76,
+        "bottom": 1.02
+      },
+      {
+        "id": "arjuna",
+        "x": 0.74,
+        "height": 0.72,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "What is the biggest promise anyone ever made? 🤝\n\nIn Episode 31 of Kathaverse, Kavi's magic diya takes him to Hastinapura, where Prince Devavrata gives up his throne to make his father happy, and makes a promise so big that he gets a new name: Bhishma. Many years later, Grandfather Bhishma rests on a bed of arrows, Arjuna brings water out of the earth with a single arrow, and Bhishma waits for Uttarayana, the time of Makar Sankranti. Then we visit Bhishma Kund in Kurukshetra.\n\n💛 Today's lesson: think carefully before you promise, and once you promise, keep it.\n\n📍 Bhishma Kund, Narkatari village, near Thanesar, Kurukshetra district, Haryana. A water tank with a small temple beside it.\n\n⏱️ Chapters\n0:00 A bed made of arrows?\n\nThis is a simple, gentle retelling for children of the story of Bhishma from the Mahabharata (Adi, Bhishma and Anushasana Parvas). The war is told very gently. Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Bhishma #Mahabharata #Arjuna #Kurukshetra #Uttarayana #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "bhishma story",
+    "bhishma pratigya",
+    "bhishma bed of arrows",
+    "bhishma pitamah",
+    "bhishma kund",
+    "mahabharata stories",
+    "uttarayana story",
+    "makar sankranti story",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Devavrata, son of Shantanu and Ganga; Satyavati's father wanted her son as heir; vow of lifelong celibacy; boon to choose his time of death; tenth day, bed of arrows, pillow of three arrows, Arjuna's arrow and the jet of water (Ganga); waited for Uttarayana; taught Yudhishthira",
+      "url": "https://en.wikipedia.org/wiki/Bhishma"
+    },
+    {
+      "claim": "Bhishma Kund, Narkatari, Thanesar: tank believed to be where Arjuna's arrow brought up water for Bhishma",
+      "url": "https://haryanatourism.gov.in/?p=743"
+    },
+    {
+      "claim": "Bhishma Narkatari temple: small temple and holy tank near Thanesar",
+      "url": "https://www.hindu-blog.com/2011/12/bhishma-narkatari-temple-at-kurukshetra.html"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The war is one narration line; no wounds are shown. Bhishma's passing is told as 'said goodbye'. Shikhandi's part is left out for young children ('Bhishma put down his bow').",
+    "The place claim is told as 'people believe'. Published distances from Thanesar differ, so the video only says 'near Thanesar'.",
+    "Bhishma, young Devavrata, Shantanu, Yudhishthira, Satyavati and the fisher chief are recolours; the bed of arrows, spring, Hastinapura court and Bhishma Kund are new flat SVGs."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep31-short-3-sankranti",
+      "idea": "Why did Bhishma wait for Makar Sankranti? ☀️",
+      "parts": [
+        {
+          "scene": "s10d-uttarayana",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

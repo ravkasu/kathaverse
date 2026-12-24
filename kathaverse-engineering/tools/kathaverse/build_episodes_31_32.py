@@ -209,7 +209,7 @@ EPS.append(episode(32, "hanuman-bhima-tail", "2026-12-24",
          "description": "He pushed, he pulled, he huffed, he puffed. The tail didn't move! Who was this old monkey? 🐒\n\n▶ Full story: Kathaverse Episode 32 on our channel.\n🎵 " + mc + "\n\n#Kathaverse #Hanuman #Bhima #Mahabharata #Shorts",
          "tags": ["bhima and hanuman", "hanuman tail story", "bhima hanuman story", "mahabharata stories", "hanuman stories", "kathaverse", "shorts"]},
         {"id": "ep32-short-2-brother",
-         "parts": [{"scene": "s08-proud", "lines": [1, 2]}, {"scene": "s10b-hanuman", "lines": [1, 2]}],
+         "parts": [{"scene": "s08-proud", "lines": [1, 2]}, {"scene": "s10-sorry", "lines": [2, 2]}, {"scene": "s10b-hanuman", "lines": [1, 1]}],
          "hook": "Did Bhima just shout at HANUMAN? 😱",
          "title": "He boasted about Hanuman... to Hanuman! 😱 Bhima and the old monkey",
          "description": "\"My brother is the great Hanuman!\" said Bhima, to a sleepy old monkey. Guess who the monkey was? 😱\n\n▶ Full story: Kathaverse Episode 32 on our channel.\n🎵 " + mc + "\n\n#Kathaverse #Hanuman #Bhima #Shorts",
@@ -243,7 +243,7 @@ if __name__ == "__main__":
     m["characters"]["hanuman-giant"] = {"svg": "characters/hanuman.svg", "height": 0.74, "kind": "standing"}
     # wide lying figures: where the face is, as a fraction of the frame height from the figure's middle (used by Shorts)
     m["characters"]["bhishma-resting"]["focus_dx"] = -0.17
-    m["characters"]["old-monkey"]["focus_dx"] = -0.15
+    m["characters"]["old-monkey"]["focus_dx"] = -0.27
     for b, g in {"hastinapura-court": 0.9, "bhishma-kund": 0.93, "plantain-grove": 0.9, "hanuman-chatti": 0.93}.items():
         m["backgrounds"][b] = {"svg": f"backgrounds/{b}.svg", "ground": g}
     Path("manifest.json").write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n")

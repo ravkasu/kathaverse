@@ -813,10 +813,17 @@
           ]
         },
         {
+          "scene": "s10-sorry",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
           "scene": "s10b-hanuman",
           "lines": [
             1,
-            2
+            1
           ]
         }
       ],
