@@ -103,3 +103,14 @@ def test_short_title_stays_within_100_chars():
     from pipeline.animate.review import styled
     t, _, _ = styled("short", "x" * 120, "d" * 60, ["a"], [])
     assert len(t) <= 100 and t.endswith("#shorts #viral")
+
+
+def test_swayed_rays_match_rotating_the_whole_beam_image():
+    from PIL import Image, ImageChops
+    light = next(k for k, v in fx.LIGHTS.items() if v[3])
+    f = fx.FX({"light": light}, 320, 180)
+    for ang in (-4, -1.3, 0, 2.7, 4):
+        rot = f._rays.rotate(ang, resample=Image.BILINEAR)
+        ox, oy = rot.width // 2 - int(320 * 0.82), rot.height // 2 + int(180 * 0.08)
+        want = rot.crop((ox, oy, ox + 320, oy + 180)).getchannel("A")
+        assert ImageChops.difference(want, f._swayed_rays(ang)).getextrema()[1] <= 1

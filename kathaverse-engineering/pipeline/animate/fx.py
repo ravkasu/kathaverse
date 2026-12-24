@@ -46,6 +46,7 @@ class FX:
         if self.particles and self.particles not in PARTICLES:
             raise ValueError(f"unknown particles {self.particles!r}")
         self._grade = self._vignette = self._rays = None
+        self._ray_mask = None
         if self.light:
             tint, ts, vs, rays = LIGHTS[self.light]
             self._grade = Image.new("RGBA", (W, H), (*tint, int(255 * ts)))
@@ -128,6 +129,23 @@ class FX:
         g.putalpha(g.getchannel("A").point(lambda v: int(v * k)))
         return g, pad
 
+    def _swayed_rays(self, ang: float) -> Image.Image:
+        """The visible window of the beams turned by ang degrees. Same picture as rotating the whole
+        (much larger) beam image and cropping it, but only the pixels on screen are computed."""
+        if self._ray_mask is None:
+            self._ray_mask = self._rays.getchannel("A")
+        side = self._ray_mask.width
+        c, r = side / 2, -math.radians(ang)
+        cos, sin = math.cos(r), math.sin(r)
+        ox, oy = side // 2 - int(self.W * 0.82), side // 2 + int(self.H * 0.08)
+        dx, dy = ox - c, oy - c
+        out = self._ray_mask.transform((self.W, self.H), Image.AFFINE,
+                                       (cos, sin, cos * dx + sin * dy + c, -sin, cos, -sin * dx + cos * dy + c),
+                                       resample=Image.BILINEAR)
+        if ox < 0:                          # left of the beam image there is no light
+            out.paste(0, (0, 0, -ox, self.H))
+        return out
+
     def after_characters(self, frame: Image.Image, t: float) -> Image.Image:
         """Particles, rays, grade and vignette over the drawn scene (before captions)."""
         W, H = self.W, self.H
@@ -148,11 +166,10 @@ class FX:
                     frame.alpha_composite(dot, (px, py))
         if self._rays is not None:
             ang = 4 * math.sin(2 * math.pi * t / 9.0)
-            rot = self._rays.rotate(ang, resample=Image.BILINEAR)
-            ox, oy = rot.width // 2 - int(W * 0.82), rot.height // 2 + int(H * 0.08)
-            crop = rot.crop((ox, oy, ox + W, oy + H))
+            mask = self._swayed_rays(ang)
             k = 0.8 + 0.2 * math.sin(2 * math.pi * t / 5.0)
-            crop.putalpha(crop.getchannel("A").point(lambda v: int(v * k)))
+            crop = Image.new("RGBA", (W, H), (*self._rays.getpixel((0, 0))[:3], 0))
+            crop.putalpha(mask.point(lambda v: int(v * k)))
             frame = Image.alpha_composite(frame, crop)
         if self._grade is not None:
             frame = Image.alpha_composite(frame, self._grade)
