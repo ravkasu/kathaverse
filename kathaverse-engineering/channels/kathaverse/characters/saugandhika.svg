@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- The Saugandhika flower: a glowing golden lotus with a wonderful smell. -->
+  <defs><radialGradient id="sg-glow"><stop offset="0%" stop-color="#fff3b0" stop-opacity="0.9"/><stop offset="100%" stop-color="#ffd447" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sg-p" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff0a0"/><stop offset="100%" stop-color="#f0a020"/></linearGradient></defs>
+  <circle cx="200" cy="200" r="195" fill="url(#sg-glow)"/>
+  <path d="M200 290 Q204 350 190 390" stroke="#4f8a3a" stroke-width="14" fill="none"/>
+  <g fill="url(#sg-p)" stroke="#d08a10" stroke-width="4">
+    <path d="M200 290 Q60 280 40 190 Q130 180 200 290 Z"/><path d="M200 290 Q340 280 360 190 Q270 180 200 290 Z"/>
+    <path d="M200 290 Q90 220 100 110 Q190 160 200 290 Z"/><path d="M200 290 Q310 220 300 110 Q210 160 200 290 Z"/>
+    <path d="M200 290 Q130 180 200 70 Q270 180 200 290 Z"/></g>
+  <circle cx="200" cy="262" r="20" fill="#ffe27a" stroke="#d08a10" stroke-width="4"/>
+</svg>

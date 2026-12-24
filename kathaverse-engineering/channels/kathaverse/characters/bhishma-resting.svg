@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <!-- Bhishma resting on the bed of arrows, calm and awake, with three arrows as his pillow. Gentle, no wounds. Drawn with respect. -->
+  <ellipse cx="490" cy="590" rx="450" ry="24" fill="#000" opacity="0.18"/>
+  <g stroke="#8a5a2a" stroke-width="7"><path d="M190 588 L190 392"/><path d="M224 588 L224 392"/><path d="M258 588 L258 392"/><path d="M292 588 L292 392"/><path d="M326 588 L326 392"/><path d="M360 588 L360 392"/><path d="M394 588 L394 392"/><path d="M428 588 L428 392"/><path d="M462 588 L462 392"/><path d="M496 588 L496 392"/><path d="M530 588 L530 392"/><path d="M564 588 L564 392"/><path d="M598 588 L598 392"/><path d="M632 588 L632 392"/><path d="M666 588 L666 392"/><path d="M700 588 L700 392"/><path d="M734 588 L734 392"/><path d="M768 588 L768 392"/><path d="M802 588 L802 392"/><path d="M836 588 L836 392"/><path d="M870 588 L870 392"/><path d="M60 588 L92 352"/><path d="M100 588 L112 352"/><path d="M140 588 L132 352"/></g>
+  <g fill="#c8ccd2" stroke="#8a9098" stroke-width="2"><path d="M182 398 L190 372 L198 398 Z"/><path d="M216 398 L224 372 L232 398 Z"/><path d="M250 398 L258 372 L266 398 Z"/><path d="M284 398 L292 372 L300 398 Z"/><path d="M318 398 L326 372 L334 398 Z"/><path d="M352 398 L360 372 L368 398 Z"/><path d="M386 398 L394 372 L402 398 Z"/><path d="M420 398 L428 372 L436 398 Z"/><path d="M454 398 L462 372 L470 398 Z"/><path d="M488 398 L496 372 L504 398 Z"/><path d="M522 398 L530 372 L538 398 Z"/><path d="M556 398 L564 372 L572 398 Z"/><path d="M590 398 L598 372 L606 398 Z"/><path d="M624 398 L632 372 L640 398 Z"/><path d="M658 398 L666 372 L674 398 Z"/><path d="M692 398 L700 372 L708 398 Z"/><path d="M726 398 L734 372 L742 398 Z"/><path d="M760 398 L768 372 L776 398 Z"/><path d="M794 398 L802 372 L810 398 Z"/><path d="M828 398 L836 372 L844 398 Z"/><path d="M862 398 L870 372 L878 398 Z"/></g>
+  <g fill="#d7263d"><path d="M190 548 L180 572 L180 588 L190 570 L200 588 L200 572 Z"/><path d="M224 548 L214 572 L214 588 L224 570 L234 588 L234 572 Z"/><path d="M258 548 L248 572 L248 588 L258 570 L268 588 L268 572 Z"/><path d="M292 548 L282 572 L282 588 L292 570 L302 588 L302 572 Z"/><path d="M326 548 L316 572 L316 588 L326 570 L336 588 L336 572 Z"/><path d="M360 548 L350 572 L350 588 L360 570 L370 588 L370 572 Z"/><path d="M394 548 L384 572 L384 588 L394 570 L404 588 L404 572 Z"/><path d="M428 548 L418 572 L418 588 L428 570 L438 588 L438 572 Z"/><path d="M462 548 L452 572 L452 588 L462 570 L472 588 L472 572 Z"/><path d="M496 548 L486 572 L486 588 L496 570 L506 588 L506 572 Z"/><path d="M530 548 L520 572 L520 588 L530 570 L540 588 L540 572 Z"/><path d="M564 548 L554 572 L554 588 L564 570 L574 588 L574 572 Z"/><path d="M598 548 L588 572 L588 588 L598 570 L608 588 L608 572 Z"/><path d="M632 548 L622 572 L622 588 L632 570 L642 588 L642 572 Z"/><path d="M666 548 L656 572 L656 588 L666 570 L676 588 L676 572 Z"/><path d="M700 548 L690 572 L690 588 L700 570 L710 588 L710 572 Z"/><path d="M734 548 L724 572 L724 588 L734 570 L744 588 L744 572 Z"/><path d="M768 548 L758 572 L758 588 L768 570 L778 588 L778 572 Z"/><path d="M802 548 L792 572 L792 588 L802 570 L812 588 L812 572 Z"/><path d="M836 548 L826 572 L826 588 L836 570 L846 588 L846 572 Z"/><path d="M870 548 L860 572 L860 588 L870 570 L880 588 L880 572 Z"/></g>
+  <g transform="translate(20 562) rotate(-90)">
+  <defs>
+    <linearGradient id="kg-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="100%" stop-color="#d79a1e"/>
+    </linearGradient>
+  </defs>
+  <!-- legs/feet -->
+  <path d="M255 790 L250 845 L285 845 L290 790 Z" fill="#b57a4c"/>
+  <path d="M345 790 L350 845 L315 845 L310 790 Z" fill="#b57a4c"/>
+  <ellipse cx="262" cy="850" rx="30" ry="12" fill="#b57a4c"/>
+  <ellipse cx="338" cy="850" rx="30" ry="12" fill="#b57a4c"/>
+  <!-- kasavu mundu (white with gold border) -->
+  <path d="M210 470 Q300 455 390 470 L410 800 Q300 815 190 800 Z" fill="#f7f8fb"/>
+  <path d="M192 780 Q300 796 408 780 L410 800 Q300 815 190 800 Z" fill="url(#kg-gold)"/>
+  <path d="M296 470 L300 800" stroke="url(#kg-gold)" stroke-width="10"/>
+  <!-- torso with gold-bordered shawl -->
+  <path d="M225 270 Q300 250 375 270 L388 480 Q300 494 212 480 Z" fill="#b57a4c"/>
+  <path d="M225 272 L262 266 L390 470 L360 484 Z" fill="#f7f8fb"/>
+  <path d="M258 266 L270 266 L392 462 L382 470 Z" fill="url(#kg-gold)"/>
+  <path d="M208 466 Q300 486 392 466 L392 488 Q300 506 208 488 Z" fill="url(#kg-gold)"/>
+  <!-- necklaces -->
+  <path d="M250 285 Q300 345 350 285" stroke="url(#kg-gold)" stroke-width="10" fill="none"/>
+  <path d="M258 288 Q300 370 342 288" stroke="url(#kg-gold)" stroke-width="5" fill="none"/>
+  <circle cx="300" cy="352" r="11" fill="#d7263d" stroke="#ffd447" stroke-width="3"/>
+  <!-- arms -->
+  <path d="M228 285 Q180 360 200 450" stroke="#b57a4c" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="182" y="420" width="34" height="10" rx="4" fill="url(#kg-gold)"/>
+  <circle cx="202" cy="462" r="22" fill="#a86f45"/>
+  <path d="M372 285 Q430 340 420 420" stroke="#b57a4c" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <rect x="402" y="392" width="34" height="10" rx="4" fill="url(#kg-gold)"/>
+  <circle cx="420" cy="432" r="22" fill="#a86f45"/>
+  <rect x="284" y="220" width="32" height="48" rx="12" fill="#a86f45"/>
+  <!-- head -->
+  <ellipse cx="226" cy="170" rx="14" ry="20" fill="#b57a4c"/>
+  <ellipse cx="374" cy="170" rx="14" ry="20" fill="#b57a4c"/>
+  <circle cx="224" cy="194" r="8" fill="url(#kg-gold)"/>
+  <circle cx="376" cy="194" r="8" fill="url(#kg-gold)"/>
+  <ellipse cx="300" cy="165" rx="76" ry="82" fill="#b57a4c"/>
+  <path d="M226 155 Q230 100 300 96 Q370 100 374 155 Q360 120 300 118 Q240 120 226 155 Z" fill="#f4f4f2"/>
+  <!-- crown (kireedam) -->
+  <path d="M232 112 Q300 92 368 112 L356 60 Q300 44 244 60 Z" fill="url(#kg-gold)"/>
+  <path d="M300 0 L320 50 Q300 62 280 50 Z" fill="url(#kg-gold)"/>
+  <circle cx="300" cy="84" r="10" fill="#d7263d" stroke="#fff3c0" stroke-width="3"/>
+  <circle cx="262" cy="90" r="6" fill="#2e8b57"/><circle cx="338" cy="90" r="6" fill="#2e8b57"/>
+  <!-- sandal tilak -->
+  <path d="M294 122 L306 122 L305 142 L295 142 Z" fill="#f4d7a1"/>
+  <path d="M254 146 Q270 138 286 144" stroke="#f4f4f2" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M314 144 Q330 138 346 146" stroke="#f4f4f2" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="270" cy="164" rx="12" ry="14" fill="#fff"/><ellipse cx="330" cy="164" rx="12" ry="14" fill="#fff"/>
+    <circle cx="272" cy="166" r="8" fill="#2a1a10"/><circle cx="332" cy="166" r="8" fill="#2a1a10"/>
+    <circle cx="275" cy="162" r="3" fill="#fff"/><circle cx="335" cy="162" r="3" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M258 166 Q270 174 282 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M318 166 Q330 174 342 166" stroke="#1d1410" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <path d="M300 176 Q294 192 302 195" stroke="#8a522b" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- long white beard -->
+  <path d="M228 186 Q232 262 262 306 Q286 344 300 352 Q314 344 338 306 Q368 262 372 186 Q356 204 330 208 Q300 200 270 208 Q244 204 228 186 Z" fill="#f4f4f2"/>
+  <g stroke="#d4d4d0" stroke-width="4" fill="none" stroke-linecap="round"><path d="M270 244 Q280 290 296 326"/><path d="M330 244 Q320 290 304 326"/><path d="M300 240 L300 330"/></g>
+  <!-- royal moustache -->
+  <path d="M268 206 Q300 192 332 206 Q346 200 352 190 Q346 214 320 212 Q300 206 280 212 Q254 214 248 190 Q254 200 268 206 Z" fill="#e4e4e0"/>
+  <g id="mouth-open"><path d="M286 214 Q300 234 314 214 Q300 220 286 214 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M288 216 Q300 224 312 216" stroke="#6b1f1f" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+</g>
+</svg>

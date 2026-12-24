@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <!-- Hanuman as a sleepy old monkey lying across the path: grey-brown fur, white brows, a long, long tail. Drawn with respect. -->
+  <defs>
+    <linearGradient id="hn-fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c4a484"/><stop offset="100%" stop-color="#9c7c5e"/></linearGradient>
+    <linearGradient id="hn-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe27a"/><stop offset="100%" stop-color="#d79a1e"/></linearGradient>
+  </defs>
+  <ellipse cx="600" cy="430" rx="580" ry="24" fill="#000" opacity="0.16"/>
+  <path d="M640 380 Q800 330 900 388 Q1010 440 1100 390 Q1168 346 1130 300 Q1096 272 1078 312" stroke="url(#hn-fur)" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M640 380 Q800 330 900 388 Q1010 440 1100 390" stroke="#8a6a4c" stroke-width="4" stroke-dasharray="4 22" fill="none"/>
+  <path d="M250 300 Q400 200 580 262 Q700 310 690 420 L240 424 Q210 350 250 300 Z" fill="url(#hn-fur)"/>
+  <path d="M470 424 Q460 300 580 296 Q690 310 690 424 Z" fill="#d7263d"/>
+  <path d="M470 418 Q462 304 560 296" stroke="url(#hn-gold)" stroke-width="9" fill="none"/>
+  <path d="M600 414 Q680 380 730 414" stroke="url(#hn-fur)" stroke-width="42" stroke-linecap="round" fill="none"/>
+  <ellipse cx="748" cy="416" rx="36" ry="18" fill="#e6caa8"/>
+  <path d="M330 330 Q300 400 190 412" stroke="url(#hn-fur)" stroke-width="44" stroke-linecap="round" fill="none"/>
+  <circle cx="178" cy="412" r="24" fill="#e6caa8"/>
+  <g transform="translate(-40 70)">
+  <!-- head -->
+  <ellipse cx="206" cy="230" rx="30" ry="36" fill="url(#hn-fur)"/><ellipse cx="394" cy="230" rx="30" ry="36" fill="url(#hn-fur)"/>
+  <ellipse cx="208" cy="232" rx="15" ry="21" fill="#e6caa8"/><ellipse cx="392" cy="232" rx="15" ry="21" fill="#e6caa8"/>
+  <circle cx="300" cy="226" r="104" fill="url(#hn-fur)"/>
+  <path d="M226 222 Q230 170 300 168 Q370 170 374 222 Q380 300 300 318 Q220 300 226 222 Z" fill="#e6caa8"/>
+  <ellipse cx="300" cy="274" rx="62" ry="44" fill="#f2dfc6"/>
+  <path d="M294 170 L306 170 L304 200 L296 200 Z" fill="#ff8c1a"/>
+  <path d="M250 198 Q266 190 282 196" stroke="#ffffff" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M318 196 Q334 190 350 198" stroke="#ffffff" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <g id="eyes-open">
+    <ellipse cx="266" cy="222" rx="14" ry="17" fill="#fff"/><ellipse cx="334" cy="222" rx="14" ry="17" fill="#fff"/>
+    <circle cx="268" cy="225" r="9" fill="#3a2416"/><circle cx="336" cy="225" r="9" fill="#3a2416"/>
+    <circle cx="271" cy="221" r="3.5" fill="#fff"/><circle cx="339" cy="221" r="3.5" fill="#fff"/>
+  </g>
+  <g id="eyes-closed">
+    <path d="M252 226 Q266 234 280 226" stroke="#3a2416" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M320 226 Q334 234 348 226" stroke="#3a2416" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="300" cy="256" rx="11" ry="7" fill="#8a4a1a"/>
+  <g id="mouth-open"><path d="M270 280 Q300 312 330 280 Q300 290 270 280 Z" fill="#6b1f1f"/></g>
+  <g id="mouth-closed"><path d="M272 282 Q300 300 328 282" stroke="#6b1f1f" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+  </g>
+</svg>

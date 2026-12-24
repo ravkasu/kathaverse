@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- The royal court of Hastinapura (illustrated): sandstone arches, hanging lamps, a gold throne at the back. -->
+  <defs><linearGradient id="hc-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8b27a"/><stop offset="100%" stop-color="#f6d9ae"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#hc-wall)"/>
+  <g fill="#9cd0ee"><path d="M180 760 L180 420 Q330 250 480 420 L480 760 Z"/><path d="M1440 760 L1440 420 Q1590 250 1740 420 L1740 760 Z"/></g>
+  <g fill="#7fae6a"><path d="M180 690 Q330 640 480 690 L480 760 L180 760 Z"/><path d="M1440 690 Q1590 640 1740 690 L1740 760 L1440 760 Z"/></g>
+  <g fill="none" stroke="#b8743a" stroke-width="16"><path d="M180 760 L180 420 Q330 250 480 420 L480 760"/><path d="M1440 760 L1440 420 Q1590 250 1740 420 L1740 760"/></g>
+  <path d="M700 760 L700 380 Q960 150 1220 380 L1220 760 Z" fill="#a8324a"/>
+  <path d="M700 760 L700 380 Q960 150 1220 380 L1220 760" fill="none" stroke="#e0b040" stroke-width="16"/>
+  <g transform="translate(960 760)"><rect x="-110" y="-110" width="220" height="110" fill="#e0b040"/><path d="M-120 -110 L-120 -300 Q0 -400 120 -300 L120 -110 Z" fill="#ffd447" stroke="#c8960a" stroke-width="8"/>
+    <path d="M-76 -110 L-76 -270 Q0 -330 76 -270 L76 -110 Z" fill="#c9486a"/></g>
+  <g fill="#c98a50"><rect x="560" y="0" width="70" height="760"/><rect x="1290" y="0" width="70" height="760"/><rect x="0" y="0" width="70" height="760"/><rect x="1850" y="0" width="70" height="760"/></g>
+  <g fill="#e0b040"><rect x="545" y="60" width="100" height="26"/><rect x="1275" y="60" width="100" height="26"/><rect x="545" y="720" width="100" height="40"/><rect x="1275" y="720" width="100" height="40"/></g>
+  <rect width="1920" height="60" fill="#a8623a"/>
+  <g stroke="#8a5a2a" stroke-width="5"><path d="M330 60 L330 170"/><path d="M1590 60 L1590 170"/></g>
+  <g fill="#ffd447"><path d="M290 170 L370 170 L350 200 L310 200 Z"/><path d="M1550 170 L1630 170 L1610 200 L1570 200 Z"/></g>
+  <g fill="#ff9a3a"><path d="M330 130 Q346 154 330 170 Q314 154 330 130 Z"/><path d="M1590 130 Q1606 154 1590 170 Q1574 154 1590 130 Z"/></g>
+  <rect y="760" width="1920" height="320" fill="#d89a62"/>
+  <path d="M620 1080 L800 760 L1120 760 L1300 1080 Z" fill="#a8324a"/><path d="M660 1080 L820 760 M1260 1080 L1100 760" stroke="#e0b040" stroke-width="10"/>
+</svg>

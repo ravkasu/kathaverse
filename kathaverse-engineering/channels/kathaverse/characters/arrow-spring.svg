@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <!-- A clear spring of water rising from the ground where an arrow opened the earth. -->
+  <defs><linearGradient id="as-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dff5ff"/><stop offset="100%" stop-color="#4fb0e4"/></linearGradient></defs>
+  <ellipse cx="200" cy="566" rx="180" ry="28" fill="#4fb0e4"/><ellipse cx="200" cy="562" rx="130" ry="17" fill="#a6defa"/>
+  <path d="M176 566 Q170 300 188 120 Q200 70 212 120 Q230 300 224 566 Z" fill="url(#as-w)"/>
+  <g stroke="#8fd4f6" stroke-width="16" fill="none" stroke-linecap="round">
+    <path d="M196 130 Q150 50 90 130 Q70 170 64 230"/><path d="M204 130 Q250 50 310 130 Q330 170 336 230"/>
+    <path d="M194 180 Q160 130 124 190 Q112 220 108 270"/><path d="M206 180 Q240 130 276 190 Q288 220 292 270"/></g>
+  <g fill="#c8ecff"><circle cx="60" cy="270" r="10"/><circle cx="340" cy="270" r="10"/><circle cx="106" cy="310" r="9"/><circle cx="294" cy="310" r="9"/><circle cx="200" cy="50" r="10"/><circle cx="160" cy="66" r="7"/><circle cx="242" cy="66" r="7"/></g>
+</svg>

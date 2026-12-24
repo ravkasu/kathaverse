@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Bhishma Kund, Narkatari, Kurukshetra, Haryana (illustrated): a stepped water tank beside a small white temple, green fields around. -->
+  <defs><linearGradient id="bk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#86c6ec"/><stop offset="100%" stop-color="#fdf0d2"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#bk-sky)"/>
+  <g fill="#fff" opacity="0.8"><ellipse cx="380" cy="190" rx="130" ry="34"/><ellipse cx="1500" cy="150" rx="150" ry="36"/></g>
+  <path d="M0 600 Q480 560 960 596 Q1440 560 1920 600 L1920 800 L0 800 Z" fill="#8fbf5a"/>
+  <g fill="#4f8a3a"><circle cx="120" cy="540" r="100"/><circle cx="260" cy="570" r="74"/><circle cx="1800" cy="540" r="110"/><circle cx="1650" cy="574" r="70"/></g>
+  <g transform="translate(1180 330)">
+    <rect x="-200" y="130" width="400" height="190" fill="#fbf7ee" stroke="#c8a878" stroke-width="6"/>
+    <g fill="#e88a3a"><path d="M-160 320 L-160 220 Q-120 170 -80 220 L-80 320 Z"/><path d="M80 320 L80 220 Q120 170 160 220 L160 320 Z"/></g>
+    <path d="M-46 320 L-46 210 Q0 150 46 210 L46 320 Z" fill="#7a4a28"/>
+    <rect x="-220" y="108" width="440" height="26" fill="#f0dcb8" stroke="#c8a878" stroke-width="5"/>
+    <path d="M-96 108 Q-90 -40 0 -140 Q90 -40 96 108 Z" fill="#fbf7ee" stroke="#c8a878" stroke-width="6"/>
+    <g stroke="#c8a878" stroke-width="4" fill="none"><path d="M-40 104 Q-36 -30 0 -130"/><path d="M40 104 Q36 -30 0 -130"/></g>
+    <circle cx="0" cy="-146" r="12" fill="#e0b040"/><path d="M0 -156 L0 -230" stroke="#8a5a2a" stroke-width="5"/><path d="M0 -230 L58 -212 L0 -194 Z" fill="#f08a24"/>
+  </g>
+  <rect y="650" width="1920" height="430" fill="#dcc49a"/>
+  <path d="M420 700 L1640 700 L1760 900 L300 900 Z" fill="#c86a4a"/>
+  <path d="M460 724 L1600 724 L1700 884 L360 884 Z" fill="#dc8a66"/>
+  <path d="M500 748 L1560 748 L1640 868 L420 868 Z" fill="#c86a4a"/>
+  <path d="M540 772 L1520 772 L1580 852 L480 852 Z" fill="#3f9ac4"/>
+  <g stroke="#a6defa" stroke-width="5" stroke-linecap="round"><path d="M640 800 L740 800"/><path d="M900 826 L1020 826"/><path d="M1240 798 L1340 798"/></g>
+  <path d="M0 940 Q960 920 1920 940 L1920 1080 L0 1080 Z" fill="#cbb080"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Hanuman Chatti, on the road to Badrinath, Uttarakhand (illustrated): a small saffron temple by the mountain road, steep hills and snow peaks. -->
+  <defs><linearGradient id="hch-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6fb8ea"/><stop offset="100%" stop-color="#e8f6ff"/></linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#hch-sky)"/>
+  <path d="M560 560 L960 130 L1340 560 Z" fill="#b8c6de"/><path d="M960 130 L852 246 L912 236 L958 276 L1010 232 L1062 246 Z" fill="#fff"/>
+  <path d="M0 260 Q300 320 520 560 L760 760 L0 760 Z" fill="#6a9460"/><path d="M1920 220 Q1640 300 1420 540 L1180 760 L1920 760 Z" fill="#5a8452"/>
+  <g fill="#3f6a44"><path d="M120 560 L160 440 L200 560 Z"/><path d="M230 620 L270 500 L310 620 Z"/><path d="M360 670 L396 560 L432 670 Z"/><path d="M1760 540 L1800 420 L1840 540 Z"/><path d="M1650 610 L1690 490 L1730 610 Z"/><path d="M1530 670 L1566 560 L1602 670 Z"/></g>
+  <path d="M0 740 Q960 690 1920 740 L1920 1080 L0 1080 Z" fill="#8ab068"/>
+  <g transform="translate(1060 460)">
+    <rect x="-190" y="110" width="380" height="200" fill="#f08a3a" stroke="#b8541a" stroke-width="6"/>
+    <path d="M-50 310 L-50 190 Q0 130 50 190 L50 310 Z" fill="#6a2a1a"/>
+    <g fill="#ffd9a0"><rect x="-150" y="180" width="60" height="70" rx="28"/><rect x="90" y="180" width="60" height="70" rx="28"/></g>
+    <path d="M-220 110 L220 110 L196 78 L-196 78 Z" fill="#d7263d"/>
+    <path d="M-90 78 Q-84 -40 0 -120 Q84 -40 90 78 Z" fill="#f6a04a" stroke="#b8541a" stroke-width="6"/>
+    <g stroke="#b8541a" stroke-width="4"><path d="M-82 34 L82 34"/><path d="M-66 -14 L66 -14"/><path d="M-42 -62 L42 -62"/></g>
+    <circle cx="0" cy="-128" r="12" fill="#e0b040"/><path d="M0 -138 L0 -220" stroke="#8a5a2a" stroke-width="5"/><path d="M0 -220 L66 -200 L0 -180 Z" fill="#d7263d"/>
+    <path d="M-190 92 Q0 130 190 92" stroke="#ffc93c" stroke-width="8" stroke-dasharray="6 10" fill="none"/>
+  </g>
+  <path d="M0 840 Q960 790 1920 840 L1920 960 Q960 900 0 960 Z" fill="#8a8f98"/><path d="M0 900 Q960 846 1920 900" stroke="#fff" stroke-width="6" stroke-dasharray="50 40" fill="none"/>
+  <path d="M0 960 Q960 900 1920 960 L1920 1080 L0 1080 Z" fill="#7aa258"/>
+</svg>

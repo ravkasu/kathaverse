@@ -741,6 +741,71 @@
       "svg": "characters/om.svg",
       "height": 0.34,
       "kind": "prop"
+    },
+    "bhishma": {
+      "svg": "characters/bhishma.svg",
+      "height": 0.62,
+      "kind": "standing"
+    },
+    "bhishma-resting": {
+      "svg": "characters/bhishma-resting.svg",
+      "height": 0.44,
+      "kind": "object"
+    },
+    "devavrata": {
+      "svg": "characters/devavrata.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "shantanu": {
+      "svg": "characters/shantanu.svg",
+      "height": 0.62,
+      "kind": "standing"
+    },
+    "yudhishthira": {
+      "svg": "characters/yudhishthira.svg",
+      "height": 0.6,
+      "kind": "standing"
+    },
+    "fisher-chief": {
+      "svg": "characters/fisher-chief.svg",
+      "height": 0.6,
+      "kind": "standing"
+    },
+    "satyavati": {
+      "svg": "characters/satyavati.svg",
+      "height": 0.54,
+      "kind": "standing"
+    },
+    "arrow-spring": {
+      "svg": "characters/arrow-spring.svg",
+      "height": 0.4,
+      "kind": "object"
+    },
+    "bhima": {
+      "svg": "characters/bhima.svg",
+      "height": 0.62,
+      "kind": "standing"
+    },
+    "draupadi": {
+      "svg": "characters/draupadi.svg",
+      "height": 0.56,
+      "kind": "standing"
+    },
+    "old-monkey": {
+      "svg": "characters/old-monkey.svg",
+      "height": 0.26,
+      "kind": "object"
+    },
+    "saugandhika": {
+      "svg": "characters/saugandhika.svg",
+      "height": 0.24,
+      "kind": "prop"
+    },
+    "hanuman-giant": {
+      "svg": "characters/hanuman.svg",
+      "height": 0.74,
+      "kind": "standing"
     }
   },
   "backgrounds": {
@@ -1026,6 +1091,22 @@
     "swamimalai": {
       "svg": "backgrounds/swamimalai.svg",
       "ground": 0.9
+    },
+    "hastinapura-court": {
+      "svg": "backgrounds/hastinapura-court.svg",
+      "ground": 0.9
+    },
+    "bhishma-kund": {
+      "svg": "backgrounds/bhishma-kund.svg",
+      "ground": 0.93
+    },
+    "plantain-grove": {
+      "svg": "backgrounds/plantain-grove.svg",
+      "ground": 0.9
+    },
+    "hanuman-chatti": {
+      "svg": "backgrounds/hanuman-chatti.svg",
+      "ground": 0.93
     }
   },
   "hashtags_first": [
