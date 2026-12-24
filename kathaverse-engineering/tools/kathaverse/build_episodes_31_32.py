@@ -99,7 +99,7 @@ EPS.append(episode(31, "bhishma-promise", "2026-12-24",
          "description": "Prince Devavrata was going to be king. Then he made one promise for his father, and got a new name: Bhishma. 👑\n\n▶ Full story: Kathaverse Episode 31 on our channel.\n🎵 " + mc + "\n\n#Kathaverse #Bhishma #Mahabharata #Shorts",
          "tags": ["bhishma story", "bhishma pratigya", "bhishma vow", "devavrata", "mahabharata stories", "kathaverse", "shorts"]},
         {"id": "ep31-short-2-water",
-         "parts": [{"scene": "s10b-arrows", "lines": [1, 2]}, {"scene": "s10c-water", "lines": [0, 1]}],
+         "parts": [{"scene": "s10b-arrows", "lines": [1, 1]}, {"scene": "s10c-water", "lines": [0, 1]}],
          "hook": "Can ONE arrow bring water? 💧",
          "title": "He was resting on arrows and asked for water... look what Arjuna did 💧 Bhishma",
          "description": "People ran with golden cups, but Bhishma looked only at Arjuna. One arrow into the earth, and water sprang up! 💧\n\n▶ Full story: Kathaverse Episode 31 on our channel.\n🎵 " + mc + "\n\n#Kathaverse #Bhishma #Arjuna #Mahabharata #Shorts",
@@ -241,6 +241,9 @@ if __name__ == "__main__":
                     ("bhima", 0.62, "standing"), ("draupadi", 0.56, "standing"), ("old-monkey", 0.26, "object"), ("saugandhika", 0.24, "prop")]:
         m["characters"][c] = {"svg": f"characters/{c}.svg", "height": h, "kind": k}
     m["characters"]["hanuman-giant"] = {"svg": "characters/hanuman.svg", "height": 0.74, "kind": "standing"}
+    # wide lying figures: where the face is, as a fraction of the frame height from the figure's middle (used by Shorts)
+    m["characters"]["bhishma-resting"]["focus_dx"] = -0.17
+    m["characters"]["old-monkey"]["focus_dx"] = -0.15
     for b, g in {"hastinapura-court": 0.9, "bhishma-kund": 0.93, "plantain-grove": 0.9, "hanuman-chatti": 0.93}.items():
         m["backgrounds"][b] = {"svg": f"backgrounds/{b}.svg", "ground": g}
     Path("manifest.json").write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n")

@@ -314,3 +314,12 @@ def test_new_episodes_have_two_question_hook_shorts():
         ep = json.loads(f.read_text())
         assert len(ep["shorts"]) == 2, f.name
         assert all("?" in s["hook"] for s in ep["shorts"]), f.name
+
+
+def test_reframe_never_centres_on_the_gap_between_far_characters():
+    from types import SimpleNamespace as P
+    poses = [({"id": "a"}, P(x=300, visible=True)), ({"id": "b"}, P(x=3000, visible=True))]
+    lines = [{"start": 0, "end": 2, "speaker": "narrator"}, {"start": 2, "end": 4, "speaker": "b"}]
+    assert shorts.crop_target(poses, lines, 1, 3413, 1080, near=500) == 300
+    assert shorts.crop_target(poses, lines, 1, 3413, 1080, near=2500) == 3000
+    assert shorts.crop_target(poses, lines, 3, 3413, 1080, near=300, focus={"b": -200}) == 2800

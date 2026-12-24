@@ -33,12 +33,22 @@ CAPTION_Y = 1180       # above YouTube's title/description overlay
 HOOK_Y = 250
 
 
-def crop_target(poses: list, lines: list[dict], t_abs: float, W: int) -> float:
-    """x (px) the vertical window should centre on: the speaker, else everyone visible."""
-    speaking = [p.x for c, p in poses if p.visible and any(
+def crop_target(poses: list, lines: list[dict], t_abs: float, W: int, win: int | None = None,
+                near: float | None = None, focus: dict | None = None) -> float:
+    """x (px) the vertical window should centre on: the speaker, else everyone visible.
+    When a narrator (or someone off screen) talks and the visible characters are too far apart to fit
+    in the window (win), stay with the one closest to `near` instead of showing the gap between them.
+    focus: {character id: px to shift by}, for wide lying figures whose face is not in the middle."""
+    focus = focus or {}
+    at = [(c, p, p.x + focus.get(c["id"], 0)) for c, p in poses if p.visible]
+    speaking = [x for c, _, x in at if any(
         ln["start"] <= t_abs < ln["end"] and speaks(c["id"], ln["speaker"]) for ln in lines)]
-    xs = speaking or [p.x for c, p in poses if p.visible and 0 <= p.x <= W]
-    return sum(xs) / len(xs) if xs else W / 2
+    xs = speaking or [x for _, p, x in at if 0 <= p.x <= W]
+    if not xs:
+        return W / 2
+    if win and max(xs) - min(xs) > win * 0.6:
+        return min(xs, key=lambda x: abs(x - (W / 2 if near is None else near)))
+    return sum(xs) / len(xs)
 
 
 def clamp_crop(cx: float, W: int, win: int) -> int:
@@ -191,6 +201,7 @@ def encode_short(job: dict) -> str:
             it = p["item"]
             r = SceneRenderer(it, manifest, root, W, H, fps, job["envelopes"])
             items = it["scene"].get("on_screen_text", [])
+            focus = {cid: spec["focus_dx"] * H for cid, spec in manifest["characters"].items() if "focus_dx" in spec}
             cx = None
             for i in range(int(round((p["t1"] - p["t0"]) * fps))):
                 t = p["t0"] + i / fps
@@ -199,8 +210,8 @@ def encode_short(job: dict) -> str:
                 if cx is None:                                # start already framed on the first speaker
                     first = next((ln["start"] for ln in it["lines"] if ln["start"] >= t_abs - 0.01), t_abs)
                     look = first - it["start"] + 0.05
-                    cx = crop_target(r.poses(look, it["duration"]), it["lines"], it["start"] + look, W)
-                target = crop_target(r.poses(t, it["duration"]), it["lines"], t_abs, W)
+                    cx = crop_target(r.poses(look, it["duration"]), it["lines"], it["start"] + look, W, win, focus=focus)
+                target = crop_target(r.poses(t, it["duration"]), it["lines"], t_abs, W, win, cx, focus)
                 cx = cx + (target - cx) * SMOOTH
                 x0 = clamp_crop(cx, W, win)
                 full = r.frame(t, overlays=False, fade=False)   # hard cuts, never a black first frame

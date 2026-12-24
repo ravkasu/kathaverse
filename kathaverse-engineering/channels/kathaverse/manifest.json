@@ -750,7 +750,8 @@
     "bhishma-resting": {
       "svg": "characters/bhishma-resting.svg",
       "height": 0.44,
-      "kind": "object"
+      "kind": "object",
+      "focus_dx": -0.17
     },
     "devavrata": {
       "svg": "characters/devavrata.svg",
@@ -795,7 +796,8 @@
     "old-monkey": {
       "svg": "characters/old-monkey.svg",
       "height": 0.26,
-      "kind": "object"
+      "kind": "object",
+      "focus_dx": -0.15
     },
     "saugandhika": {
       "svg": "characters/saugandhika.svg",
