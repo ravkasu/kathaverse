@@ -1,0 +1,55 @@
+"""Publish the public channel website to GitHub Pages.
+
+  python -m pipeline.site.publish kathaverse      # -> https://ravkasu.github.io/kathaverse/
+
+Builds the public site (only videos already live on YouTube, played through the YouTube embed),
+adds the privacy policy and terms pages from docs/public-site, and pushes to the Pages repo.
+Does nothing if nothing changed.
+"""
+from __future__ import annotations
+
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+from .build import build
+
+REPO = Path(__file__).resolve().parents[2]
+PAGES_REPO = {"kathaverse": "https://github.com/ravkasu/kathaverse.git"}
+LEGAL = ("privacy.html", "terms.html", "logo.png")
+
+
+def git(*args, cwd: Path) -> str:
+    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
+
+
+def publish(channel: str) -> str:
+    built = build(channel, REPO, public=True).parent
+    checkout = REPO / "work" / "site-deploy" / channel
+    if not (checkout / ".git").exists():
+        checkout.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["git", "clone", "-q", PAGES_REPO[channel], str(checkout)], check=True)
+    else:
+        git("pull", "-q", "--ff-only", cwd=checkout)
+    for item in checkout.iterdir():                       # replace everything except git data
+        if item.name in (".git", ".github", "kathaverse-engineering", "README.md"):
+            continue
+        shutil.rmtree(item) if item.is_dir() else item.unlink()
+    shutil.copytree(built, checkout, dirs_exist_ok=True)
+    for name in LEGAL:
+        shutil.copy2(REPO / "docs" / "public-site" / name, checkout / name)
+    (checkout / ".nojekyll").touch()
+    git("add", "-A", cwd=checkout)
+    if not git("status", "--porcelain", cwd=checkout).strip():
+        return "No changes; site already up to date."
+    git("-c", "user.name=ravkasu", "-c", f"user.email={git('config', 'user.email', cwd=REPO).strip()}",
+        "commit", "-q", "-m", "Update site with the latest live videos\n\n"
+        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", cwd=checkout)
+    git("push", "-q", "origin", "main", cwd=checkout)
+    return "Published."
+
+
+if __name__ == "__main__":
+    ch = sys.argv[1] if len(sys.argv) > 1 else "kathaverse"
+    print(publish(ch), "https://ravkasu.github.io/kathaverse/")
