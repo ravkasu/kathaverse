@@ -89,3 +89,18 @@ def test_public_site_only_live_videos_with_youtube_embed(tmp_path, monkeypatch):
     page = (out / "watch" / "ep01.html").read_text()
     assert "youtube-nocookie.com/embed/AbC123" in page and "Watch on YouTube" in page
     assert "privacy.html" in page and not list((out / "media").glob("*.mp4"))
+
+
+def test_public_site_keeps_live_videos_after_the_video_file_is_deleted(tmp_path):
+    ch = tmp_path / "channels" / "kath"
+    ch.mkdir(parents=True)
+    (ch / "manifest.json").write_text(json.dumps({"channel": "Kath TV"}))
+    for sid, publish_at in (("ep01", "2020-01-01T03:30:00Z"), ("ep02", "2999-01-01T03:30:00Z")):
+        folder = ch / "uploaded" / sid
+        _video(folder, sid, "long", sid)
+        (folder / "upload.json").write_text(json.dumps({"url": f"https://youtu.be/{sid}", "publish_at": publish_at}))
+        (folder / "video.mp4").unlink()
+    index = build.build("kath", tmp_path, tmp_path / "public", public=True)
+    assert [p.name for p in (index.parent / "watch").iterdir()] == ["ep01.html"]   # live only
+    index = build.build("kath", tmp_path, tmp_path / "local")                      # nothing to play locally
+    assert list((index.parent / "watch").iterdir()) == []
