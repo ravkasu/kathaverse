@@ -2,7 +2,8 @@
 
 `.github/workflows/kathaverse-daily.yml` runs on GitHub every day. It uploads approved videos to
 YouTube as private with a publish time (9:00 AM IST the next day), saves the records in
-`channels/kathaverse/uploaded/`, and refreshes the website. The Mac can be off.
+`channels/kathaverse/uploaded/`, and refreshes the website. Once a day it also
+saves the channel's stats in `reports/kathaverse/`. The Mac can be off.
 
 **Status:** switched off until `"enabled"` in `channels/kathaverse/cloud_queue.json` is `true`.
 

@@ -178,3 +178,14 @@ def test_without_the_secret_the_job_does_nothing(monkeypatch, capsys):
     monkeypatch.delenv("YOUTUBE_TOKEN_JSON", raising=False)
     assert run.main(["kathaverse"]) == 0
     assert "SETUP NEEDED" in capsys.readouterr().out
+
+
+def test_a_stats_problem_never_fails_the_uploads(monkeypatch, tmp_path, capsys):
+    from pipeline.analytics import __main__ as analytics
+
+    def broken(argv):
+        raise ValueError("no stats today")
+    monkeypatch.setattr(run, "ROOT", tmp_path)
+    monkeypatch.setattr(analytics, "main", broken)
+    run.daily_stats("kathaverse")
+    assert "no stats today" in capsys.readouterr().out

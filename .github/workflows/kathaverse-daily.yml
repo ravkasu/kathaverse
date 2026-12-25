@@ -55,7 +55,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Save the records
         if: ${{ !cancelled() && steps.ready.outputs.yes }}
-        run: sh schedule/cloud_commit.sh "Kathaverse upload records" channels/kathaverse
+        run: sh schedule/cloud_commit.sh "Kathaverse upload records" channels/kathaverse reports
       - name: Website
         if: steps.ready.outputs.yes
         env:

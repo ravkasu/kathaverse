@@ -7,6 +7,7 @@
 3. Reads everything on the channel, private and scheduled videos included, and records what is
    already there. This is what stops a video from being posted twice, whoever posted it first.
 4. If cloud_queue.json says "enabled": true, uploads the queued videos that are not there yet.
+5. Saves the day's stats report in reports/<channel>/.
 """
 from __future__ import annotations
 
@@ -19,6 +20,7 @@ import shutil
 import subprocess
 import sys
 import zipfile
+from datetime import date
 from pathlib import Path
 
 from pipeline.config import ROOT, load_config
@@ -122,6 +124,17 @@ def process(root: Path, cfg: dict, queue: dict, youtube, key, bundles: Path | No
     return uploader.run(root, cfg, lambda: youtube, dry_run=dry_run, only=names, log=log)
 
 
+def daily_stats(channel_key: str) -> None:
+    """Save the day's stats report once. A problem here never fails the uploads."""
+    from pipeline.analytics import __main__ as analytics
+    if (ROOT / "reports" / channel_key / f"{date.today().isoformat()}.md").exists():
+        return
+    try:
+        analytics.main(["--channel", channel_key])
+    except Exception as exc:
+        print(f"Stats report skipped: {type(exc).__name__}: {str(exc)[:200]}")
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("channel")
@@ -146,6 +159,7 @@ def main(argv=None) -> int:
         (home / "cloud_key.json").write_text(json.dumps({"public_key": lock.public_hex(key)}, indent=2) + "\n")
         done = process(ROOT, cfg, queue, youtube, key, a.bundles, a.dry_run)
         print(f"{len(done)} uploaded.")
+        daily_stats(a.channel)
     except json.JSONDecodeError:
         print("ERROR: a JSON file could not be read. If it is the YOUTUBE_TOKEN_JSON secret, save it again "
               "as the whole content of kathaverse.token.json.")
