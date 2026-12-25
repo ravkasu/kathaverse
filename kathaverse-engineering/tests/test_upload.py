@@ -297,3 +297,12 @@ def test_one_run_takes_one_days_mix(tmp_path):
         items.append((tmp_path / name, ["video changed"] if name == "bad" else []))
     picked = uploader._one_day(items, {"long": 2, "short": 2})
     assert [f.name for f, _ in picked] == ["ep1", "ep2", "bad", "s1", "s2"]
+
+
+def test_second_run_at_the_same_time_uploads_nothing(tmp_path, cfg):
+    held = uploader._lock(tmp_path, cfg)
+    lines = []
+    assert uploader.run(tmp_path, cfg, lambda: None, log=lines.append) == []
+    assert "SKIPPED" in lines[0]
+    held.close()
+    assert uploader._lock(tmp_path, cfg)

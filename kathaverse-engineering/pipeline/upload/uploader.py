@@ -1,6 +1,7 @@
 """Upload approved videos. Reads ONLY approved/ (via the review gate's verifier)."""
 from __future__ import annotations
 
+import fcntl
 import json
 import shutil
 from datetime import datetime, timezone
@@ -64,6 +65,10 @@ def upload_one(youtube, folder: Path, cfg: dict, ledger: QuotaLedger, publish_at
 def run(root: Path, cfg: dict, youtube_factory, dry_run: bool = False, limit: int | None = None, log=print,
         only: list[str] | None = None, no_publish: bool = False) -> list[dict]:
     """no_publish: upload as private with no scheduled publish time (publish later by hand in Studio)."""
+    lock = None if dry_run else _lock(root, cfg)
+    if lock is False:
+        log("SKIPPED another upload run for this channel is still working")
+        return []
     d = gate.dirs(root, cfg)
     ledger = QuotaLedger.from_config(cfg, root)
     ledger.tag = cfg["channel"].get("key", "main")
@@ -156,6 +161,20 @@ def _episodes_first(items: list) -> list:
         except (OSError, json.JSONDecodeError):
             return False
     return sorted(items, key=is_child)
+
+
+def _lock(root: Path, cfg: dict):
+    """Only one upload run per channel at a time, so two daily loops can't upload the same video twice.
+    Returns the open lock file, or False if another run holds it. Released when the file is closed."""
+    path = root / "data" / f"upload-{cfg['channel'].get('key', 'main')}.lock"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fh = open(path, "a")
+    try:
+        fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        fh.close()
+        return False
+    return fh
 
 
 def _one_day(items: list, per_day: dict) -> list:
