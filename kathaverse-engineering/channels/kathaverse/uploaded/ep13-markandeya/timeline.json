@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 16.0
+  },
+  {
+    "scene": "s04-portal",
+    "start": 32.0,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-the-sage",
+    "start": 39.0,
+    "duration": 28.0
+  },
+  {
+    "scene": "s06-markandeya",
+    "start": 67.0,
+    "duration": 26.0
+  },
+  {
+    "scene": "s07-sixteen",
+    "start": 93.0,
+    "duration": 22.0
+  },
+  {
+    "scene": "s08-yama",
+    "start": 115.0,
+    "duration": 26.0
+  },
+  {
+    "scene": "s09-the-rope",
+    "start": 141.0,
+    "duration": 22.0
+  },
+  {
+    "scene": "s10-shiva",
+    "start": 163.0,
+    "duration": 32.0
+  },
+  {
+    "scene": "s10b-kalantaka",
+    "start": 195.0,
+    "duration": 16.0
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 211.0,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-moral",
+    "start": 241.0,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 263.0,
+    "duration": 14.0
+  }
+]

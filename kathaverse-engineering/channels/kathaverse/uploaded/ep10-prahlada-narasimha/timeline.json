@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.97
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.97,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.97,
+    "duration": 18.146
+  },
+  {
+    "scene": "s04-portal",
+    "start": 35.116,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-proud-king",
+    "start": 42.116,
+    "duration": 28.0
+  },
+  {
+    "scene": "s06-the-boon",
+    "start": 70.116,
+    "duration": 27.722
+  },
+  {
+    "scene": "s07-little-prahlada",
+    "start": 97.838,
+    "duration": 30.0
+  },
+  {
+    "scene": "s08-kept-safe",
+    "start": 127.838,
+    "duration": 24.0
+  },
+  {
+    "scene": "s09-the-pillar",
+    "start": 151.838,
+    "duration": 22.0
+  },
+  {
+    "scene": "s10-narasimha",
+    "start": 173.838,
+    "duration": 38.536
+  },
+  {
+    "scene": "s10b-calm",
+    "start": 212.374,
+    "duration": 23.536
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 235.91,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-moral",
+    "start": 265.91,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 287.91,
+    "duration": 14.0
+  }
+]

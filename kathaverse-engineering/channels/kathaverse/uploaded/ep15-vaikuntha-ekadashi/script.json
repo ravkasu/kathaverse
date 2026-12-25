@@ -1,0 +1,720 @@
+{
+  "id": "ep15-vaikuntha-ekadashi",
+  "series": "Kathaverse",
+  "episode": 15,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Why do temples open a special door on Vaikuntha Ekadashi? Goddess Ekadashi and the demon Mura",
+  "angle": "The demon Mura drives the gods out; Vishnu fights him for years, then rests in the Himavati cave. Mura sneaks in to attack the sleeping Vishnu, and a radiant goddess born from Vishnu's power defeats him. Vishnu names her Ekadashi and blesses her day. Explains the Vaikuntha gate and visits Srirangam's Paramapada Vasal.",
+  "moral": "It's okay to rest when you're tired, and there's more strength inside you than you think.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "asura": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-18Hz",
+      "rate": "-5%"
+    },
+    "vishnu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "-12%"
+    },
+    "ekadashi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+2Hz",
+      "rate": "-3%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "asura",
+    "vishnu",
+    "ekadashi"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "srirangam",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dawn",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ekadashi",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A door that opens only once a year, and a goddess born from Lord Vishnu's own light!",
+        "What's the story?"
+      ],
+      "on_screen_text": [
+        "The door that opens ONCE a year 🚪"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 15: The Gates of Vaikuntha"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati says that on Vaikuntha Ekadashi, big temples open a special door that stays shut all year!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Why open a door just one day a year? And who is Ekadashi? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "A door that opens once a year? 🚪"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-mura",
+      "duration": 26,
+      "background": "sky-dusk",
+      "camera_motion": "drift",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "asura",
+          "x": 0.6,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, a mighty demon named Mura troubled everyone. He chased the gods out of heaven and shouted so loudly the mountains shook."
+      ],
+      "dialogue": [
+        {
+          "speaker": "asura",
+          "text": "Nobody can beat me! Nobody!"
+        }
+      ],
+      "on_screen_text": [
+        "😠 The demon Mura"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "drum",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-vishnu-fights",
+      "duration": 24,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "asura",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The gods ran to Lord Vishnu for help. Vishnu fought Mura for a long, long time. Days became weeks, and weeks became years!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Years?! That's the longest fight ever!"
+        }
+      ],
+      "on_screen_text": [
+        "⚔️ A very long battle"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "thump",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s07-rest",
+      "duration": 24,
+      "background": "vyasa-cave",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.5,
+          "motion": "idle",
+          "eyes": "closed"
+        }
+      ],
+      "narration": [
+        "At last, Vishnu went into a quiet cave called Himavati, in the Himalayas, to rest. He lay down and closed his eyes."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Shh... even Lord Vishnu needs a nap!"
+        }
+      ],
+      "on_screen_text": [
+        "😴 Time to rest"
+      ]
+    },
+    {
+      "id": "s08-sneaky",
+      "duration": 22,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "light": "night",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.32,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "asura",
+          "x": 0.74,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "But sneaky Mura followed him into the cave."
+      ],
+      "dialogue": [
+        {
+          "speaker": "asura",
+          "text": "Ha! He's asleep. Now I'll win!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Oh no! Wake up, Lord Vishnu!"
+        }
+      ],
+      "on_screen_text": [
+        "😱 Mura sneaks in"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s09-goddess",
+      "duration": 30,
+      "background": "vyasa-cave",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.24,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "ekadashi",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "asura",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Suddenly, a dazzling light burst out of Lord Vishnu! From his own strength, a brave goddess appeared, shining like the sun. With one mighty blast of light, she defeated Mura, and he never troubled anyone again."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ekadashi",
+          "text": "Stop, Mura! You will not harm the Lord!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ A goddess appears!"
+      ],
+      "sfx": [
+        {
+          "name": "snap",
+          "at": 0.3
+        },
+        {
+          "name": "chime",
+          "at": 0.8
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10-boon",
+      "duration": 30,
+      "background": "vyasa-cave",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "vishnu",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "ekadashi",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Vishnu woke up and smiled."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "You were born on the eleventh day of the moon. So your name is Ekadashi, which means eleven."
+        },
+        {
+          "speaker": "vishnu",
+          "text": "Anyone who remembers me on your day, with a pure heart, will come close to me, all the way to Vaikuntha."
+        }
+      ],
+      "on_screen_text": [
+        "🌙 Ekadashi = the 11th day"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-gates",
+      "duration": 20,
+      "background": "srirangam",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "And once a year, on the most special Ekadashi, Vaikuntha Ekadashi, people believe the gates of Vaikuntha, Vishnu's home, swing open!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So that's why the temples open a special door!"
+        }
+      ],
+      "on_screen_text": [
+        "🚪 Vaikuntha Ekadashi"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "srirangam",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "light": "dawn",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Srirangam, on an island in the Kaveri river, in Tamil Nadu. Its giant tower, the Rajagopuram, is one of the tallest temple towers in Asia, with thirteen levels.",
+        "On Vaikuntha Ekadashi, in the Tamil month of Margazhi, the temple opens the Paramapada Vasal, the Gate of Heaven, before sunrise. Thousands of people walk through it!"
+      ],
+      "on_screen_text": [
+        "📍 Srirangam, Tamil Nadu",
+        "🛕 Rajagopuram: 13 levels",
+        "🚪 Paramapada Vasal"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 2.0
+        },
+        {
+          "name": "drum",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Lord Vishnu rested, and a brave goddess was born from his own strength. The strength was inside him all along!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "So when you're tired, it's okay to rest. And remember, there's more strength inside you than you think!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Your strength is inside you"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namo Narayanaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "A door that opens once a year"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-mura",
+      "title": "The demon Mura"
+    },
+    {
+      "scene": "s06-vishnu-fights",
+      "title": "The longest battle"
+    },
+    {
+      "scene": "s07-rest",
+      "title": "Vishnu rests"
+    },
+    {
+      "scene": "s09-goddess",
+      "title": "Goddess Ekadashi appears"
+    },
+    {
+      "scene": "s10b-gates",
+      "title": "The gates of Vaikuntha"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Srirangam's Paramapada Vasal"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep15-short-1-goddess",
+      "parts": [
+        {
+          "scene": "s08-sneaky",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-goddess",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Mura attacked a SLEEPING Vishnu 😱",
+      "title": "A goddess burst out of sleeping Vishnu ✨ Ekadashi #shorts #viral",
+      "description": "The demon Mura sneaked up on Lord Vishnu while he slept... and a shining goddess burst out to stop him! ✨\n\n▶ Full story: Kathaverse Episode 15 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ekadashi #Vishnu #Shorts",
+      "tags": [
+        "ekadashi story",
+        "ekadashi devi",
+        "mura demon",
+        "vishnu story for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep15-short-2-door",
+      "parts": [
+        {
+          "scene": "s10b-gates",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "A door that opens ONCE a year 🚪",
+      "title": "The temple door that opens once a year 🚪 Vaikuntha Ekadashi #shorts #viral",
+      "description": "On Vaikuntha Ekadashi, temples open the Gate of Heaven before sunrise. Thousands walk through at Srirangam! 🚪\n\n▶ Full story: Kathaverse Episode 15 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #VaikunthaEkadashi #Srirangam #Shorts",
+      "tags": [
+        "vaikuntha ekadashi",
+        "vaikunta dwaram",
+        "paramapada vasal",
+        "srirangam",
+        "mukkoti ekadashi",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep15-short-3-eleven",
+      "parts": [
+        {
+          "scene": "s10-boon",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Why is it called Ekadashi? 🌙",
+      "title": "Why is it called 'Ekadashi'? 🌙 #shorts #viral",
+      "description": "Ekadashi means eleven: the goddess was born on the eleventh day of the moon. 🌙\n\n▶ Full story: Kathaverse Episode 15 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ekadashi #Shorts",
+      "tags": [
+        "what is ekadashi",
+        "ekadashi meaning",
+        "ekadashi for kids",
+        "hindu festivals",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "The Door That Opens Once a Year! 🚪 | Vaikuntha Ekadashi Story | Kathaverse Episode 15",
+  "thumbnail_text": "OPENS ONCE A YEAR?! 🚪",
+  "thumbnail": {
+    "background": "srirangam",
+    "text": "OPENS ONCE A YEAR?! 🚪",
+    "characters": [
+      {
+        "id": "ekadashi",
+        "x": 0.28,
+        "height": 0.7,
+        "bottom": 1.02
+      },
+      {
+        "id": "vishnu",
+        "x": 0.74,
+        "height": 0.72,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "A temple door that opens only once a year! 🚪\n\nIn Episode 15 of Kathaverse, Kavi's magic diya takes him to a mighty battle between Lord Vishnu and the demon Mura. When Vishnu rests in a quiet cave, sneaky Mura attacks, and a shining goddess bursts out of Vishnu's own power to stop him. Vishnu names her Ekadashi. Then we visit Srirangam, where the Paramapada Vasal, the Gate of Heaven, opens on Vaikuntha Ekadashi.\n\n💛 Today's lesson: it's okay to rest when you're tired, and there's more strength inside you than you think.\n\n📍 Sri Ranganathaswamy Temple, Srirangam, Tiruchirappalli, Tamil Nadu: the Rajagopuram and Paramapada Vasal.\n\n⏱️ Chapters\n0:00 A door that opens once a year\n\nThis is a simple retelling for children of the story of Ekadashi and the demon Mura from the Padma Purana. Versions differ across regions.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #VaikunthaEkadashi #Ekadashi #Vishnu #Srirangam #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "vaikuntha ekadashi",
+    "vaikunta ekadasi story",
+    "ekadashi story",
+    "mura demon",
+    "srirangam",
+    "paramapada vasal",
+    "vaikunta dwaram",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Ekadashi personified as a goddess born from Vishnu who slays the demon Mura (Padma Purana)",
+      "url": "https://en.wikipedia.org/wiki/Ekadashi"
+    },
+    {
+      "claim": "Vaikuntha Ekadashi: the 'gates of Vaikuntha' are believed to open; Vaikuntha Dvaram in temples",
+      "url": "https://en.wikipedia.org/wiki/Vaikuntha_Ekadashi"
+    },
+    {
+      "claim": "Srirangam Ranganathaswamy temple on an island in the Kaveri; 13-tier Rajagopuram among the tallest in Asia",
+      "url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Mura's end is told gently ('a mighty blast of light... never troubled anyone again').",
+    "No date is given: Vaikuntha Ekadashi falls in Margazhi (Dec-Jan). Publish before the festival for search traffic.",
+    "Mura reuses the asura art from Episode 6; the cave reuses Vyasa's cave."
+  ]
+}

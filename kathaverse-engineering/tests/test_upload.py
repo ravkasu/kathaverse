@@ -286,3 +286,14 @@ def test_request_body_without_publish_time_stays_private():
     assert body["status"]["privacyStatus"] == "private"
     assert "publishAt" not in body["status"]
     assert uploader.request_body(meta, cfg, "2026-11-29T10:00:00Z")["status"]["publishAt"] == "2026-11-29T10:00:00Z"
+
+
+def test_one_run_takes_one_days_mix(tmp_path):
+    items = []
+    for name, fmt in [("ep1", "long"), ("ep2", "long"), ("ep3", "long"), ("bad", "short"),
+                      ("s1", "short"), ("s2", "short"), ("s3", "short")]:
+        (tmp_path / name).mkdir()
+        (tmp_path / name / "metadata.json").write_text(json.dumps({"format": fmt}))
+        items.append((tmp_path / name, ["video changed"] if name == "bad" else []))
+    picked = uploader._one_day(items, {"long": 2, "short": 2})
+    assert [f.name for f, _ in picked] == ["ep1", "ep2", "bad", "s1", "s2"]

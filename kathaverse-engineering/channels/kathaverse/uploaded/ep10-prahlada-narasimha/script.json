@@ -1,0 +1,738 @@
+{
+  "id": "ep10-prahlada-narasimha",
+  "series": "Kathaverse",
+  "episode": 10,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Who came out of a pillar? Lord Narasimha, who saved little Prahlada from his proud father",
+  "angle": "Hiranyakashipu has a boon that seems to make him unbeatable and demands everyone worship him. His small son Prahlada keeps praying to Vishnu and is kept safe each time. When the king strikes a pillar, Vishnu bursts out as Narasimha and beats every condition of the boon. Only Prahlada can calm him. Ends at Ahobilam and the Ugra Stambham.",
+  "moral": "Be brave and stand up for what is right, even when you are small. Being proud and mean never wins.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "prahlada": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+32Hz",
+      "rate": "-5%"
+    },
+    "hiranyakashipu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-18Hz",
+      "rate": "-5%"
+    },
+    "narasimha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-12Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "prahlada",
+    "hiranyakashipu",
+    "narasimha",
+    "pillar",
+    "pillar-cracked"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "demon-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "narasimha",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A lion's head, a man's body, and he burst out of a stone pillar!",
+        "Who was he, and why did he come?"
+      ],
+      "on_screen_text": [
+        "Who came out of the PILLAR? 🦁"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 10: Prahlada and the Lion-Man"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Look at this picture in Paati's prayer room. Half lion, half man! Paati says he came out of a pillar to save a little boy."
+        },
+        {
+          "speaker": "kavi",
+          "text": "A boy just like me? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Half lion, half man?! 🦁"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-proud-king",
+      "duration": 28,
+      "background": "demon-palace",
+      "camera_motion": "drift",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "hiranyakashipu",
+          "x": 0.55,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago lived a mighty demon king called Hiranyakashipu. He was strong, he was rich, and he was very, very proud."
+      ],
+      "dialogue": [
+        {
+          "speaker": "hiranyakashipu",
+          "text": "I am the greatest in all the worlds! From today, everyone must pray only to me!"
+        }
+      ],
+      "on_screen_text": [
+        "👑 King Hiranyakashipu"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 1.0
+        },
+        {
+          "name": "drum",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-the-boon",
+      "duration": 26,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hiranyakashipu",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffb25a"
+        }
+      ],
+      "narration": [
+        "He had prayed for a very special boon. No man and no animal could defeat him. Not in the day, and not at night. Not inside a house, and not outside. Not on the ground, and not in the sky. And no weapon could hurt him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Wow, that's a LOT of rules! He thought he could never lose!"
+        }
+      ],
+      "on_screen_text": [
+        "No man. No animal.",
+        "Not day. Not night.",
+        "No weapon."
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-little-prahlada",
+      "duration": 30,
+      "background": "demon-palace",
+      "camera_motion": "drift",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "prahlada",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "hiranyakashipu",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "But the king had a little son called Prahlada. And Prahlada loved Lord Vishnu with all his heart."
+      ],
+      "dialogue": [
+        {
+          "speaker": "prahlada",
+          "text": "Om Namo Narayanaya."
+        },
+        {
+          "speaker": "hiranyakashipu",
+          "text": "Stop that! Pray to me, your father!"
+        },
+        {
+          "speaker": "prahlada",
+          "text": "Father, I love you. But Lord Vishnu is everywhere. I cannot stop loving him."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 Om Namo Narayanaya"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s08-kept-safe",
+      "duration": 24,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "prahlada",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "The king got angry, again and again. He tried to scare Prahlada into stopping. But every single time, Prahlada stayed calm and kept saying Vishnu's name, and every single time, he was kept safe."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's so small, but he's so brave!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ Kept safe, every time"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s09-the-pillar",
+      "duration": 22,
+      "background": "demon-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "prahlada",
+          "x": 0.26,
+          "motion": "idle"
+        },
+        {
+          "id": "pillar",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "hiranyakashipu",
+          "x": 0.76,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One evening, the king shouted at Prahlada."
+      ],
+      "dialogue": [
+        {
+          "speaker": "hiranyakashipu",
+          "text": "You say your Vishnu is everywhere? Is he in this pillar too?"
+        },
+        {
+          "speaker": "prahlada",
+          "text": "Yes, Father. He is there too."
+        },
+        {
+          "speaker": "hiranyakashipu",
+          "text": "Then let me see him!"
+        }
+      ],
+      "on_screen_text": [
+        "\"Is he in THIS pillar?\" 🏛️"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10-narasimha",
+      "duration": 34,
+      "background": "demon-palace",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "pillar-cracked",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "narasimha",
+          "x": 0.56,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "He struck the pillar with his mace. Crack! And out burst Lord Vishnu as Narasimha, with the head of a lion and the body of a man. Not a man, and not an animal!",
+        "It was twilight, not day and not night. He stood at the doorway, not inside and not outside. And with his lion claws, not a weapon, he ended the proud king's cruel rule. The boon could not save him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Every single rule! He found a way around all of them!"
+        }
+      ],
+      "on_screen_text": [
+        "🦁 Narasimha!",
+        "Twilight • Doorway • Claws"
+      ],
+      "sfx": [
+        {
+          "name": "snap",
+          "at": 0.4
+        },
+        {
+          "name": "roar",
+          "at": 0.8
+        },
+        {
+          "name": "chime",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-calm",
+      "duration": 22,
+      "background": "demon-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "prahlada",
+          "x": 0.38,
+          "motion": "idle"
+        },
+        {
+          "id": "narasimha",
+          "x": 0.62,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Narasimha was still roaring, and even the gods were afraid to come near. Only little Prahlada walked up to him, with folded hands."
+      ],
+      "dialogue": [
+        {
+          "speaker": "prahlada",
+          "text": "Thank you for keeping me safe, Lord."
+        },
+        {
+          "speaker": "narasimha",
+          "text": "Prahlada, your love is stronger than any fear. Bless you, my child."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Love is stronger than fear"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "ahobilam-hills",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.62,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Ahobilam, in the Nallamala hills of Andhra Pradesh. There are nine temples of Lord Narasimha here, called the Nava Narasimha temples, hidden in caves and forests.",
+        "High on a hilltop is a tall, split rock called Ugra Stambham. People believe it is the very pillar Narasimha burst out of!"
+      ],
+      "on_screen_text": [
+        "📍 Ahobilam, Andhra Pradesh",
+        "🛕 9 Narasimha temples",
+        "🪨 Ugra Stambham"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 16.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Prahlada was just a little boy, but he stayed brave and kind, even in front of a big, angry king."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So be brave and do what's right, even when you're small. And remember, being proud and mean never wins!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Be brave, even when you're small"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Narasimha! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Who came out of a pillar?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-proud-king",
+      "title": "The proud king"
+    },
+    {
+      "scene": "s06-the-boon",
+      "title": "The magic boon"
+    },
+    {
+      "scene": "s07-little-prahlada",
+      "title": "Little Prahlada"
+    },
+    {
+      "scene": "s09-the-pillar",
+      "title": "\"Is he in this pillar?\""
+    },
+    {
+      "scene": "s10-narasimha",
+      "title": "Narasimha appears"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Ahobilam and the Ugra Stambham"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep10-short-1-pillar",
+      "parts": [
+        {
+          "scene": "s09-the-pillar",
+          "lines": [
+            0,
+            3
+          ]
+        },
+        {
+          "scene": "s10-narasimha",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "\"Is he in THIS pillar?\" 🦁",
+      "title": "The lion-man who came out of a PILLAR 🦁 #shorts #viral",
+      "description": "A proud king struck a pillar to prove God wasn't there... and out burst Lord Narasimha, the lion-man! 🦁\n\n▶ Full story: Kathaverse Episode 10 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Narasimha #Prahlada #Shorts",
+      "tags": [
+        "narasimha story",
+        "prahlada story",
+        "lion man pillar",
+        "narasimha avatar for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep10-short-2-loophole",
+      "parts": [
+        {
+          "scene": "s06-the-boon",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10-narasimha",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "The boon with a secret LOOPHOLE 😮",
+      "title": "The boon that had a secret loophole 😮 Narasimha #shorts #viral",
+      "description": "Not day, not night. Not inside, not outside. Not man, not animal. See how Narasimha beat every single rule! 😮\n\n▶ Full story: Kathaverse Episode 10 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Narasimha #Vishnu #Shorts",
+      "tags": [
+        "hiranyakashipu boon",
+        "narasimha twilight",
+        "narasimha story for kids",
+        "vishnu avatar",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep10-short-3-ahobilam",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Where is Narasimha's pillar TODAY? 📍",
+      "title": "Where is Narasimha's pillar today? 📍 Ahobilam #shorts #viral",
+      "description": "High in the Nallamala hills of Andhra Pradesh stands Ugra Stambham, the rock people believe Narasimha burst out of. 📍\n\n▶ Full story: Kathaverse Episode 10 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Ahobilam #Narasimha #Shorts",
+      "tags": [
+        "ahobilam",
+        "ugra stambham",
+        "nava narasimha",
+        "andhra pradesh temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "The Lion-Man Who Came Out of a Pillar! 🦁 | Prahlada and Narasimha | Kathaverse Episode 10",
+  "thumbnail_text": "OUT OF A PILLAR?! 🦁",
+  "thumbnail": {
+    "background": "demon-palace",
+    "text": "OUT OF A PILLAR?! 🦁",
+    "characters": [
+      {
+        "id": "narasimha",
+        "x": 0.7,
+        "height": 0.75,
+        "bottom": 1.04
+      },
+      {
+        "id": "prahlada",
+        "x": 0.28,
+        "height": 0.5,
+        "bottom": 1.0
+      }
+    ]
+  },
+  "description": "A lion's head, a man's body, and he burst out of a pillar! 🦁\n\nIn Episode 10 of Kathaverse, Kavi's magic diya takes him to the palace of Hiranyakashipu, a proud demon king with a boon that made him almost impossible to beat. His little son Prahlada keeps praying to Lord Vishnu, no matter what. When the angry king strikes a pillar, Vishnu bursts out as Narasimha, the lion-man, and beats every rule of the boon. Then we visit Ahobilam, where the Ugra Stambham still stands.\n\n💛 Today's lesson: be brave and stand up for what is right, even when you're small. Being proud and mean never wins.\n\n📍 Ahobilam, Nandyal district, Andhra Pradesh: the nine Nava Narasimha temples and the Ugra Stambham.\n\n⏱️ Chapters\n0:00 Who came out of a pillar?\n\nThis is a simple, gentle retelling for children of the Narasimha story from the Bhagavata Purana and Vishnu Purana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Narasimha #Prahlada #Vishnu #Ahobilam #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "narasimha story",
+    "prahlada story",
+    "prahlada and narasimha",
+    "hiranyakashipu",
+    "lion man",
+    "ahobilam",
+    "ugra stambham",
+    "vishnu avatar",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Narasimha, Hiranyakashipu's boon and its conditions (twilight, threshold, lap, claws)",
+      "url": "https://en.wikipedia.org/wiki/Narasimha"
+    },
+    {
+      "claim": "Prahlada, devotee of Vishnu, son of Hiranyakashipu, calms Narasimha",
+      "url": "https://en.wikipedia.org/wiki/Prahlada"
+    },
+    {
+      "claim": "Ahobilam: Nava Narasimha temples in the Nallamala hills; Ugra Stambham",
+      "url": "https://en.wikipedia.org/wiki/Ahobilam"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The king's end is told gently ('ended the proud king's cruel rule'), with a roar and light, no violence shown.",
+    "Prahlada's punishments are summarised as 'tried to scare him'; no poison, fire or cliffs, to keep it gentle.",
+    "Ahobilam is now in Nandyal district (formed 2022), earlier Kurnool district."
+  ]
+}

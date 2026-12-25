@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.826
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.826,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.826,
+    "duration": 18.386
+  },
+  {
+    "scene": "s04-portal",
+    "start": 35.212,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-mura",
+    "start": 42.212,
+    "duration": 26.0
+  },
+  {
+    "scene": "s06-vishnu-fights",
+    "start": 68.212,
+    "duration": 24.0
+  },
+  {
+    "scene": "s07-rest",
+    "start": 92.212,
+    "duration": 24.0
+  },
+  {
+    "scene": "s08-sneaky",
+    "start": 116.212,
+    "duration": 22.0
+  },
+  {
+    "scene": "s09-goddess",
+    "start": 138.212,
+    "duration": 30.0
+  },
+  {
+    "scene": "s10-boon",
+    "start": 168.212,
+    "duration": 30.0
+  },
+  {
+    "scene": "s10b-gates",
+    "start": 198.212,
+    "duration": 20.0
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 218.212,
+    "duration": 30.746
+  },
+  {
+    "scene": "s12-moral",
+    "start": 248.958,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 270.958,
+    "duration": 14.0
+  }
+]

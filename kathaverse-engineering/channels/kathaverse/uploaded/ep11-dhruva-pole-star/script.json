@@ -1,0 +1,749 @@
+{
+  "id": "ep11-dhruva-pole-star",
+  "series": "Kathaverse",
+  "episode": 11,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-03",
+  "topic": "Why does one star never move? The story of little Dhruva and the Pole Star",
+  "angle": "Five-year-old Prince Dhruva is pushed off his father's lap by his stepmother and told to ask Vishnu for a place. His mother tells him to pray without anger. Narada teaches him a mantra; he prays for months in Madhuvan; Vishnu appears, Dhruva lets go of his anger, and is given the unmoving place of the Pole Star. Ends with finding Polaris via the Saptarishi.",
+  "moral": "Be patient and never give up on a good goal, and let go of anger.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "dhruva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+32Hz",
+      "rate": "-3%"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-6Hz",
+      "rate": "-5%"
+    },
+    "queen": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "-4Hz",
+      "rate": "-5%"
+    },
+    "queen-suruchi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "+5%"
+    },
+    "narada": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+6Hz",
+      "rate": "+0%"
+    },
+    "vishnu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "-12%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "goldensoundlabs-whispers-in-the-breeze-451080.mp3",
+  "music_credit": "Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)",
+  "characters": [
+    "kavi",
+    "dhruva",
+    "dhruva-praying",
+    "king",
+    "queen",
+    "queen-suruchi",
+    "narada",
+    "vishnu"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "pole-star-sky",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "dhruva-praying",
+          "x": 0.5,
+          "motion": "fade-in",
+          "y": 0.9,
+          "glow": "#fff3c0"
+        }
+      ],
+      "narration": [
+        "Every night, all the stars move across the sky... except one.",
+        "And it's named after a five-year-old boy!"
+      ],
+      "on_screen_text": [
+        "The star that NEVER moves ⭐"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 11: Dhruva, the Pole Star"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati showed me a star tonight. She says it's the only star that never moves!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "All the other stars go round and round, but this one stays still. Why? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "The star that never moves? ⭐"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-two-queens",
+      "duration": 28,
+      "background": "pandalam-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.1,
+          "motion": "land"
+        },
+        {
+          "id": "queen",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "king",
+          "x": 0.55,
+          "motion": "idle"
+        },
+        {
+          "id": "queen-suruchi",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, a king named Uttanapada had two queens. Queen Suniti was kind and gentle. Queen Suruchi was proud, and the king loved her more.",
+        "Suniti had a little son named Dhruva."
+      ],
+      "on_screen_text": [
+        "👑 King Uttanapada"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-the-lap",
+      "duration": 28,
+      "background": "pandalam-palace",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "dhruva",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "king",
+          "x": 0.55,
+          "motion": "idle"
+        },
+        {
+          "id": "queen-suruchi",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One day, Dhruva saw his half-brother sitting on their father's lap. He ran over to sit there too."
+      ],
+      "dialogue": [
+        {
+          "speaker": "queen-suruchi",
+          "text": "Get down, Dhruva! Only my son can sit on the king's lap. If you want a place like that, go and ask Lord Vishnu!"
+        },
+        {
+          "speaker": "dhruva",
+          "text": "But... he's my father too."
+        }
+      ],
+      "on_screen_text": [
+        "💔 \"Get down!\""
+      ]
+    },
+    {
+      "id": "s07-mother",
+      "duration": 22,
+      "background": "pandalam-palace",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "dhruva",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "queen",
+          "x": 0.62,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Dhruva ran to his mother, crying."
+      ],
+      "dialogue": [
+        {
+          "speaker": "queen",
+          "text": "Don't be angry, my son. Lord Vishnu loves everyone. If you pray to him with all your heart, he will give you a place no one can take away."
+        },
+        {
+          "speaker": "dhruva",
+          "text": "Then I'll find Lord Vishnu!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 \"Pray with all your heart\""
+      ]
+    },
+    {
+      "id": "s08-narada",
+      "duration": 26,
+      "background": "kerala-forest",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "dhruva",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "narada",
+          "x": 0.68,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Little Dhruva walked into the forest, to a place called Madhuvan on the Yamuna river. On the way, he met the sage Narada."
+      ],
+      "dialogue": [
+        {
+          "speaker": "narada",
+          "text": "Little prince, the forest is hard and lonely. Go home!"
+        },
+        {
+          "speaker": "dhruva",
+          "text": "No. I won't go back until I meet Lord Vishnu."
+        },
+        {
+          "speaker": "narada",
+          "text": "Then say this with all your heart. Om Namo Bhagavate Vasudevaya."
+        }
+      ],
+      "on_screen_text": [
+        "🌳 Madhuvan forest",
+        "🙏 Om Namo Bhagavate Vasudevaya"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-tapas",
+      "duration": 24,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "dhruva-praying",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#fff3c0"
+        },
+        {
+          "id": "kavi",
+          "x": 0.16,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Dhruva sat down and prayed. Day after day, month after month, through sun and rain and wind. He hardly ate, and he never stopped. His prayer was so strong that the whole world could feel it."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He's just five! I can't even sit still for five minutes!"
+        }
+      ],
+      "on_screen_text": [
+        "☀️🌧️ Months of prayer"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s10-vishnu",
+      "duration": 34,
+      "background": "sky-clouds",
+      "camera_motion": "push-in",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "dhruva-praying",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "vishnu",
+          "x": 0.64,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "At last, Lord Vishnu himself appeared before him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "Dhruva, open your eyes. Your love and your patience have touched my heart. What do you wish for?"
+        },
+        {
+          "speaker": "dhruva",
+          "text": "Lord, I came here angry, wanting a high place. But now that I've seen you, I don't want anything else."
+        },
+        {
+          "speaker": "vishnu",
+          "text": "Then I will give you a place higher than any king's. You will shine in the sky as the Pole Star, and you will never have to move."
+        }
+      ],
+      "on_screen_text": [
+        "✨ Lord Vishnu appears",
+        "⭐ A place no one can take away"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.5
+        },
+        {
+          "name": "sparkle",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "id": "s10b-star",
+      "duration": 20,
+      "background": "pole-star-sky",
+      "camera_motion": "pan-right",
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Dhruva went home, and his father welcomed him with love. He became a wise, kind king. And when his life on earth was over, he rose into the sky as the brightest, steadiest star: Dhruva Tara, the Pole Star."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "So THAT'S why it's called the Dhruva star!"
+        }
+      ],
+      "on_screen_text": [
+        "⭐ Dhruva Tara"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "pole-star-sky",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.58,
+        "y": 0.2
+      },
+      "light": "night",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can see it yourself! On a clear night, find the seven stars of the Saptarishi, the Big Dipper. The two stars at the end of the 'pan' point straight to the Pole Star.",
+        "As the Earth spins, all the other stars seem to circle around it, but the Pole Star stays in the north. For hundreds of years, sailors and travellers used it to find their way.",
+        "And near Mathura, in Uttar Pradesh, a village called Madhuban has a temple to Dhruva, where people believe he prayed."
+      ],
+      "on_screen_text": [
+        "🔭 Saptarishi points to Dhruva",
+        "🧭 It always shows north",
+        "📍 Madhuban, near Mathura"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 22.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Dhruva was only five, but when he set his heart on something good, he never gave up."
+        },
+        {
+          "speaker": "kavi",
+          "text": "And at the end, he wasn't angry any more. So stay patient, stay determined, and let go of anger!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Be patient and never give up"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hari Om! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "The star that never moves"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-two-queens",
+      "title": "The king and two queens"
+    },
+    {
+      "scene": "s06-the-lap",
+      "title": "\"Get down!\""
+    },
+    {
+      "scene": "s08-narada",
+      "title": "Narada's mantra"
+    },
+    {
+      "scene": "s09-tapas",
+      "title": "Months of prayer"
+    },
+    {
+      "scene": "s10-vishnu",
+      "title": "Lord Vishnu appears"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Find the Pole Star"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep11-short-1-never-moves",
+      "parts": [
+        {
+          "scene": "s01-cold-open",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10b-star",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The star that NEVER moves ⭐",
+      "title": "Why does the Pole Star never move? ⭐ Dhruva #shorts #viral",
+      "description": "All the stars circle the sky, except one. It's named after a five-year-old boy called Dhruva! ⭐\n\n▶ Full story: Kathaverse Episode 11 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Dhruva #PoleStar #Shorts",
+      "tags": [
+        "dhruva story",
+        "dhruva tara",
+        "pole star story",
+        "why pole star doesnt move",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep11-short-2-five-years-old",
+      "parts": [
+        {
+          "scene": "s06-the-lap",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s09-tapas",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Pushed away at FIVE 💔",
+      "title": "He was pushed off his father's lap at 5 💔 Dhruva #shorts #viral",
+      "description": "Little Dhruva was told to get down from his father's lap. So he went to the forest and prayed for months! 💔\n\n▶ Full story: Kathaverse Episode 11 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Dhruva #Vishnu #Shorts",
+      "tags": [
+        "dhruva story for kids",
+        "dhruva tapasya",
+        "never give up story",
+        "kids moral story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep11-short-3-find-it",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "How to find the Pole Star 🔭",
+      "title": "How to find the Pole Star tonight 🔭 Saptarishi trick #shorts #viral",
+      "description": "Find the seven stars of the Saptarishi (Big Dipper). The two end stars point straight to Dhruva Tara, the Pole Star! 🔭\n\n▶ Full story: Kathaverse Episode 11 on our channel.\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n#Kathaverse #Saptarishi #PoleStar #Shorts",
+      "tags": [
+        "how to find pole star",
+        "saptarishi",
+        "big dipper",
+        "dhruva tara",
+        "stargazing for kids",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "The Star That Never Moves! ⭐ | Dhruva and the Pole Star | Kathaverse Episode 11",
+  "thumbnail_text": "THE STAR THAT NEVER MOVES ⭐",
+  "thumbnail": {
+    "background": "pole-star-sky",
+    "text": "THE STAR THAT NEVER MOVES ⭐",
+    "characters": [
+      {
+        "id": "dhruva-praying",
+        "x": 0.3,
+        "height": 0.55,
+        "bottom": 1.0
+      },
+      {
+        "id": "vishnu",
+        "x": 0.72,
+        "height": 0.72,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "Every star in the sky moves... except one. ⭐\n\nIn Episode 11 of Kathaverse, Kavi's magic diya takes him to the palace of King Uttanapada, where five-year-old Prince Dhruva is pushed off his father's lap. Instead of staying angry, Dhruva goes to the forest of Madhuvan, learns a prayer from the sage Narada, and prays for months, until Lord Vishnu appears and gives him a place no one can take away: the Pole Star. Then Kavi shows you how to find it in the sky tonight.\n\n💛 Today's lesson: be patient, never give up on a good goal, and let go of anger.\n\n📍 Look north on a clear night: the two end stars of the Saptarishi (Big Dipper) point to Dhruva Tara, the Pole Star. Madhuban, near Mathura, Uttar Pradesh.\n\n⏱️ Chapters\n0:00 The star that never moves\n\nThis is a simple retelling for children of the story of Dhruva from the Bhagavata Purana and Vishnu Purana. Versions differ across regions.\n\n🎵 Music: Whispers in the Breeze by GoldenSoundLabs, Pixabay Content License (https://pixabay.com/music/modern-classical-whispers-in-the-breeze-451080/)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Dhruva #PoleStar #Vishnu #Saptarishi #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "dhruva story",
+    "dhruva tara",
+    "pole star story",
+    "dhruva and vishnu",
+    "saptarishi",
+    "big dipper",
+    "never give up",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Dhruva: son of Uttanapada and Suniti, insulted by Suruchi, taught by Narada, prays at Madhuvana, made the Pole Star by Vishnu",
+      "url": "https://en.wikipedia.org/wiki/Dhruva"
+    },
+    {
+      "claim": "Polaris stays near the north celestial pole while other stars appear to circle it; used for navigation",
+      "url": "https://en.wikipedia.org/wiki/Polaris"
+    },
+    {
+      "claim": "The pointer stars of the Big Dipper (Saptarishi) lead to Polaris",
+      "url": "https://en.wikipedia.org/wiki/Big_Dipper"
+    },
+    {
+      "claim": "Madhuban (Madhuvan) near Mathura, associated with Dhruva",
+      "url": "https://en.wikipedia.org/wiki/Madhuban,_Mathura"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Uttanapada's palace reuses the Pandalam palace background and the king/queen art from Episode 3; Suruchi is a recoloured queen.",
+    "Science line is kept simple: the Pole Star stays near the north while other stars appear to circle it as the Earth spins.",
+    "Check the Madhuban/Dhruva temple line against the source before approving; drop it if unsure."
+  ]
+}

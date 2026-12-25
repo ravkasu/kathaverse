@@ -80,7 +80,10 @@ def run(root: Path, cfg: dict, youtube_factory, dry_run: bool = False, limit: in
     items = gate.approved_items(root, cfg)
     if only:                          # e.g. --only ep01: upload just this episode and its Shorts
         items = [it for it in items if any(it[0].name.startswith(p) for p in only)]
-    for folder, problems in _episodes_first(items)[: limit or None]:
+    items = _episodes_first(items)
+    if batch and not only:            # one day's mix per run, so waiting episodes can't crowd out the Shorts
+        items = _one_day(items, cfg["schedule"]["per_day"])
+    for folder, problems in items[: limit or None]:
         if problems:
             log(f"BLOCKED {folder.name}: {'; '.join(problems)}")
             continue
@@ -153,6 +156,20 @@ def _episodes_first(items: list) -> list:
         except (OSError, json.JSONDecodeError):
             return False
     return sorted(items, key=is_child)
+
+
+def _one_day(items: list, per_day: dict) -> list:
+    """The first per_day["long"] episodes and per_day["short"] Shorts (blocked folders don't use up a place)."""
+    left = {"long": int(per_day["long"]), "short": int(per_day["short"])}
+    out = []
+    for folder, problems in items:
+        if not problems:
+            fmt = "short" if json.loads((folder / "metadata.json").read_text())["format"] == "short" else "long"
+            if left[fmt] <= 0:
+                continue
+            left[fmt] -= 1
+        out.append((folder, problems))
+    return out
 
 
 def retry_thumbnails(root: Path, cfg: dict, youtube, log=print, media_cls=None) -> int:

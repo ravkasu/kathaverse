@@ -1,0 +1,681 @@
+{
+  "id": "ep18-ayyappa-vavar",
+  "series": "Kathaverse",
+  "episode": 18,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-10",
+  "topic": "Who was Ayyappa's best friend? Ayyappa and Vavar, and the Makaravilakku light of Sabarimala",
+  "angle": "Prince Manikandan of Pandalam meets Vavar, a bold warrior from across the sea, who challenges him. Manikandan wins every contest but stays respectful, and Vavar asks to be his friend. Manikandan says pilgrims should visit Vavar first. He becomes Lord Ayyappa at Sabarimala; the Makaravilakku light appears each Makara Sankranti. Ends at Erumeli, where pilgrims visit the Vavar mosque and the Sastha temple.",
+  "moral": "Be friends with people who are different from you; win kindly; a true friend can come from anywhere.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "manikandan": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+18Hz",
+      "rate": "-2%"
+    },
+    "vavar": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-6%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "manikandan",
+    "vavar",
+    "king",
+    "makara-jyothi"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "makaravilakku-night",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "night",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "makara-jyothi",
+          "x": 0.68,
+          "motion": "fade-in",
+          "y": 0.42
+        },
+        {
+          "id": "manikandan",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Every year on Makara Sankranti, a bright star rises over the Sabarimala hills, and millions of people cheer!",
+        "But first, the story of a brave friendship."
+      ],
+      "on_screen_text": [
+        "The light over Sabarimala ✨"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 18: Ayyappa and Vavar"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! My uncle is going to Sabarimala. He says before climbing the hill, pilgrims visit a mosque! For Ayyappa's best friend!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ayyappa had a best friend? Who? Diya, show us!"
+        }
+      ],
+      "on_screen_text": [
+        "Ayyappa's best friend? 🤝"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-manikandan",
+      "duration": 24,
+      "background": "pandalam-palace",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "manikandan",
+          "x": 0.45,
+          "motion": "idle"
+        },
+        {
+          "id": "king",
+          "x": 0.75,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Remember Manikandan, the brave boy who brought back a tigress? He grew up in the Pandalam palace, kind and strong, protecting the forests and the people of Kerala."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "It's Manikandan! From the tigress story!"
+        }
+      ],
+      "on_screen_text": [
+        "👑 Prince Manikandan"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s06-vavar",
+      "duration": 26,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "manikandan",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "vavar",
+          "x": 0.72,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "One day a bold warrior named Vavar arrived from across the sea. He was strong and fearless, and he had heard about the famous young prince."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vavar",
+          "text": "So you are Manikandan? They say you are the bravest in Kerala. Let us see!"
+        },
+        {
+          "speaker": "manikandan",
+          "text": "Welcome, Vavar. I don't want to fight you. But if you want a contest, let's have a fair one."
+        }
+      ],
+      "on_screen_text": [
+        "⚔️ The warrior Vavar"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s07-contest",
+      "duration": 24,
+      "background": "kerala-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "manikandan",
+          "x": 0.36,
+          "motion": "hop",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "vavar",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "They tested each other: who was strongest, who was fastest, who was wisest. Manikandan won every round, but he never laughed at Vavar, and he never boasted."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "He won, but he's still being so kind!"
+        }
+      ],
+      "on_screen_text": [
+        "🏆 Win kindly"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 2.0
+        },
+        {
+          "name": "thump",
+          "at": 4.0
+        },
+        {
+          "name": "chime",
+          "at": 9.0
+        }
+      ]
+    },
+    {
+      "id": "s08-friends",
+      "duration": 26,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "vavar",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "manikandan",
+          "x": 0.62,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Vavar was amazed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vavar",
+          "text": "You beat me, and still you treat me with respect. I don't want to be your rival. I want to be your friend."
+        },
+        {
+          "speaker": "manikandan",
+          "text": "Then from today, you are my brother. And anyone who comes to see me should visit you first!"
+        }
+      ],
+      "on_screen_text": [
+        "🤝 Best friends"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-sabarimala",
+      "duration": 24,
+      "background": "sabarimala-hill",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "manikandan",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "When his work on Earth was done, Manikandan went up the Sabarimala hill and sat in deep meditation. There, people worship him as Lord Ayyappa, and Vavar became his trusted guardian."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Swamiye Saranam Ayyappa!"
+        }
+      ],
+      "on_screen_text": [
+        "🛕 Lord Ayyappa of Sabarimala"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10-makaravilakku",
+      "duration": 26,
+      "background": "makaravilakku-night",
+      "camera_motion": "pull-out",
+      "light": "night",
+      "particles": "fireflies",
+      "characters": [
+        {
+          "id": "makara-jyothi",
+          "x": 0.7,
+          "motion": "fade-in",
+          "y": 0.4
+        },
+        {
+          "id": "kavi",
+          "x": 0.3,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "And every year, on the evening of Makara Sankranti, as the temple lamps are lit, a bright star, the Makara Jyothi, shines in the sky, and a light glows on the hill called Ponnambalamedu. Millions of pilgrims call out together. This is Makaravilakku!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Look at the light! Everyone's cheering!"
+        }
+      ],
+      "on_screen_text": [
+        "✨ Makara Jyothi",
+        "🪔 Makaravilakku"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "erumeli",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Erumeli, in Kerala. Here, the Vavar mosque, also called Vavar Palli, stands near the Dharma Sastha temple. Sabarimala pilgrims, in black clothes, visit the mosque and the temple before they walk to Sabarimala.",
+        "A Hindu shrine and a mosque, honoured by the same pilgrims, because of one friendship. Inside Sabarimala too, there's a shrine to Vavar, called Vavarunada."
+      ],
+      "on_screen_text": [
+        "📍 Erumeli, Kerala",
+        "🕌 Vavar mosque",
+        "🛕 Dharma Sastha temple"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ayyappa and Vavar started as rivals. But they ended up as best friends, and pilgrims honour both of them, even today."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So be friends with people who are different from you. A true friend can come from anywhere!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "A true friend can come from anywhere"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Swamiye Saranam Ayyappa! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "The light over Sabarimala"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-manikandan",
+      "title": "Prince Manikandan"
+    },
+    {
+      "scene": "s06-vavar",
+      "title": "The warrior Vavar"
+    },
+    {
+      "scene": "s07-contest",
+      "title": "The contest"
+    },
+    {
+      "scene": "s08-friends",
+      "title": "Best friends"
+    },
+    {
+      "scene": "s09-sabarimala",
+      "title": "Lord Ayyappa of Sabarimala"
+    },
+    {
+      "scene": "s10-makaravilakku",
+      "title": "Makaravilakku"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Erumeli's Vavar mosque"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep18-short-1-friend",
+      "parts": [
+        {
+          "scene": "s08-friends",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Ayyappa's BEST friend 🤝",
+      "title": "Ayyappa's best friend was a warrior from across the sea 🤝 Vavar #shorts #viral",
+      "description": "Vavar came to fight Manikandan... and left as his best friend. That's why pilgrims visit Vavar first! 🤝\n\n▶ Full story: Kathaverse Episode 18 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ayyappa #Sabarimala #Shorts",
+      "tags": [
+        "ayyappa vavar",
+        "vavar swami",
+        "ayyappa story for kids",
+        "sabarimala story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep18-short-2-jyothi",
+      "parts": [
+        {
+          "scene": "s10-makaravilakku",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The light that rises every Sankranti ✨",
+      "title": "What is Makara Jyothi? ✨ Sabarimala Makaravilakku #shorts #viral",
+      "description": "Every Makara Sankranti evening, a bright star shines and a light glows on Ponnambalamedu. Millions cheer! ✨\n\n▶ Full story: Kathaverse Episode 18 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Makaravilakku #Sabarimala #Shorts",
+      "tags": [
+        "makara jyothi",
+        "makaravilakku",
+        "sabarimala",
+        "ponnambalamedu",
+        "makara sankranti",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep18-short-3-erumeli",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Pilgrims visit a MOSQUE before Sabarimala 🕌",
+      "title": "Why Sabarimala pilgrims visit a mosque first 🕌 Erumeli #shorts #viral",
+      "description": "At Erumeli, Sabarimala pilgrims visit the Vavar mosque and the Sastha temple: all because of one friendship. 🕌\n\n▶ Full story: Kathaverse Episode 18 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Erumeli #Kerala #Shorts",
+      "tags": [
+        "erumeli",
+        "vavar mosque",
+        "vavar palli",
+        "sabarimala pilgrimage",
+        "kerala",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Ayyappa's Best Friend Was a Warrior from the Sea! 🤝 | Ayyappa and Vavar | Kathaverse Episode 18",
+  "thumbnail_text": "AYYAPPA'S BEST FRIEND 🤝",
+  "thumbnail": {
+    "background": "sabarimala-hill",
+    "text": "AYYAPPA'S BEST FRIEND 🤝",
+    "characters": [
+      {
+        "id": "manikandan",
+        "x": 0.28,
+        "height": 0.72,
+        "bottom": 1.02
+      },
+      {
+        "id": "vavar",
+        "x": 0.74,
+        "height": 0.76,
+        "bottom": 1.04
+      }
+    ]
+  },
+  "description": "Who was Lord Ayyappa's best friend? 🤝\n\nIn Episode 18 of Kathaverse, Kavi's magic diya takes him back to Prince Manikandan, the boy who brought back a tigress. A bold warrior called Vavar arrives from across the sea to test him. Manikandan wins every contest, but stays kind, and Vavar becomes his best friend. Then we see the Makaravilakku light over Sabarimala, and visit Erumeli, where pilgrims honour both Vavar and Ayyappa.\n\n💛 Today's lesson: be friends with people who are different from you. A true friend can come from anywhere!\n\n📍 Erumeli, Kottayam district, Kerala: the Vavar mosque (Vavar Palli) and the Dharma Sastha temple. Sabarimala, Pathanamthitta district.\n\n⏱️ Chapters\n0:00 The light over Sabarimala\n\nThis is a simple retelling for children of the traditional story of Ayyappa and Vavar. Versions of Vavar's story differ (warrior, trader or sea captain).\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Ayyappa #Sabarimala #Makaravilakku #Erumeli #Kerala #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "ayyappa and vavar",
+    "vavar swami",
+    "vavar mosque erumeli",
+    "makaravilakku",
+    "makara jyothi",
+    "sabarimala",
+    "ayyappa story",
+    "kerala",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Vavar: Ayyappa's companion; Vavar mosque at Erumeli and Vavarunada at Sabarimala; pilgrims visit both",
+      "url": "https://en.wikipedia.org/wiki/Vavar"
+    },
+    {
+      "claim": "Erumeli Vavar mosque and Sastha temple on the Sabarimala pilgrim route",
+      "url": "https://www.keralatourism.org/destination/erumeli-vavar-mosque/213/"
+    },
+    {
+      "claim": "Makaravilakku on Makara Sankranti; Makara Jyothi star; light at Ponnambalamedu",
+      "url": "https://en.wikipedia.org/wiki/Sabarimala"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Follow-up to Ep 3 (Manikandan and the tigress), which was the most searched topic.",
+    "Makaravilakku is told simply: star + light on Ponnambalamedu; no claim either way about how the light is lit.",
+    "The 'contest' is non-violent (strength, speed, wisdom). Publish before 14 Jan."
+  ]
+}

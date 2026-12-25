@@ -1,0 +1,67 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 12.53
+  },
+  {
+    "scene": "s02-title",
+    "start": 12.53,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 18.53,
+    "duration": 16.394
+  },
+  {
+    "scene": "s04-portal",
+    "start": 34.924,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-the-sea",
+    "start": 41.924,
+    "duration": 31.854
+  },
+  {
+    "scene": "s06-floating-stones",
+    "start": 73.778,
+    "duration": 26.0
+  },
+  {
+    "scene": "s07-tiny-helper",
+    "start": 99.778,
+    "duration": 34.326
+  },
+  {
+    "scene": "s08-rama-blesses",
+    "start": 134.104,
+    "duration": 26.0
+  },
+  {
+    "scene": "s09-three-stripes",
+    "start": 160.104,
+    "duration": 18.0
+  },
+  {
+    "scene": "s10-bridge-done",
+    "start": 178.104,
+    "duration": 20.0
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 198.104,
+    "duration": 34.816
+  },
+  {
+    "scene": "s12-moral",
+    "start": 232.92,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 254.92,
+    "duration": 14.0
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 14.666
+  },
+  {
+    "scene": "s02-title",
+    "start": 14.666,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 20.666,
+    "duration": 18.842
+  },
+  {
+    "scene": "s04-portal",
+    "start": 39.508,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-manikandan",
+    "start": 46.508,
+    "duration": 24.0
+  },
+  {
+    "scene": "s06-vavar",
+    "start": 70.508,
+    "duration": 29.776
+  },
+  {
+    "scene": "s07-contest",
+    "start": 100.284,
+    "duration": 24.0
+  },
+  {
+    "scene": "s08-friends",
+    "start": 124.284,
+    "duration": 26.0
+  },
+  {
+    "scene": "s09-sabarimala",
+    "start": 150.284,
+    "duration": 24.0
+  },
+  {
+    "scene": "s10-makaravilakku",
+    "start": 174.284,
+    "duration": 26.0
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 200.284,
+    "duration": 34.25
+  },
+  {
+    "scene": "s12-moral",
+    "start": 234.534,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 256.534,
+    "duration": 14.0
+  }
+]
