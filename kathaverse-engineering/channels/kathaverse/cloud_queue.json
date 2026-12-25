@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "release": "upload-queue",
+  "max_uploads_per_run": 6,
+  "schedule": {
+    "batch_time": "09:00",
+    "per_day": {"long": 2, "short": 4}
+  },
+  "items": []
+}

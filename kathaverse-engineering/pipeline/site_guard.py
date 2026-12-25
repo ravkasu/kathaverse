@@ -2,6 +2,7 @@
 
   python -m pipeline.site_guard kathaverse             # check, then run pipeline.site.publish
   python -m pipeline.site_guard kathaverse --dry-run   # only check
+  python -m pipeline.site_guard kathaverse --into ..   # GitHub job: write it, don't push
 
 On 20 Dec 2026 a site build with no videos in it replaced the live site. This builds the
 public site first, counts its video pages, and compares that with the site on GitHub. If the
@@ -51,6 +52,7 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("channel")
     p.add_argument("--dry-run", action="store_true", help="check only, publish nothing")
+    p.add_argument("--into", type=Path, help="write the site into this checkout; the caller commits it")
     a = p.parse_args(argv)
     try:
         live = len(video_pages(live_index()))
@@ -65,6 +67,10 @@ def main(argv=None) -> int:
         return 1
     print(f"Site check passed: {new} video pages (live site has {live}).")
     if a.dry_run:
+        return 0
+    if a.into:
+        from pipeline.site import publish
+        publish.install(ROOT / "site" / f"{a.channel}-public", a.into)
         return 0
     return subprocess.run([sys.executable, "-m", "pipeline.site.publish", a.channel], cwd=ROOT).returncode
 
