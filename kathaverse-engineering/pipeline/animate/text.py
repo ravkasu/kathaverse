@@ -5,7 +5,7 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 EMOJI = re.compile(
     "(?:[\U0001F1E6-\U0001F1FF]{2})"
@@ -16,6 +16,8 @@ EMOJI = re.compile(
 EMOJI_PX = 160
 FALLBACK_FONTS = ["/usr/share/fonts/opentype/inter/Inter-Black.otf", "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
                   "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+QUIET_FONTS = ["/System/Library/Fonts/Supplemental/Avenir Next.ttc", "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"]
+KEEP_CASE = {"I", "I'm", "I'll", "I've", "I'd"}
 FALLBACK_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 
@@ -46,6 +48,21 @@ def chunk_words(text: str, max_words: int = 8) -> list[str]:
         else:
             chunks.append(" ".join(cur))
     return chunks
+
+
+def chunk_quiet(text: str, max_words: int = 7) -> list[str]:
+    """Cinematic captions: whole sentences when they are short, otherwise split at a comma or evenly."""
+    out = []
+    for sent in re.findall(r"[^.!?]+[.!?]*", text):
+        words = sent.split()
+        while len(words) > max_words:
+            cut = next((i + 1 for i in range(max_words - 1, 1, -1) if words[i][-1] in ",;:"), None)
+            cut = cut or min(max_words, -(-len(words) // -(-len(words) // max_words)))
+            out.append(" ".join(words[:cut]))
+            words = words[cut:]
+        if words:
+            out.append(" ".join(words))
+    return out
 
 
 class TextKit:
@@ -113,6 +130,39 @@ class TextKit:
             size = int(size * 0.9)
             im = self.line(text, size, **kw)
         return im
+
+    @lru_cache(maxsize=256)
+    def quiet(self, text: str, size: int, max_w: int, names: frozenset = frozenset()) -> Image.Image:
+        """Cinematic caption: small, white, lower case, no outline, a soft shadow."""
+        path = next((p for p in QUIET_FONTS if Path(p).exists()), None)
+        font = ImageFont.truetype(path, size) if path else self._font(size, "bold")
+        out_words, start = [], True
+        for w in text.split():
+            bare = re.sub(r"[^A-Za-z]", "", re.sub(r"'s$", "", w))
+            if start and w[:1].isupper() and w not in KEEP_CASE and bare not in names:
+                w = w[0].lower() + w[1:]
+            start = w[-1] in ".!?"
+            out_words.append(re.sub(r"[.,;:!]+$", "", w))
+        text = " ".join(out_words)
+        rows, cur = [], ""
+        for w in text.split():
+            if cur and font.getlength(f"{cur} {w}") > max_w:
+                rows.append(cur)
+                cur = w
+            else:
+                cur = f"{cur} {w}".strip()
+        body = "\n".join(rows + [cur])
+        d = ImageDraw.Draw(Image.new("L", (1, 1)))
+        l, t, r, b = d.multiline_textbbox((0, 0), body, font=font, align="center", spacing=size // 4)
+        pad = size // 2
+        mask = Image.new("L", (int(r - l) + 2 * pad, int(b - t) + 2 * pad))
+        ImageDraw.Draw(mask).multiline_text((pad - l, pad - t), body, font=font, fill=255, align="center", spacing=size // 4)
+        out = Image.new("RGBA", mask.size, (4, 12, 16, 0))
+        out.putalpha(mask.filter(ImageFilter.GaussianBlur(size / 7)).point(lambda v: min(255, int(v * 1.5))))
+        white = Image.new("RGBA", mask.size, (255, 255, 255, 0))
+        white.putalpha(mask)
+        out.alpha_composite(white)
+        return out
 
     @staticmethod
     def pill(im: Image.Image, pad_x=30, pad_y=14, fill=(20, 14, 50, 170)) -> Image.Image:

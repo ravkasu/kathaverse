@@ -13,7 +13,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from . import fx, motion, render, review, sfx, shorts, thumbnail, timeline, voice
+from . import cinematic, fx, motion, render, review, sfx, shorts, thumbnail, timeline, voice
 
 REPO = Path(__file__).resolve().parents[2]
 
@@ -22,6 +22,8 @@ def check(ep: dict, manifest: dict) -> list[str]:
     """Problems that would break a render, found before any slow work starts."""
     errs = []
     voices = ep.get("voices", {})
+    if ep.get("look") not in (None, "cinematic"):
+        errs.append(f"unknown look {ep['look']}")
     for sc in ep["scenes"]:
         sid = sc["id"]
         if sc["background"] not in manifest["backgrounds"]:
@@ -32,7 +34,12 @@ def check(ep: dict, manifest: dict) -> list[str]:
             errs.append(f"{sid}: unknown light {sc['light']}")
         if sc.get("particles") and sc["particles"] not in fx.PARTICLES:
             errs.append(f"{sid}: unknown particles {sc['particles']}")
+        if sc.get("mood", "lamp") not in cinematic.MOODS:
+            errs.append(f"{sid}: unknown mood {sc['mood']}")
         ids = {c["id"] for c in sc.get("characters", [])}
+        for s in sc.get("shots", []):
+            if s.get("on") and s["on"] not in ids:
+                errs.append(f"{sid}: shot on {s['on']}, who is not in the scene")
         for c in sc.get("characters", []):
             if c["id"] not in manifest["characters"]:
                 errs.append(f"{sid}: unknown character {c['id']}")
@@ -53,6 +60,11 @@ def check(ep: dict, manifest: dict) -> list[str]:
                 if not 0 <= a <= b < n_lines[part["scene"]]:
                     errs.append(f"short {sh['id']}: scene {part['scene']} has no lines {a}-{b}")
     return errs
+
+
+def mix_look(ep: dict) -> dict:
+    """Cinematic episodes: a fuller score and a little temple echo on the voices."""
+    return {"music_volume": 0.42, "echo": True} if ep.get("look") == "cinematic" else {}
 
 
 def main(argv=None) -> int:
@@ -80,7 +92,7 @@ def main(argv=None) -> int:
     W, H, fps = manifest["frame"]["width"], manifest["frame"]["height"], manifest["frame"]["fps"]
     if a.preview:
         W, H, fps = W // 2, H // 2, 12
-    scenes = ep["scenes"]
+    scenes = [{**s, "look": ep.get("look")} for s in ep["scenes"]]
     if a.scenes:
         wanted = a.scenes.split(",")
         scenes = [s for s in scenes if any(s["id"].startswith(w) for w in wanted)]
@@ -135,7 +147,7 @@ def main(argv=None) -> int:
     if not a.preview and not a.scenes:
         thumbnail.make(ep, manifest, root, work / "render" / "thumbnail.jpg")
     mix = work / "render" / f"audio{suffix}.m4a"
-    p = subprocess.run(render.mix_args(total, music, all_lines, str(mix), sfx=fx), capture_output=True)
+    p = subprocess.run(render.mix_args(total, music, all_lines, str(mix), sfx=fx, **mix_look(ep)), capture_output=True)
     if p.returncode != 0:
         print(p.stderr.decode(errors="ignore")[-800:])
         return 1
@@ -163,10 +175,10 @@ def render_shorts(ep, manifest, root, items, envelopes, music, work, fps, worker
         for (s, parts), silent in zip(metas, pool.map(shorts.encode_short, jobs)):
             total = shorts.total(parts)
             mix = out_dir / f"{s['id']}.m4a"
-            hit = [{"path": str(sfx.render("thump", REPO / "assets" / "sfx")), "start": 0.0}]   # hook hit at frame 0
+            hit = [] if ep.get("look") == "cinematic" else [{"path": str(sfx.render("thump", REPO / "assets" / "sfx")), "start": 0.0}]   # hook hit at frame 0
             p = subprocess.run(render.mix_args(total, music, shorts.short_lines(parts), str(mix),
                                                sfx=hit + shorts.short_sfx(parts, fx or []),
-                                               music_fade_in=0, music_fade_out=0.6), capture_output=True)
+                                               music_fade_in=0, music_fade_out=0.6, **mix_look(ep)), capture_output=True)
             if p.returncode != 0:
                 raise RuntimeError(p.stderr.decode(errors="ignore")[-800:])
             final = render.mux(Path(silent), mix, out_dir / f"{s['id']}.mp4")

@@ -808,6 +808,84 @@
       "svg": "characters/hanuman.svg",
       "height": 0.74,
       "kind": "standing"
+    },
+    "c-shiva": {
+      "svg": "characters/c-shiva.svg",
+      "height": 0.89,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-parvati": {
+      "svg": "characters/c-parvati.svg",
+      "height": 0.86,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-annapurna": {
+      "svg": "characters/c-annapurna.svg",
+      "height": 0.84,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-vishnu": {
+      "svg": "characters/c-vishnu.svg",
+      "height": 0.88,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-king": {
+      "svg": "characters/c-king.svg",
+      "height": 0.88,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-queen": {
+      "svg": "characters/c-queen.svg",
+      "height": 0.82,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-priest": {
+      "svg": "characters/c-priest.svg",
+      "height": 0.84,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-sage": {
+      "svg": "characters/c-sage.svg",
+      "height": 0.86,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-man": {
+      "svg": "characters/c-man.svg",
+      "height": 0.84,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-woman": {
+      "svg": "characters/c-woman.svg",
+      "height": 0.79,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-boy": {
+      "svg": "characters/c-boy.svg",
+      "height": 0.62,
+      "kind": "standing",
+      "aim": 0.22
+    },
+    "c-girl": {
+      "svg": "characters/c-girl.svg",
+      "height": 0.6,
+      "kind": "standing",
+      "aim": 0.22
+    },
+    "c-beggar": {
+      "svg": "characters/c-beggar.svg",
+      "height": 0.84,
+      "kind": "standing",
+      "aim": 0.17
     }
   },
   "backgrounds": {

@@ -5,6 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
+from . import cinematic
 from .assets import Sprites, background
 from .text import TextKit
 
@@ -15,6 +16,9 @@ def make(ep: dict, manifest: dict, root: Path, out: Path) -> Path:
     spec = ep.get("thumbnail") or {}
     bg_id = spec.get("background", ep["scenes"][0]["background"])
     frame = background(manifest["backgrounds"][bg_id], root, TW, TH).convert("RGBA")
+    mood = spec.get("mood", "lamp") if ep.get("look") == "cinematic" else None
+    if mood:
+        frame = cinematic.relight_background(frame, mood)
     if frame.size != (TW, TH):
         frame = frame.crop((0, 0, TW, TH))
     # soft vignette so characters and text pop
@@ -27,7 +31,7 @@ def make(ep: dict, manifest: dict, root: Path, out: Path) -> Path:
     for c in spec.get("characters", []):
         # render each sprite straight at its thumbnail size (no blurry upscaling)
         base = manifest["characters"][c["id"]]["height"]
-        sprites = Sprites(manifest, root, int(TH * c.get("height", 0.8) / base))
+        sprites = Sprites(manifest, root, int(TH * c.get("height", 0.8) / base), mood)
         img = sprites.get(c["id"], c.get("eyes", "open"), c.get("mouth", "open"))
         if c.get("flip"):
             img = img.transpose(Image.FLIP_LEFT_RIGHT)

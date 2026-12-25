@@ -20,3 +20,4 @@ Calm, instrumental, no vocals works best under on-screen text.
 | file | title | artist | source | licence |
 |---|---|---|---|---|
 | kathaverse-original-diya-drone.mp3 | Diya Drone | Kathaverse Studio | made by `tools/kathaverse/make_music.py` (numpy + FFmpeg, 10 Dec 2026) | Original, owned by the channel; committed to git |
+| kathaverse-original-lamplight.mp3 | Lamplight | Kathaverse Studio | made by `tools/kathaverse/make_music_cinematic.py` (numpy + FFmpeg, 25 Dec 2026) | Original, owned by the channel; committed to git |

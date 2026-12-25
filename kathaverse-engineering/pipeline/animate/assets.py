@@ -76,8 +76,9 @@ def resize_root(svg_text: str, width: int, height: int, stretch: bool = False) -
 class Sprites:
     """Character images per (id, eyes, mouth), cropped to the art and scaled to frame size."""
 
-    def __init__(self, manifest: dict, root: Path, H: int):
+    def __init__(self, manifest: dict, root: Path, H: int, mood: str | None = None):
         self.manifest, self.root, self.H = manifest, root, H
+        self.mood = mood                    # set = draw in the cinematic look under this light
         self._cache: dict = {}
 
     def svg_text(self, cid: str) -> str:
@@ -95,12 +96,19 @@ class Sprites:
         text = self.svg_text(cid)
         vb = [float(v) for v in _viewbox(text).split()]
         # render at ~2x the final size, crop to the drawn pixels, then scale down (clean edges)
-        scale = 2 * target_h / vb[3]
+        scale = (1.25 if self.mood else 2) * target_h / vb[3]
         big_w, big_h = int(vb[2] * scale), int(vb[3] * scale)
         bbox_key = (cid, "bbox")
         if bbox_key not in self._cache:
             self._cache[bbox_key] = rasterize(resize_root(variant(text), big_w, big_h)).getbbox()
-        img = rasterize(resize_root(variant(text, eyes, mouth), big_w, big_h)).crop(self._cache[bbox_key])
+        svg = resize_root(variant(text, eyes, mouth), big_w, big_h)
+        if self.mood:
+            from . import cinematic
+            img = cinematic.relight(clean(svg), big_w, big_h, self.mood, rasterize,
+                                    self._cache.setdefault((cid, "parts"), {}))
+        else:
+            img = rasterize(svg)
+        img = img.crop(self._cache[bbox_key])
         w = max(1, round(img.width * target_h / img.height))
         img = img.resize((w, target_h), Image.LANCZOS)
         self._cache[key] = img

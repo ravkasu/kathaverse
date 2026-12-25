@@ -114,3 +114,27 @@ def test_swayed_rays_match_rotating_the_whole_beam_image():
         ox, oy = rot.width // 2 - int(320 * 0.82), rot.height // 2 + int(180 * 0.08)
         want = rot.crop((ox, oy, ox + 320, oy + 180)).getchannel("A")
         assert ImageChops.difference(want, f._swayed_rays(ang)).getextrema()[1] <= 1
+
+
+def test_cinematic_cuts_go_to_the_speaker_and_never_flicker():
+    from pipeline.animate import cinematic
+    from pipeline.animate.render import speaks
+    scene = {"characters": [{"id": "c-shiva"}, {"id": "c-king"}]}
+    item = {"start": 10.0, "lines": [{"speaker": "narrator", "start": 10.6}, {"speaker": "shiva", "start": 13.0},
+                                     {"speaker": "king", "start": 13.5}, {"speaker": "king", "start": 17.0}]}
+    cuts = cinematic.shots(scene, item, speaks)
+    assert cuts[0]["zoom"] == 1.0 and any(c.get("on") for c in cuts)
+    assert all(b["at"] - a["at"] >= 1.4 for a, b in zip(cuts, cuts[1:]))
+
+
+def test_cinematic_captions_keep_names_and_whole_sentences():
+    from pipeline.animate.text import chunk_quiet
+    assert chunk_quiet("Then sit. In my house, no one goes hungry.") == ["Then sit.", "In my house, no one goes hungry."]
+    assert all(len(c.split()) <= 7 for c in chunk_quiet("one two three four five six seven eight nine ten eleven twelve"))
+
+
+def test_cinematic_relight_keeps_the_outline():
+    from pipeline.animate import assets, cinematic
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100"><circle cx="50" cy="50" r="30" fill="#a96"/></svg>'
+    flat, lit = assets.rasterize(svg), cinematic.relight(svg, 100, 100, "lamp", assets.rasterize)
+    assert flat.getbbox() == lit.getbbox() and flat.getpixel((50, 50)) != lit.getpixel((50, 50))

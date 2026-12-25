@@ -1,15 +1,16 @@
 """Draw frames, encode scenes in parallel, mix the soundtrack, mux the episode."""
 from __future__ import annotations
 
+import re
 import subprocess
 from pathlib import Path
 
 from PIL import Image
 
-from . import motion
+from . import cinematic, motion
 from .assets import Sprites, background
 from .fx import FX
-from .text import TextKit, chunk_words
+from .text import TextKit, chunk_quiet, chunk_words
 from .timeline import subtitle_cues
 
 FADE_IN = 0.25          # each scene fades up from black
@@ -17,6 +18,7 @@ MOUTH_OPEN = 0.3        # envelope level that opens the mouth
 
 
 def speaks(cid: str, speaker: str) -> bool:
+    cid = cid.removeprefix("c-")                       # cinematic figures: c-shiva speaks as "shiva"
     return speaker != "narrator" and (cid == speaker or cid.startswith(speaker + "-"))
 
 
@@ -30,15 +32,31 @@ def mouth_state(cid: str, t_abs: float, lines: list[dict], envelopes: dict, fps:
 
 
 class SceneRenderer:
-    def __init__(self, item: dict, manifest: dict, root: Path, W: int, H: int, fps: int, envelopes: dict):
+    def __init__(self, item: dict, manifest: dict, root: Path, W: int, H: int, fps: int, envelopes: dict,
+                 near: bool = True):
         self.item, self.sc = item, item["scene"]
         self.manifest, self.W, self.H, self.fps = manifest, W, H, fps
         self.envelopes = envelopes
         self.bg_spec = manifest["backgrounds"][self.sc["background"]]
+        self.cine = self.sc.get("look") == "cinematic"
+        self.near = self.cine_fx = None
+        if self.cine and near:
+            self.near = SceneRenderer(item, manifest, root, round(W * cinematic.SS / 2) * 2,
+                                      round(H * cinematic.SS / 2) * 2, fps, envelopes, near=False)
+        mood = self.sc.get("mood", "lamp") if self.cine else None
         self.bg = background(self.bg_spec, root, W, H)
-        self.sprites = Sprites(manifest, root, H)
+        self.bg_soft = None
+        if self.cine:
+            self.bg = cinematic.relight_background(self.bg, mood)
+            self.bg_soft = cinematic.soft(self.bg)
+            self.cuts = cinematic.shots(self.sc, item, speaks)
+        self.sprites = Sprites(manifest, root, H, mood)
+        names = {w.capitalize() for cid in manifest["characters"] for w in cid.split("-")}
+        for ln in item["lines"]:                         # a capital in mid-sentence means a name
+            names |= set(re.findall(r"(?<=[a-z,] )[A-Z][a-z]+", ln["text"]))
+        self.names = frozenset(names | {"God", "Lord", "Shiva", "Vishnu"})
         self.text = TextKit(manifest["font"])
-        self.cues = subtitle_cues(item["lines"], chunk_words)
+        self.cues = subtitle_cues(item["lines"], chunk_quiet if self.sc.get("look") == "cinematic" else chunk_words)
         self.seeds = {c["id"]: i + 1 for i, c in enumerate(self.sc.get("characters", []))}
         self.fx = FX(self.sc, W, H)
 
@@ -86,7 +104,8 @@ class SceneRenderer:
         if c.get("glow"):
             aura, pad = self.fx.glow(self.sprites.get(cid), c["glow"], t)
         if abs(p.scale - 1) > 0.002:
-            img = img.resize((max(1, int(img.width * p.scale)), max(1, int(img.height * p.scale))), Image.BILINEAR)
+            size = (max(1, int(img.width * p.scale)), max(1, int(img.height * p.scale)))
+            img = img.resize(size, Image.BILINEAR)
             if aura is not None:
                 aura = aura.resize((max(1, int(aura.width * p.scale)), max(1, int(aura.height * p.scale))),
                                    Image.BILINEAR)
@@ -113,6 +132,61 @@ class SceneRenderer:
         frame.alpha_composite(img, dest=(x, y)) if 0 <= x and 0 <= y and x + img.width <= frame.width \
             and y + img.height <= frame.height else frame.paste(img, (x, y), img)
 
+    def cine_view(self, t: float, dur: float) -> tuple[float, float, float, float]:
+        """(zoom, centre x, centre y, progress) of the current shot, in drawing pixels."""
+        shot, u = cinematic.shot_at(self.cuts, t, dur)
+        z = float(shot.get("zoom", 1.0)) * (1.0 + .06 * u)            # every shot creeps in a little
+        cx, cy = self.W * (.5 + .012 * (u - .5)), self.H * .5
+        if shot.get("on"):
+            for c, p in self.poses(t, dur):
+                if c["id"] == shot["on"] and p.visible:
+                    spec = self.manifest["characters"][c["id"]]
+                    h = spec["height"] * self.H * p.scale
+                    top = p.y - (h / 2 if spec["kind"] == "prop" else h)
+                    # the head is near the top of a figure; keep eyes a little above the middle
+                    cx, cy = p.x + spec.get("focus_dx", 0) * self.H, top + h * shot.get("aim", spec.get("aim", .5 if spec["kind"] == "prop" else .30))
+        elif "x" in shot:
+            cx, cy = shot["x"] * self.W, shot.get("y", .5) * self.H
+        return z, cx, cy, u
+
+    def cine_picture(self, t: float, view: tuple[float, float, float], out: tuple[int, int], close: bool) -> Image.Image:
+        """Draw only the part of the scene the camera sees, at the size it is needed."""
+        z, cx, cy = view
+        r = self
+        if close and self.near is not None:              # close-ups come from larger art, so they stay sharp
+            r, k = self.near, self.near.W / self.W
+            cx, cy = cx * k, cy * k
+        dur, t_abs = self.item["duration"], self.item["start"] + t
+        w, h = r.W / z, r.W / z * out[1] / out[0]
+        if h > r.H / z:                                  # a tall window (Shorts) is limited by height instead
+            w, h = r.H / z * out[0] / out[1], r.H / z
+        x0, y0 = int(min(max(cx - w / 2, 0), r.W - w)), int(min(max(cy - h / 2, 0), r.H - h))
+        fx, fy = min(max(cx - w / 2, 0), r.W - w) - x0, min(max(cy - h / 2, 0), r.H - h) - y0      # sub-pixel rest: no jitter
+        box = (x0, y0, min(r.W, x0 + int(w) + 2), min(r.H, y0 + int(h) + 2))
+        plain = not (r.bg_spec.get("spin") or r.bg_spec.get("scroll"))
+        frame = (r.bg_soft if close else r.bg).crop(box) if plain else r.bg_frame(t, dur).crop(box)
+        frame = frame.convert("RGBA")
+        for c, p in r.poses(t, dur):
+            p.x, p.y = p.x - x0, p.y - y0
+            r.draw_char(frame, c, p, t_abs, t)
+        frame = frame.resize(out, Image.BICUBIC, box=(fx, fy, min(fx + w, frame.width), min(fy + h, frame.height)))
+        if self.cine_fx is None or (self.cine_fx.W, self.cine_fx.H) != out:
+            self.cine_fx = FX({k: v for k, v in self.sc.items() if k in ("light", "particles")}, *out)
+        return cinematic.finish(self.cine_fx.after_characters(frame, t))
+
+    def cine_frame(self, t: float, overlays: bool, fade: bool) -> Image.Image:
+        dur, t_abs = self.item["duration"], self.item["start"] + t
+        z, cx, cy, _ = self.cine_view(t, dur)
+        frame = self.cine_picture(t, (z, cx, cy), (self.W, self.H), z > 1.45)
+        if overlays:
+            for cue in self.cues:
+                if cue["start"] <= t_abs < cue["end"]:
+                    im = self.text.quiet(cue["text"], int(self.H * .046), int(self.W * .8), self.names)
+                    frame.alpha_composite(im, ((self.W - im.width) // 2, int(self.H * .80)))
+        if fade and t < FADE_IN:
+            frame = Image.blend(Image.new("RGBA", frame.size, (0, 0, 0, 255)), frame, t / FADE_IN)
+        return frame.convert("RGB")
+
     def overlays(self, frame: Image.Image, t: float, t_abs: float, dur: float):
         W, H = self.W, self.H
         k_ = H / 1080                                     # text sizes are designed for 1080p
@@ -138,6 +212,8 @@ class SceneRenderer:
                 frame.alpha_composite(im, ((W - im.width) // 2, int(H * 0.86)))
 
     def frame(self, t: float, overlays: bool = True, fade: bool = True) -> Image.Image:
+        if self.cine:
+            return self.cine_frame(t, overlays, fade)
         dur, t_abs = self.item["duration"], self.item["start"] + t
         frame = self.bg_frame(t, dur).convert("RGBA")
         for c, p in self.poses(t, dur):
@@ -187,7 +263,7 @@ def concat(parts: list[str], out: Path) -> Path:
 
 def mix_args(total: float, music: str | None, lines: list[dict], out: str, music_volume: float = 0.22,
              sfx: list[dict] | None = None, sfx_volume: float = 0.55, music_fade_in: float = 1.5,
-             music_fade_out: float = 3.0) -> list[str]:
+             music_fade_out: float = 3.0, echo: bool = False) -> list[str]:
     """Voices placed at their times, music looped underneath and ducked while anyone speaks,
     sound effects on top."""
     inputs, graph = [], []
@@ -205,10 +281,12 @@ def mix_args(total: float, music: str | None, lines: list[dict], out: str, music
         graph.append(f"[{idx}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[v{i}]")
         labels.append(f"[v{i}]")
     if labels:
-        graph.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0,apad=whole_dur={total:.3f}[voice]")
+        graph.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0,"
+                     + ("aecho=0.9:0.5:70|150:0.20|0.10," if echo else "") + f"apad=whole_dur={total:.3f}[voice]")
         if music:
             graph += ["[voice]asplit=2[vk][vm]",
-                      "[mus][vk]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=400[duck]",
+                      "[mus][vk]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=400[duck]" if not echo else       # cinematic: the score stays present under the voice
+                      "[mus][vk]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=600[duck]",
                       "[duck][vm]amix=inputs=2:normalize=0[mix]"]
         else:
             graph.append("[voice]anull[mix]")

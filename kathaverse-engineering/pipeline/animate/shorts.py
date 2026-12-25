@@ -19,7 +19,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from .render import SceneRenderer, speaks
-from .text import TextKit, chunk_words
+from .text import TextKit, chunk_quiet, chunk_words
 from .timeline import subtitle_cues
 
 SW, SH = 1080, 1920
@@ -147,6 +147,8 @@ class ShortComposer:
         self.end = self.text.pill(self.text.fit(f"▶ Full story: Episode {n}" if n else "▶ Full story on Kathaverse",
                                                 50, SW - 200), fill=(215, 38, 61, 235))
         self._cap = {}
+        self.quiet = False
+        self.names = frozenset()
 
     def caption(self, text: str) -> Image.Image:
         if text not in self._cap:
@@ -155,7 +157,9 @@ class ShortComposer:
 
     def compose(self, picture: Image.Image, t: float, cues: list[dict], on_screen: str | None) -> Image.Image:
         frame = picture.convert("RGBA")
-        if t < HOOK_SECS:
+        if self.quiet and t < HOOK_SECS:               # cinematic: the story opens cold, no big hook letters
+            pass
+        elif t < HOOK_SECS:
             a = 1.0 if t < HOOK_SECS - 0.35 else (HOOK_SECS - t) / 0.35
             pop = 1.0 + 0.10 * max(0.0, 1 - t / 0.18)            # tiny pop on the first frames
             layer = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
@@ -169,13 +173,14 @@ class ShortComposer:
                 layer.putalpha(layer.getchannel("A").point(lambda v: int(v * a)))
             frame.alpha_composite(layer)
         elif t > self.total - END_PILL:
-            frame.alpha_composite(self.end, ((SW - self.end.width) // 2, HOOK_Y))
+            end = self.text.quiet("full story on Kathaverse", 46, SW - 200, frozenset(["Kathaverse"])) if self.quiet else self.end
+            frame.alpha_composite(end, ((SW - end.width) // 2, 1400 if self.quiet else HOOK_Y))
         elif on_screen:
             pill = self.text.pill(self.text.fit(on_screen, 52, SW - 180))
             frame.alpha_composite(pill, ((SW - pill.width) // 2, HOOK_Y))
         for cue in cues:
             if cue["start"] <= t < cue["end"]:
-                im = self.caption(cue["text"])
+                im = self.text.quiet(cue["text"], 62, SW - 260, self.names) if self.quiet else self.caption(cue["text"])
                 frame.alpha_composite(im, ((SW - im.width) // 2, CAPTION_Y))
                 break
         return frame.convert("RGB")
@@ -186,7 +191,8 @@ def encode_short(job: dict) -> str:
     manifest, root, fps = job["manifest"], Path(job["root"]), job["fps"]
     parts = job["parts"]
     lines = short_lines(parts)
-    cues = subtitle_cues(lines, lambda s: chunk_words(s, 3))
+    cine = parts[0]["item"]["scene"].get("look") == "cinematic"
+    cues = subtitle_cues(lines, chunk_quiet if cine else lambda s: chunk_words(s, 3))
     comp = ShortComposer(job["short"], manifest, total(parts))
     W0, H0 = manifest["frame"]["width"], manifest["frame"]["height"]
     H = SH                                  # draw the 16:9 scene 1920 px tall, then cut a 1080-wide window
@@ -199,7 +205,10 @@ def encode_short(job: dict) -> str:
     try:
         for p in parts:
             it = p["item"]
-            r = SceneRenderer(it, manifest, root, W, H, fps, job["envelopes"])
+            r = SceneRenderer(it, manifest, root, W, H, fps, job["envelopes"], near=False)
+            cine = r.cine
+            if cine:
+                comp.quiet, comp.names = True, r.names
             items = it["scene"].get("on_screen_text", [])
             focus = {cid: spec["focus_dx"] * H for cid, spec in manifest["characters"].items() if "focus_dx" in spec}
             cx = None
@@ -214,6 +223,13 @@ def encode_short(job: dict) -> str:
                 target = crop_target(r.poses(t, it["duration"]), it["lines"], t_abs, W, win, cx, focus)
                 cx = cx + (target - cx) * SMOOTH
                 x0 = clamp_crop(cx, W, win)
+                if cine:                                      # the scene's own cuts, framed for a phone
+                    z, fx_, fy, _ = r.cine_view(t, it["duration"])
+                    on = z > 1.45
+                    view = (max(1.0, z * .72) * punch(ts), fx_ if on else x0 + win / 2, fy if on else H / 2)
+                    picture = r.cine_picture(t, view, (SW, SH), on)
+                    proc.stdin.write(comp.compose(picture, ts, cues, None).tobytes())
+                    continue
                 full = r.frame(t, overlays=False, fade=False)   # hard cuts, never a black first frame
                 z = punch(ts)
                 if z > 1.0:                                   # punch-in around the window's centre
