@@ -59,11 +59,15 @@ def head(site: dict, title: str, desc: str, depth: int, image: str | None = None
 """
 
 
+SISTER_CHANNELS = """<p>Our other channels: <a href="https://www.youtube.com/@ItsCrazyWorldTour" target="_blank" rel="noopener">🌍 Travel</a> · <a href="https://www.youtube.com/@VISTROch" target="_blank" rel="noopener">🙏 Bhakti</a></p>"""
+
+
 def foot(site: dict, depth: int) -> str:
     up = "../" * depth
     return f"""<footer><p>© {e(site['name'])} · Animated stories of gods, temples &amp; legends</p>
 <p class="muted">Retellings of traditional stories; versions differ across regions. Updated {e(site['built'])}.</p>
-{f'<p class="muted"><a href="{up}privacy.html">Privacy Policy</a> · <a href="{up}terms.html">Terms of Service</a> · Videos play through YouTube (<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>)</p>' if site.get('public') else ''}</footer>
+{f'<p class="muted"><a href="{up}privacy.html">Privacy Policy</a> · <a href="{up}terms.html">Terms of Service</a> · Videos play through YouTube (<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>)</p>' if site.get('public') else ''}
+{SISTER_CHANNELS if site.get('key') == 'kathaverse' else ''}</footer>
 <script src="{up}assets/site.js"></script></body></html>"""
 
 
