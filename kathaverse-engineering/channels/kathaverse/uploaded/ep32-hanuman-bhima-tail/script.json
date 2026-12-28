@@ -1,0 +1,915 @@
+{
+  "id": "ep32-hanuman-bhima-tail",
+  "series": "Kathaverse",
+  "episode": 32,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-24",
+  "topic": "Why mighty Bhima couldn't lift an old monkey's tail (Hanuman Chatti, near Badrinath)",
+  "angle": "Draupadi loves a golden Saugandhika flower and Bhima proudly sets off to find more, scaring the forest animals. An old monkey is lying across the path and asks him to push his tail aside. Bhima can't move it, says sorry, and the monkey reveals he is Hanuman, his own elder brother. Hanuman shows him his giant form, promises to sit on the flag of Arjuna's chariot, and shows him the way to the flowers. Ends at Hanuman Chatti on the road to Badrinath, Uttarakhand.",
+  "moral": "Be proud of what you can do, but never look down on anyone; real strength is humble.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "bhima": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "+2%"
+    },
+    "draupadi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "+4Hz",
+      "rate": "+0%"
+    },
+    "old-monkey": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-14Hz",
+      "rate": "-16%"
+    },
+    "hanuman": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-6%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "bhima",
+    "old-monkey",
+    "draupadi",
+    "saugandhika",
+    "hanuman",
+    "hanuman-giant"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "plantain-grove",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "bhima",
+          "x": 0.24,
+          "motion": "fade-in"
+        },
+        {
+          "id": "old-monkey",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The strongest man in the world couldn't lift one old monkey's tail!",
+        "Who was this monkey?"
+      ],
+      "on_screen_text": [
+        "Too HEAVY for Bhima? 🐒"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 32: Hanuman's Tail and Proud Bhima"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! I won the running race at school today! I told everyone: I'm the fastest, I'm the best, nobody can beat me!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Then Paati just smiled and said: even Bhima once couldn't lift a monkey's tail. A monkey's TAIL? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Too heavy for Bhima? 🐒"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-flower",
+      "duration": 20,
+      "background": "mana-village",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "draupadi",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "saugandhika",
+          "x": 0.6,
+          "motion": "rise",
+          "y": 0.5
+        },
+        {
+          "id": "bhima",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, the five Pandava brothers and Draupadi were living in the forests of the Himalayas. One day, the wind brought a golden flower to Draupadi. It was called Saugandhika, and it had the most wonderful smell in the world."
+      ],
+      "dialogue": [
+        {
+          "speaker": "draupadi",
+          "text": "Oh, smell this! Bhima, could you find me some more of these flowers?"
+        },
+        {
+          "speaker": "bhima",
+          "text": "For you? Of course! I am Bhima! Nothing is too hard for me!"
+        }
+      ],
+      "on_screen_text": [
+        "🌼 The Saugandhika flower",
+        "💪 Bhima, the strongest Pandava"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-march",
+      "duration": 20,
+      "background": "kerala-forest",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "bhima",
+          "x": 0.5,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "So off went Bhima, following the lovely smell up the mountain. Thump, thump, thump! He pushed trees out of his way and blew his conch so loudly that the birds flew off and the deer ran to hide."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "Move aside, everybody! The strongest man in the world is coming!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Uh oh. He sounds just like me after my race."
+        }
+      ],
+      "on_screen_text": [
+        "👣 Thump! Thump! Thump!",
+        "📣 \"Move aside, everybody!\""
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.5
+        },
+        {
+          "name": "thump",
+          "at": 2.0
+        },
+        {
+          "name": "thump",
+          "at": 3.5
+        }
+      ]
+    },
+    {
+      "id": "s07-monkey",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "pull-out",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "old-monkey",
+          "x": 0.62,
+          "motion": "idle"
+        },
+        {
+          "id": "bhima",
+          "x": 0.2,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Soon he came to a grove of banana trees. And there, lying right across the path, was an old, sleepy monkey."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "Hey, monkey! Get up! You're blocking my way!"
+        },
+        {
+          "speaker": "old-monkey",
+          "text": "Shhh, child. I'm old, and I was having such a lovely nap. Why are you making so much noise?"
+        }
+      ],
+      "on_screen_text": [
+        "🐒 An old monkey on the path",
+        "😴 \"I was having a lovely nap\""
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s08-proud",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "bhima",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "old-monkey",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Bhima was getting angry. He could have jumped over the monkey, but he knew that wasn't polite."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "Do you know who I am? I'm Bhima, son of the Wind God! My brother is the great Hanuman, who jumped across the ocean!"
+        },
+        {
+          "speaker": "old-monkey",
+          "text": "Hanuman? Hmm. Who is that? Well, I'm too weak to get up. Just push my tail aside, and go."
+        }
+      ],
+      "on_screen_text": [
+        "💨 \"I'm the son of the Wind God!\"",
+        "🐒 \"Just push my tail aside\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-tail",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "old-monkey",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "bhima",
+          "x": 0.78,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "Easy! Bhima bent down and pushed the tail with one hand. It didn't move. He tried with both hands. It still didn't move! He pulled, and he pushed, and he huffed, and he puffed, until his face was red. The tail didn't move, not even a little bit."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "What? It's only a tail! Why can't I lift it?"
+        },
+        {
+          "speaker": "old-monkey",
+          "text": "Oh dear. Is it too heavy for you, strong man?"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ha ha! It's like the tail is made of mountains!"
+        }
+      ],
+      "on_screen_text": [
+        "✋ One hand... nothing!",
+        "🙌 Two hands... nothing!",
+        "😳 It won't move!"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 3.0
+        },
+        {
+          "name": "thump",
+          "at": 7.0
+        },
+        {
+          "name": "pop",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10-sorry",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "bhima",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "old-monkey",
+          "x": 0.66,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "And then Bhima understood. This was no ordinary monkey. All his pride melted away, and he folded his hands."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "I'm sorry. I was rude, and I was too proud. Please tell me, sir, who are you really?"
+        },
+        {
+          "speaker": "old-monkey",
+          "text": "I am the one you were boasting about, little brother."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"I'm sorry. I was too proud.\"",
+        "✨ \"Little brother\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "magic whoosh",
+          "at": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-hanuman",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.6,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "bhima",
+          "x": 0.26,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The old monkey stood up, shining like the sun. It was Hanuman himself! Bhima's big brother, because both of them are sons of Vayu, the Wind God."
+      ],
+      "dialogue": [
+        {
+          "speaker": "bhima",
+          "text": "Hanuman! My brother! You're real, and you're here!"
+        },
+        {
+          "speaker": "hanuman",
+          "text": "I came to stop you, because this path is dangerous. And to teach you something. Real strength doesn't need to shout."
+        }
+      ],
+      "on_screen_text": [
+        "🤩 It was HANUMAN!",
+        "💛 \"Real strength doesn't need to shout\""
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-giant",
+      "duration": 20,
+      "background": "herb-mountains",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.45
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "hanuman-giant",
+          "x": 0.6,
+          "motion": "rise",
+          "glow": "#ffb25a"
+        },
+        {
+          "id": "kavi",
+          "x": 0.18,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Bhima had one wish. He wanted to see the giant form Hanuman took when he jumped across the ocean. So Hanuman grew, and grew, and grew, taller than the trees, as big as a mountain, glowing like gold! Bhima had to cover his eyes."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Whoa! He's touching the stars!"
+        }
+      ],
+      "on_screen_text": [
+        "🏔️ As big as a mountain!",
+        "✨ Glowing like gold"
+      ],
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 6.0
+        },
+        {
+          "name": "magic whoosh",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s10d-promise",
+      "duration": 20,
+      "background": "plantain-grove",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "hanuman",
+          "x": 0.36,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "bhima",
+          "x": 0.64,
+          "motion": "idle"
+        },
+        {
+          "id": "saugandhika",
+          "x": 0.86,
+          "motion": "idle",
+          "y": 0.55
+        }
+      ],
+      "narration": [
+        "Then Hanuman became small again and hugged his little brother. He showed him the way to the golden flowers, and he made him a promise."
+      ],
+      "dialogue": [
+        {
+          "speaker": "hanuman",
+          "text": "When the great war comes, I will sit on the flag of Arjuna's chariot. My roar will join yours, and I will be with you."
+        },
+        {
+          "speaker": "bhima",
+          "text": "Thank you, brother. Next time I meet anyone on my path, I'll say please!"
+        }
+      ],
+      "on_screen_text": [
+        "🤗 A big brother's hug",
+        "🚩 Hanuman on Arjuna's flag"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        },
+        {
+          "name": "temple bell",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "hanuman-chatti",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! In Uttarakhand, on the road from Joshimath to Badrinath, about 12 kilometres before the Badrinath temple, is a place called Hanuman Chatti. People believe this is where Bhima met Hanuman.",
+        "There's a small, bright saffron temple right there, with the mountains all around. Many pilgrims stop to say hello to Hanuman before they go up to Badrinath."
+      ],
+      "on_screen_text": [
+        "📍 Hanuman Chatti, near Badrinath, Uttarakhand",
+        "🛕 A small saffron temple",
+        "🏔️ On the way to Badrinath"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Bhima was the strongest of all, but he became truly great when he folded his hands and said sorry."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, be proud of what you can do, but never look down on anyone. Tomorrow I'll go and tell my friends they ran really well too!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Be strong, and be humble"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Bajrangbali! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "Too heavy for Bhima?"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi boasts"
+    },
+    {
+      "scene": "s05-flower",
+      "title": "The golden flower"
+    },
+    {
+      "scene": "s06-march",
+      "title": "Bhima marches in"
+    },
+    {
+      "scene": "s07-monkey",
+      "title": "The old monkey"
+    },
+    {
+      "scene": "s08-proud",
+      "title": "\"Do you know who I am?\""
+    },
+    {
+      "scene": "s09-tail",
+      "title": "The tail that wouldn't move"
+    },
+    {
+      "scene": "s10-sorry",
+      "title": "Bhima says sorry"
+    },
+    {
+      "scene": "s10b-hanuman",
+      "title": "It was Hanuman!"
+    },
+    {
+      "scene": "s10c-giant",
+      "title": "As big as a mountain"
+    },
+    {
+      "scene": "s10d-promise",
+      "title": "Hanuman's promise"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Hanuman Chatti, Uttarakhand"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep32-short-1-tail",
+      "parts": [
+        {
+          "scene": "s09-tail",
+          "lines": [
+            1,
+            3
+          ]
+        },
+        {
+          "scene": "s10-sorry",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ],
+      "hook": "Why couldn't Bhima lift ONE tail? 🐒",
+      "title": "The strongest man in the world vs one old monkey's tail 🐒 Bhima and Hanuman",
+      "description": "He pushed, he pulled, he huffed, he puffed. The tail didn't move! Who was this old monkey? 🐒\n\n▶ Full story: Kathaverse Episode 32 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Hanuman #Bhima #Mahabharata #Shorts",
+      "tags": [
+        "bhima and hanuman",
+        "hanuman tail story",
+        "bhima hanuman story",
+        "mahabharata stories",
+        "hanuman stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep32-short-2-brother",
+      "parts": [
+        {
+          "scene": "s08-proud",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10-sorry",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "scene": "s10b-hanuman",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "Did Bhima just shout at HANUMAN? 😱",
+      "title": "He boasted about Hanuman... to Hanuman! 😱 Bhima and the old monkey",
+      "description": "\"My brother is the great Hanuman!\" said Bhima, to a sleepy old monkey. Guess who the monkey was? 😱\n\n▶ Full story: Kathaverse Episode 32 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Hanuman #Bhima #Shorts",
+      "tags": [
+        "hanuman and bhima brothers",
+        "bhima meets hanuman",
+        "hanuman stories",
+        "sons of vayu",
+        "mahabharata",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Bhima Couldn't Lift a Monkey's TAIL! 🐒 | Hanuman and Bhima | Kathaverse Episode 32",
+  "thumbnail_text": "HE CAN'T LIFT IT?! 🐒",
+  "thumbnail": {
+    "background": "plantain-grove",
+    "text": "HE CAN'T LIFT IT?! 🐒",
+    "characters": [
+      {
+        "id": "bhima",
+        "x": 0.2,
+        "height": 0.76,
+        "bottom": 1.02
+      },
+      {
+        "id": "old-monkey",
+        "x": 0.66,
+        "height": 0.44,
+        "bottom": 1.0
+      }
+    ]
+  },
+  "description": "How can one old monkey's tail be too heavy for the strongest man in the world? 🐒\n\nIn Episode 32 of Kathaverse, Kavi's magic diya takes him to the Himalayas, where proud Bhima goes looking for a golden flower for Draupadi and finds an old monkey sleeping on his path. \"Just push my tail aside,\" says the monkey. But Bhima can't! The monkey is Hanuman, his own big brother, and he has a lesson and a promise for him. Then we visit Hanuman Chatti, on the road to Badrinath in Uttarakhand.\n\n💛 Today's lesson: be proud of what you can do, but never look down on anyone. Real strength is humble.\n\n📍 Hanuman Chatti, on the Joshimath to Badrinath road, Chamoli district, Uttarakhand, about 12 km before Badrinath and about 34 km from Joshimath. (This is not the other Hanuman Chatti, on the Yamunotri route.)\n\n⏱️ Chapters\n0:00 Too heavy for Bhima?\n\nThis is a simple, gentle retelling for children of the story of Bhima and Hanuman from the Mahabharata (Vana Parva). Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Hanuman #Bhima #Mahabharata #HanumanChatti #Badrinath #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "bhima and hanuman story",
+    "hanuman tail story",
+    "hanuman and bhima",
+    "saugandhika flower",
+    "hanuman chatti",
+    "badrinath",
+    "mahabharata stories",
+    "hanuman stories",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Bhima, looking for the flower for Draupadi, meets a monkey on his path in a plantain garden, can't move its tail, learns it is his brother Hanuman; giant form; promise to be on the flag of Arjuna's chariot; shown the Saugandhika flowers",
+      "url": "https://mahabharataonline.com/rajaji/mahabharata_summary_38.php"
+    },
+    {
+      "claim": "Hanuman Chatti near Badrinath: small saffron temple, 34 km from Joshimath, about 11 km before Badrinath; Bhima and the old monkey's tail",
+      "url": "https://www.euttaranchal.com/tourism/hanumanchatti-badrinath.php"
+    },
+    {
+      "claim": "Hanuman Chatti: Joshimath 34 km, Badrinath temple 12 km",
+      "url": "https://rishikeshdaytour.com/blog/hanuman-chatti-temple-badrinath-dham"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The place claim is told as 'people believe'. Published distances from Badrinath are 11 to 12 km; the video says 'about 12'.",
+    "Hanuman's line 'Real strength doesn't need to shout' is our simple wording of the story's lesson, not a quote.",
+    "Bhima and Draupadi are recolours; the old monkey, flower, plantain grove and Hanuman Chatti are new flat SVGs. The giant Hanuman is the usual Hanuman drawn larger."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep32-short-3-flag",
+      "idea": "Why is Hanuman on Arjuna's flag? 🚩",
+      "parts": [
+        {
+          "scene": "s10d-promise",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

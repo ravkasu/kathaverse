@@ -1,0 +1,865 @@
+{
+  "id": "ep29-rama-shabari-berries",
+  "series": "Kathaverse",
+  "episode": 29,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-21",
+  "topic": "Why Lord Rama ate berries that Shabari had already tasted (Shabari Dham, Gujarat)",
+  "angle": "Shabari serves the ashram of sage Matanga near Pampa lake. Before his time is over, the sage tells her Rama will come one day. She waits for years, sweeping the path with flowers every morning, and tastes each wild ber fruit so Rama gets only the sweetest. Rama and Lakshmana arrive; Lakshmana objects to the bitten berries, but Rama eats them happily because they are full of love. Shabari then guides Rama to Sugriva on Rishyamuka hill. Ends at Shabari Dham, Subir, Dang district, Gujarat.",
+  "moral": "Love matters more than perfect manners; wait for good things with a happy heart.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "shabari": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "pitch": "-6Hz",
+      "rate": "-10%"
+    },
+    "matanga": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-12Hz",
+      "rate": "-12%"
+    },
+    "rama": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+4Hz",
+      "rate": "-8%"
+    },
+    "lakshmana": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+10Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "shabari",
+    "matanga",
+    "berry-basket",
+    "rama",
+    "lakshmana"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "ekalavya-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shabari",
+          "x": 0.34,
+          "motion": "fade-in"
+        },
+        {
+          "id": "berry-basket",
+          "x": 0.64,
+          "motion": "idle",
+          "y": 0.92
+        }
+      ],
+      "narration": [
+        "She tasted every single berry before giving it to Lord Rama!",
+        "And Rama ate every one of them, with a smile!"
+      ],
+      "on_screen_text": [
+        "She tasted Rama's berries FIRST? 🍒"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 29: Rama and Shabari's Berries"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati always tastes the payasam before she gives it to me, to check it's just right. But Paati says you should NEVER taste food before offering it to God!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Then why does Paati say Lord Rama happily ate berries that someone had already tasted? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Tasted berries for God? 🍒"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-shabari",
+      "duration": 20,
+      "background": "ashram-yajna",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "shabari",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, near the beautiful Pampa lake, there was a forest ashram of a great sage called Matanga. And there lived a woman called Shabari. She came from a simple forest village, and she had served the sage and his students for years and years, with all her heart."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shabari",
+          "text": "Good morning, little one! Are you hungry? Come, sit. Everyone who comes to this ashram is a guest."
+        },
+        {
+          "speaker": "kavi",
+          "text": "She's so kind! Just like Paati."
+        }
+      ],
+      "on_screen_text": [
+        "🌿 Shabari",
+        "🛖 Sage Matanga's ashram, near Pampa lake"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s06-promise",
+      "duration": 20,
+      "background": "ashram-yajna",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.5
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "matanga",
+          "x": 0.62,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "shabari",
+          "x": 0.3,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Sage Matanga was very, very old. Before his time on Earth was over, he called Shabari and told her a wonderful secret."
+      ],
+      "dialogue": [
+        {
+          "speaker": "matanga",
+          "text": "Shabari, stay here in the ashram. One day, Lord Rama himself will come to visit you. Wait for him."
+        },
+        {
+          "speaker": "shabari",
+          "text": "Lord Rama? Here? To see me? Then I'll wait, Gurudev. However long it takes."
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"Lord Rama will come to you\"",
+        "⏳ \"Wait for him\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-waiting",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "shabari",
+          "x": 0.4,
+          "motion": "hop"
+        },
+        {
+          "id": "kavi",
+          "x": 0.78,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So Shabari waited. Every single morning, she swept the forest path and covered it with flowers, so Rama's feet would be soft. Days became months, and months became years. Her hair turned grey. But every morning, she swept the path again."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shabari",
+          "text": "Maybe today Rama will come! The path must be ready."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Every day? For years? She never gave up!"
+        }
+      ],
+      "on_screen_text": [
+        "🌸 Flowers on the path, every morning",
+        "⏳ Years and years"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s08-tasting",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "shabari",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "berry-basket",
+          "x": 0.64,
+          "motion": "idle",
+          "y": 0.92
+        }
+      ],
+      "narration": [
+        "And every day, Shabari picked wild ber fruit from the forest for Rama. But some berries were sweet, and some were sour. So she took one little bite of each, kept only the sweetest, and threw the sour ones away."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shabari",
+          "text": "Hmm, this one's sour. Not for my Rama! Ooh, this one is sweet. Into the basket!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "She's tasting them first, like Paati with the payasam!"
+        }
+      ],
+      "on_screen_text": [
+        "🍒 One little bite each",
+        "😋 Only the sweetest for Rama"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 5.0
+        }
+      ]
+    },
+    {
+      "id": "s09-arrive",
+      "duration": 20,
+      "background": "ashram-yajna",
+      "camera_motion": "pull-out",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "rama",
+          "x": 0.6,
+          "motion": "enter-left",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "lakshmana",
+          "x": 0.8,
+          "motion": "enter-left"
+        },
+        {
+          "id": "shabari",
+          "x": 0.26,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And then one day, two young princes walked into the ashram, with bows on their shoulders. It was Rama, and his brother Lakshmana, on their long journey through the forest."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shabari",
+          "text": "Rama! You came! You really came! My Guru said you would!"
+        },
+        {
+          "speaker": "rama",
+          "text": "Mother Shabari, I came because you waited for me with so much love."
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Rama and Lakshmana",
+        "😭 Happy tears!"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10-offering",
+      "duration": 20,
+      "background": "ashram-yajna",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "shabari",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "berry-basket",
+          "x": 0.44,
+          "motion": "idle",
+          "y": 0.92
+        },
+        {
+          "id": "rama",
+          "x": 0.66,
+          "motion": "idle"
+        },
+        {
+          "id": "lakshmana",
+          "x": 0.86,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Shabari washed their feet and gave them her best seats. Then she offered Rama her basket of berries, every one with a little bite in it."
+      ],
+      "dialogue": [
+        {
+          "speaker": "lakshmana",
+          "text": "Brother, wait! These berries have been bitten. We can't eat food that's been tasted!"
+        },
+        {
+          "speaker": "rama",
+          "text": "Lakshmana, she tasted each one only so that I would get the sweetest. Every berry is full of love."
+        }
+      ],
+      "on_screen_text": [
+        "😮 \"These berries are bitten!\"",
+        "💛 \"Every berry is full of love\""
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 10.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-sweet",
+      "duration": 20,
+      "background": "ashram-yajna",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "rama",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "shabari",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "kavi",
+          "x": 0.82,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "And Rama ate the berries, one by one, with a big smile."
+      ],
+      "dialogue": [
+        {
+          "speaker": "rama",
+          "text": "I have eaten in great palaces, Mother. But nothing has ever tasted as sweet as these berries."
+        },
+        {
+          "speaker": "kavi",
+          "text": "He didn't care about the rules. He only saw her love!"
+        }
+      ],
+      "on_screen_text": [
+        "😊 The sweetest berries ever",
+        "❤️ Love over rules"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 1.0
+        },
+        {
+          "name": "temple bell",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-help",
+      "duration": 20,
+      "background": "trikuta-lake",
+      "camera_motion": "drift",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "shabari",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "rama",
+          "x": 0.6,
+          "motion": "idle"
+        },
+        {
+          "id": "lakshmana",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Rama told Shabari he was searching for his wife, Sita. And Shabari, who knew every path in the forest, helped him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shabari",
+          "text": "Go past Pampa lake to Rishyamuka hill. There you will find Sugriva, the monkey king. He will help you find Sita."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Sugriva's friend is Hanuman! So Shabari sent Rama to Hanuman!"
+        }
+      ],
+      "on_screen_text": [
+        "🧭 Shabari showed the way",
+        "🐒 To Sugriva, and Hanuman!"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "shabari-dham",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.45,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.14,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! In the forest hills of the Dang district in Gujarat, near the village of Subir, about 30 kilometres from Ahwa, is Shabari Dham. People believe this is where Shabari met Rama.",
+        "In front of the temple are three stones. People say Rama, Lakshmana and Shabari sat on them, and the stones are worshipped. And about 10 kilometres away is a lake called Pampa Sarovar, just like in the story!"
+      ],
+      "on_screen_text": [
+        "📍 Shabari Dham, Subir, Dang, Gujarat",
+        "🪨 Three stones: Rama, Lakshmana, Shabari",
+        "🌊 Pampa Sarovar nearby"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Shabari didn't know the rules. She tasted every berry, only so that Rama would get the sweetest ones. And Rama saw the love, not the mistake."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, love matters more than perfect manners. And when you wait for something good, keep waiting with a happy heart, like Shabari did!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Love matters more than perfect manners"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Jai Shri Ram! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "She tasted the berries first"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-shabari",
+      "title": "Shabari of the ashram"
+    },
+    {
+      "scene": "s06-promise",
+      "title": "The sage's promise"
+    },
+    {
+      "scene": "s07-waiting",
+      "title": "Waiting for years"
+    },
+    {
+      "scene": "s08-tasting",
+      "title": "Only the sweetest"
+    },
+    {
+      "scene": "s09-arrive",
+      "title": "Rama comes!"
+    },
+    {
+      "scene": "s10-offering",
+      "title": "The bitten berries"
+    },
+    {
+      "scene": "s10b-sweet",
+      "title": "The sweetest berries ever"
+    },
+    {
+      "scene": "s10c-help",
+      "title": "Shabari shows the way"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Shabari Dham, Gujarat"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep29-short-1-berries",
+      "parts": [
+        {
+          "scene": "s10-offering",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10b-sweet",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "Why did Rama eat BITTEN berries? 🍒",
+      "title": "Lord Rama ate berries someone had already bitten... here's why 🍒 Shabari",
+      "description": "Lakshmana said stop! But Rama knew why Shabari had tasted every berry first. 🍒\n\n▶ Full story: Kathaverse Episode 29 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Rama #Shabari #Ramayana #Shorts",
+      "tags": [
+        "shabari story",
+        "rama and shabari",
+        "shabari berries",
+        "shabari ber",
+        "ramayana stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep29-short-2-waited",
+      "parts": [
+        {
+          "scene": "s09-arrive",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s07-waiting",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s09-arrive",
+          "lines": [
+            2,
+            2
+          ]
+        }
+      ],
+      "hook": "She waited her WHOLE life for one guest? ⏳",
+      "title": "She swept the same path every morning for YEARS... then he came ⏳ Shabari and Rama",
+      "description": "Her guru said Lord Rama would come one day. So Shabari waited, and swept the path with flowers, every single morning. ⏳\n\n▶ Full story: Kathaverse Episode 29 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Shabari #Rama #Shorts",
+      "tags": [
+        "shabari",
+        "shabari waiting for rama",
+        "rama shabari meeting",
+        "ramayana",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Lord Rama Ate BITTEN Berries! 🍒 | Rama and Shabari | Kathaverse Episode 29",
+  "thumbnail_text": "HE ATE BITTEN BERRIES? 🍒",
+  "thumbnail": {
+    "background": "ashram-yajna",
+    "text": "HE ATE BITTEN BERRIES? 🍒",
+    "characters": [
+      {
+        "id": "shabari",
+        "x": 0.28,
+        "height": 0.7,
+        "bottom": 1.02
+      },
+      {
+        "id": "rama",
+        "x": 0.72,
+        "height": 0.72,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "Why would Lord Rama eat berries that someone had already bitten? 🍒\n\nIn Episode 29 of Kathaverse, Kavi's magic diya takes him to the forest ashram of sage Matanga, where Shabari has been waiting for years for Lord Rama to come. Every morning she sweeps the path with flowers, and every day she tastes each wild berry so that Rama will only get the sweetest. When Rama finally arrives, Lakshmana is shocked by the bitten berries... but Rama isn't! Then we visit Shabari Dham in the forest hills of Dang, Gujarat.\n\n💛 Today's lesson: love matters more than perfect manners, and good things are worth waiting for with a happy heart.\n\n📍 Shabari Dham, near Subir village, Dang district, Gujarat, about 30 km from Ahwa on the Ahwa-Navapur road (about 134 km from Surat). Pampa Sarovar is about 10 km away.\n\n⏱️ Chapters\n0:00 She tasted the berries first\n\nThis is a simple, gentle retelling for children of the story of Shabari from the Ramayana (Aranya Kanda) and the well-loved tradition of the tasted berries (ber). Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Rama #Shabari #Ramayana #ShabariDham #Gujarat #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "shabari story",
+    "rama and shabari",
+    "shabari ber story",
+    "shabari berries",
+    "shabari dham",
+    "shabari dham dang",
+    "ramayana stories",
+    "lord rama stories",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Shabari: elderly woman ascetic, disciple of sage Matanga, waited for Rama, tasted each berry and kept the sweet ones, Lakshmana objected, Rama accepted; she told Rama to seek Sugriva",
+      "url": "https://en.wikipedia.org/wiki/Shabari"
+    },
+    {
+      "claim": "Shabari Dham at Subir, Dang: about 30 km from Ahwa on the Ahwa-Navapur road; three worshipped stones where Rama, Lakshmana and Shabari sat; ber fruit tasted first; Pampa Sarovar about 10 km away",
+      "url": "https://pravase.co.in/ThingsToDoDetail/218/23/dang/sabari-dham"
+    },
+    {
+      "claim": "Shabridham and Pampa Sarovar, Dang district (official): Subir block; about 134 km from Surat",
+      "url": "https://dangs.nic.in/tourist-place/shabridham/"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Matanga's passing is told gently ('before his time on Earth was over').",
+    "The tasted berries are from the later bhakti tradition, not Valmiki; the description says 'the well-loved tradition'. The Shabari Dham link is local belief and is told as 'people believe'.",
+    "Shabari is Shravan's mother's figure with eyes open and an ochre saree; Matanga is Vyasa in green; berry basket and Shabari Dham background are new flat SVGs. Rama, Lakshmana, ashram, forest and lake are reused."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep29-short-3-place",
+      "idea": "Three stones where Rama sat? 🪨 Shabari Dham, Gujarat",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

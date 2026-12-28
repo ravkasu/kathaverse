@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 22.298
+  },
+  {
+    "scene": "s04-portal",
+    "start": 38.298,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-flower",
+    "start": 45.298,
+    "duration": 32.872
+  },
+  {
+    "scene": "s06-march",
+    "start": 78.17,
+    "duration": 28.696
+  },
+  {
+    "scene": "s07-monkey",
+    "start": 106.866,
+    "duration": 28.912
+  },
+  {
+    "scene": "s08-proud",
+    "start": 135.778,
+    "duration": 32.416
+  },
+  {
+    "scene": "s09-tail",
+    "start": 168.194,
+    "duration": 41.934
+  },
+  {
+    "scene": "s10-sorry",
+    "start": 210.128,
+    "duration": 25.36
+  },
+  {
+    "scene": "s10b-hanuman",
+    "start": 235.488,
+    "duration": 32.08
+  },
+  {
+    "scene": "s10c-giant",
+    "start": 267.568,
+    "duration": 25.106
+  },
+  {
+    "scene": "s10d-promise",
+    "start": 292.674,
+    "duration": 24.352
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 317.026,
+    "duration": 31.37
+  },
+  {
+    "scene": "s12-moral",
+    "start": 348.396,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 370.396,
+    "duration": 14.0
+  }
+]

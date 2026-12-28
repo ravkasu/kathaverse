@@ -1,0 +1,87 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.0
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.0,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.0,
+    "duration": 22.274
+  },
+  {
+    "scene": "s04-portal",
+    "start": 38.274,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-hunter",
+    "start": 45.274,
+    "duration": 27.424
+  },
+  {
+    "scene": "s06-find",
+    "start": 72.698,
+    "duration": 27.458
+  },
+  {
+    "scene": "s07-offering",
+    "start": 100.156,
+    "duration": 38.224
+  },
+  {
+    "scene": "s08-priest",
+    "start": 138.38,
+    "duration": 32.57
+  },
+  {
+    "scene": "s09-dream",
+    "start": 170.95,
+    "duration": 24.928
+  },
+  {
+    "scene": "s10-tear",
+    "start": 195.878,
+    "duration": 29.92
+  },
+  {
+    "scene": "s10b-eye",
+    "start": 225.798,
+    "duration": 28.408
+  },
+  {
+    "scene": "s10c-stop",
+    "start": 254.206,
+    "duration": 22.864
+  },
+  {
+    "scene": "s10d-name",
+    "start": 277.07,
+    "duration": 27.184
+  },
+  {
+    "scene": "s10e-three",
+    "start": 304.254,
+    "duration": 38.032
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 342.286,
+    "duration": 32.354
+  },
+  {
+    "scene": "s12-moral",
+    "start": 374.64,
+    "duration": 24.29
+  },
+  {
+    "scene": "s13-outro",
+    "start": 398.93,
+    "duration": 14.0
+  }
+]

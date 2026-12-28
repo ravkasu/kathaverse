@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 12.65
+  },
+  {
+    "scene": "s02-title",
+    "start": 12.65,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 18.65,
+    "duration": 23.546
+  },
+  {
+    "scene": "s04-portal",
+    "start": 42.196,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-prince",
+    "start": 49.196,
+    "duration": 29.032
+  },
+  {
+    "scene": "s06-sad-king",
+    "start": 78.228,
+    "duration": 27.054
+  },
+  {
+    "scene": "s07-fisher-chief",
+    "start": 105.282,
+    "duration": 27.592
+  },
+  {
+    "scene": "s08-vow",
+    "start": 132.874,
+    "duration": 27.136
+  },
+  {
+    "scene": "s09-bhishma",
+    "start": 160.01,
+    "duration": 27.098
+  },
+  {
+    "scene": "s10-grandfather",
+    "start": 187.108,
+    "duration": 38.464
+  },
+  {
+    "scene": "s10b-arrows",
+    "start": 225.572,
+    "duration": 37.288
+  },
+  {
+    "scene": "s10c-water",
+    "start": 262.86,
+    "duration": 33.616
+  },
+  {
+    "scene": "s10d-uttarayana",
+    "start": 296.476,
+    "duration": 40.806
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 337.282,
+    "duration": 32.186
+  },
+  {
+    "scene": "s12-moral",
+    "start": 369.468,
+    "duration": 22.0
+  },
+  {
+    "scene": "s13-outro",
+    "start": 391.468,
+    "duration": 14.0
+  }
+]

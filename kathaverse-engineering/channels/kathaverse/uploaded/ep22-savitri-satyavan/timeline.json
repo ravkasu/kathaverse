@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.13
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.13,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.13,
+    "duration": 21.074
+  },
+  {
+    "scene": "s04-portal",
+    "start": 37.204,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-princess",
+    "start": 44.204,
+    "duration": 24.76
+  },
+  {
+    "scene": "s06-satyavan",
+    "start": 68.964,
+    "duration": 27.736
+  },
+  {
+    "scene": "s07-narada",
+    "start": 96.7,
+    "duration": 26.31
+  },
+  {
+    "scene": "s08-year",
+    "start": 123.01,
+    "duration": 20.0
+  },
+  {
+    "scene": "s09-sleep",
+    "start": 143.01,
+    "duration": 24.842
+  },
+  {
+    "scene": "s10-yama",
+    "start": 167.852,
+    "duration": 30.544
+  },
+  {
+    "scene": "s10b-wishes",
+    "start": 198.396,
+    "duration": 34.182
+  },
+  {
+    "scene": "s10c-return",
+    "start": 232.578,
+    "duration": 29.2
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 261.778,
+    "duration": 31.634
+  },
+  {
+    "scene": "s12-moral",
+    "start": 293.412,
+    "duration": 22.394
+  },
+  {
+    "scene": "s13-outro",
+    "start": 315.806,
+    "duration": 14.0
+  }
+]

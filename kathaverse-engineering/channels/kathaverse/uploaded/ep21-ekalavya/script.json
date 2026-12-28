@@ -1,0 +1,822 @@
+{
+  "id": "ep21-ekalavya",
+  "series": "Kathaverse",
+  "episode": 21,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-13",
+  "topic": "Ekalavya, the student who learned archery alone from a clay statue of Guru Drona",
+  "angle": "Drona teaches the Hastinapura princes; Arjuna sees only the bird's eye. Ekalavya, son of a Nishada chief, asks to learn and is refused because Drona teaches only princes. He makes a clay statue of Drona and practises for years, learning to aim by sound. He silences the princes' barking dog with seven arrows without hurting it. Arjuna is upset; Drona asks who taught him and then asks for his right thumb as guru dakshina, which Ekalavya gives. Kavi says it's unfair; the narrator agrees many think so. Ekalavya is remembered as the most devoted student. Ends at the Ekalavya temple in Khandsa, Gurugram.",
+  "moral": "Keep practising and respect your teachers; and everyone deserves a fair chance to learn.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "drona": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-10%"
+    },
+    "ekalavya": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+24Hz",
+      "rate": "-2%"
+    },
+    "arjuna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+14Hz",
+      "rate": "+0%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "drona",
+    "arjuna",
+    "ekalavya",
+    "drona-statue",
+    "dog"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "ekalavya-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ekalavya",
+          "x": 0.5,
+          "motion": "fade-in",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "A forest boy with no teacher, no school, and no one to help him.",
+        "And he became a better archer than the great prince Arjuna!"
+      ],
+      "on_screen_text": [
+        "No teacher? No problem! 🏹"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 21: Ekalavya, the Student Who Learned Alone"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! I'm learning the flute all by myself, and it's SO hard. Paati says a boy once learned archery with just a clay statue of his guru!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "A statue for a teacher? How does that even work? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Learned from a STATUE? 🗿"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-school",
+      "duration": 20,
+      "background": "archery-school",
+      "camera_motion": "drift",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "drona",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "arjuna",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Long ago, Guru Drona taught archery to the princes of Hastinapura. His best student was Prince Arjuna. One day Drona put a wooden bird on a tree and asked each prince what he could see."
+      ],
+      "dialogue": [
+        {
+          "speaker": "drona",
+          "text": "Arjuna, what do you see?"
+        },
+        {
+          "speaker": "arjuna",
+          "text": "Only the bird's eye, Guruji. Nothing else."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Only the eye! That's real focus!"
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Guru Drona's school",
+        "🎯 Only the bird's eye"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 8.0
+        },
+        {
+          "name": "thump",
+          "at": 9.0
+        }
+      ]
+    },
+    {
+      "id": "s06-request",
+      "duration": 20,
+      "background": "archery-school",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "drona",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "ekalavya",
+          "x": 0.68,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Then a boy came out of the forest. His name was Ekalavya, the son of a Nishada chief. He had walked a long way, and he bowed before Drona."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ekalavya",
+          "text": "Guruji, please teach me archery. I will work harder than anyone."
+        },
+        {
+          "speaker": "drona",
+          "text": "I am sorry, child. I teach only the princes of the palace."
+        },
+        {
+          "speaker": "kavi",
+          "text": "That's not fair! He just wants to learn!"
+        }
+      ],
+      "on_screen_text": [
+        "🙏 \"Please teach me\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-statue",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "push-in",
+      "light": "dawn",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "ekalavya",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "drona-statue",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Ekalavya was sad, but he did not give up. Back in the forest, he made a statue of Drona out of clay. Every morning he bowed to it, and practised in front of it, as if his guru were watching."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ekalavya",
+          "text": "Guruji, you are not here. But I will learn as if you are."
+        }
+      ],
+      "on_screen_text": [
+        "🗿 A clay guru",
+        "🙏 Respect, every morning"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s08-practice",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "pan-right",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "ekalavya",
+          "x": 0.5,
+          "motion": "hop"
+        }
+      ],
+      "narration": [
+        "He practised from sunrise to sunset, in the heat and in the rain, for years and years. He learned to hit a target just by listening to its sound."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Even in the rain? He never stops!"
+        }
+      ],
+      "on_screen_text": [
+        "⏳ Years of practice",
+        "👂 Aim by sound"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 2.0
+        },
+        {
+          "name": "thump",
+          "at": 2.6
+        },
+        {
+          "name": "whoosh",
+          "at": 6.0
+        },
+        {
+          "name": "thump",
+          "at": 6.6
+        }
+      ]
+    },
+    {
+      "id": "s09-dog",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "ekalavya",
+          "x": 0.28,
+          "motion": "idle"
+        },
+        {
+          "id": "dog",
+          "x": 0.7,
+          "motion": "hop",
+          "y": 0.96
+        }
+      ],
+      "narration": [
+        "One day, the princes came to the forest, and their dog ran ahead, barking at Ekalavya. Without even looking, he shot seven arrows so gently that they closed the dog's mouth like a little cage. The dog was not hurt at all!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Seven arrows, and not even a scratch? How?"
+        }
+      ],
+      "on_screen_text": [
+        "🐕 7 arrows",
+        "✨ Not a scratch!"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 1.6
+        },
+        {
+          "name": "whoosh",
+          "at": 9.0
+        },
+        {
+          "name": "sparkle",
+          "at": 11.0
+        }
+      ]
+    },
+    {
+      "id": "s10-meeting",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "characters": [
+        {
+          "id": "arjuna",
+          "x": 0.22,
+          "motion": "idle"
+        },
+        {
+          "id": "drona",
+          "x": 0.48,
+          "motion": "idle"
+        },
+        {
+          "id": "ekalavya",
+          "x": 0.76,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The princes followed the dog and found Ekalavya. Arjuna was amazed, and a little upset."
+      ],
+      "dialogue": [
+        {
+          "speaker": "arjuna",
+          "text": "Guruji, you said I would be the best archer in the world. But this boy is better than me!"
+        },
+        {
+          "speaker": "drona",
+          "text": "Young man, who is your teacher?"
+        },
+        {
+          "speaker": "ekalavya",
+          "text": "You are, Guruji! I learned from your statue."
+        }
+      ],
+      "on_screen_text": [
+        "😮 \"Who is your teacher?\""
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-dakshina",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "drona",
+          "x": 0.36,
+          "motion": "idle"
+        },
+        {
+          "id": "ekalavya",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "When a student finishes learning, he gives his guru a thank-you gift, called guru dakshina. Drona asked for something very hard: Ekalavya's right thumb, the thumb an archer needs to pull the bowstring.",
+        "And Ekalavya gave it, without a single word of complaint."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ekalavya",
+          "text": "Whatever my guru asks, I will give."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Diya, that's so unfair! Why would a teacher ask that?"
+        }
+      ],
+      "on_screen_text": [
+        "🎁 Guru dakshina",
+        "💔 A very hard gift"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-remembered",
+      "duration": 20,
+      "background": "ekalavya-forest",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "ekalavya",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Kavi is right. Many people, even today, say Drona's request was not fair. But Ekalavya did not give up. Some stories say he learned to shoot again, using just his fingers.",
+        "And today, it is Ekalavya people remember as the most devoted student of all. India even names schools for forest children after him."
+      ],
+      "dialogue": [
+        {
+          "speaker": "ekalavya",
+          "text": "No one can take away what you have truly learned."
+        }
+      ],
+      "on_screen_text": [
+        "🌟 The most devoted student",
+        "🏫 Eklavya schools"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "eklavya-temple",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.55
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Khandsa village, in Gurugram, Haryana. Here stands the Ekalavya temple, said to be the only temple in India built just for him. The legend says it is where he gave his guru dakshina.",
+        "And people say the name Gurugram means the guru's village, after Guru Drona. There's a Dronacharya temple nearby too."
+      ],
+      "on_screen_text": [
+        "📍 Ekalavya temple, Khandsa, Gurugram",
+        "🏘️ Gurugram = the guru's village",
+        "🛕 Dronacharya temple nearby"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Ekalavya had no school and no one to help him. But he practised every single day, and he respected his teacher, even when it was hard."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So if you want to learn something, you can! Keep practising. And remember Kavi's question too: everyone deserves a fair chance to learn."
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "Keep practising; everyone deserves a fair chance"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Keep practising, friends! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "No teacher, no problem"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-school",
+      "title": "Guru Drona's school"
+    },
+    {
+      "scene": "s06-request",
+      "title": "\"Please teach me\""
+    },
+    {
+      "scene": "s07-statue",
+      "title": "The clay guru"
+    },
+    {
+      "scene": "s08-practice",
+      "title": "Years of practice"
+    },
+    {
+      "scene": "s09-dog",
+      "title": "Seven arrows, not a scratch"
+    },
+    {
+      "scene": "s10-meeting",
+      "title": "\"Who is your teacher?\""
+    },
+    {
+      "scene": "s10b-dakshina",
+      "title": "The hardest gift"
+    },
+    {
+      "scene": "s10c-remembered",
+      "title": "The most devoted student"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Ekalavya temple, Gurugram"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep21-short-1-statue",
+      "parts": [
+        {
+          "scene": "s07-statue",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s08-practice",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "He learned archery from a STATUE 🗿",
+      "title": "No teacher? He learned archery from a clay statue 🗿 Ekalavya #shorts #viral",
+      "description": "Guru Drona said no, so Ekalavya made a clay statue of him and practised every day for years! 🗿🏹\n\n▶ Full story: Kathaverse Episode 21 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ekalavya #Mahabharata #Shorts",
+      "tags": [
+        "ekalavya story",
+        "eklavya story for kids",
+        "mahabharata for kids",
+        "never give up",
+        "self learning",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep21-short-2-dog",
+      "parts": [
+        {
+          "scene": "s09-dog",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s10-meeting",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "7 arrows... and NOT a scratch 🐕",
+      "title": "7 arrows and the dog wasn't even scratched 🐕 Ekalavya vs Arjuna #shorts #viral",
+      "description": "A barking dog, seven arrows, and not a single scratch. Even Arjuna was amazed! 🐕🏹\n\n▶ Full story: Kathaverse Episode 21 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Ekalavya #Arjuna #Shorts",
+      "tags": [
+        "ekalavya arjuna",
+        "ekalavya dog story",
+        "best archer mahabharata",
+        "eklavya",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep21-short-3-temple",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "The ONLY temple for Ekalavya 📍",
+      "title": "The only temple for Ekalavya is in Gurugram 📍 #shorts #viral",
+      "description": "In Khandsa village, Gurugram, stands the Ekalavya temple. And Gurugram itself is said to mean 'the guru's village'! 📍\n\n▶ Full story: Kathaverse Episode 21 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Gurugram #Ekalavya #Shorts",
+      "tags": [
+        "ekalavya temple",
+        "eklavya mandir gurugram",
+        "gurugram name meaning",
+        "khandsa",
+        "haryana",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Learned Archery From a STATUE! 🏹 | Ekalavya | Kathaverse Episode 21",
+  "thumbnail_text": "NO TEACHER?! 🏹",
+  "thumbnail": {
+    "background": "ekalavya-forest",
+    "text": "NO TEACHER?! 🏹",
+    "characters": [
+      {
+        "id": "ekalavya",
+        "x": 0.3,
+        "height": 0.74,
+        "bottom": 1.02
+      },
+      {
+        "id": "drona-statue",
+        "x": 0.74,
+        "height": 0.56,
+        "bottom": 0.98
+      }
+    ]
+  },
+  "description": "How did a forest boy with no teacher become a better archer than Arjuna? 🏹\n\nIn Episode 21 of Kathaverse, Kavi's magic diya takes him to Guru Drona's archery school, where a forest boy called Ekalavya asks to learn and is turned away. So Ekalavya makes a clay statue of Drona and practises in front of it, every day, for years, until he is better than Prince Arjuna. Then Drona asks for a very hard guru dakshina, and Kavi asks the question many people still ask: was that fair? Then we visit the Ekalavya temple in Khandsa, Gurugram.\n\n💛 Today's lesson: keep practising every day, respect your teachers, and remember that everyone deserves a fair chance to learn.\n\n📍 Ekalavya temple, Khandsa village (Sector 37), Gurugram, Haryana. Nearby: the Dronacharya temple and Bhima Kund.\n\n⏱️ Chapters\n0:00 No teacher, no problem\n\nThis is a simple retelling for children of the story of Ekalavya from the Mahabharata (Adi Parva). Versions differ, and the ending is told gently.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Ekalavya #Mahabharata #Arjuna #Gurugram #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "ekalavya",
+    "eklavya story",
+    "ekalavya and drona",
+    "ekalavya story for kids",
+    "guru dakshina",
+    "mahabharata for kids",
+    "arjuna",
+    "eklavya temple gurugram",
+    "indian mythology for kids",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Ekalavya, a Nishada prince refused by Drona, learns before a clay image of Drona, silences a dog with arrows, gives his right thumb as guru dakshina (Mahabharata, Adi Parva)",
+      "url": "https://en.wikipedia.org/wiki/Ekalavya"
+    },
+    {
+      "claim": "Ekalavya temple, Khandsa village, Sector 37, Gurugram: described as the only temple to Ekalavya; Dronacharya temple and Bhima Kund nearby",
+      "url": "https://en.wikipedia.org/wiki/Ekalavya_Temple"
+    },
+    {
+      "claim": "Gurugram's name linked to Guru Dronacharya",
+      "url": "https://www.business-standard.com/article/beyond-business/the-guru-in-gurugram-116042201271_1.html"
+    },
+    {
+      "claim": "Eklavya Model Residential Schools for Scheduled Tribe students",
+      "url": "https://en.wikipedia.org/wiki/Eklavya_Model_Residential_School"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The thumb is never shown: Drona asks, Ekalavya agrees, the scene cuts to the forest glow. No blood or knife.",
+    "Kavi says it's unfair and the narrator agrees many people think so: the lesson is practice and fair chances, not blind obedience.",
+    "The dog is shown unhurt; the arrows are described, not shown in its mouth.",
+    "Ekalavya is a recolour of Manikandan with a peacock feather; Drona and the clay statue are recolours of seated Vyasa."
+  ]
+}

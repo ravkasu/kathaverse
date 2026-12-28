@@ -1,0 +1,937 @@
+{
+  "id": "ep27-kannappa",
+  "series": "Kathaverse",
+  "episode": 27,
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-20",
+  "topic": "Kannappa, the hunter who was ready to give Shiva his eye (Srikalahasti)",
+  "angle": "Thinnan, a young hunter of the Kalahasti hills, finds a lonely Shivalinga and worships it his own way: river water carried in his mouth, flowers from his hair, forest food he tastes first. The temple priest Shivagochariyar is upset by the mess until Shiva tells him in a dream to hide and watch. Next day the linga's eye seems hurt; when herbs fail, Thinnan is ready to give his own eye, and Shiva appears and stops him, naming him Kannappa. Also the spider, snake and elephant (Sri, Kala, Hasti) who gave the town its name. Ends at the Srikalahasti temple.",
+  "moral": "You don't need to be perfect to be good; a big, true heart matters most.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-5%"
+    },
+    "kavi": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+25Hz",
+      "rate": "+5%"
+    },
+    "kannappa": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "+10Hz",
+      "rate": "+4%"
+    },
+    "priest": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-8Hz",
+      "rate": "-8%"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "pitch": "-10Hz",
+      "rate": "-10%"
+    }
+  },
+  "music_mood": "calm, gentle",
+  "music_file": "kathaverse-original-diya-drone.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "kavi",
+    "kannappa",
+    "priest",
+    "shivalinga",
+    "shivalinga-eyes",
+    "shiva",
+    "spider",
+    "snake",
+    "elephant"
+  ],
+  "scenes": [
+    {
+      "id": "s01-cold-open",
+      "duration": 10,
+      "background": "kalahasti-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.6
+      },
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.34,
+          "motion": "fade-in"
+        },
+        {
+          "id": "shivalinga-eyes",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "A hunter was ready to give God his own eye!",
+        "And then Shiva himself said: stop!"
+      ],
+      "on_screen_text": [
+        "He offered God his EYE? 👁️"
+      ],
+      "sfx": [
+        "drum roll",
+        {
+          "name": "chime",
+          "at": 4.5
+        }
+      ]
+    },
+    {
+      "id": "s02-title",
+      "duration": 6,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [],
+      "on_screen_text": [
+        "KATHAVERSE",
+        "Episode 27: Kannappa, the Hunter Who Loved Shiva"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    },
+    {
+      "id": "s03-kavi-room",
+      "duration": 16,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Hi friends! Paati says that the most loved devotee of Lord Shiva wasn't a priest or a king. He was a hunter from the forest, who didn't know a single prayer!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "A hunter who didn't know any prayers? How did he become Shiva's favourite? Diya, take us there!"
+        }
+      ],
+      "on_screen_text": [
+        "Who was Shiva's favourite? 🏹"
+      ],
+      "sfx": [
+        "match strike"
+      ]
+    },
+    {
+      "id": "s04-portal",
+      "duration": 7,
+      "background": "golden-swirl-portal",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "spin-in"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Here we go!"
+        }
+      ],
+      "on_screen_text": [],
+      "sfx": [
+        "magic whoosh"
+      ]
+    },
+    {
+      "id": "s05-hunter",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "dust",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "land"
+        },
+        {
+          "id": "kannappa",
+          "x": 0.48,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "Long ago, in the forests of the hills in Andhra Pradesh, lived a young hunter called Thinnan. He was the son of a hunter chief. He was strong and fast, and his arrows never missed."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kannappa",
+          "text": "Come on, everyone! We'll find food for the whole village before the sun goes down!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Whoa, he can run as fast as a deer!"
+        }
+      ],
+      "on_screen_text": [
+        "🏹 Thinnan the hunter",
+        "🌳 The forest hills of Kalahasti"
+      ],
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 1.0
+        },
+        {
+          "name": "whoosh",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s06-find",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.6,
+        "y": 0.55
+      },
+      "light": "dawn",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "One day, Thinnan climbed a hill and found a small, quiet shrine. Inside was a Shivalinga, all alone in the forest. As soon as he saw it, his heart filled with love."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kannappa",
+          "text": "Oh! Who are you, all alone up here? Are you hungry? Are you thirsty? Don't worry. I'll look after you!"
+        }
+      ],
+      "on_screen_text": [
+        "🛕 A Shivalinga in the forest",
+        "💛 Love at first sight"
+      ],
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s07-offering",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.55,
+        "y": 0.55
+      },
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.4,
+          "motion": "hop"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "Thinnan didn't know any prayers or any rules. So he did it his own way. He carried river water in his mouth, because his hands were full, and washed the Shivalinga with it. He put wild flowers from his hair on it. And he brought the best food of the forest, tasting it first, to make sure it was good enough for Shiva."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kannappa",
+          "text": "Here you go, Swami! I tasted it. It's really good!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Ha ha! He's treating Shiva like his best friend!"
+        }
+      ],
+      "on_screen_text": [
+        "💧 Water from the river",
+        "🌼 Flowers from his hair",
+        "🍯 The best of the forest"
+      ],
+      "sfx": [
+        {
+          "name": "sparkle",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s08-priest",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "drift",
+      "light": "dawn",
+      "characters": [
+        {
+          "id": "priest",
+          "x": 0.36,
+          "motion": "enter-left"
+        },
+        {
+          "id": "shivalinga",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95
+        }
+      ],
+      "narration": [
+        "But every morning, the temple priest, Shivagochariyar, came to do the puja. He found flowers and leaves and crumbs everywhere, and he was very upset. Who was doing this? He cleaned it all up and did the puja properly, with mantras. And the next day, it happened again!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "priest",
+          "text": "Who is making a mess of the Lord's shrine? Lord, please show me who is doing this!"
+        }
+      ],
+      "on_screen_text": [
+        "😟 The priest is upset",
+        "🧹 Every single morning"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s09-dream",
+      "duration": 20,
+      "background": "temple-sanctum",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.5,
+          "motion": "rise",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "priest",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "That night, Lord Shiva came to the priest in a dream."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Don't be angry with him. That hunter doesn't know any mantras, but he loves me with his whole heart. Hide tomorrow, and watch. I'll show you."
+        },
+        {
+          "speaker": "priest",
+          "text": "Yes, Lord. I'll watch."
+        }
+      ],
+      "on_screen_text": [
+        "🌙 A dream",
+        "🔱 \"Hide, and watch\""
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s10-tear",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "close-up",
+      "camera_target": {
+        "x": 0.62,
+        "y": 0.45
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga-eyes",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95,
+          "glow": "#bcd8ff"
+        }
+      ],
+      "narration": [
+        "The next day, the priest hid behind a tree. Thinnan came with his water and flowers. But then, something strange happened. The Shivalinga seemed to have eyes, and one of them was hurt, and crying."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kannappa",
+          "text": "Swami! Your eye is hurt! Who did this? Don't cry, I'll fix it!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "Oh no! What will he do?"
+        }
+      ],
+      "on_screen_text": [
+        "👁️ The Shivalinga's eye was hurt",
+        "😢 It was crying"
+      ],
+      "sfx": [
+        {
+          "name": "drum",
+          "at": 1.0
+        },
+        {
+          "name": "wind",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s10b-eye",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "push-in",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "light": "dusk",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.4,
+          "motion": "idle"
+        },
+        {
+          "id": "shivalinga-eyes",
+          "x": 0.66,
+          "motion": "idle",
+          "y": 0.95,
+          "glow": "#bcd8ff"
+        }
+      ],
+      "narration": [
+        "Thinnan tried leaves and herbs from the forest, but nothing helped. Then he remembered an old hunters' saying: an eye heals an eye. He didn't even stop to think. He picked up an arrow, ready to give his own eye to Lord Shiva."
+      ],
+      "dialogue": [
+        {
+          "speaker": "kannappa",
+          "text": "Take my eye, Swami. I don't need it as much as you do!"
+        },
+        {
+          "speaker": "kavi",
+          "text": "No, Thinnan, wait!"
+        }
+      ],
+      "on_screen_text": [
+        "🌿 Herbs didn't help",
+        "❤️ \"Take my eye, Swami\""
+      ],
+      "sfx": [
+        {
+          "name": "drum roll",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s10c-stop",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "pull-out",
+      "light": "divine",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "shiva",
+          "x": 0.66,
+          "motion": "rise",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "kannappa",
+          "x": 0.3,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Before he could do it, a great light filled the forest, and Lord Shiva himself appeared and held his hand."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Stop, Kannappa! Stop! You have nothing to prove. Your love is the greatest offering of all."
+        },
+        {
+          "speaker": "kannappa",
+          "text": "Swami... you came!"
+        }
+      ],
+      "on_screen_text": [
+        "✋ \"Stop, Kannappa!\"",
+        "✨ Shiva appeared"
+      ],
+      "sfx": [
+        {
+          "name": "magic whoosh",
+          "at": 1.0
+        },
+        {
+          "name": "chime",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "id": "s10d-name",
+      "duration": 20,
+      "background": "kalahasti-forest",
+      "camera_motion": "drift",
+      "light": "golden",
+      "particles": "petals",
+      "characters": [
+        {
+          "id": "kannappa",
+          "x": 0.3,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "shiva",
+          "x": 0.56,
+          "motion": "idle",
+          "glow": "#bcd8ff"
+        },
+        {
+          "id": "priest",
+          "x": 0.82,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Shiva blessed him and called him Kannappa, which means the one who gave his eye. The priest came out from behind the tree with tears of joy."
+      ],
+      "dialogue": [
+        {
+          "speaker": "priest",
+          "text": "All my life I said the mantras. But you, Kannappa, showed me what true love for God looks like."
+        },
+        {
+          "speaker": "kavi",
+          "text": "Kannappa! Kan means eye. Now I get it!"
+        }
+      ],
+      "on_screen_text": [
+        "👁️ Kannappa: the one who gave his eye",
+        "🙏 The priest understood"
+      ],
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 1.0
+        },
+        {
+          "name": "sparkle",
+          "at": 6.0
+        }
+      ]
+    },
+    {
+      "id": "s10e-three",
+      "duration": 20,
+      "background": "srikalahasti",
+      "camera_motion": "push-in",
+      "light": "golden",
+      "particles": "sparkles",
+      "characters": [
+        {
+          "id": "spider",
+          "x": 0.24,
+          "motion": "fade-in"
+        },
+        {
+          "id": "snake",
+          "x": 0.5,
+          "motion": "sway",
+          "y": 0.9
+        },
+        {
+          "id": "elephant",
+          "x": 0.78,
+          "motion": "enter-left"
+        }
+      ],
+      "narration": [
+        "And Kannappa wasn't the only one! The stories say that at this very temple, three animals also loved Shiva: a spider, Sri, who wove a web to shade the Shivalinga; a snake, Kala, who brought a shining jewel; and an elephant, Hasti, who brought water and flowers.",
+        "Put their names together, and you get the name of the town: Sri, Kala, Hasti. Srikalahasti!"
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "A spider, a snake and an elephant! That's the coolest name ever!"
+        }
+      ],
+      "on_screen_text": [
+        "🕷️ Sri  🐍 Kala  🐘 Hasti",
+        "= Srikalahasti!"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 1.0
+        },
+        {
+          "name": "pop",
+          "at": 6.0
+        },
+        {
+          "name": "chime",
+          "at": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s11-real-place",
+      "duration": 30,
+      "background": "srikalahasti",
+      "camera_motion": "pan-right",
+      "camera_target": {
+        "x": 0.5,
+        "y": 0.4
+      },
+      "light": "golden",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.12,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And you can go there! Srikalahasti is in Tirupati district, Andhra Pradesh, about 36 kilometres from Tirupati, on the bank of the Swarnamukhi river. Its tall white gopuram is about 37 metres high.",
+        "It is one of the five Pancha Bhoota temples of Lord Shiva, where he is worshipped as Vayu, the wind. And on the hill behind the temple, there's a little shrine just for Kannappa!"
+      ],
+      "on_screen_text": [
+        "📍 Srikalahasti, Andhra Pradesh",
+        "🌬️ Shiva as Vayu, the wind",
+        "🏹 A shrine for Kannappa on the hill"
+      ],
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2.0
+        },
+        {
+          "name": "temple bell",
+          "at": 18.0
+        }
+      ]
+    },
+    {
+      "id": "s12-moral",
+      "duration": 22,
+      "background": "kavi-bedroom-evening",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Thinnan didn't know the rules or the prayers. But he gave Shiva everything he had, with his whole heart. And that's what Shiva loved most."
+        },
+        {
+          "speaker": "kavi",
+          "text": "So, friends, you don't need to be perfect to be good. What matters is a big, true heart, and caring for others as much as you care for yourself!"
+        }
+      ],
+      "on_screen_text": [
+        "💛 Today's lesson",
+        "A true heart matters most"
+      ]
+    },
+    {
+      "id": "s13-outro",
+      "duration": 14,
+      "background": "kathaverse-title-card",
+      "camera_motion": "static",
+      "characters": [
+        {
+          "id": "kavi",
+          "x": 0.84,
+          "motion": "wave"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "kavi",
+          "text": "Om Namah Shivaya! Which story should my diya take us to next? Tell me in the comments. Bye!"
+        }
+      ],
+      "on_screen_text": [
+        "Subscribe 🔔",
+        "Next story: you choose! 💬"
+      ],
+      "sfx": [
+        "chime"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-cold-open",
+      "title": "He offered God his eye"
+    },
+    {
+      "scene": "s03-kavi-room",
+      "title": "Kavi's question"
+    },
+    {
+      "scene": "s05-hunter",
+      "title": "Thinnan the hunter"
+    },
+    {
+      "scene": "s06-find",
+      "title": "A Shivalinga in the forest"
+    },
+    {
+      "scene": "s07-offering",
+      "title": "His own way"
+    },
+    {
+      "scene": "s08-priest",
+      "title": "The upset priest"
+    },
+    {
+      "scene": "s09-dream",
+      "title": "Shiva's dream"
+    },
+    {
+      "scene": "s10-tear",
+      "title": "The crying eye"
+    },
+    {
+      "scene": "s10b-eye",
+      "title": "\"Take my eye\""
+    },
+    {
+      "scene": "s10c-stop",
+      "title": "\"Stop, Kannappa!\""
+    },
+    {
+      "scene": "s10d-name",
+      "title": "Kannappa"
+    },
+    {
+      "scene": "s10e-three",
+      "title": "Spider, snake and elephant"
+    },
+    {
+      "scene": "s11-real-place",
+      "title": "Srikalahasti, Andhra Pradesh"
+    },
+    {
+      "scene": "s12-moral",
+      "title": "Today's lesson"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep27-short-1-eye",
+      "parts": [
+        {
+          "scene": "s10b-eye",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10c-stop",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "Why did a hunter offer Shiva his EYE? 👁️",
+      "title": "A hunter was ready to give Shiva his own eye... then Shiva said STOP 👁️ Kannappa",
+      "description": "Thinnan didn't know a single prayer. But when he saw the Shivalinga's eye was hurt, he was ready to give his own. 👁️\n\n▶ Full story: Kathaverse Episode 27 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Kannappa #Shiva #Srikalahasti #Shorts",
+      "tags": [
+        "kannappa story",
+        "kannappa nayanar",
+        "bhakta kannappa",
+        "srikalahasti",
+        "shiva devotee story",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep27-short-2-name",
+      "parts": [
+        {
+          "scene": "s10e-three",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s10e-three",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "Spider, snake, elephant... what's the secret? 🕷️",
+      "title": "This temple town is named after a spider, a snake and an elephant 🕷️🐍🐘 Srikalahasti",
+      "description": "Sri = spider, Kala = snake, Hasti = elephant. All three loved Lord Shiva, and the town is named after them! 🕷️🐍🐘\n\n▶ Full story: Kathaverse Episode 27 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Srikalahasti #Shiva #Shorts",
+      "tags": [
+        "srikalahasti",
+        "srikalahasti temple",
+        "sri kala hasti story",
+        "vayu lingam",
+        "andhra pradesh temples",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Offered God His EYE! 👁️ | Kannappa and Srikalahasti | Kathaverse Episode 27",
+  "thumbnail_text": "HE OFFERED GOD HIS EYE? 👁️",
+  "thumbnail": {
+    "background": "kalahasti-forest",
+    "text": "HE OFFERED GOD HIS EYE? 👁️",
+    "characters": [
+      {
+        "id": "kannappa",
+        "x": 0.3,
+        "height": 0.72,
+        "bottom": 1.02
+      },
+      {
+        "id": "shiva",
+        "x": 0.74,
+        "height": 0.66,
+        "bottom": 1.02
+      }
+    ]
+  },
+  "description": "Who was Lord Shiva's favourite devotee? A hunter who didn't know a single prayer! 🏹\n\nIn Episode 27 of Kathaverse, Kavi's magic diya takes him to the forest hills of Kalahasti, where a young hunter called Thinnan finds a lonely Shivalinga. He doesn't know any mantras, so he worships Shiva his own way, and the temple priest is not happy! Then one day the Shivalinga's eye seems hurt, and Thinnan is ready to give his own eye... until Shiva himself says stop. Plus the spider, the snake and the elephant who gave Srikalahasti its name.\n\n💛 Today's lesson: you don't need to be perfect to be good; a big, true heart matters most.\n\n📍 Srikalahasti temple (Srikalahasteeswara), Tirupati district, Andhra Pradesh, on the Swarnamukhi river, about 36 km from Tirupati. One of the five Pancha Bhoota temples (Vayu, wind). A Kannappa shrine stands on the hill beside the temple.\n\n⏱️ Chapters\n0:00 He offered God his eye\n\nThis is a simple, gentle retelling for children of the story of Kannappa Nayanar, one of the 63 Nayanars of the Tamil Shaiva tradition (Periya Puranam) and the Srikalahasti temple legends. Versions differ.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story every day.\n💬 Which story should Kavi's diya take us to next?\n\n#viral #Trending #Kathaverse #Kannappa #Shiva #Srikalahasti #AndhraPradesh #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "kannappa story",
+    "kannappa nayanar",
+    "bhakta kannappa",
+    "srikalahasti temple",
+    "srikalahasti story",
+    "sri kala hasti",
+    "shiva devotee story",
+    "pancha bhoota temples",
+    "indian mythology stories",
+    "moral stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Srikalahasteeswara temple: Vayu linga (Pancha Bhoota Sthalam), Kannappa was ready to offer his eyes and Shiva stopped him, gopuram 120 ft (37 m), 36 km from Tirupati",
+      "url": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple"
+    },
+    {
+      "claim": "Srikalahasti temple, Incredible India: spider (Sri), serpent (Kala) and elephant (Hasti) legend; on the Swarnamukhi river; Kannappa",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/srikalahasti-temple"
+    },
+    {
+      "claim": "Srikalahasti town: on the Swarnamukhi river; name from Sri (spider), Kala (snake), Hasti (elephant)",
+      "url": "https://en.wikipedia.org/wiki/Srikalahasti"
+    },
+    {
+      "claim": "Kannappa Nayanar, one of the 63 Nayanars (Periya Puranam)",
+      "url": "https://en.wikipedia.org/wiki/Kannappa_Nayanar"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Told without blood: the linga's eye is 'hurt and crying' (a teardrop), and Shiva stops Thinnan BEFORE he gives an eye. In the Periya Puranam he gives one eye and is stopped before the second; the gentle version follows the temple page wording ('ready to offer', 'Shiva stopped him').",
+    "Thinnan's food offering (meat in the original) is shown as 'the best food of the forest, tasted first'; no hunting of animals is shown.",
+    "The Kannappa shrine on the hill: widely described by the temple and pilgrims; the gopuram height is from the rebuilt Rajagopuram (2017).",
+    "Kannappa is a recolour of Ekalavya; the priest a recolour of Sudama in saffron; spider, elephant, linga-with-eyes and both backgrounds are new flat SVGs."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep27-short-3-place",
+      "idea": "Shiva as the WIND? The Vayu linga of Srikalahasti 🌬️",
+      "parts": [
+        {
+          "scene": "s11-real-place",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "s01-cold-open",
+    "start": 0.0,
+    "duration": 10.034
+  },
+  {
+    "scene": "s02-title",
+    "start": 10.034,
+    "duration": 6.0
+  },
+  {
+    "scene": "s03-kavi-room",
+    "start": 16.034,
+    "duration": 19.178
+  },
+  {
+    "scene": "s04-portal",
+    "start": 35.212,
+    "duration": 7.0
+  },
+  {
+    "scene": "s05-kubera",
+    "start": 42.212,
+    "duration": 31.816
+  },
+  {
+    "scene": "s06-invite",
+    "start": 74.028,
+    "duration": 37.264
+  },
+  {
+    "scene": "s07-arrive",
+    "start": 111.292,
+    "duration": 27.328
+  },
+  {
+    "scene": "s08-eat",
+    "start": 138.62,
+    "duration": 27.232
+  },
+  {
+    "scene": "s09-more",
+    "start": 165.852,
+    "duration": 30.064
+  },
+  {
+    "scene": "s10-run",
+    "start": 195.916,
+    "duration": 25.048
+  },
+  {
+    "scene": "s10b-rice",
+    "start": 220.964,
+    "duration": 24.846
+  },
+  {
+    "scene": "s10c-sorry",
+    "start": 245.81,
+    "duration": 30.832
+  },
+  {
+    "scene": "s11-real-place",
+    "start": 276.642,
+    "duration": 36.986
+  },
+  {
+    "scene": "s12-moral",
+    "start": 313.628,
+    "duration": 25.97
+  },
+  {
+    "scene": "s13-outro",
+    "start": 339.598,
+    "duration": 14.0
+  }
+]
