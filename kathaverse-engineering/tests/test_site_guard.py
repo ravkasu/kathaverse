@@ -49,3 +49,17 @@ def test_dry_run_publishes_nothing(monkeypatch, published):
     monkeypatch.setattr(site_guard, "live_index", lambda: _index(5))
     monkeypatch.setattr(site_guard, "built_index", lambda ch: _index(6))
     assert site_guard.main(["kathaverse", "--dry-run"]) == 0 and published == []
+
+
+def test_install_keeps_the_review_page_and_its_button(tmp_path):
+    from pipeline.site import publish
+    built, checkout = tmp_path / "built", tmp_path / "checkout"
+    built.mkdir()
+    (built / "index.html").write_text("<body>new</body>", encoding="utf-8")
+    (checkout / "review").mkdir(parents=True)
+    (checkout / "review" / "badge.js").write_text("x")
+    (checkout / "old.html").write_text("old")
+    publish.install(built, checkout)
+    assert (checkout / "review" / "badge.js").exists()
+    assert not (checkout / "old.html").exists()
+    assert (checkout / "index.html").read_text(encoding="utf-8").count('src="review/badge.js"') == 1

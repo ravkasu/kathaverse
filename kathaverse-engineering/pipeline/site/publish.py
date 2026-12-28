@@ -25,15 +25,20 @@ def git(*args, cwd: Path) -> str:
 
 
 def install(built: Path, checkout: Path) -> None:
-    """Replace the website files at the top of the repo; leave git, workflows and the pipeline alone."""
+    """Replace the website files at the top of the repo; leave git, workflows, the pipeline and the
+    owner's review page (review/) alone."""
     for item in checkout.iterdir():
-        if item.name in (".git", ".github", "kathaverse-engineering", "README.md"):
+        if item.name in (".git", ".github", "kathaverse-engineering", "README.md", "review"):
             continue
         shutil.rmtree(item) if item.is_dir() else item.unlink()
     shutil.copytree(built, checkout, dirs_exist_ok=True)
     for name in LEGAL:
         shutil.copy2(REPO / "docs" / "public-site" / name, checkout / name)
     (checkout / ".nojekyll").touch()
+    front = checkout / "index.html"
+    if (checkout / "review" / "badge.js").exists():       # front page button to the review page
+        html = front.read_text(encoding="utf-8")
+        front.write_text(html.replace("</body>", '<script src="review/badge.js"></script>\n</body>', 1), encoding="utf-8")
 
 
 def publish(channel: str) -> str:

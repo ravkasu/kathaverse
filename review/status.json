@@ -1,0 +1,554 @@
+{
+ "channel": "Kathaverse",
+ "site_url": "https://ravkasu.github.io/kathaverse/",
+ "review_url": "https://ravkasu.github.io/kathaverse/review/",
+ "updated_at": "2026-12-28T05:46:20Z",
+ "counts": {
+  "waiting_review": 60,
+  "approved": 0,
+  "problem": 0
+ },
+ "note": "",
+ "videos": [
+  {
+   "n": 1,
+   "id": "ep27-kannappa",
+   "title": "He Offered God His EYE! 👁️ | Kannappa and Srikalahasti | Kathaverse Episode 27",
+   "type": "long",
+   "duration": 413,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "id": "ep28-ganesha-kubera-feast",
+   "title": "He Ate the WHOLE Feast! 🍛 | Ganesha and Kubera | Kathaverse Episode 28",
+   "type": "long",
+   "duration": 354,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "id": "ep29-rama-shabari-berries",
+   "title": "Lord Rama Ate BITTEN Berries! 🍒 | Rama and Shabari | Kathaverse Episode 29",
+   "type": "long",
+   "duration": 370,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "id": "ep30-murugan-om-swamimalai",
+   "title": "He Taught Lord SHIVA! 🕉️ | Murugan and the Meaning of Om | Kathaverse Episode 30",
+   "type": "long",
+   "duration": 329,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "id": "ep31-bhishma-promise",
+   "title": "A Bed Made of ARROWS! 🏹 | Bhishma's Promise | Kathaverse Episode 31",
+   "type": "long",
+   "duration": 405,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "id": "ep32-hanuman-bhima-tail",
+   "title": "Bhima Couldn't Lift a Monkey's TAIL! 🐒 | Hanuman and Bhima | Kathaverse Episode 32",
+   "type": "long",
+   "duration": 384,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "id": "ep13-short-1-hug",
+   "title": "Episode 13: He hugged the Shivalinga... and Shiva appeared 🔱",
+   "type": "short",
+   "duration": 42,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "id": "ep13-short-2-choice",
+   "title": "Episode 13: Wise but 16 years, or long life but not wise? 🤔",
+   "type": "short",
+   "duration": 27,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "id": "ep13-short-3-thirukadaiyur",
+   "title": "Episode 13: The temple where grandparents celebrate 60th birthdays 🎂",
+   "type": "short",
+   "duration": 25,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "id": "ep14-short-1-rice",
+   "title": "Episode 14: Krishna's favourite gift was a handful of rice 🍚",
+   "type": "short",
+   "duration": 24,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "id": "ep14-short-2-ran-barefoot",
+   "title": "Episode 14: The king ran out barefoot to hug his poor friend 🤗",
+   "type": "short",
+   "duration": 29,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "id": "ep14-short-3-porbandar",
+   "title": "Episode 14: There's a temple just for Krishna's best friend 📍 Porbandar",
+   "type": "short",
+   "duration": 31,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "id": "ep15-short-1-goddess",
+   "title": "Episode 15: A goddess burst out of sleeping Vishnu ✨ Ekadashi",
+   "type": "short",
+   "duration": 37,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "id": "ep15-short-2-door",
+   "title": "Episode 15: The temple door that opens once a year 🚪 Vaikuntha Ekadashi",
+   "type": "short",
+   "duration": 31,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "id": "ep15-short-3-eleven",
+   "title": "Episode 15: Why is it called 'Ekadashi'? 🌙",
+   "type": "short",
+   "duration": 19,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 16,
+   "id": "ep16-short-1-dance",
+   "title": "Episode 16: Little Krishna danced on a giant snake 🐍 Kaliya",
+   "type": "short",
+   "duration": 30,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 17,
+   "id": "ep16-short-2-not-your-river",
+   "title": "Episode 16: \"It belongs to everyone!\" Krishna vs Kaliya 💧",
+   "type": "short",
+   "duration": 12,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 18,
+   "id": "ep16-short-3-ghat",
+   "title": "Episode 16: The ghat where Krishna jumped into the Yamuna 📍 Vrindavan",
+   "type": "short",
+   "duration": 27,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 19,
+   "id": "ep17-short-1-kites",
+   "title": "Episode 17: Why do we fly kites on Makar Sankranti? 🪁",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 20,
+   "id": "ep17-short-2-sesame",
+   "title": "Episode 17: Surya and Shani made up with a bowl of sesame 🖤",
+   "type": "short",
+   "duration": 50,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 21,
+   "id": "ep17-short-3-konark",
+   "title": "Episode 17: The temple wheels that tell the time 🛞 Konark",
+   "type": "short",
+   "duration": 27,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "id": "ep18-short-1-friend",
+   "title": "Episode 18: Ayyappa's best friend was a warrior from across the sea 🤝 Vavar",
+   "type": "short",
+   "duration": 22,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 23,
+   "id": "ep18-short-2-jyothi",
+   "title": "Episode 18: What is Makara Jyothi? ✨ Sabarimala Makaravilakku",
+   "type": "short",
+   "duration": 25,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "id": "ep18-short-3-erumeli",
+   "title": "Episode 18: Why Sabarimala pilgrims visit a mosque first 🕌 Erumeli",
+   "type": "short",
+   "duration": 34,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "id": "ep19-short-1-gold",
+   "title": "Episode 19: A boy said no to gold and palaces... to learn the truth 💰 Nachiketa",
+   "type": "short",
+   "duration": 21,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 26,
+   "id": "ep19-short-2-three-days",
+   "title": "Episode 19: He waited 3 days at Yama's door ⏳ Nachiketa",
+   "type": "short",
+   "duration": 30,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "id": "ep19-short-3-good",
+   "title": "Episode 19: Yama's best advice: choose the good, not just the fun ✅",
+   "type": "short",
+   "duration": 20,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 28,
+   "id": "ep20-short-1-mountain",
+   "title": "Episode 20: Hanuman couldn't find the herb... so he took the whole mountain ⛰️",
+   "type": "short",
+   "duration": 39,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 29,
+   "id": "ep20-short-2-sunrise",
+   "title": "Episode 20: The race to save Lakshmana before sunrise ⏰",
+   "type": "short",
+   "duration": 25,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 30,
+   "id": "ep20-short-3-village",
+   "title": "Episode 20: The village that doesn't worship Hanuman 😄 Dronagiri",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 31,
+   "id": "ep21-short-1-statue",
+   "title": "Episode 21: No teacher? He learned archery from a clay statue 🗿 Ekalavya",
+   "type": "short",
+   "duration": 39,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 32,
+   "id": "ep21-short-2-dog",
+   "title": "Episode 21: 7 arrows and the dog wasn't even scratched 🐕 Ekalavya vs Arjuna",
+   "type": "short",
+   "duration": 32,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 33,
+   "id": "ep21-short-3-temple",
+   "title": "Episode 21: The only temple for Ekalavya is in Gurugram 📍",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 34,
+   "id": "ep22-short-1-trick",
+   "title": "Episode 22: She tricked Yama with one clever wish 🧠 Savitri",
+   "type": "short",
+   "duration": 17,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 35,
+   "id": "ep22-short-2-follow",
+   "title": "Episode 22: A princess followed Yama into the night 🌙 Savitri",
+   "type": "short",
+   "duration": 30,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 36,
+   "id": "ep22-short-3-banyan",
+   "title": "Episode 22: Why do women tie threads on banyan trees? 🌳 Vat Savitri",
+   "type": "short",
+   "duration": 31,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 37,
+   "id": "ep23-short-1-test",
+   "title": "Episode 23: A stranger insulted Shiva... and it was Shiva himself 😮 Parvati",
+   "type": "short",
+   "duration": 48,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 38,
+   "id": "ep23-short-2-aparna",
+   "title": "Episode 23: Why is Parvati called Aparna? 🍃",
+   "type": "short",
+   "duration": 33,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 39,
+   "id": "ep23-short-3-fire",
+   "title": "Episode 23: A fire burning since Shiva and Parvati's wedding 🔥 Triyuginarayan",
+   "type": "short",
+   "duration": 28,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 40,
+   "id": "ep24-short-1-kavad",
+   "title": "Episode 24: He carried his blind parents across India 🧺 Shravan Kumar",
+   "type": "short",
+   "duration": 29,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 41,
+   "id": "ep24-short-2-look",
+   "title": "Episode 24: Why King Dasharatha should have looked first 🏹",
+   "type": "short",
+   "duration": 50,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 42,
+   "id": "ep24-short-3-place",
+   "title": "Episode 24: The real place of Shravan Kumar's story 📍",
+   "type": "short",
+   "duration": 26,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 43,
+   "id": "ep25-short-1-garland",
+   "title": "Episode 25: She wore the garland meant for God... and God loved it 🌸 Andal",
+   "type": "short",
+   "duration": 41,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 44,
+   "id": "ep25-short-2-tiruppavai",
+   "title": "Episode 25: The girl who wrote the Tiruppavai 🎶 Margazhi",
+   "type": "short",
+   "duration": 34,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 45,
+   "id": "ep25-short-3-temple",
+   "title": "Episode 25: Where Andal lived: Srivilliputhur 🛕",
+   "type": "short",
+   "duration": 34,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 46,
+   "id": "ep26-short-1-help",
+   "title": "Episode 26: The elephant who called Vishnu for help 🐘 Gajendra Moksha",
+   "type": "short",
+   "duration": 50,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 47,
+   "id": "ep26-short-2-crocodile",
+   "title": "Episode 26: The crocodile wasn't really a crocodile 😮",
+   "type": "short",
+   "duration": 30,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 48,
+   "id": "ep26-short-3-place",
+   "title": "Episode 26: Where the elephant and crocodile fought 📍 Sonepur, Bihar",
+   "type": "short",
+   "duration": 36,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 49,
+   "id": "ep27-short-1-eye",
+   "title": "Episode 27: A hunter was ready to give Shiva his own eye... then Shiva said STOP 👁️ Kannappa",
+   "type": "short",
+   "duration": 32,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 50,
+   "id": "ep27-short-2-name",
+   "title": "Episode 27: This temple town is named after a spider, a snake and an elephant 🕷️🐍🐘 Srikalahasti",
+   "type": "short",
+   "duration": 38,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 51,
+   "id": "ep28-short-1-feast",
+   "title": "Episode 28: He ate the whole feast and was STILL hungry 😮 Ganesha and Kubera",
+   "type": "short",
+   "duration": 44,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 52,
+   "id": "ep28-short-2-rice",
+   "title": "Episode 28: A whole palace of food couldn't fill him. One tiny bowl did 🍚 Ganesha",
+   "type": "short",
+   "duration": 46,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 53,
+   "id": "ep29-short-1-berries",
+   "title": "Episode 29: Lord Rama ate berries someone had already bitten... here's why 🍒 Shabari",
+   "type": "short",
+   "duration": 29,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 54,
+   "id": "ep29-short-2-waited",
+   "title": "Episode 29: She swept the same path every morning for YEARS... then he came ⏳ Shabari and Rama",
+   "type": "short",
+   "duration": 38,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 55,
+   "id": "ep30-short-1-teacher",
+   "title": "Episode 30: Lord Shiva sat down like a student... and his little son taught him 🕉️ Murugan",
+   "type": "short",
+   "duration": 32,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 56,
+   "id": "ep30-short-2-timeout",
+   "title": "Episode 30: The creator of the world couldn't answer one tiny question 😮 Murugan and Brahma",
+   "type": "short",
+   "duration": 23,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 57,
+   "id": "ep31-short-1-promise",
+   "title": "Episode 31: He gave up a whole kingdom with one promise 👑 The story of Bhishma",
+   "type": "short",
+   "duration": 33,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 58,
+   "id": "ep31-short-2-water",
+   "title": "Episode 31: He was resting on arrows and asked for water... look what Arjuna did 💧 Bhishma",
+   "type": "short",
+   "duration": 37,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 59,
+   "id": "ep32-short-1-tail",
+   "title": "Episode 32: The strongest man in the world vs one old monkey's tail 🐒 Bhima and Hanuman",
+   "type": "short",
+   "duration": 32,
+   "status": "waiting",
+   "note": ""
+  },
+  {
+   "n": 60,
+   "id": "ep32-short-2-brother",
+   "title": "Episode 32: He boasted about Hanuman... to Hanuman! 😱 Bhima and the old monkey",
+   "type": "short",
+   "duration": 36,
+   "status": "waiting",
+   "note": ""
+  }
+ ]
+}
