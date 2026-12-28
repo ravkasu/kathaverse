@@ -4,7 +4,9 @@ from __future__ import annotations
 import fcntl
 import json
 import shutil
+import time
 from datetime import datetime, timezone
+from http.client import HTTPException
 from pathlib import Path
 
 from pipeline.quota import QuotaExceeded, QuotaLedger
@@ -34,6 +36,28 @@ def request_body(meta: dict, cfg: dict, publish_at: str) -> dict:
     }
 
 
+def _send(req, log=print, tries: int = 10, sleep=time.sleep) -> dict:
+    """Send a resumable upload to the end. After a dropped connection the next call asks YouTube how much
+    arrived and carries on from there, so a retry never creates a second video."""
+    failures = 0
+    while True:
+        try:
+            _, resp = req.next_chunk()
+            failures = 0
+            if resp is not None:
+                return resp
+        except Exception as exc:
+            status = getattr(getattr(exc, "resp", None), "status", None)
+            network = isinstance(exc, (OSError, HTTPException)) or type(exc).__name__ == "ServerNotFoundError"
+            if not (network or (status and int(status) >= 500)):
+                raise                                 # e.g. quota or sign-in errors: retrying won't help
+            failures += 1
+            if failures >= tries:
+                raise
+            log(f"RETRY   connection problem ({type(exc).__name__}), carrying on ({failures}/{tries - 1})")
+            sleep(min(60, 5 * 2 ** (failures - 1)))
+
+
 def upload_one(youtube, folder: Path, cfg: dict, ledger: QuotaLedger, publish_at: str, chunk=8 * 1024 * 1024,
                media_cls=None) -> dict:
     if media_cls is None:
@@ -42,9 +66,7 @@ def upload_one(youtube, folder: Path, cfg: dict, ledger: QuotaLedger, publish_at
     ledger.spend("videos.insert")  # reserve before the call; refuses if over budget
     media = media_cls(str(folder / "video.mp4"), mimetype="video/mp4", chunksize=chunk, resumable=True)
     req = youtube.videos().insert(part="snippet,status", body=request_body(meta, cfg, publish_at), media_body=media)
-    resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
+    resp = _send(req)
     vid = resp["id"]
     result = {"video_id": vid, "url": f"https://youtu.be/{vid}", "publish_at": publish_at,
               "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

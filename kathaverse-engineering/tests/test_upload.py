@@ -306,3 +306,23 @@ def test_second_run_at_the_same_time_uploads_nothing(tmp_path, cfg):
     assert "SKIPPED" in lines[0]
     held.close()
     assert uploader._lock(tmp_path, cfg)
+
+
+class FlakyReq:
+    """Fails with each given error in turn, then finishes."""
+    def __init__(self, errors): self.errors = list(errors)
+    def next_chunk(self):
+        if self.errors:
+            raise self.errors.pop(0)
+        return None, {"id": "vid"}
+
+
+def test_upload_carries_on_after_a_dropped_connection():
+    waits, lines = [], []
+    req = FlakyReq([TimeoutError("read timed out"), ConnectionResetError()])
+    assert uploader._send(req, log=lines.append, sleep=waits.append) == {"id": "vid"}
+    assert waits == [5, 10] and len(lines) == 2
+    with pytest.raises(TimeoutError):
+        uploader._send(FlakyReq([TimeoutError()] * 3), log=lines.append, tries=3, sleep=waits.append)
+    with pytest.raises(ValueError):                       # not a network problem: no retry
+        uploader._send(FlakyReq([ValueError(), None]), sleep=waits.append)
