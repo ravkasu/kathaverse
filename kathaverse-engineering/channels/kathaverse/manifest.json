@@ -886,6 +886,52 @@
       "height": 0.84,
       "kind": "standing",
       "aim": 0.17
+    },
+    "c-carpenter": {
+      "svg": "characters/c-carpenter.svg",
+      "height": 0.8,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "empty-pots": {
+      "svg": "characters/empty-pots.svg",
+      "height": 0.36,
+      "kind": "object"
+    },
+    "rice-pots": {
+      "svg": "characters/rice-pots.svg",
+      "height": 0.3,
+      "kind": "object"
+    },
+    "bowl-empty": {
+      "svg": "characters/bowl-empty.svg",
+      "height": 0.3,
+      "kind": "prop"
+    },
+    "bowl-rice": {
+      "svg": "characters/bowl-rice.svg",
+      "height": 0.46,
+      "kind": "prop"
+    },
+    "daru-log": {
+      "svg": "characters/daru-log.svg",
+      "height": 0.24,
+      "kind": "object"
+    },
+    "puri-trio": {
+      "svg": "characters/puri-trio.svg",
+      "height": 0.84,
+      "kind": "object"
+    },
+    "puri-trio-wood": {
+      "svg": "characters/puri-trio-wood.svg",
+      "height": 0.84,
+      "kind": "object"
+    },
+    "jagannath": {
+      "svg": "characters/jagannath.svg",
+      "height": 0.86,
+      "kind": "object"
     }
   },
   "backgrounds": {
@@ -1187,6 +1233,42 @@
     "hanuman-chatti": {
       "svg": "backgrounds/hanuman-chatti.svg",
       "ground": 0.93
+    },
+    "dry-village": {
+      "svg": "backgrounds/dry-village.svg",
+      "ground": 0.95
+    },
+    "kashi-ghat": {
+      "svg": "backgrounds/kashi-ghat.svg",
+      "ground": 0.95
+    },
+    "kashi-kitchen": {
+      "svg": "backgrounds/kashi-kitchen.svg",
+      "ground": 0.97
+    },
+    "annapurna-mandir": {
+      "svg": "backgrounds/annapurna-mandir.svg",
+      "ground": 0.95
+    },
+    "green-fields": {
+      "svg": "backgrounds/green-fields.svg",
+      "ground": 0.96
+    },
+    "workshop-door": {
+      "svg": "backgrounds/workshop-door.svg",
+      "ground": 0.97
+    },
+    "workshop-inside": {
+      "svg": "backgrounds/workshop-inside.svg",
+      "ground": 0.96
+    },
+    "puri-temple": {
+      "svg": "backgrounds/puri-temple.svg",
+      "ground": 0.95
+    },
+    "puri-rath": {
+      "svg": "backgrounds/puri-rath.svg",
+      "ground": 0.95
     }
   },
   "hashtags_first": [

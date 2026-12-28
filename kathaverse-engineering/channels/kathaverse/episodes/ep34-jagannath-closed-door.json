@@ -1,0 +1,1184 @@
+{
+  "id": "ep34-jagannath-closed-door",
+  "series": "Kathaverse",
+  "episode": 34,
+  "look": "cinematic",
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-28",
+  "topic": "Why Lord Jagannath has no hands: the closed door and the unfinished idols (Jagannath temple, Puri)",
+  "angle": "King Indradyumna dreams that the Lord will come to him as wood. A log floats in at Puri, but every chisel breaks on it until an old carpenter offers to carve it in twenty-one days behind a closed door nobody may open. After two weeks the sound stops. The queen fears he is dying and the king opens the door. The carpenter is gone; three figures stand there without hands or feet. The Lord tells him this is how he wants to stay. Ends at Puri with the temple and the Rath Yatra.",
+  "moral": "Be patient and keep your word. And something unfinished can still be whole.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-18%",
+      "pitch": "-4Hz"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-22%",
+      "pitch": "-6Hz"
+    },
+    "queen": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-20%",
+      "pitch": "-8Hz"
+    },
+    "vishnu": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-26%",
+      "pitch": "-24Hz"
+    },
+    "carpenter": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-28%",
+      "pitch": "-14Hz"
+    }
+  },
+  "music_mood": "slow, devotional",
+  "music_file": "kathaverse-original-lamplight.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "c-carpenter",
+    "c-king",
+    "c-queen",
+    "c-vishnu",
+    "daru-log",
+    "jagannath",
+    "puri-trio",
+    "puri-trio-wood"
+  ],
+  "scenes": [
+    {
+      "id": "s01-open",
+      "duration": 13,
+      "background": "workshop-door",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-queen",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "What they found behind it, the world still bows to."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "queen",
+          "text": "Open the door."
+        },
+        {
+          "speaker": "king",
+          "text": "I gave him my word."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-queen",
+          "zoom": 2.2
+        },
+        {
+          "at": 3.2,
+          "on": "c-king",
+          "zoom": 2.0
+        },
+        {
+          "at": 6.7,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.2
+        },
+        {
+          "name": "wind",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "id": "s02-dream",
+      "duration": 17,
+      "background": "hastinapura-court",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.28,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vishnu",
+          "x": 0.68,
+          "motion": "fade-in",
+          "start": 7.8,
+          "glow": "#a8d8ff"
+        }
+      ],
+      "narration": [
+        "King Indradyumna had one wish: to see the Lord with his own eyes. One night, he had a dream."
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "Go to the sea, Indradyumna. I will come to you as wood."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2.6,
+          "on": "c-king",
+          "zoom": 1.9
+        },
+        {
+          "at": 7.6,
+          "zoom": 1.0
+        },
+        {
+          "at": 10.4,
+          "on": "c-vishnu",
+          "zoom": 1.9
+        }
+      ],
+      "particles": "sparkles",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.3
+        },
+        {
+          "name": "chime",
+          "at": 7.4
+        }
+      ]
+    },
+    {
+      "id": "s03-log",
+      "duration": 14,
+      "background": "rameswaram-shore",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "daru-log",
+          "x": 0.6,
+          "motion": "idle",
+          "y": 0.86
+        },
+        {
+          "id": "c-king",
+          "x": 0.24,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "At dawn, it was there. A great log, shining in the waves."
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "My Lord. You came."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.4,
+          "on": "daru-log",
+          "zoom": 1.7,
+          "aim": 0.5
+        },
+        {
+          "at": 8,
+          "on": "c-king",
+          "zoom": 2.1
+        }
+      ],
+      "particles": "sparkles",
+      "sfx": [
+        {
+          "name": "sea waves",
+          "at": 0.1
+        },
+        {
+          "name": "sea waves",
+          "at": 6
+        },
+        {
+          "name": "temple bell",
+          "at": 7.8
+        }
+      ]
+    },
+    {
+      "id": "s04-chisels",
+      "duration": 13,
+      "background": "workshop-inside",
+      "mood": "day",
+      "characters": [
+        {
+          "id": "daru-log",
+          "x": 0.56,
+          "motion": "idle"
+        },
+        {
+          "id": "c-king",
+          "x": 0.2,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The best carvers in the land tried. Every chisel broke."
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "Then who can carve it?"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.2,
+          "on": "daru-log",
+          "zoom": 1.8,
+          "aim": 0.5
+        },
+        {
+          "at": 6.4,
+          "on": "c-king",
+          "zoom": 2.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "chisel",
+          "at": 0.8
+        },
+        {
+          "name": "chisel",
+          "at": 1.8
+        },
+        {
+          "name": "chisel",
+          "at": 2.8
+        },
+        {
+          "name": "snap",
+          "at": 3.6
+        }
+      ]
+    },
+    {
+      "id": "s05-carpenter",
+      "duration": 24,
+      "background": "hastinapura-court",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-carpenter",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "carpenter",
+          "text": "I can."
+        },
+        {
+          "speaker": "king",
+          "text": "You? Grandfather, your hands are shaking."
+        },
+        {
+          "speaker": "carpenter",
+          "text": "Give me twenty-one days. And a closed door."
+        },
+        {
+          "speaker": "carpenter",
+          "text": "Nobody may open it. Not even you, my king."
+        },
+        {
+          "speaker": "king",
+          "text": "You have my word."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.1
+        },
+        {
+          "name": "temple bell",
+          "at": 16
+        }
+      ]
+    },
+    {
+      "id": "s06-working",
+      "duration": 12,
+      "background": "workshop-door",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.24,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The door closed. And day and night, they heard him working."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 5.4,
+          "on": "c-king",
+          "zoom": 1.8
+        },
+        {
+          "at": 9,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.2
+        },
+        {
+          "name": "chisel",
+          "at": 3
+        },
+        {
+          "name": "chisel",
+          "at": 3.7
+        },
+        {
+          "name": "chisel",
+          "at": 4.4
+        },
+        {
+          "name": "chisel",
+          "at": 6
+        },
+        {
+          "name": "chisel",
+          "at": 6.7
+        },
+        {
+          "name": "chisel",
+          "at": 7.4
+        },
+        {
+          "name": "chisel",
+          "at": 9
+        },
+        {
+          "name": "chisel",
+          "at": 9.7
+        },
+        {
+          "name": "chisel",
+          "at": 10.4
+        }
+      ]
+    },
+    {
+      "id": "s07-silence",
+      "duration": 22,
+      "background": "workshop-door",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-queen",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Then, after two weeks, the sound stopped."
+      ],
+      "dialogue": [
+        {
+          "speaker": "queen",
+          "text": "He is old. He has had no food, no water. What if he is dying in there?"
+        },
+        {
+          "speaker": "king",
+          "text": "I gave him my word."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 5.4,
+          "on": "c-queen",
+          "zoom": 1.9
+        },
+        {
+          "at": 15.0,
+          "on": "c-king",
+          "zoom": 2.1
+        },
+        {
+          "at": 18.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "chisel",
+          "at": 0.1
+        },
+        {
+          "name": "chisel",
+          "at": 0.8
+        },
+        {
+          "name": "wind",
+          "at": 4
+        }
+      ]
+    },
+    {
+      "id": "s08-opened",
+      "duration": 14,
+      "background": "workshop-door",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-queen",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "queen",
+          "text": "Open the door."
+        },
+        {
+          "speaker": "king",
+          "text": "Forgive me, old man."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-queen",
+          "zoom": 2.3
+        },
+        {
+          "at": 3.2,
+          "on": "c-king",
+          "zoom": 2.1
+        },
+        {
+          "at": 6.8,
+          "zoom": 1.0
+        },
+        {
+          "at": 9.6,
+          "zoom": 1.36,
+          "x": 0.5,
+          "y": 0.58
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2
+        },
+        {
+          "name": "thump",
+          "at": 7.2
+        },
+        {
+          "name": "thump",
+          "at": 9.6
+        },
+        {
+          "name": "drum roll",
+          "at": 10.6
+        }
+      ]
+    },
+    {
+      "id": "s09-found",
+      "duration": 18,
+      "background": "workshop-inside",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "puri-trio-wood",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "There was no carpenter.",
+        "Only three figures of wood. No hands. No feet. Only great, round eyes."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.3,
+          "x": 0.5,
+          "y": 0.2
+        },
+        {
+          "at": 3.0,
+          "zoom": 1.0
+        },
+        {
+          "at": 6.4,
+          "on": "puri-trio-wood",
+          "zoom": 1.4,
+          "aim": 0.45
+        },
+        {
+          "at": 10.6,
+          "zoom": 2.0,
+          "x": 0.77,
+          "y": 0.45
+        },
+        {
+          "at": 14.4,
+          "zoom": 2.0,
+          "x": 0.23,
+          "y": 0.45
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.2
+        },
+        {
+          "name": "temple bell",
+          "at": 3
+        },
+        {
+          "name": "chime",
+          "at": 10.6
+        }
+      ]
+    },
+    {
+      "id": "s10-sorry",
+      "duration": 11,
+      "background": "workshop-inside",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "What have I done? I could not wait."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 1.4,
+          "on": "c-king",
+          "zoom": 2.1
+        },
+        {
+          "at": 7,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1
+        },
+        {
+          "name": "wind",
+          "at": 6
+        }
+      ]
+    },
+    {
+      "id": "s11-voice",
+      "duration": 26,
+      "background": "workshop-inside",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "puri-trio-wood",
+          "x": 0.56,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "c-king",
+          "x": 0.1,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishnu",
+          "text": "Do not cry, Indradyumna. This is how I want to stay."
+        },
+        {
+          "speaker": "vishnu",
+          "text": "I need no hands to hold you. I need no feet to come to you."
+        },
+        {
+          "speaker": "vishnu",
+          "text": "And with these eyes, I will never stop watching over you."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2.4,
+          "zoom": 1.7,
+          "x": 0.83,
+          "y": 0.45
+        },
+        {
+          "at": 8.5,
+          "on": "c-king",
+          "zoom": 2.0
+        },
+        {
+          "at": 12.4,
+          "zoom": 1.0
+        },
+        {
+          "at": 17.0,
+          "zoom": 2.4,
+          "x": 0.83,
+          "y": 0.42
+        },
+        {
+          "at": 22.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.2
+        },
+        {
+          "name": "sparkle",
+          "at": 2
+        },
+        {
+          "name": "temple bell",
+          "at": 15.5
+        }
+      ]
+    },
+    {
+      "id": "s12-vishwakarma",
+      "duration": 11,
+      "background": "cosmic-sky",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-carpenter",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "And the old carpenter? They say he was Vishwakarma, the builder of the gods."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-carpenter",
+          "zoom": 2.1
+        },
+        {
+          "at": 5.4,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 3
+        },
+        {
+          "name": "sparkle",
+          "at": 5.4
+        }
+      ]
+    },
+    {
+      "id": "s13-names",
+      "duration": 18,
+      "background": "temple-sanctum",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "puri-trio",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Jagannath, the Lord of the Universe.",
+        "His brother, Balabhadra.",
+        "And between them, their sister, Subhadra."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 2.0,
+          "x": 0.77,
+          "y": 0.45
+        },
+        {
+          "at": 5.0,
+          "zoom": 2.0,
+          "x": 0.23,
+          "y": 0.45
+        },
+        {
+          "at": 8.6,
+          "zoom": 2.1,
+          "x": 0.5,
+          "y": 0.52
+        },
+        {
+          "at": 12.8,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "temple bell",
+          "at": 5.4
+        },
+        {
+          "name": "temple bell",
+          "at": 8.6
+        },
+        {
+          "name": "temple bell",
+          "at": 12.8
+        }
+      ]
+    },
+    {
+      "id": "s14-puri",
+      "duration": 20,
+      "background": "puri-temple",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "They still live in Puri, by the sea, in Odisha.",
+        "They are carved from the wood of a neem tree. When the right year comes, they are carved again. And still, they are left unfinished."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 5,
+          "zoom": 1.36,
+          "x": 0.61,
+          "y": 0.3
+        },
+        {
+          "at": 12,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "sea waves",
+          "at": 0.1
+        },
+        {
+          "name": "temple bell",
+          "at": 5
+        },
+        {
+          "name": "birds",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s15-rath",
+      "duration": 14,
+      "background": "puri-rath",
+      "mood": "day",
+      "characters": [],
+      "narration": [
+        "And once a year, they ride out on three great chariots, so that everyone can see them."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 4.4,
+          "zoom": 1.36,
+          "x": 0.78,
+          "y": 0.52
+        },
+        {
+          "at": 8.8,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "drum roll",
+          "at": 0.3
+        },
+        {
+          "name": "drum roll",
+          "at": 2.4
+        },
+        {
+          "name": "temple bell",
+          "at": 4.4
+        },
+        {
+          "name": "drum roll",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s16-close",
+      "duration": 21,
+      "background": "temple-sanctum",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "jagannath",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "Maybe that is why he is loved so much. He shows us that something unfinished can still be whole.",
+        "If this story stayed with you, stay with us. Subscribe to Kathaverse."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jagannath",
+          "zoom": 2.0,
+          "aim": 0.4
+        },
+        {
+          "at": 5,
+          "zoom": 1.0
+        },
+        {
+          "at": 11,
+          "on": "jagannath",
+          "zoom": 1.6,
+          "aim": 0.42
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "temple bell",
+          "at": 11
+        },
+        {
+          "name": "chime",
+          "at": 18
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-open",
+      "title": "\"Open the door\""
+    },
+    {
+      "scene": "s02-dream",
+      "title": "The king's dream"
+    },
+    {
+      "scene": "s03-log",
+      "title": "A log from the sea"
+    },
+    {
+      "scene": "s05-carpenter",
+      "title": "The old carpenter"
+    },
+    {
+      "scene": "s07-silence",
+      "title": "The sound stops"
+    },
+    {
+      "scene": "s09-found",
+      "title": "No hands, no feet"
+    },
+    {
+      "scene": "s11-voice",
+      "title": "\"This is how I want to stay\""
+    },
+    {
+      "scene": "s14-puri",
+      "title": "Puri, by the sea"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep34-short-1-no-hands",
+      "parts": [
+        {
+          "scene": "s08-opened",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s09-found",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s11-voice",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why does Lord Jagannath have no hands?",
+      "title": "He opened the door too soon. That is why Jagannath has no hands",
+      "description": "The king promised not to open the door for twenty-one days. Then the sound behind it stopped.\n\n▶ Full story: Kathaverse Episode 34 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Jagannath #Puri #JaiJagannath #Shorts",
+      "tags": [
+        "jagannath story",
+        "why jagannath has no hands",
+        "jagannath puri",
+        "lord jagannath",
+        "puri temple",
+        "krishna stories",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep34-short-2-carpenter",
+      "parts": [
+        {
+          "scene": "s05-carpenter",
+          "lines": [
+            2,
+            4
+          ]
+        },
+        {
+          "scene": "s06-working",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s12-vishwakarma",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ],
+      "hook": "Who was the old carpenter?",
+      "title": "Nobody knew who this old carpenter really was",
+      "description": "Every chisel broke on the sacred log. Then an old man with shaking hands said: give me twenty-one days, and a closed door.\n\n▶ Full story: Kathaverse Episode 34 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Vishwakarma #Jagannath #Puri #Shorts",
+      "tags": [
+        "vishwakarma story",
+        "jagannath story",
+        "indradyumna",
+        "jagannath puri",
+        "indian mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Does Lord Jagannath Have No Hands? | The Closed Door of Puri | Kathaverse Episode 34",
+  "thumbnail_text": "WHY NO HANDS?",
+  "thumbnail": {
+    "background": "temple-sanctum",
+    "mood": "lamp",
+    "text": "WHY NO HANDS?",
+    "characters": [
+      {
+        "id": "jagannath",
+        "x": 0.5,
+        "height": 1.12,
+        "bottom": 1.32
+      }
+    ]
+  },
+  "description": "Why does Lord Jagannath have no hands, and such great round eyes?\n\nA king dreams that the Lord will come to him as wood. A log floats in from the sea, and an old carpenter agrees to carve it, on one condition: twenty-one days, and nobody may open the door. Then, one day, the sound of his chisel stops.\n\n💛 Be patient, and keep your word. And something unfinished can still be whole.\n\n📍 Shree Jagannath temple, Puri, Odisha. The deities are carved from neem wood and renewed in the ritual called Nabakalebara. The Rath Yatra takes place every year in June or July.\n\n⏱️ Chapters\n0:00 \"Open the door\"\n\nThis is a gentle retelling of the traditional story of King Indradyumna. Versions differ on the number of days and on who asked to open the door, and the spoken lines are ours. The deities are drawn simply and with respect.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story from Kathaverse.\n💬 Which story should we tell next?\n\n#Kathaverse #Jagannath #Puri #JaiJagannath #RathYatra #Odisha #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "jagannath story",
+    "why jagannath has no hands",
+    "lord jagannath",
+    "jagannath temple puri",
+    "indradyumna",
+    "vishwakarma",
+    "rath yatra",
+    "nabakalebara",
+    "indian mythology stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Vishnu tells Indradyumna to find a floating log; a carpenter who must not be disturbed; after two weeks the queen is anxious and asks the king to open the door; deities without hands; divine voice says to install them; Nabakalebara",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+    },
+    {
+      "claim": "Vishwakarma as an old carpenter, twenty-one days, dream and log, Queen Gundicha",
+      "url": "https://www.srimandir.com/articles/vrat-prav-tyohar/story-of-origin-of-jagannath-temple?lang=en"
+    },
+    {
+      "claim": "The carvers' tools broke on the log; an old carpenter; twenty-one days; the hammering stopped on the 14th day",
+      "url": "https://avanti.org.uk/kapsharrow/wp-content/uploads/sites/8/2020/06/Jagannath-story.pdf"
+    },
+    {
+      "claim": "Two weeks, Gundicha's worry, unfinished limbs, the voice telling the king not to regret it",
+      "url": "https://zeenews.india.com/culture/rath-yatra-2021-reason-behind-lord-jagannaths-unfinished-hands-at-puri-temple-2376535.html"
+    },
+    {
+      "claim": "Neem wood, large round eyes, unfinished limbs, Nabakalebara",
+      "url": "https://www.outlookindia.com/brand-studio/jagannath-temple-traditions-what-makes-them-different-from-other-temples"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Versions differ: 14, 15 or 21 days, and the king or the queen opens the door. We use twenty-one days, with the sound stopping after two weeks.",
+    "The Lord's lines are our wording. 'No hands to hold you, no feet to come to you' echoes the Shvetashvatara Upanishad (3.19); it is not presented as a quote.",
+    "The three deities are new drawings, simplified from the well-known forms; please look at them closely before approving."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep34-short-3-eyes",
+      "idea": "Why are Jagannath's eyes so big?",
+      "parts": [
+        {
+          "scene": "s11-voice",
+          "lines": [
+            2,
+            2
+          ]
+        },
+        {
+          "scene": "s13-names",
+          "lines": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

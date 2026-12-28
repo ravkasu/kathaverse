@@ -20,10 +20,13 @@ RECIPES = {
     "roar": "anoisesrc=d=1.3:c=brown:a=1,lowpass=f=380,tremolo=f=28:d=0.7,afade=t=in:d=0.25,afade=t=out:st=0.7:d=0.6",
     "wind": "anoisesrc=d=3:c=brown:a=0.5,lowpass=f=700,afade=t=in:d=1,afade=t=out:st=2:d=1",
     "birds": "aevalsrc='0.12*sin(2*PI*(3200+900*sin(2*PI*9*t))*t)*lt(mod(t\\,0.55)\\,0.13)':d=2.2",
+    "knock": "aevalsrc='0.8*(sin(2*PI*420*t)+0.5*sin(2*PI*890*t))*exp(-38*t)':d=0.2",
+    "waves": "anoisesrc=d=6:c=pink:a=0.5,lowpass=f=1100,volume='0.35+0.65*pow(sin(PI*t/6)\\,2)':eval=frame,afade=t=in:d=1,afade=t=out:st=4.5:d=1.5",
     "pop": "aevalsrc='0.5*sin(2*PI*(500+900*t)*t)*exp(-25*t)':d=0.25",
 }
 
 KEYWORDS = [  # first match wins
+    ("chisel", "knock"), ("sea waves", "waves"),
     ("snap", "snap"), ("match", "snap"), ("click", "snap"),
     ("whoosh", "whoosh"), ("zoom", "whoosh"), ("rush", "whoosh"),
     ("bell", "bell"), ("chime", "chime"), ("veena", "chime"), ("choir", "chime"),

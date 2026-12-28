@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-open",
+    "start": 0.0,
+    "duration": 13.0
+  },
+  {
+    "scene": "s02-dream",
+    "start": 13.0,
+    "duration": 18.578
+  },
+  {
+    "scene": "s03-log",
+    "start": 31.578,
+    "duration": 14.0
+  },
+  {
+    "scene": "s04-chisels",
+    "start": 45.578,
+    "duration": 13.0
+  },
+  {
+    "scene": "s05-carpenter",
+    "start": 58.578,
+    "duration": 27.26
+  },
+  {
+    "scene": "s06-working",
+    "start": 85.838,
+    "duration": 12.0
+  },
+  {
+    "scene": "s07-silence",
+    "start": 97.838,
+    "duration": 22.0
+  },
+  {
+    "scene": "s08-opened",
+    "start": 119.838,
+    "duration": 14.0
+  },
+  {
+    "scene": "s09-found",
+    "start": 133.838,
+    "duration": 18.0
+  },
+  {
+    "scene": "s10-sorry",
+    "start": 151.838,
+    "duration": 11.0
+  },
+  {
+    "scene": "s11-voice",
+    "start": 162.838,
+    "duration": 26.0
+  },
+  {
+    "scene": "s12-vishwakarma",
+    "start": 188.838,
+    "duration": 11.0
+  },
+  {
+    "scene": "s13-names",
+    "start": 199.838,
+    "duration": 18.0
+  },
+  {
+    "scene": "s14-puri",
+    "start": 217.838,
+    "duration": 20.0
+  },
+  {
+    "scene": "s15-rath",
+    "start": 237.838,
+    "duration": 14.0
+  },
+  {
+    "scene": "s16-close",
+    "start": 251.838,
+    "duration": 21.0
+  }
+]

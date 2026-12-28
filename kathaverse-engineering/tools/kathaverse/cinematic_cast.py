@@ -130,6 +130,8 @@ def figure(note, skin="#a9633c", lid="#6b361e", lip="#8a4030", iris="#4a2412", h
             B(f'<rect x="{sh+20}" y="120" width="26" height="1380" rx="12" fill="#8a5a30"/>')
         elif holds == "bowl":
             B(f'<path d="M{sh-180} 600 Q{sh-90} 624 {sh} 600 Q{sh-8} 706 {sh-90} 712 Q{sh-172} 706 {sh-180} 600Z" fill="#b06a38"/>')
+        elif holds == "mallet":
+            B(f'<path d="M{sh-70} 660 L{sh-44} 660 L{sh-36} 380 L{sh-78} 380Z" fill="#8a5a30"/><path d="M{sh-140} 300 L{sh+26} 300 L{sh+26} 400 L{sh-140} 400Z" fill="#a8764a"/>')
         elif holds == "lotus":
             c = sh - 66
             B("<g>" + "".join(f'<path d="M{c} 600 Q{c+a-26} 540 {c+a*1.5:.0f} {486+abs(a)*.5:.0f} Q{c+a+26} 540 {c} 600Z" fill="#f08ab0"/>' for a in (-60, -30, 0, 30, 60)) + "</g>")
@@ -195,6 +197,7 @@ CAST = {
     "c-queen": (.82, dict(note="A queen: silk saree and a gold crown.", female=True, skin="#b8744a", cloth="#2a6a78", cloth2=GOLD, top="#8a2440", crown=True, pose="namaste")),
     "c-priest": (.84, dict(note="A temple priest: white dhoti, shawl, three lines of ash.", cloth="#e6dcc8", cloth2="#c8862e", bun=True, mark="shiva", beard="#2a1a16", shawl="#e6dcc8", jewels=False, pose="namaste")),
     "c-sage": (.86, dict(note="An old sage: white beard, ochre robes, a staff.", skin="#b07a50", hair="#d8d0c4", cloth="#c8702a", cloth2="#8a4a1c", shawl="#c8702a", bun=True, mark="shiva", beard="#e4dccf", jewels=False, holds="staff")),
+    "c-carpenter": (.80, dict(note="The old carpenter of Puri (Vishwakarma in disguise): white beard, plain cotton, a wooden mallet.", skin="#a56c44", hair="#e2dacd", cloth="#d8c8a8", cloth2="#8a6a42", shawl="#b89a6a", beard="#ece5d8", jewels=False, mark="none", holds="mallet")),
     "c-man": (.84, dict(note="A villager: plain cotton dhoti and shawl.", cloth="#cdbb98", cloth2="#7a5a34", shawl="#8a5a3a", beard="#2a1a16", jewels=False, mark="none")),
     "c-woman": (.79, dict(note="A village woman: cotton saree, flowers in her hair.", female=True, cloth="#c89a34", cloth2="#1f6a4c", top="#1f6a4c", pose="namaste", jewels=False)),
     "c-boy": (.62, dict(note="A boy: simple dhoti and a bright waistband.", child=True, cloth="#d8a23a", cloth2="#b8302a", jewels=False, pose="namaste", mark="none")),

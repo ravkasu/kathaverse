@@ -38,18 +38,20 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 30 | Murugan teaches Shiva the meaning of Om | He Taught Lord SHIVA! 🕉️ | Respect learning and your teachers; anyone, even a child, can teach you something new. | Swaminatha Swamy temple, Swamimalai, Tamil Nadu | How did a little boy teach SHIVA? 🕉️<br>Why did Brahma get a TIME-OUT? 😮 | Rendered 21 Dec; zip in project files, ready to upload |
 | 31 | Bhishma's promise and the bed of arrows | A Bed Made of ARROWS! 🏹 | Think carefully before you promise, and once you promise, keep it. | Bhishma Kund, Narkatari, Kurukshetra, Haryana | Why did this prince say NO to being king? 👑<br>Can ONE arrow bring water? 💧 | Rendered 24 Dec; zip in project files, ready to upload |
 | 32 | Hanuman's tail and proud Bhima | Bhima Couldn't Lift a Monkey's TAIL! 🐒 | Be proud of what you can do, but never look down on anyone; real strength is humble. | Hanuman Chatti, near Badrinath, Uttarakhand | Why couldn't Bhima lift ONE tail? 🐒<br>Did Bhima just shout at HANUMAN? 😱 | Rendered 24 Dec; zip in project files, ready to upload |
+| 33 | Annapurna and Shiva's empty bowl | Why Did Lord Shiva Beg for Food? | Food is never small: don't waste it, share it with someone who is hungry. | Annapurna Devi temple, Varanasi, Uttar Pradesh | Why did Lord Shiva beg for food?<br>What if all the food disappeared? | Rendered 28 Dec (first in the cinematic look); zip in project files, not uploaded |
+| 34 | Lord Jagannath and the closed door | Why Does Lord Jagannath Have No Hands? | Be patient and keep your word; something unfinished can still be whole. | Jagannath temple, Puri, Odisha | Why does Lord Jagannath have no hands?<br>Who was the old carpenter? | Rendered 28 Dec (cinematic look); zip in project files, not uploaded |
 
-## Planned next (Episode 33 onward)
+## Planned next (Episode 35 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 33 | Annapurna: why Shiva asked Parvati for food | "Even Shiva needed food!" Never waste food | Annapurna Devi temple, Varanasi, Uttar Pradesh |
-| 34 | Lord Jagannath's big eyes and the unfinished idols | "Why does Jagannath have no hands?" Patience | Jagannath temple, Puri, Odisha |
 | 35 | Saraswati and the first sounds in the world | Vasant Panchami (Feb); "Why do we keep books in front of Saraswati?" Love learning | Gnana Saraswati temple, Basar, Telangana |
 | 36 | Vishwamitra and Nandini, the wishing cow | "A king tried to TAKE a cow!" Letting go of anger and greed | Vashishta Gufa, near Rishikesh, Uttarakhand (check the story link first) |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
 
 Music from Episode 15 on: the channel's own original track `assets/music/kathaverse-original-diya-drone.mp3` (made by `tools/kathaverse/make_music.py`), so no third-party licence or Content ID risk.
+
+From Episode 33 the look is `cinematic` (docs/CINEMATIC_STYLE.md) with the original track `kathaverse-original-lamplight.mp3`.

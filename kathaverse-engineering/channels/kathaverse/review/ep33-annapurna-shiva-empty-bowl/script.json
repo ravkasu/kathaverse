@@ -1,0 +1,1052 @@
+{
+  "id": "ep33-annapurna-shiva-empty-bowl",
+  "series": "Kathaverse",
+  "episode": 33,
+  "look": "cinematic",
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-28",
+  "topic": "Why Shiva asked Parvati for food: Annapurna of Kashi (Annapurna Devi temple, Varanasi)",
+  "angle": "Shiva calls the whole world a dream, even food. Parvati, who feeds the world, vanishes to show what life is without her. Fields dry, pots are empty, and Shiva sees that hunger is real. He hears of one kitchen in Kashi, walks there with an empty bowl and finds Parvati as Annapurna. He admits he was wrong and she fills his bowl. Ends at the Annapurna temple in Varanasi.",
+  "moral": "Food is never small. Don't waste it, and share it with someone who is hungry.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-18%",
+      "pitch": "-4Hz"
+    },
+    "shiva": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-26%",
+      "pitch": "-26Hz"
+    },
+    "beggar": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-26%",
+      "pitch": "-26Hz"
+    },
+    "parvati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-20%",
+      "pitch": "-8Hz"
+    },
+    "annapurna": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-24%",
+      "pitch": "-10Hz"
+    },
+    "sage": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-26%",
+      "pitch": "-10Hz"
+    },
+    "man": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-20%",
+      "pitch": "-4Hz"
+    },
+    "woman": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-20%",
+      "pitch": "-2Hz"
+    },
+    "girl": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-14%",
+      "pitch": "+22Hz"
+    }
+  },
+  "music_mood": "slow, devotional",
+  "music_file": "kathaverse-original-lamplight.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "bowl-rice",
+    "c-annapurna",
+    "c-beggar",
+    "c-girl",
+    "c-man",
+    "c-parvati",
+    "c-sage",
+    "c-shiva",
+    "c-woman",
+    "empty-pots",
+    "rice-pots"
+  ],
+  "scenes": [
+    {
+      "id": "s01-hungry",
+      "duration": 11,
+      "background": "kashi-kitchen",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-annapurna",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-beggar",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "This is Shiva, the lord of Kailash. And he has come to ask for food."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "beggar",
+          "text": "Mother. I am hungry."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-beggar",
+          "zoom": 2.2
+        },
+        {
+          "at": 5.0,
+          "zoom": 1.0
+        },
+        {
+          "at": 9.6,
+          "on": "c-beggar",
+          "zoom": 1.6
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "id": "s02-maya",
+      "duration": 17,
+      "background": "kailash-day-snow-peaks",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-shiva",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-parvati",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One morning, on Mount Kailash."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "All of this is maya, Parvati. A dream."
+        },
+        {
+          "speaker": "parvati",
+          "text": "The mountains?"
+        },
+        {
+          "speaker": "shiva",
+          "text": "A dream."
+        },
+        {
+          "speaker": "parvati",
+          "text": "And food?"
+        },
+        {
+          "speaker": "shiva",
+          "text": "Food, too. Only a dream."
+        }
+      ],
+      "particles": "snow",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s03-child",
+      "duration": 13,
+      "background": "kailash-day-snow-peaks",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-shiva",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-parvati",
+          "x": 0.66,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "parvati",
+          "text": "Tell that to a hungry child."
+        },
+        {
+          "speaker": "parvati",
+          "text": "I cook. I feed. I keep the whole world alive. Let us see how the world lives without me."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-parvati",
+          "zoom": 2.0
+        },
+        {
+          "at": 4.0,
+          "on": "c-shiva",
+          "zoom": 2.0
+        },
+        {
+          "at": 5.8,
+          "on": "c-parvati",
+          "zoom": 1.7
+        },
+        {
+          "at": 11.4,
+          "on": "c-parvati",
+          "zoom": 2.4
+        }
+      ],
+      "particles": "snow",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "id": "s04-gone",
+      "duration": 11,
+      "background": "kailash-night-stars",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-shiva",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And she was gone."
+      ],
+      "dialogue": [
+        {
+          "speaker": "shiva",
+          "text": "Parvati?"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.4,
+          "on": "c-shiva",
+          "zoom": 2.1
+        },
+        {
+          "at": 6.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "snow",
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 3
+        },
+        {
+          "name": "wind",
+          "at": 6.8
+        }
+      ]
+    },
+    {
+      "id": "s05-dust",
+      "duration": 13,
+      "background": "dry-village",
+      "mood": "day",
+      "characters": [
+        {
+          "id": "c-woman",
+          "x": 0.6,
+          "motion": "idle"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.4,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The fields turned to dust. The rivers grew thin."
+      ],
+      "dialogue": [
+        {
+          "speaker": "girl",
+          "text": "Amma, is there any rice?"
+        },
+        {
+          "speaker": "woman",
+          "text": "Not today, my love. Not today."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "id": "s06-pots",
+      "duration": 9,
+      "background": "dry-village",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "empty-pots",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "House after house. Pot after pot. Empty."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2.4,
+          "on": "empty-pots",
+          "zoom": 1.9,
+          "aim": 0.4
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 2
+        }
+      ]
+    },
+    {
+      "id": "s07-sage",
+      "duration": 16,
+      "background": "kailash-night-stars",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-shiva",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-sage",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "sage",
+          "text": "My Lord, we came to pray. But we are too hungry to stand."
+        },
+        {
+          "speaker": "shiva",
+          "text": "I told them it was a dream."
+        },
+        {
+          "speaker": "shiva",
+          "text": "But their hunger is real."
+        }
+      ],
+      "particles": "snow",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1
+        },
+        {
+          "name": "chime",
+          "at": 11
+        }
+      ]
+    },
+    {
+      "id": "s08-news",
+      "duration": 13,
+      "background": "dry-village",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-man",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-shiva",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "man",
+          "text": "They say one kitchen still has a fire. In Kashi. A mother is feeding everyone."
+        },
+        {
+          "speaker": "shiva",
+          "text": "A mother."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 1.8,
+          "on": "c-man",
+          "zoom": 1.8
+        },
+        {
+          "at": 10.6,
+          "on": "c-shiva",
+          "zoom": 2.2
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.5
+        },
+        {
+          "name": "temple bell",
+          "at": 10.6
+        }
+      ]
+    },
+    {
+      "id": "s09-walk",
+      "duration": 13,
+      "background": "kashi-ghat",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-beggar",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So the lord of Kailash walked to Kashi, like any hungry man, with an empty bowl."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.6,
+          "on": "c-beggar",
+          "zoom": 1.8
+        },
+        {
+          "at": 8.6,
+          "on": "c-beggar",
+          "zoom": 1.5,
+          "aim": 0.42
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": [
+        {
+          "name": "sea waves",
+          "at": 0.2
+        },
+        {
+          "name": "sea waves",
+          "at": 6
+        }
+      ]
+    },
+    {
+      "id": "s10-kitchen",
+      "duration": 15,
+      "background": "kashi-kitchen",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-annapurna",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.24,
+          "motion": "idle"
+        },
+        {
+          "id": "c-man",
+          "x": 0.8,
+          "motion": "idle"
+        },
+        {
+          "id": "rice-pots",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 1.02
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "annapurna",
+          "text": "Come. Sit. Eat slowly. There is enough for everyone."
+        },
+        {
+          "speaker": "girl",
+          "text": "Amma. It is warm."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2.4,
+          "on": "c-annapurna",
+          "zoom": 1.8
+        },
+        {
+          "at": 6.6,
+          "on": "rice-pots",
+          "zoom": 1.7,
+          "aim": 0.3
+        },
+        {
+          "at": 10.2,
+          "on": "c-girl",
+          "zoom": 2.0
+        },
+        {
+          "at": 13,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.4
+        },
+        {
+          "name": "chime",
+          "at": 9.8
+        }
+      ]
+    },
+    {
+      "id": "s11-bowl",
+      "duration": 17,
+      "background": "kashi-kitchen",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-annapurna",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-beggar",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "beggar",
+          "text": "Mother. I am hungry."
+        },
+        {
+          "speaker": "annapurna",
+          "text": "Then hold out your bowl."
+        },
+        {
+          "speaker": "beggar",
+          "text": "Parvati."
+        },
+        {
+          "speaker": "annapurna",
+          "text": "Here, they call me Annapurna. The one who is full of food."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 5.6
+        }
+      ]
+    },
+    {
+      "id": "s12-wrong",
+      "duration": 17,
+      "background": "kashi-kitchen",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-annapurna",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-beggar",
+          "x": 0.68,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "beggar",
+          "text": "I was wrong. Food is not a dream. It is life. And it is you."
+        },
+        {
+          "speaker": "annapurna",
+          "text": "And whoever feeds the hungry, feeds you, my Lord."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "chime",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s13-filled",
+      "duration": 13,
+      "background": "kashi-kitchen",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "bowl-rice",
+          "x": 0.5,
+          "motion": "fade-in",
+          "y": 0.8,
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "She filled his bowl.",
+        "And the world began to eat again."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "bowl-rice",
+          "zoom": 1.5,
+          "aim": 0.4
+        },
+        {
+          "at": 6.2,
+          "on": "bowl-rice",
+          "zoom": 2.0,
+          "aim": 0.35
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.4
+        },
+        {
+          "name": "sparkle",
+          "at": 3.4
+        },
+        {
+          "name": "temple bell",
+          "at": 7
+        }
+      ]
+    },
+    {
+      "id": "s14-share",
+      "duration": 16,
+      "background": "green-fields",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-girl",
+          "x": 0.32,
+          "motion": "idle"
+        },
+        {
+          "id": "c-woman",
+          "x": 0.52,
+          "motion": "idle"
+        },
+        {
+          "id": "c-sage",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "The rain came back. The fields turned green."
+      ],
+      "dialogue": [
+        {
+          "speaker": "girl",
+          "text": "Amma, he looks hungry. Can we give him some?"
+        },
+        {
+          "speaker": "woman",
+          "text": "First to him. Then to us."
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 0.5
+        },
+        {
+          "name": "birds",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s15-temple",
+      "duration": 22,
+      "background": "annapurna-mandir",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "Her temple still stands in Varanasi, a few steps from Kashi Vishwanath. Inside, Shiva stands before her, holding out his bowl.",
+        "Every day, the people who come are given a meal. Her golden form is shown for only a few days a year, around Diwali."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 6,
+          "zoom": 1.35,
+          "x": 0.58,
+          "y": 0.42
+        },
+        {
+          "at": 12.5,
+          "zoom": 1.36,
+          "x": 0.58,
+          "y": 0.66
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.4
+        },
+        {
+          "name": "birds",
+          "at": 7
+        },
+        {
+          "name": "temple bell",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "id": "s16-close",
+      "duration": 17,
+      "background": "temple-sanctum",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-annapurna",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "If this story stayed with you, stay with us. Subscribe to Kathaverse."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "annapurna",
+          "text": "Before you eat, think of someone who has not."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-annapurna",
+          "zoom": 1.9
+        },
+        {
+          "at": 6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "temple bell",
+          "at": 12
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-hungry",
+      "title": "Mother, I am hungry"
+    },
+    {
+      "scene": "s02-maya",
+      "title": "\"Food is only a dream\""
+    },
+    {
+      "scene": "s04-gone",
+      "title": "Parvati disappears"
+    },
+    {
+      "scene": "s05-dust",
+      "title": "The great hunger"
+    },
+    {
+      "scene": "s09-walk",
+      "title": "Shiva walks to Kashi"
+    },
+    {
+      "scene": "s11-bowl",
+      "title": "Annapurna"
+    },
+    {
+      "scene": "s14-share",
+      "title": "First to him, then to us"
+    },
+    {
+      "scene": "s15-temple",
+      "title": "Annapurna temple, Varanasi"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep33-short-1-bowl",
+      "parts": [
+        {
+          "scene": "s11-bowl",
+          "lines": [
+            0,
+            3
+          ]
+        },
+        {
+          "scene": "s12-wrong",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why did Lord Shiva beg for food?",
+      "title": "Shiva came to her door with an empty bowl. She was Parvati",
+      "description": "Shiva once said that food is only a dream. Then he stood at a kitchen door in Kashi with an empty bowl.\n\n▶ Full story: Kathaverse Episode 33 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Annapurna #Shiva #Parvati #Kashi #Shorts",
+      "tags": [
+        "annapurna story",
+        "shiva and parvati story",
+        "annapurna devi",
+        "why shiva begged for food",
+        "kashi",
+        "varanasi",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep33-short-2-gone",
+      "parts": [
+        {
+          "scene": "s03-child",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s04-gone",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s05-dust",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "What if all the food disappeared?",
+      "title": "The day Parvati left, the whole world went hungry",
+      "description": "Shiva said food was only a dream. So Parvati let the world try to live without her.\n\n▶ Full story: Kathaverse Episode 33 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Parvati #Shiva #Annapurna #Shorts",
+      "tags": [
+        "parvati story",
+        "annapurna story",
+        "shiva parvati",
+        "shiva stories",
+        "indian mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Did Lord Shiva Beg for Food? | The Story of Annapurna | Kathaverse Episode 33",
+  "thumbnail_text": "SHIVA WAS HUNGRY?",
+  "thumbnail": {
+    "background": "kashi-kitchen",
+    "mood": "lamp",
+    "text": "SHIVA WAS HUNGRY?",
+    "characters": [
+      {
+        "id": "c-annapurna",
+        "x": 0.22,
+        "height": 1.8,
+        "bottom": 2.03,
+        "mouth": "closed"
+      },
+      {
+        "id": "c-beggar",
+        "x": 0.78,
+        "height": 1.8,
+        "bottom": 2.03,
+        "mouth": "closed"
+      },
+      {
+        "id": "bowl-empty",
+        "x": 0.5,
+        "height": 0.32,
+        "bottom": 0.97
+      }
+    ]
+  },
+  "description": "Why did Shiva, the lord of Kailash, stand at a kitchen door with an empty bowl?\n\nOne day Shiva told Parvati that everything in the world is a dream, even food. So Parvati, who feeds the world, went away. Fields dried up and pots stood empty. Then Shiva heard of one kitchen in Kashi where a mother was still feeding everyone, and he walked there to ask for a meal.\n\n💛 Food is never small. Don't waste it, and share it with someone who is hungry.\n\n📍 Annapurna Devi temple, near Kashi Vishwanath, Varanasi, Uttar Pradesh. Built in the 1720s by Peshwa Baji Rao I. The golden idol is shown only for a few days around Dhanteras and Annakut; check the dates with the temple.\n\n⏱️ Chapters\n0:00 Mother, I am hungry\n\nThis is a gentle retelling of the traditional story of Goddess Annapurna. Versions differ, and the spoken lines are ours.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story from Kathaverse.\n💬 Which story should we tell next?\n\n#Kathaverse #Annapurna #Shiva #Parvati #Kashi #Varanasi #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "annapurna story",
+    "annapurna devi",
+    "why shiva begged for food",
+    "shiva parvati story",
+    "annapurna temple varanasi",
+    "kashi",
+    "varanasi",
+    "maya",
+    "indian mythology stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Shiva calls the world and food an illusion; Parvati vanishes; famine; the only kitchen left is hers in Kashi; Shiva begs for food and she gives it as Annapurna",
+      "url": "https://en.wikipedia.org/wiki/Annapurna_(goddess)"
+    },
+    {
+      "claim": "Temple close to Kashi Vishwanath, built 1729 by Peshwa Baji Rao I; Shiva is shown standing and begging for food beside the goddess",
+      "url": "https://en.wikipedia.org/wiki/Annapurna_Devi_Mandir"
+    },
+    {
+      "claim": "Built 1725 by Peshwa Baji Rao I; free meals (annadanam) every day; Dhanteras and Annakut",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/maa-annapurna-temple"
+    },
+    {
+      "claim": "Golden Annapurna shown from Dhanteras to Annakut (five days in 2026)",
+      "url": "https://hindutone.com/festivals/diwali-2026/diwali-2026-varanasi-lakshmi-puja-annapurna-darshan-ganga-aarti/"
+    }
+  ],
+  "notes_for_reviewer": [
+    "Sources give 1725 or 1729 for the temple, so the description says 'the 1720s' and the video gives no year.",
+    "The girl, her mother, the sage and the villager are ours, added to show what hunger means. The story's lines are our wording, not quotes from scripture.",
+    "First episode in the cinematic look the owner chose on 25 Dec 2026 (free version)."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep33-short-3-share",
+      "idea": "Who should eat first?",
+      "parts": [
+        {
+          "scene": "s14-share",
+          "lines": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

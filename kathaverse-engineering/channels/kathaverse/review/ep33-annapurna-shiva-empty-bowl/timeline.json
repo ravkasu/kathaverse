@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-hungry",
+    "start": 0.0,
+    "duration": 14.114
+  },
+  {
+    "scene": "s02-maya",
+    "start": 14.114,
+    "duration": 24.778
+  },
+  {
+    "scene": "s03-child",
+    "start": 38.892,
+    "duration": 17.018
+  },
+  {
+    "scene": "s04-gone",
+    "start": 55.91,
+    "duration": 11.0
+  },
+  {
+    "scene": "s05-dust",
+    "start": 66.91,
+    "duration": 16.744
+  },
+  {
+    "scene": "s06-pots",
+    "start": 83.654,
+    "duration": 9.0
+  },
+  {
+    "scene": "s07-sage",
+    "start": 92.654,
+    "duration": 17.632
+  },
+  {
+    "scene": "s08-news",
+    "start": 110.286,
+    "duration": 13.85
+  },
+  {
+    "scene": "s09-walk",
+    "start": 124.136,
+    "duration": 13.0
+  },
+  {
+    "scene": "s10-kitchen",
+    "start": 137.136,
+    "duration": 15.098
+  },
+  {
+    "scene": "s11-bowl",
+    "start": 152.234,
+    "duration": 19.518
+  },
+  {
+    "scene": "s12-wrong",
+    "start": 171.752,
+    "duration": 17.882
+  },
+  {
+    "scene": "s13-filled",
+    "start": 189.634,
+    "duration": 13.0
+  },
+  {
+    "scene": "s14-share",
+    "start": 202.634,
+    "duration": 18.232
+  },
+  {
+    "scene": "s15-temple",
+    "start": 220.866,
+    "duration": 26.45
+  },
+  {
+    "scene": "s16-close",
+    "start": 247.316,
+    "duration": 17.0
+  }
+]
