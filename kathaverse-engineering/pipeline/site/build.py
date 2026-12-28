@@ -109,6 +109,7 @@ def collect(channel_root: Path, repo: Path) -> list[dict]:
                 "format": meta["format"], "title": meta["title"], "description": meta["description"],
                 "episode_id": meta.get("episode_id", f.name), "episode": script.get("episode"),
                 "duration": meta.get("duration"), "youtube": up.get("url"), "publish_at": up.get("publish_at"),
+                "hidden": bool(up.get("hide_from_site")),
                 "approved_at": rec.get("approved_at"), "timeline": timeline,
             })
     videos.sort(key=lambda v: (v["format"] != "long", -(v["episode"] or 0), v["id"]))
@@ -116,8 +117,9 @@ def collect(channel_root: Path, repo: Path) -> list[dict]:
 
 
 def is_live(v: dict, now: str) -> bool:
-    """Uploaded to YouTube and already past its publish time."""
-    return v["stage"] == "uploaded" and bool(v.get("youtube")) and bool(v.get("publish_at")) and v["publish_at"] <= now
+    """Uploaded to YouTube and already past its publish time. "hide_from_site": true in upload.json keeps
+    a video off the site, e.g. one that YouTube can't play."""
+    return not v.get("hidden") and v["stage"] == "uploaded" and bool(v.get("youtube")) and bool(v.get("publish_at")) and v["publish_at"] <= now
 
 
 def youtube_id(url: str) -> str:

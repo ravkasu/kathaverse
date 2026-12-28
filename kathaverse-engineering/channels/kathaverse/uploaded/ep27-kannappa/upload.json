@@ -4,5 +4,6 @@
   "publish_at": "2026-12-26T16:39:14Z",
   "uploaded_at": null,
   "privacy": "public",
-  "note": "already on the channel; not uploaded again"
+  "note": "already on the channel; not uploaded again; looks broken on YouTube (28 Dec), may be uploaded again",
+  "hide_from_site": true
 }

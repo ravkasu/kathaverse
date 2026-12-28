@@ -104,3 +104,9 @@ def test_public_site_keeps_live_videos_after_the_video_file_is_deleted(tmp_path)
     assert [p.name for p in (index.parent / "watch").iterdir()] == ["ep01.html"]   # live only
     index = build.build("kath", tmp_path, tmp_path / "local")                      # nothing to play locally
     assert list((index.parent / "watch").iterdir()) == []
+
+
+def test_a_video_marked_hide_from_site_is_not_live():
+    v = {"stage": "uploaded", "youtube": "https://youtu.be/x", "publish_at": "2026-12-26T03:30:00Z"}
+    assert build.is_live(v, "2026-12-27T00:00:00Z")
+    assert not build.is_live(v | {"hidden": True}, "2026-12-27T00:00:00Z")
