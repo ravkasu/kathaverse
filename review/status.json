@@ -2,12 +2,12 @@
  "channel": "Kathaverse",
  "site_url": "https://ravkasu.github.io/kathaverse/",
  "review_url": "https://ravkasu.github.io/kathaverse/review/",
- "updated_at": "2026-12-28T11:10:53Z",
+ "updated_at": "2026-12-28T11:51:02Z",
  "counts": {
   "waiting_review": 0,
   "approved": 0,
   "problem": 0
  },
- "note": "All 60 approved videos are on YouTube. 59 are scheduled and come out at 9:00 AM each day from 29 December to 11 January. New videos will show here first.",
+ "note": "All 60 approved videos are on YouTube, scheduled for 9:00 AM each day from 29 December to 11 January. New videos will show here first.",
  "videos": []
 }
