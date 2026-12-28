@@ -34,6 +34,10 @@ owner under Settings > Secrets and variables > Actions. The owner saves it; it n
 a commit or a log. If the Google app is in "Testing", Google ends each sign-in after 7 days, so the
 app must be "In production" and the sign-in made after that change.
 
+To renew the sign-in on the Mac, double-click `Kathaverse sign-in.command`. It opens Google's page,
+checks the channel, says if Google will end the sign-in after 7 days, and saves it on GitHub (or
+opens GitHub's page with the value already copied).
+
 ## Limits
 
 Since June 2026 YouTube counts uploads apart from the 10,000 daily units: 100 uploads a day by

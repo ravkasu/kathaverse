@@ -33,3 +33,6 @@ work/
 .DS_Store
 .idea/
 .vscode/
+
+# --- Result of the last sign-in on this computer (no secrets, but not needed in git) ---
+data/signin-result.json
