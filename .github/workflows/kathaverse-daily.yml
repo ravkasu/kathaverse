@@ -3,10 +3,12 @@
 name: Kathaverse daily uploads
 
 on:
-  schedule:                    # UTC. Videos go up the day before they are public, so a late run is fine.
+  schedule:
+    # UTC. GitHub often starts these 1 to 5 hours late, so uploads never wait for the last moment:
+    # each run uploads whatever is approved, and YouTube makes it public on its own at 9:00 AM IST.
     - cron: "41 3 * * *"       # 9:11 AM IST: the website shows the videos that went live at 9:00
-    - cron: "12 8 * * *"       # 1:42 PM IST: uploads
-    - cron: "12 14 * * *"      # 7:42 PM IST: second try if the first one failed
+    - cron: "12 8 * * *"       # 1:42 PM IST
+    - cron: "12 14 * * *"      # 7:42 PM IST
   workflow_dispatch:
   push:
     branches: [main]
