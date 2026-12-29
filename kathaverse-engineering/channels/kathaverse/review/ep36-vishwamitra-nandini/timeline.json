@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-open",
+    "start": 0.0,
+    "duration": 17.008
+  },
+  {
+    "scene": "s02-hungry",
+    "start": 17.008,
+    "duration": 23.176
+  },
+  {
+    "scene": "s03-feast",
+    "start": 40.184,
+    "duration": 19.2
+  },
+  {
+    "scene": "s04-offer",
+    "start": 59.384,
+    "duration": 23.4
+  },
+  {
+    "scene": "s05-rope",
+    "start": 82.784,
+    "duration": 21.0
+  },
+  {
+    "scene": "s06-stood",
+    "start": 103.784,
+    "duration": 24.0
+  },
+  {
+    "scene": "s07-alone",
+    "start": 127.784,
+    "duration": 17.0
+  },
+  {
+    "scene": "s08-crown",
+    "start": 144.784,
+    "duration": 10.0
+  },
+  {
+    "scene": "s09-years",
+    "start": 154.784,
+    "duration": 25.024
+  },
+  {
+    "scene": "s10-night",
+    "start": 179.808,
+    "duration": 12.5
+  },
+  {
+    "scene": "s11-moon",
+    "start": 192.308,
+    "duration": 30.0
+  },
+  {
+    "scene": "s12-fell",
+    "start": 222.308,
+    "duration": 10.0
+  },
+  {
+    "scene": "s13-forgive",
+    "start": 232.308,
+    "duration": 22.0
+  },
+  {
+    "scene": "s14-morning",
+    "start": 254.308,
+    "duration": 14.0
+  },
+  {
+    "scene": "s15-gufa",
+    "start": 268.308,
+    "duration": 16.5
+  },
+  {
+    "scene": "s16-close",
+    "start": 284.808,
+    "duration": 19.0
+  }
+]
