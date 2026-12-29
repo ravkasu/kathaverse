@@ -1,6 +1,6 @@
 """The daily GitHub job: upload what is approved and queued, then the caller commits the records.
 
-  python -m pipeline.cloud.run kathaverse [--bundles <folder>] [--dry-run]
+  python -m pipeline.cloud.run kathaverse [--dry-run]
 
 1. Signs in with the YOUTUBE_TOKEN_JSON secret and checks that it is the right channel.
 2. Writes the public key that locks bundles (cloud_key.json).
@@ -42,14 +42,13 @@ def cloud_config(cfg: dict, queue: dict) -> dict:
     return out
 
 
-def fetch(bundle: str, bundles: Path | None, release: str) -> bytes:
-    name = f"{bundle}.locked"
-    if bundles is None:
-        bundles = ROOT / "work" / "bundles"
-        bundles.mkdir(parents=True, exist_ok=True)
-        subprocess.run(["gh", "release", "download", release, "--pattern", name, "--dir", str(bundles),
-                        "--clobber"], check=True)
-    return (bundles / name).read_bytes()
+def fetch(item: dict, root: Path) -> bytes:
+    """The locked file, joined from its parts in the commit that pack.py pushed."""
+    def git(*args) -> bytes:
+        return subprocess.run(["git", *args], cwd=root, check=True, capture_output=True).stdout
+    git("fetch", "-q", "--depth=1", "origin", item["commit"])
+    return b"".join(git("cat-file", "blob", f"{item['commit']}:{item['bundle']}.locked.{n}")
+                    for n in range(item["parts"]))
 
 
 def unpack(data: bytes, item: dict, approved: Path, skip: set[str]) -> list[Path]:
@@ -90,7 +89,7 @@ def adopt_known(root: Path, cfg: dict, videos: list[dict], log=print) -> int:
     return n
 
 
-def process(root: Path, cfg: dict, queue: dict, youtube, key, bundles: Path | None = None,
+def process(root: Path, cfg: dict, queue: dict, youtube, key, get=fetch,
             dry_run: bool = False, log=print) -> list[dict]:
     d = gate.dirs(root, cfg)
     videos = ch.list_videos(youtube)
@@ -110,7 +109,7 @@ def process(root: Path, cfg: dict, queue: dict, youtube, key, bundles: Path | No
             continue
         if len(names) + len(todo) > room:
             break                       # whole episodes only, in queue order
-        for folder in unpack(lock.unseal(fetch(item["bundle"], bundles, queue["release"]), key), item,
+        for folder in unpack(lock.unseal(get(item, root), key), item,
                              d["approved"], done):
             v = ch.match(json.loads((folder / "metadata.json").read_text()), videos)
             if v:
@@ -143,7 +142,6 @@ def daily_stats(channel_key: str) -> None:
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("channel")
-    p.add_argument("--bundles", type=Path, help="read bundles from this folder instead of the release")
     p.add_argument("--dry-run", action="store_true", help="show what would upload and when")
     a = p.parse_args(argv)
     token = os.environ.get("YOUTUBE_TOKEN_JSON", "").strip()
@@ -162,7 +160,7 @@ def main(argv=None) -> int:
         youtube = auth.youtube_client(ROOT, interactive=False, token_file=token_file)
         channels.verify(youtube, expected)
         (home / "cloud_key.json").write_text(json.dumps({"public_key": lock.public_hex(key)}, indent=2) + "\n")
-        done = process(ROOT, cfg, queue, youtube, key, a.bundles, a.dry_run)
+        done = process(ROOT, cfg, queue, youtube, key, dry_run=a.dry_run)
         print(f"{len(done)} uploaded.")
         daily_stats(a.channel)
     except json.JSONDecodeError:

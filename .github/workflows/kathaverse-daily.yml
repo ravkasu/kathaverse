@@ -55,7 +55,6 @@ jobs:
         run: python -m pipeline.cloud.run kathaverse
         env:
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
-          GH_TOKEN: ${{ github.token }}
       - name: Save the records
         if: ${{ !cancelled() && steps.ready.outputs.yes }}
         run: sh schedule/cloud_commit.sh "Kathaverse upload records" channels/kathaverse reports

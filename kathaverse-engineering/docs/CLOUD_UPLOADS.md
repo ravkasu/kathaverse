@@ -11,10 +11,12 @@ saves the channel's stats in `reports/kathaverse/`. The Mac can be off.
 
 1. A new episode is rendered, and Claude checks it (below). The owner gave standing approval on
    29 Dec 2026, so nobody asks them per video.
-2. `python -m pipeline.cloud.pack kathaverse <kathaverse-epNN.zip> --checked "<what was checked>"`
-   locks its files into `epNN.locked` and lists the exact folders and checksums in `cloud_queue.json`.
-3. The locked file goes to the `upload-queue` release of this repo. The repo is public, but the
-   file can only be opened with the YouTube sign-in that GitHub keeps as a secret.
+2. `python -m pipeline.cloud.pack kathaverse <kathaverse-epNN.zip>... --checked "<what was checked>"
+   --branch <your own branch>` locks the files, lists the exact folders and checksums in
+   `cloud_queue.json`, and replaces that branch with one commit holding only the locked files.
+   Do it last, once your work is in main, and never merge that commit.
+3. The repo is public, but a locked file can only be opened with the YouTube sign-in that GitHub
+   keeps as a secret.
 4. Committing `cloud_queue.json` to main starts the job; it also runs three times a day.
 
 ## Claude's check, before an episode is queued

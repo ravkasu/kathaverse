@@ -1,5 +1,6 @@
 import copy
 import json
+import subprocess
 import zipfile
 
 import pytest
@@ -11,7 +12,7 @@ from pipeline.review import gate
 from pipeline.upload import channels, uploader
 
 TOKEN = json.dumps({"client_secret": "s3cret", "refresh_token": "r"})
-QUEUE = {"enabled": True, "release": "q", "max_uploads_per_run": 6,
+QUEUE = {"enabled": True, "max_uploads_per_run": 6,
          "schedule": {"batch_time": "09:00", "per_day": {"long": 2, "short": 4}}}
 
 
@@ -94,7 +95,7 @@ def setup(tmp_path, monkeypatch):
     root.mkdir()
 
     def go(yt, **k):
-        return run.process(root, cfg, queue, yt, key, bundles=tmp_path, log=lambda *_: None, **k)
+        return run.process(root, cfg, queue, yt, key, get=lambda item, _: (tmp_path / f"{item['bundle']}.locked").read_bytes(), log=lambda *_: None, **k)
     return root, cfg, queue, go
 
 
@@ -191,27 +192,60 @@ def test_a_stats_problem_never_fails_the_uploads(monkeypatch, tmp_path, capsys):
     assert "no stats today" in capsys.readouterr().out
 
 
-def pack_home(tmp_path, monkeypatch, standing):
-    home = tmp_path / "channels" / "kathaverse"
+@pytest.fixture
+def repo(tmp_path, monkeypatch):
+    """A working copy with a remote, set up for packing."""
+    def git(*a, cwd=tmp_path / "work"):
+        return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=cwd, check=True,
+                              capture_output=True, text=True).stdout.strip()
+    for k in ("GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME", "GIT_COMMITTER_EMAIL"):
+        monkeypatch.setenv(k, "t")
+    git("init", "-q", "--bare", "-b", "main", str(tmp_path / "remote"), cwd=tmp_path)
+    git("clone", "-q", str(tmp_path / "remote"), str(tmp_path / "work"), cwd=tmp_path)
+    home = tmp_path / "work" / "channels" / "kathaverse"
     home.mkdir(parents=True)
     (home / "cloud_key.json").write_text(json.dumps({"public_key": lock.public_hex(lock.private_key(TOKEN))}))
-    (home / "cloud_queue.json").write_text(json.dumps({"standing_approval": standing, "items": []}))
-    monkeypatch.setattr(pack, "ROOT", tmp_path)
-    return home / "cloud_queue.json"
+    (home / "cloud_queue.json").write_text(json.dumps({"standing_approval": "owner: yes", "items": []}))
+    git("add", "-A")
+    git("commit", "-qm", "start")
+    git("push", "-q", "origin", "HEAD:main", "HEAD:mine")
+    monkeypatch.setattr(pack, "ROOT", tmp_path / "work")
+    return git, home / "cloud_queue.json"
 
 
-def test_pack_uses_the_standing_approval_and_takes_the_whole_episode(setup, tmp_path, monkeypatch):
-    queue = pack_home(tmp_path, monkeypatch, "owner: yes")
-    assert pack.main(["kathaverse", str(tmp_path / "ep27.zip"), "--checked", "all", "--out", str(tmp_path / "o")]) == 0
-    item = json.loads(queue.read_text())["items"][0]
-    assert item["approval"] == "owner: yes" and item["bundle"] == "ep27"
-    assert list(item["videos"]) == ["ep27-story", "ep27-short-1", "ep27-short-2"]
+def packed(tmp_path, *eps, branch="mine"):
+    return pack.main(["kathaverse", *[str(tmp_path / f"{e}.zip") for e in eps], "--checked", "all", "--branch", branch])
 
 
-def test_pack_refuses_without_any_approval(setup, tmp_path, monkeypatch):
-    queue = pack_home(tmp_path, monkeypatch, None)
-    assert pack.main(["kathaverse", str(tmp_path / "ep27.zip"), "--checked", "all", "--out", str(tmp_path / "o")]) == 1
-    assert json.loads(queue.read_text())["items"] == []
+def test_packed_episodes_can_be_fetched_and_opened_by_the_job(setup, repo, tmp_path, monkeypatch):
+    git, queue = repo
+    monkeypatch.setattr(pack, "PART", 700)                       # force several parts
+    assert packed(tmp_path, "ep27", "ep28") == 0
+    items = json.loads(queue.read_text())["items"]
+    assert [i["bundle"] for i in items] == ["ep27", "ep28"] and items[0]["parts"] > 1
+    assert items[0]["approval"] == "owner: yes"
+    assert list(items[0]["videos"]) == ["ep27-story", "ep27-short-1", "ep27-short-2"]
+    git("clone", "-q", "--depth=1", f"file://{tmp_path / 'remote'}", str(tmp_path / "job"), cwd=tmp_path)
+    for item in items:
+        data = lock.unseal(run.fetch(item, tmp_path / "job"), lock.private_key(TOKEN))
+        assert len(run.unpack(data, item, tmp_path / "out", set())) == 3
+    assert packed(tmp_path, "ep29") == 1                         # would drop ep27 and ep28 before their upload
+
+
+def test_pack_refuses_without_any_approval(setup, repo, tmp_path):
+    _, queue = repo
+    queue.write_text(json.dumps({"standing_approval": None, "items": []}))
+    assert packed(tmp_path, "ep27") == 1 and json.loads(queue.read_text())["items"] == []
+
+
+def test_pack_never_replaces_main_or_unmerged_work(setup, repo, tmp_path):
+    git, queue = repo
+    assert packed(tmp_path, "ep27", branch="main") == 1
+    git("commit", "-q", "--allow-empty", "-m", "not merged")
+    git("push", "-q", "origin", "HEAD:mine")
+    tip = git("rev-parse", "HEAD")
+    assert packed(tmp_path, "ep27") == 1 and json.loads(queue.read_text())["items"] == []
+    assert git("ls-remote", "origin", "refs/heads/mine").startswith(tip)
 
 
 def test_the_review_copy_goes_once_the_video_is_uploaded(setup):
