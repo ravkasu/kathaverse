@@ -9,17 +9,29 @@ saves the channel's stats in `reports/kathaverse/`. The Mac can be off.
 
 ## How a video gets out
 
-1. The owner approves an episode in their own words.
-2. `python -m pipeline.cloud.pack` locks its files into `epNN.locked` and lists the exact folders,
-   checksums and the owner's words in `cloud_queue.json`.
+1. A new episode is rendered, and Claude checks it (below). The owner gave standing approval on
+   29 Dec 2026, so nobody asks them per video.
+2. `python -m pipeline.cloud.pack kathaverse <kathaverse-epNN.zip> --checked "<what was checked>"`
+   locks its files into `epNN.locked` and lists the exact folders and checksums in `cloud_queue.json`.
 3. The locked file goes to the `upload-queue` release of this repo. The repo is public, but the
    file can only be opened with the YouTube sign-in that GitHub keeps as a secret.
 4. Committing `cloud_queue.json` to main starts the job; it also runs three times a day.
 
+## Claude's check, before an episode is queued
+
+- Watch frames from every scene of the episode and both Shorts: nothing broken, empty, cut off or
+  disrespectful, and the figures match the story.
+- The sound is there from start to end, and the length is right (Shorts under 60 s).
+- The story, place and sources were checked by web search; title and description match the video.
+- All pictures, music and voices are ours or licensed, with credits. Nothing copied.
+- It isn't a repeat of an episode that is already out.
+
+If anything fails, fix and render again. If it can't be fixed, leave it out and tell the owner.
+
 ## Rules it keeps
 
-- **Only approved videos.** It uploads the folders listed in the queue, only with an approval, and
-  only if each video's checksum is the approved one.
+- **Only approved videos.** It uploads the folders listed in the queue, only with an approval (the
+  owner's standing one or a specific one), and only if each video's checksum is the listed one.
 - **Never twice.** Before uploading it reads every video on the channel, private and scheduled ones
   included. A video with the same title or description is recorded, not uploaded. If the list looks
   incomplete, nothing is uploaded.

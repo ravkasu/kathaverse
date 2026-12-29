@@ -1,5 +1,6 @@
 {
   "enabled": false,
+  "standing_approval": "ravkasu, 29 Dec 2026: \"Yes\" to uploading new videos from now on without asking, starting with Ep 33 and 34",
   "release": "upload-queue",
   "max_uploads_per_run": 6,
   "schedule": {

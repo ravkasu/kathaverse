@@ -189,3 +189,34 @@ def test_a_stats_problem_never_fails_the_uploads(monkeypatch, tmp_path, capsys):
     monkeypatch.setattr(analytics, "main", broken)
     run.daily_stats("kathaverse")
     assert "no stats today" in capsys.readouterr().out
+
+
+def pack_home(tmp_path, monkeypatch, standing):
+    home = tmp_path / "channels" / "kathaverse"
+    home.mkdir(parents=True)
+    (home / "cloud_key.json").write_text(json.dumps({"public_key": lock.public_hex(lock.private_key(TOKEN))}))
+    (home / "cloud_queue.json").write_text(json.dumps({"standing_approval": standing, "items": []}))
+    monkeypatch.setattr(pack, "ROOT", tmp_path)
+    return home / "cloud_queue.json"
+
+
+def test_pack_uses_the_standing_approval_and_takes_the_whole_episode(setup, tmp_path, monkeypatch):
+    queue = pack_home(tmp_path, monkeypatch, "owner: yes")
+    assert pack.main(["kathaverse", str(tmp_path / "ep27.zip"), "--checked", "all", "--out", str(tmp_path / "o")]) == 0
+    item = json.loads(queue.read_text())["items"][0]
+    assert item["approval"] == "owner: yes" and item["bundle"] == "ep27"
+    assert list(item["videos"]) == ["ep27-story", "ep27-short-1", "ep27-short-2"]
+
+
+def test_pack_refuses_without_any_approval(setup, tmp_path, monkeypatch):
+    queue = pack_home(tmp_path, monkeypatch, None)
+    assert pack.main(["kathaverse", str(tmp_path / "ep27.zip"), "--checked", "all", "--out", str(tmp_path / "o")]) == 1
+    assert json.loads(queue.read_text())["items"] == []
+
+
+def test_the_review_copy_goes_once_the_video_is_uploaded(setup):
+    root, cfg, _, go = setup
+    copy_ = gate.dirs(root, cfg)["review"] / "ep27-story"
+    copy_.mkdir(parents=True)
+    go(YouTube([video("old", "Older")]))
+    assert not copy_.exists() and "ep27-story" in uploaded(root, cfg)

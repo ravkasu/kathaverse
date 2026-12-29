@@ -121,7 +121,12 @@ def process(root: Path, cfg: dict, queue: dict, youtube, key, bundles: Path | No
     if not names:
         log("Nothing new to upload")
         return []
-    return uploader.run(root, cfg, lambda: youtube, dry_run=dry_run, only=names, log=log)
+    try:
+        return uploader.run(root, cfg, lambda: youtube, dry_run=dry_run, only=names, log=log)
+    finally:
+        for name in names:                 # its record now lives in uploaded/
+            if (d["uploaded"] / name / "upload.json").exists():
+                shutil.rmtree(d["review"] / name, ignore_errors=True)
 
 
 def daily_stats(channel_key: str) -> None:

@@ -56,7 +56,7 @@ FFmpeg. The render stops at `work/`; you watch it before anything is uploaded.
 ```bash
 python -m pipeline.animate channels/kathaverse/episodes/<id>.json --shorts   # episode + Shorts + thumbnail
 python -m pipeline.animate submit channels/kathaverse/episodes/<id>.json     # -> channels/kathaverse/review/
-# you approve: move folders to channels/kathaverse/approved/
+# then lock and queue it: docs/CLOUD_UPLOADS.md (GitHub uploads it)
 python -m pipeline.upload --channel kathaverse auth        # once: sign in as the Kathaverse account
 python -m pipeline.upload --channel kathaverse run         # Shorts always publish after their episode
 python -m pipeline.site kathaverse                         # website of approved/uploaded videos -> site/kathaverse/
@@ -84,7 +84,7 @@ python -m pipeline.script validate
 python -m pipeline.media <id>        # footage/photos/music (+ voice & captions if voice: true)
 python -m pipeline.assembly <id>     # -> work/<id>/render/video.mp4 + thumbnail.jpg
 python -m pipeline.review submit <id> # -> review/<id>/ and opens the review page. STOPS here.
-# You approve by moving review/<id> to approved/ (or: python -m pipeline.review approve <id>)
+# Itscrazyworldtour: you approve by moving review/<id> to approved/ (or: python -m pipeline.review approve <id>)
 ```
 
 ## Folders

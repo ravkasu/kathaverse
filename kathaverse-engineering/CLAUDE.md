@@ -14,10 +14,15 @@ style is music plus on-screen text; narration only when the user asks for it per
   `client_secret.json` and `token.json` stay gitignored. In CI, use GitHub Secrets.
 - **OAuth only** for YouTube. Never ask the user for a password. The channel's Google account
   is not the user's Claude account.
-- **Human review gate.** The pipeline stops at `review/`. Only videos the user has moved to
-  `approved/` are uploaded. `review.required` must stay `true`. The user watches every
-  video and Short before upload: after rendering, send them the file and stop. Upload code
-  and CI read only from `approved/`, never from `review/` or `work/`.
+- **Review gate.** The pipeline stops at `review/`; upload code and CI read only from `approved/`,
+  never from `review/` or `work/`. `review.required` must stay `true`.
+  - *Itscrazyworldtour:* the user watches every video and Short before upload. After rendering,
+    send them the file and stop.
+  - *Kathaverse:* the user gave standing approval on 29 Dec 2026 ("Yes" to uploading new videos from
+    now on without asking, starting with Ep 33 and 34). Don't ask per video. Claude does the
+    review instead and queues an episode only when it passes "Claude's check" in
+    `docs/CLOUD_UPLOADS.md`. If the user withdraws this, set `"standing_approval": null` in
+    `channels/kathaverse/cloud_queue.json` and go back to asking.
 - **Quota.** 10,000 units/day. Upload ≈ 1,600, search 100, thumbnail 50. Every API call goes
   through the quota ledger. Hold uploads that would go over the budget rather than failing
   halfway.
