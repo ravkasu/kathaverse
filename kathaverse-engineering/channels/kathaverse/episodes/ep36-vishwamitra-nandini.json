@@ -1,0 +1,1135 @@
+{
+  "id": "ep36-vishwamitra-nandini",
+  "series": "Kathaverse",
+  "episode": 36,
+  "look": "cinematic",
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-29",
+  "topic": "The king who tried to take a cow: Vishwamitra, Vasishtha and Nandini (Vashishta Gufa, near Rishikesh)",
+  "angle": "King Kaushika's hungry army is fed by Nandini, the wish-giving cow of Sage Vasishtha. The king wants her, offers his kingdom, then tries to take her with a rope. Nandini will not move, and an army of light sends his soldiers running. He leaves his crown, becomes the sage Vishwamitra, and still cannot let go of his anger. One night he comes back with a sword and hears Vasishtha praising him. The sword falls, and only then does Vasishtha call him Brahmarishi. Ends at Vashishta Gufa near Rishikesh.",
+  "moral": "You can't take by force what is given with love. And anger is heavy: you can put it down.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-18%",
+      "pitch": "-4Hz"
+    },
+    "king": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-22%",
+      "pitch": "-6Hz"
+    },
+    "vishwamitra": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-22%",
+      "pitch": "-6Hz"
+    },
+    "vasishtha": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-28%",
+      "pitch": "-14Hz"
+    },
+    "arundhati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-22%",
+      "pitch": "-8Hz"
+    },
+    "nandini": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-26%",
+      "pitch": "-14Hz"
+    }
+  },
+  "music_mood": "slow, devotional",
+  "music_file": "kathaverse-original-lamplight.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "c-arundhati",
+    "c-calf",
+    "c-king",
+    "c-nandini",
+    "c-nandini-tied",
+    "c-soldier",
+    "c-vasishtha",
+    "c-vishwamitra",
+    "c-vishwamitra-sword",
+    "crown-ground",
+    "full-moon",
+    "light-army",
+    "rice-pots",
+    "sword-ground"
+  ],
+  "scenes": [
+    {
+      "id": "s01-open",
+      "duration": 14,
+      "background": "vasishtha-ashram",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vasishtha",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "This king had never lost anything. Until today."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "Give me the cow. Or I will take her."
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "She is not mine to give."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.2
+        },
+        {
+          "name": "wind",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "id": "s02-hungry",
+      "duration": 23,
+      "background": "vasishtha-ashram",
+      "mood": "day",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-soldier",
+          "x": 0.1,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vasishtha",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "That morning, King Kaushika had come out of the forest with a tired, hungry army."
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "Water, for my men. If you can spare it."
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "Sit down. All of you. First, you will eat."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 0.4
+        },
+        {
+          "name": "birds",
+          "at": 7
+        }
+      ]
+    },
+    {
+      "id": "s03-feast",
+      "duration": 19.2,
+      "background": "vasishtha-ashram",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-nandini",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "c-calf",
+          "x": 0.74,
+          "motion": "idle"
+        },
+        {
+          "id": "rice-pots",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 1.02
+        }
+      ],
+      "narration": [
+        "Her name was Nandini. Whatever was asked of her with love, she gave.",
+        "Rice. Fruit. Sweet milk. Enough for every single man."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-nandini",
+          "zoom": 1.9
+        },
+        {
+          "at": 5,
+          "zoom": 1.0
+        },
+        {
+          "at": 8.6,
+          "on": "rice-pots",
+          "zoom": 1.7,
+          "aim": 0.3
+        },
+        {
+          "at": 14.8,
+          "on": "c-calf",
+          "zoom": 1.9
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "sparkle",
+          "at": 5
+        },
+        {
+          "name": "chime",
+          "at": 8.7
+        }
+      ]
+    },
+    {
+      "id": "s04-offer",
+      "duration": 23.4,
+      "background": "vasishtha-ashram",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.28,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vasishtha",
+          "x": 0.72,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "A cow like this belongs in a palace. I will give you ten thousand cows for her."
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "No."
+        },
+        {
+          "speaker": "king",
+          "text": "Then take my kingdom."
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "She feeds whoever comes hungry. How could I sell that?"
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "id": "s05-rope",
+      "duration": 21,
+      "background": "vasishtha-ashram",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-nandini-tied",
+          "x": 0.42,
+          "motion": "idle"
+        },
+        {
+          "id": "c-soldier",
+          "x": 0.8,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So the king's men tied a rope around her neck, and pulled."
+      ],
+      "dialogue": [
+        {
+          "speaker": "nandini",
+          "text": "Father. Have you given me away?"
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "Never, my child. If you can stay, then stay."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 6.3,
+          "on": "c-nandini-tied",
+          "zoom": 2.0
+        },
+        {
+          "at": 11.9,
+          "zoom": 1.0
+        },
+        {
+          "at": 16,
+          "on": "c-nandini-tied",
+          "zoom": 2.3
+        },
+        {
+          "at": 19,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 4
+        }
+      ]
+    },
+    {
+      "id": "s06-stood",
+      "duration": 24,
+      "background": "vasishtha-ashram",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "light-army",
+          "x": 0.5,
+          "motion": "fade-in",
+          "start": 10.6,
+          "y": 0.8,
+          "glow": "#ffe08a"
+        },
+        {
+          "id": "c-nandini",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "So Nandini stood still. And the whole army could not move her.",
+        "Then she lifted her head. And out of her came an army of light.",
+        "Nobody was hurt. But the king's men ran, and they did not stop running."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-nandini",
+          "zoom": 2.1
+        },
+        {
+          "at": 4.4,
+          "zoom": 1.0
+        },
+        {
+          "at": 7.6,
+          "on": "c-nandini",
+          "zoom": 1.7
+        },
+        {
+          "at": 10.8,
+          "zoom": 1.0
+        },
+        {
+          "at": 18,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 1
+        },
+        {
+          "name": "temple bell",
+          "at": 7.6
+        },
+        {
+          "name": "drum roll",
+          "at": 10.6
+        },
+        {
+          "name": "drum roll",
+          "at": 12.2
+        },
+        {
+          "name": "sparkle",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "id": "s07-alone",
+      "duration": 17,
+      "background": "dry-village",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-king",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "king",
+          "text": "I have elephants. I have ten thousand swords."
+        },
+        {
+          "speaker": "king",
+          "text": "And I lost to a cow. And to an old man who never raised his hand."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2.4,
+          "on": "c-king",
+          "zoom": 1.9
+        },
+        {
+          "at": 6.8,
+          "on": "c-king",
+          "zoom": 2.3
+        },
+        {
+          "at": 14.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.4
+        },
+        {
+          "name": "wind",
+          "at": 6
+        },
+        {
+          "name": "wind",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "id": "s08-crown",
+      "duration": 10,
+      "background": "herb-mountains",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "crown-ground",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.96
+        }
+      ],
+      "narration": [
+        "He put down his crown, and walked into the mountains to become stronger than the sage."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "crown-ground",
+          "zoom": 1.8
+        },
+        {
+          "at": 4.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "id": "s09-years",
+      "duration": 25,
+      "background": "kailash-day-snow-peaks",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-vishwamitra",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Years of snow. Years of sun. He became Vishwamitra, a sage of great power.",
+        "But he wanted one more thing. He wanted Vasishtha to call him Brahmarishi, the highest of all sages.",
+        "And Vasishtha would not."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 5,
+          "on": "c-vishwamitra",
+          "zoom": 1.8
+        },
+        {
+          "at": 20.9,
+          "on": "c-vishwamitra",
+          "zoom": 2.4
+        }
+      ],
+      "particles": "snow",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.3
+        },
+        {
+          "name": "wind",
+          "at": 7
+        },
+        {
+          "name": "temple bell",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "id": "s10-night",
+      "duration": 12.5,
+      "background": "vasishtha-ashram",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "full-moon",
+          "x": 0.2,
+          "motion": "idle",
+          "y": 0.17,
+          "glow": "#dff4ff"
+        },
+        {
+          "id": "c-vishwamitra-sword",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "So one night he came back, in the dark, with a sword.",
+        "And behind the hut, he stopped to listen."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.6,
+          "on": "c-vishwamitra-sword",
+          "zoom": 1.7
+        },
+        {
+          "at": 6.4,
+          "on": "c-vishwamitra-sword",
+          "zoom": 2.3
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.4
+        },
+        {
+          "name": "wind",
+          "at": 7
+        }
+      ]
+    },
+    {
+      "id": "s11-moon",
+      "duration": 30,
+      "background": "vasishtha-ashram",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "full-moon",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.17,
+          "glow": "#dff4ff"
+        },
+        {
+          "id": "c-arundhati",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vasishtha",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "arundhati",
+          "text": "What a moon. Is there anything in the world as bright?"
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "Yes. Vishwamitra."
+        },
+        {
+          "speaker": "arundhati",
+          "text": "Him? After all he has done to us?"
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "His light is brighter than this moon. If only he would put down his anger, he would see it himself."
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.4
+        },
+        {
+          "name": "chime",
+          "at": 8.6
+        }
+      ]
+    },
+    {
+      "id": "s12-fell",
+      "duration": 10,
+      "background": "vasishtha-ashram",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "full-moon",
+          "x": 0.2,
+          "motion": "idle",
+          "y": 0.17,
+          "glow": "#dff4ff"
+        },
+        {
+          "id": "c-vishwamitra",
+          "x": 0.5,
+          "motion": "idle"
+        },
+        {
+          "id": "sword-ground",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.985
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishwamitra",
+          "text": "I came to hurt him. And he was praising me."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "sword-ground",
+          "zoom": 1.9
+        },
+        {
+          "at": 2.4,
+          "on": "c-vishwamitra",
+          "zoom": 2.2
+        },
+        {
+          "at": 7,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": [
+        {
+          "name": "thump",
+          "at": 0.15
+        },
+        {
+          "name": "snap",
+          "at": 0.2
+        },
+        {
+          "name": "wind",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "id": "s13-forgive",
+      "duration": 22,
+      "background": "vasishtha-ashram",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-vishwamitra",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vasishtha",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "vishwamitra",
+          "text": "Forgive me."
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "Come here, Brahmarishi."
+        },
+        {
+          "speaker": "vishwamitra",
+          "text": "Now you call me that? Now, when I have nothing left?"
+        },
+        {
+          "speaker": "vasishtha",
+          "text": "Now, because your hands are empty."
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 5
+        },
+        {
+          "name": "chime",
+          "at": 18
+        }
+      ]
+    },
+    {
+      "id": "s14-morning",
+      "duration": 14,
+      "background": "vasishtha-ashram",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-nandini",
+          "x": 0.38,
+          "motion": "idle"
+        },
+        {
+          "id": "c-vishwamitra",
+          "x": 0.78,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "In the morning, a tired, hungry man stood at the sage's door.",
+        "And Nandini fed him, too."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 3.6,
+          "on": "c-vishwamitra",
+          "zoom": 1.9
+        },
+        {
+          "at": 7.1,
+          "on": "c-nandini",
+          "zoom": 2.1
+        },
+        {
+          "at": 10.8,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 0.3
+        },
+        {
+          "name": "birds",
+          "at": 5
+        },
+        {
+          "name": "temple bell",
+          "at": 7.2
+        }
+      ]
+    },
+    {
+      "id": "s15-gufa",
+      "duration": 16.5,
+      "background": "vashishta-gufa",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "Near Rishikesh, beside the Ganga, there is a cave called Vashishta Gufa.",
+        "They say the sage sat here in silence, for a very long time."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 7.7,
+          "zoom": 1.36,
+          "x": 0.5,
+          "y": 0.62
+        },
+        {
+          "at": 12.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "sea waves",
+          "at": 0.2
+        },
+        {
+          "name": "birds",
+          "at": 4
+        },
+        {
+          "name": "sea waves",
+          "at": 7
+        },
+        {
+          "name": "temple bell",
+          "at": 12.6
+        },
+        {
+          "name": "sea waves",
+          "at": 11
+        }
+      ]
+    },
+    {
+      "id": "s16-close",
+      "duration": 19,
+      "background": "vasishtha-ashram",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-vasishtha",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#ffe08a"
+        }
+      ],
+      "narration": [
+        "If this story stayed with you, stay with us. Subscribe to Kathaverse."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "vasishtha",
+          "text": "What are you still holding on to? You can put it down now."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-vasishtha",
+          "zoom": 2.0
+        },
+        {
+          "at": 8.1,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "temple bell",
+          "at": 15
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-open",
+      "title": "\"Give me the cow\""
+    },
+    {
+      "scene": "s02-hungry",
+      "title": "A hungry army"
+    },
+    {
+      "scene": "s03-feast",
+      "title": "Nandini"
+    },
+    {
+      "scene": "s05-rope",
+      "title": "The rope"
+    },
+    {
+      "scene": "s06-stood",
+      "title": "An army of light"
+    },
+    {
+      "scene": "s09-years",
+      "title": "Vishwamitra"
+    },
+    {
+      "scene": "s11-moon",
+      "title": "Brighter than the moon"
+    },
+    {
+      "scene": "s13-forgive",
+      "title": "Brahmarishi"
+    },
+    {
+      "scene": "s15-gufa",
+      "title": "Vashishta Gufa, near Rishikesh"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep36-short-1-cow",
+      "parts": [
+        {
+          "scene": "s05-rope",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        {
+          "scene": "s06-stood",
+          "lines": [
+            0,
+            1
+          ]
+        },
+        {
+          "scene": "s07-alone",
+          "lines": [
+            1,
+            1
+          ]
+        }
+      ],
+      "hook": "How did a king lose to a cow?",
+      "title": "The king's whole army could not move one cow",
+      "description": "A king tried to take Nandini by force. She asked the sage one question, and then she stood still.\n\n▶ Full story: Kathaverse Episode 36 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Nandini #Kamadhenu #Vishwamitra #Vasishtha #Shorts",
+      "tags": [
+        "nandini cow story",
+        "kamadhenu",
+        "vishwamitra story",
+        "vasishtha",
+        "indian mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep36-short-2-sword",
+      "parts": [
+        {
+          "scene": "s10-night",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s11-moon",
+          "lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "scene": "s12-fell",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s13-forgive",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "What did he hear behind the hut?",
+      "title": "He came with a sword. Then he heard what they said about him",
+      "description": "Vishwamitra came in the dark to hurt his enemy, and heard his enemy praising him.\n\n▶ Full story: Kathaverse Episode 36 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Vishwamitra #Vasishtha #Forgiveness #Shorts",
+      "tags": [
+        "vishwamitra story",
+        "vasishtha and vishwamitra",
+        "brahmarishi",
+        "forgiveness story",
+        "indian mythology",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "He Offered His Kingdom for ONE Cow | Vishwamitra and Nandini | Kathaverse Episode 36",
+  "thumbnail_text": "A KINGDOM FOR A COW?",
+  "thumbnail": {
+    "background": "vasishtha-ashram",
+    "mood": "lamp",
+    "text": "A KINGDOM FOR A COW?",
+    "characters": [
+      {
+        "id": "c-king",
+        "x": 0.2,
+        "height": 1.7,
+        "bottom": 1.95,
+        "mouth": "closed"
+      },
+      {
+        "id": "c-nandini",
+        "x": 0.66,
+        "height": 1.02,
+        "bottom": 1.3,
+        "mouth": "closed"
+      }
+    ]
+  },
+  "description": "Why would a king give his whole kingdom for one cow?\n\nNandini could feed anyone who came hungry, even an army. King Kaushika wanted her for himself. When the sage Vasishtha would not sell her, the king tried a rope. What happened next made him leave his crown, and it took him years to learn the last lesson.\n\n💛 You can't take by force what is given with love. And anger is heavy: you can put it down.\n\n📍 Vashishta Gufa, about 22 km from Rishikesh on the Badrinath road, Uttarakhand, beside the Ganga. Tradition says Sage Vasishtha meditated in this cave. It is a quiet place looked after by an ashram; check the visiting hours before you go.\n\n⏱️ Chapters\n0:00 \"Give me the cow\"\n\nThis is a gentle retelling that joins two traditional stories: Nandini and the king from the Mahabharata (Adi Parva), and a later, much-loved story about the moonlit night. Versions differ, we left out the saddest parts, and the spoken lines are ours. Tradition also names Vishwamitra as the sage of the Gayatri Mantra.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story from Kathaverse.\n💬 Which story should we tell next?\n\n#Kathaverse #Vishwamitra #Vasishtha #Nandini #Kamadhenu #Rishikesh #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "vishwamitra story",
+    "vasishtha and vishwamitra",
+    "nandini cow",
+    "kamadhenu story",
+    "brahmarishi",
+    "vashishta gufa",
+    "rishikesh",
+    "mahabharata stories",
+    "forgiveness story",
+    "indian mythology stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "The king's troops are fed by Nandini; he offers ten thousand cows or his kingdom; she is dragged away and asks Vasishtha if he has cast her off; her armies rout the king's men without killing any; he gives up his kingdom",
+      "url": "https://sacred-texts.com/hin/m01/m01178.htm"
+    },
+    {
+      "claim": "King Kaushika becomes Vishvamitra; Brahmarishi; reconciliation with Vasishtha; Gayatri Mantra",
+      "url": "https://en.wikipedia.org/wiki/Vishvamitra"
+    },
+    {
+      "claim": "The full-moon night: Vishwamitra with a sword overhears Arundhati and Vasishtha, who praises him; he is embraced as Brahmarishi",
+      "url": "https://dailypioneer.com/special/table-with-moral-the-virtue-of-forgiveness"
+    },
+    {
+      "claim": "Vishwamitra overhears Vasishtha at night, falls at his feet and is forgiven",
+      "url": "https://srichinmoylibrary.com/eit-21"
+    },
+    {
+      "claim": "Vashishta Gufa: about 22 km from Rishikesh, by the Ganga; Vasishtha's meditation",
+      "url": "https://www.trawell.in/uttarakhand/rishikesh/vashishta-gufa-vashishta-cave"
+    }
+  ],
+  "notes_for_reviewer": [
+    "We left out the killing of Vasishtha's sons, which some versions include; Arundhati only says 'after all he has done to us'. In the Mahabharata version used here no soldier is killed.",
+    "The moonlit night is a later tradition, not the Mahabharata; the description says so.",
+    "The final breakfast with Nandini and the closing lines are ours."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep36-short-3-kingdom",
+      "idea": "Would you sell one cow for a whole kingdom?",
+      "parts": [
+        {
+          "scene": "s04-offer",
+          "lines": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

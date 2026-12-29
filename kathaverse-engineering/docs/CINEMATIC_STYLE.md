@@ -29,6 +29,10 @@ How to make an episode in it
   timings, not by guess. Shots of a background or building: keep zoom at 1.36 or less, because above 1.45 the background goes soft.
 - A shape group with more than 40 children is lit as one object (used for heaps of rice).
 - Speed: about 0.11 s of work per frame plus sprite set-up; check with `--preview --scenes s01,s02` first.
+- Animals: `c-nandini` (speaks), `c-nandini-tied`, `c-calf`. Set `focus_dx` in the manifest when a figure's face is not in the middle.
+- Sounds: `veena` (one string), `veena phrase`, `water drop`. `"music_fade_in": 45` lets the score rise slowly from silence.
+- Never let a cut crop a deity's head. For props at their feet, zoom in close (2.6 or more) so the frame holds only the feet and the props.
+- The voice service sometimes drops male lines at random; retry the same line every few seconds, finished lines are cached.
 
 Limit: figures blink, speak and breathe, but do not walk or gesture. That needs an AI video generator (paid).
 The first sample is `tools/kathaverse/cinematic_sample.py` with `cinematic_art.py`.

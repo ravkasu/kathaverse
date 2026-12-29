@@ -22,6 +22,9 @@ RECIPES = {
     "birds": "aevalsrc='0.12*sin(2*PI*(3200+900*sin(2*PI*9*t))*t)*lt(mod(t\\,0.55)\\,0.13)':d=2.2",
     "knock": "aevalsrc='0.8*(sin(2*PI*420*t)+0.5*sin(2*PI*890*t))*exp(-38*t)':d=0.2",
     "waves": "anoisesrc=d=6:c=pink:a=0.5,lowpass=f=1100,volume='0.35+0.65*pow(sin(PI*t/6)\\,2)':eval=frame,afade=t=in:d=1,afade=t=out:st=4.5:d=1.5",
+    "veena": "aevalsrc='0.275*sin(2*PI*146.83*(t-0))*exp(-1.3*(t-0))+0.1925*sin(2*PI*293.66*(t-0))*exp(-1.8*(t-0))+0.12100000000000001*sin(2*PI*440.49*(t-0))*exp(-2.6*(t-0))+0.066*sin(2*PI*587.32*(t-0))*exp(-3.4*(t-0))+0.044000000000000004*sin(2*PI*734.1500000000001*(t-0))*exp(-4.5*(t-0))':d=4,afade=t=out:st=3:d=1",
+    "veenaphrase": "aevalsrc='gte(t\\,0)*(0.21*sin(2*PI*293.66*(t-0))*exp(-1.3*(t-0))+0.147*sin(2*PI*587.32*(t-0))*exp(-1.8*(t-0))+0.0924*sin(2*PI*880.98*(t-0))*exp(-2.6*(t-0))+0.05039999999999999*sin(2*PI*1174.64*(t-0))*exp(-3.4*(t-0))+0.0336*sin(2*PI*1468.3000000000002*(t-0))*exp(-4.5*(t-0)))+gte(t\\,0.42)*(0.21*sin(2*PI*369.99*(t-0.42))*exp(-1.3*(t-0.42))+0.147*sin(2*PI*739.98*(t-0.42))*exp(-1.8*(t-0.42))+0.0924*sin(2*PI*1109.97*(t-0.42))*exp(-2.6*(t-0.42))+0.05039999999999999*sin(2*PI*1479.96*(t-0.42))*exp(-3.4*(t-0.42))+0.0336*sin(2*PI*1849.95*(t-0.42))*exp(-4.5*(t-0.42)))+gte(t\\,0.84)*(0.21*sin(2*PI*440*(t-0.84))*exp(-1.3*(t-0.84))+0.147*sin(2*PI*880*(t-0.84))*exp(-1.8*(t-0.84))+0.0924*sin(2*PI*1320*(t-0.84))*exp(-2.6*(t-0.84))+0.05039999999999999*sin(2*PI*1760*(t-0.84))*exp(-3.4*(t-0.84))+0.0336*sin(2*PI*2200*(t-0.84))*exp(-4.5*(t-0.84)))+gte(t\\,1.26)*(0.21*sin(2*PI*493.88*(t-1.26))*exp(-1.3*(t-1.26))+0.147*sin(2*PI*987.76*(t-1.26))*exp(-1.8*(t-1.26))+0.0924*sin(2*PI*1481.6399999999999*(t-1.26))*exp(-2.6*(t-1.26))+0.05039999999999999*sin(2*PI*1975.52*(t-1.26))*exp(-3.4*(t-1.26))+0.0336*sin(2*PI*2469.4*(t-1.26))*exp(-4.5*(t-1.26)))+gte(t\\,1.9)*(0.21*sin(2*PI*440*(t-1.9))*exp(-1.3*(t-1.9))+0.147*sin(2*PI*880*(t-1.9))*exp(-1.8*(t-1.9))+0.0924*sin(2*PI*1320*(t-1.9))*exp(-2.6*(t-1.9))+0.05039999999999999*sin(2*PI*1760*(t-1.9))*exp(-3.4*(t-1.9))+0.0336*sin(2*PI*2200*(t-1.9))*exp(-4.5*(t-1.9)))+gte(t\\,2.4)*(0.21*sin(2*PI*587.33*(t-2.4))*exp(-1.3*(t-2.4))+0.147*sin(2*PI*1174.66*(t-2.4))*exp(-1.8*(t-2.4))+0.0924*sin(2*PI*1761.9900000000002*(t-2.4))*exp(-2.6*(t-2.4))+0.05039999999999999*sin(2*PI*2349.32*(t-2.4))*exp(-3.4*(t-2.4))+0.0336*sin(2*PI*2936.65*(t-2.4))*exp(-4.5*(t-2.4)))':d=6,afade=t=out:st=4.8:d=1.2",
+    "drop": "aevalsrc='0.6*sin(2*PI*(700+1500*t)*t)*exp(-16*t)':d=0.4,aecho=0.8:0.7:180|360:0.4|0.2",
     "pop": "aevalsrc='0.5*sin(2*PI*(500+900*t)*t)*exp(-25*t)':d=0.25",
 }
 
@@ -29,7 +32,7 @@ KEYWORDS = [  # first match wins
     ("chisel", "knock"), ("sea waves", "waves"),
     ("snap", "snap"), ("match", "snap"), ("click", "snap"),
     ("whoosh", "whoosh"), ("zoom", "whoosh"), ("rush", "whoosh"),
-    ("bell", "bell"), ("chime", "chime"), ("veena", "chime"), ("choir", "chime"),
+    ("bell", "bell"), ("chime", "chime"), ("veena phrase", "veenaphrase"), ("veena", "veena"), ("water drop", "drop"), ("choir", "chime"),
     ("sparkle", "sparkle"), ("magic", "sparkle"), ("glow", "sparkle"),
     ("thump", "thump"), ("landing", "thump"), ("drum", "drumroll"),
     ("roar", "roar"), ("growl", "roar"), ("tiger", "roar"),

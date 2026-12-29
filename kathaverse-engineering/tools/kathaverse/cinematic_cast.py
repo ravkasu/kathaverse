@@ -8,6 +8,7 @@ To add someone, add one line to CAST (keep the c- prefix) and run this again. Dr
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2] / "channels/kathaverse"
@@ -59,13 +60,50 @@ def hand_up(x, y, skin, s=1):
             + f'<circle cx="{x}" cy="{y+6}" r="13" fill="#c8371e" opacity=".8"/>')
 
 
+def side_head(s, skin, beard):
+    """One of Brahma's other faces, looking to the side, eyes closed in prayer."""
+    return (f'<g transform="translate({s*128} 6) scale({s*.86} .86)">'
+            f'<path d="M-96 -150 C-30 -206 62 -186 84 -110 C96 -78 92 -52 98 -34 L120 14 Q118 28 98 28 L94 62 Q90 104 40 120 L-60 110Z" fill="{skin}"/>'
+            f'<path d="M-40 20 C0 60 50 58 92 56 C96 120 70 200 20 236 C-30 200 -56 110 -40 20Z" fill="{beard}"/>'
+            f'<path d="M-100 -60 C-110 -190 -30 -222 30 -206 C74 -194 92 -150 90 -118 Q20 -150 -20 -110 Q-50 -70 -52 10Z" fill="#cfc6ba"/>'
+            f'<path d="M-90 -150 Q0 -214 88 -146 L84 -214 L52 -200 L26 -290 L-4 -206 L-46 -262 L-86 -200Z" fill="{GOLD}"/>'
+            '<g id="face-raw" opacity="1"><path d="M36 -28 Q58 -14 82 -30" stroke="#160b08" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M30 -66 Q58 -84 88 -66" stroke="#e4dccf" stroke-width="10" fill="none" stroke-linecap="round"/></g></g>')
+
+
+def back_arms(sh, skin):
+    """The second pair of arms of a four-armed deity: palm-leaf book on one side, prayer beads on the other."""
+    o = [limb(((-sh+40, 330), (-sh-150, 420), (-sh-128, 190)), 56, skin), limb(((sh-40, 330), (sh+150, 420), (sh+128, 190)), 56, skin)]
+    x = -sh - 128
+    o.append(f'<path d="M{x-92} 60 L{x+86} 34 L{x+96} 104 L{x-82} 130Z" fill="#c89a5a"/><path d="M{x-88} 84 L{x+90} 58 L{x+92} 74 L{x-86} 100Z" fill="#f2e2ba"/><path d="M{x-6} 44 L{x+10} 42 L{x+20} 118 L{x+4} 120Z" fill="#b8202e"/>')
+    o.append(f'<path d="M{x-38} 190 Q{x-46} 120 {x} 112 Q{x+46} 120 {x+38} 190 Q{x} 214 {x-38} 190Z" fill="{skin}"/>')
+    x = sh + 128
+    o.append("<g>" + "".join(f'<circle cx="{x + 44*math.sin(i/14*6.283):.0f}" cy="{216 - 92*math.cos(i/14*6.283):.0f}" r="12" fill="{"#f4ecd8" if i % 2 else "#d8b070"}"/>' for i in range(14)) + "</g>")
+    o.append(f'<path d="M{x-36} 192 Q{x-44} 118 {x} 104 Q{x+44} 118 {x+36} 192 Q{x} 214 {x-36} 192Z" fill="{skin}"/>')
+    return "".join(o)
+
+
+def veena():
+    """The veena across the lap: big gourd, long fretted neck, small gourd, strings."""
+    frets = "".join(f'<rect x="{-60+i*46}" y="-26" width="9" height="52" rx="4" fill="#f0d080"/>' for i in range(11))
+    return ('<g transform="translate(-20 640) rotate(-27)">'
+            '<path d="M350 20 C300 60 306 170 390 176 C474 170 480 60 430 20Z" fill="#c8762c"/>'
+            '<path d="M-150 -34 L520 -24 L520 24 L-150 34Z" fill="#8a4a20"/><path d="M-140 -24 L510 -16 L510 -4 L-140 -8Z" fill="#c88a48"/>'
+            '<path d="M-400 0 C-400 -120 -300 -150 -230 -146 C-160 -140 -120 -70 -110 0 C-120 70 -160 140 -230 146 C-300 150 -400 120 -400 0Z" fill="#b8642a"/>'
+            '<ellipse cx="-250" cy="0" rx="96" ry="104" fill="#d8924a"/><circle cx="-214" cy="-62" r="15" fill="#5a2a10"/><circle cx="-214" cy="62" r="15" fill="#5a2a10"/><rect x="-286" y="-44" width="20" height="88" rx="6" fill="#f0e2c0"/>'
+            f'{frets}<path d="M516 -26 C600 -40 640 10 600 50 C576 70 548 50 560 28 L516 26Z" fill="{GOLD}"/>'
+            + "".join(f'<circle cx="{540+i*22}" cy="{-44+i*6}" r="11" fill="{GOLD2}"/>' for i in range(3))
+            + '<g id="face-raw" opacity="1"><path d="M-276 -18 L520 -14 M-276 -6 L520 -5 M-276 6 L520 5 M-276 18 L520 14" stroke="#fff4d0" stroke-width="3" fill="none"/></g></g>')
+
+
 def figure(note, skin="#a9633c", lid="#6b361e", lip="#8a4030", iris="#4a2412", hair="#241a1c", female=False, child=False,
            cloth="#d8cdb8", cloth2="#c8862e", top=None, crown=False, bun=False, beard=None, mark="bindi", pose="down",
-           holds=None, garland=None, jewels=True, snake=False, moon=False, shawl=None):
+           holds=None, garland=None, jewels=True, snake=False, moon=False, shawl=None, faces=False, arms4=False):
     sh = 226 if female else 292
     hip = 200 if female else 190
     k = .80 if child else 1.0                           # children: smaller body under the same head
     o = []
+    if faces:
+        o += [side_head(s, skin, beard) for s in (-1, 1)]
     # hair behind
     if female or snake:
         o.append(f'<path d="M-128 -40 C-176 90 -160 330 -196 520 C-120 560 -60 470 -40 330 L40 330 C60 470 120 560 196 520 C160 330 176 90 128 -40Z" fill="{hair}"/>')
@@ -76,6 +114,8 @@ def figure(note, skin="#a9633c", lid="#6b361e", lip="#8a4030", iris="#4a2412", h
         o.append(f'<path d="M-80 -232 Q0 -194 80 -232 L84 -262 Q0 -226 -84 -262Z" fill="{cloth2 if not snake else hair}"/>')
     body = []
     B = body.append
+    if arms4:
+        B(back_arms(sh, skin))
     # feet, lower garment
     B(f'<path d="M-130 1500 Q-150 1446 -84 1436 Q-34 1446 -34 1500Z" fill="{skin}"/>')
     B(f'<path d="M130 1500 Q150 1446 84 1436 Q34 1446 34 1500Z" fill="{skin}"/>')
@@ -109,13 +149,19 @@ def figure(note, skin="#a9633c", lid="#6b361e", lip="#8a4030", iris="#4a2412", h
         B('<ellipse cx="172" cy="140" rx="30" ry="21" fill="#48a084"/>')
     # arms
     w = 62 if female else 82
-    left = {"bless": ((-sh+20, 350), (-sh-110, 640), (-sh-66, 470)), "namaste": ((-sh+20, 350), (-sh-110, 680), (-30, 540))}.get(pose, ((-sh+20, 350), (-sh-60, 600), (-sh-22, 830)))
-    right = ((sh-20, 350), (sh+110, 680), (30, 540)) if pose == "namaste" else ((sh-20, 350), (sh+100, 700), (sh-60, 620)) if holds else ((sh-20, 350), (sh+60, 600), (sh+22, 830))
+    left = {"bless": ((-sh+20, 350), (-sh-110, 640), (-sh-66, 470)), "namaste": ((-sh+20, 350), (-sh-110, 680), (-30, 540)), "veena": ((-sh+20, 350), (-sh-120, 600), (-sh+40, 726))}.get(pose, ((-sh+20, 350), (-sh-60, 600), (-sh-22, 830)))
+    right = ((sh-20, 350), (sh+110, 680), (30, 540)) if pose == "namaste" else ((sh-20, 350), (sh+130, 600), (sh-20, 500)) if pose == "veena" else ((sh-20, 350), (sh+100, 700), (sh-60, 620)) if holds else ((sh-20, 350), (sh+60, 600), (sh+22, 830))
+    if pose == "veena":
+        B(veena())
     B(limb(left, w, skin))
     B(limb(right, w, skin))
     if pose == "namaste":
         B(f'<path d="M-50 600 C-54 500 -26 400 0 372 C26 400 54 500 50 600 Q0 636 -50 600Z" fill="{skin}"/>')
         B('<path d="M0 380 L0 606" stroke="#3a1a10" stroke-width="4" opacity=".55"/>')
+    elif pose == "veena":                              # one hand on the strings, one on the frets
+        for hx, hy, a in ((-sh+58, 716, -20), (sh-34, 486, 24)):
+            f = "".join(f'<rect x="{-34+i*18}" y="-70" width="17" height="66" rx="8" fill="{skin}"/>' for i in range(4))
+            B(f'<g transform="translate({hx} {hy}) rotate({a})">{f}<path d="M-40 -18 Q-44 40 0 46 Q44 40 40 -18 Q0 -34 -40 -18Z" fill="{skin}"/></g>')
     else:
         B(hand_up(-sh-60, 380, skin, 1) if pose == "bless" else f'<path d="M{-sh-58} 830 Q{-sh-64} 920 {-sh-22} 936 Q{-sh+22} 920 {-sh+16} 830Z" fill="{skin}"/>')
         if holds == "ladle":                           # a golden ladle over a bowl of rice: she who feeds the world
@@ -132,11 +178,20 @@ def figure(note, skin="#a9633c", lid="#6b361e", lip="#8a4030", iris="#4a2412", h
             B(f'<path d="M{sh-180} 600 Q{sh-90} 624 {sh} 600 Q{sh-8} 706 {sh-90} 712 Q{sh-172} 706 {sh-180} 600Z" fill="#b06a38"/>')
         elif holds == "mallet":
             B(f'<path d="M{sh-70} 660 L{sh-44} 660 L{sh-36} 380 L{sh-78} 380Z" fill="#8a5a30"/><path d="M{sh-140} 300 L{sh+26} 300 L{sh+26} 400 L{sh-140} 400Z" fill="#a8764a"/>')
+        elif holds == "sword":
+            x = sh - 30
+            B(f'<path d="M{x-24} 560 L{x+24} 560 L{x+20} -20 L{x} -90 L{x-20} -20Z" fill="#b8c4cc"/><path d="M{x-3} 550 L{x+3} 550 L{x+2} -60 L{x-2} -60Z" fill="#6a7a86"/><path d="M{x-84} 556 L{x+84} 556 L{x+84} 584 L{x-84} 584Z" fill="{GOLD2}"/><rect x="{x-16}" y="580" width="32" height="130" rx="12" fill="#5a2a18"/>')
+        elif holds == "spear":
+            x = sh + 33
+            B(f'<rect x="{x-11}" y="-150" width="22" height="1640" rx="9" fill="#7a5030"/><path d="M{x} -310 L{x+40} -190 L{x} -140 L{x-40} -190Z" fill="#b8c4cc"/>')
+        elif holds == "waterpot":
+            c = sh - 66
+            B(f'<path d="M{c-84} 740 C{c-100} 660 {c-50} 640 {c-34} 620 L{c+34} 620 C{c+50} 640 {c+100} 660 {c+84} 740 Q{c} 800 {c-84} 740Z" fill="{GOLD}"/><path d="M{c-88} 690 Q{c-140} 660 {c-140} 610 L{c-118} 606 Q{c-110} 650 {c-70} 664Z" fill="{GOLD}"/><path d="M{c-46} 604 L{c+46} 604 L{c+40} 628 L{c-40} 628Z" fill="{GOLD2}"/><path d="M{c-40} 610 Q{c} 500 {c+40} 610" stroke="{GOLD2}" stroke-width="14" fill="none"/>')
         elif holds == "lotus":
             c = sh - 66
             B("<g>" + "".join(f'<path d="M{c} 600 Q{c+a-26} 540 {c+a*1.5:.0f} {486+abs(a)*.5:.0f} Q{c+a+26} 540 {c} 600Z" fill="#f08ab0"/>' for a in (-60, -30, 0, 30, 60)) + "</g>")
         if holds:
-            hx, hy = (sh+70, 640) if holds == "trident" else (sh+33, 640) if holds == "staff" else (sh-56, 640)
+            hx, hy = (sh+70, 640) if holds == "trident" else (sh+33, 640) if holds in ("staff", "spear") else (sh-30, 650) if holds == "sword" else (sh-66, 540) if holds == "waterpot" else (sh-56, 640)
             B(f'<path d="M{hx-44} {hy-40} Q{hx} {hy-62} {hx+44} {hy-40} L{hx+42} {hy+36} Q{hx} {hy+58} {hx-42} {hy+36}Z" fill="{skin}"/>')
     # the head goes on last but the neck sits under the ornaments
     o.append(neck)
@@ -202,6 +257,13 @@ CAST = {
     "c-woman": (.79, dict(note="A village woman: cotton saree, flowers in her hair.", female=True, cloth="#c89a34", cloth2="#1f6a4c", top="#1f6a4c", pose="namaste", jewels=False)),
     "c-boy": (.62, dict(note="A boy: simple dhoti and a bright waistband.", child=True, cloth="#d8a23a", cloth2="#b8302a", jewels=False, pose="namaste", mark="none")),
     "c-girl": (.60, dict(note="A girl: bright skirt and blouse, flowers in her hair.", child=True, female=True, cloth="#b8406a", cloth2=GOLD, top="#e0a030", jewels=False)),
+    "c-saraswati": (.85, dict(note="Goddess Saraswati: white saree, crown, veena, the book and the prayer beads.", skin="#dcae86", lid="#9a6a48", lip="#b04a44", female=True, cloth="#f0e8da", cloth2=GOLD, top="#e8dcc8", crown=True, garland="#fff8e8", pose="veena", arms4=True)),
+    "c-brahma": (.87, dict(note="Lord Brahma: four faces (three seen), white beard, red robe, book, beads and water pot.", skin="#c98a5c", lid="#8a5030", hair="#cfc6ba", cloth="#b8302a", cloth2=GOLD, shawl="#d8702a", beard="#ece5d8", crown=True, mark="vishnu", holds="waterpot", faces=True, arms4=True)),
+    "c-vasishtha": (.85, dict(note="Sage Vasishtha: white hair and beard, pale ochre robes, one hand blessing.", skin="#b07a50", hair="#d8d0c4", cloth="#d8a860", cloth2="#a8702c", shawl="#e6d0a0", bun=True, mark="shiva", beard="#ece5d8", jewels=False, pose="bless")),
+    "c-arundhati": (.79, dict(note="Arundhati, Sage Vasishtha's wife: a plain cream saree, flowers in her hair.", female=True, skin="#b8784e", hair="#4a3c38", cloth="#e2cfa6", cloth2="#a8402c", top="#a8402c", jewels=False)),
+    "c-vishwamitra": (.88, dict(note="King Kaushika after he left his crown and became the sage Vishwamitra: same face, matted hair, dark ochre.", cloth="#a8481e", cloth2="#6a2a14", shawl="#a8481e", bun=True, mark="shiva", beard="#2a1a16", jewels=False)),
+    "c-vishwamitra-sword": (.88, dict(note="Vishwamitra, angry, with a sword.", cloth="#a8481e", cloth2="#6a2a14", shawl="#a8481e", bun=True, mark="shiva", beard="#2a1a16", jewels=False, holds="sword")),
+    "c-soldier": (.84, dict(note="One of the king's soldiers: red tunic, spear.", skin="#9a5a36", cloth="#5a4a3a", cloth2="#8a2440", top="#8a2440", beard="#2a1a16", jewels=False, mark="none", holds="spear")),
     "c-beggar": (.84, dict(note="A wandering ascetic holding out his bowl (Shiva comes to Annapurna like this).", **BLUE, hair="#342a3a", cloth="#a8632e", cloth2="#6a3a1c", bun=True, mark="shiva", jewels=False, holds="bowl")),
 }
 

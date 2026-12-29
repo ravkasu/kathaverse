@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170">
+  <!-- The sword, fallen on the ground. -->
+<g transform="rotate(5 450 85)"><path d="M250 66 L820 74 L880 88 L820 102 L250 110Z" fill="#b8c4cc"/><path d="M256 84 L850 87 L256 92Z" fill="#6a7a86"/><path d="M222 20 L250 20 L250 156 L222 156Z" fill="#e2a63c"/><rect x="60" y="70" width="166" height="36" rx="14" fill="#5a2a18"/><circle cx="56" cy="88" r="24" fill="#e2a63c"/></g>
+</svg>

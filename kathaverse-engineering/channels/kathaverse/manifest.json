@@ -932,6 +932,104 @@
       "svg": "characters/jagannath.svg",
       "height": 0.86,
       "kind": "object"
+    },
+    "c-saraswati": {
+      "svg": "characters/c-saraswati.svg",
+      "height": 0.85,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-brahma": {
+      "svg": "characters/c-brahma.svg",
+      "height": 0.87,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-vasishtha": {
+      "svg": "characters/c-vasishtha.svg",
+      "height": 0.85,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-arundhati": {
+      "svg": "characters/c-arundhati.svg",
+      "height": 0.79,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-vishwamitra": {
+      "svg": "characters/c-vishwamitra.svg",
+      "height": 0.88,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-vishwamitra-sword": {
+      "svg": "characters/c-vishwamitra-sword.svg",
+      "height": 0.88,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "c-soldier": {
+      "svg": "characters/c-soldier.svg",
+      "height": 0.84,
+      "kind": "standing",
+      "aim": 0.17
+    },
+    "books-flowers": {
+      "svg": "characters/books-flowers.svg",
+      "height": 0.3,
+      "kind": "object"
+    },
+    "rice-letter": {
+      "svg": "characters/rice-letter.svg",
+      "height": 0.62,
+      "kind": "prop"
+    },
+    "water-drop": {
+      "svg": "characters/water-drop.svg",
+      "height": 0.12,
+      "kind": "prop"
+    },
+    "light-army": {
+      "svg": "characters/light-army.svg",
+      "height": 0.56,
+      "kind": "object"
+    },
+    "crown-ground": {
+      "svg": "characters/crown-ground.svg",
+      "height": 0.26,
+      "kind": "object"
+    },
+    "sword-ground": {
+      "svg": "characters/sword-ground.svg",
+      "height": 0.12,
+      "kind": "object"
+    },
+    "c-nandini": {
+      "svg": "characters/c-nandini.svg",
+      "height": 0.72,
+      "kind": "standing",
+      "aim": 0.36,
+      "focus_dx": 0.19
+    },
+    "c-nandini-tied": {
+      "svg": "characters/c-nandini-tied.svg",
+      "height": 0.72,
+      "kind": "standing",
+      "aim": 0.36,
+      "focus_dx": 0.08
+    },
+    "c-calf": {
+      "svg": "characters/c-calf.svg",
+      "height": 0.42,
+      "kind": "standing",
+      "aim": 0.32,
+      "focus_dx": 0.12
+    },
+    "full-moon": {
+      "svg": "characters/full-moon.svg",
+      "height": 0.2,
+      "kind": "prop"
     }
   },
   "backgrounds": {
@@ -1268,6 +1366,30 @@
     },
     "puri-rath": {
       "svg": "backgrounds/puri-rath.svg",
+      "ground": 0.95
+    },
+    "first-valley": {
+      "svg": "backgrounds/first-valley.svg",
+      "ground": 0.96
+    },
+    "deep-forest": {
+      "svg": "backgrounds/deep-forest.svg",
+      "ground": 0.96
+    },
+    "puja-room": {
+      "svg": "backgrounds/puja-room.svg",
+      "ground": 0.96
+    },
+    "basar-temple": {
+      "svg": "backgrounds/basar-temple.svg",
+      "ground": 0.95
+    },
+    "vasishtha-ashram": {
+      "svg": "backgrounds/vasishtha-ashram.svg",
+      "ground": 0.96
+    },
+    "vashishta-gufa": {
+      "svg": "backgrounds/vashishta-gufa.svg",
       "ground": 0.95
     }
   },

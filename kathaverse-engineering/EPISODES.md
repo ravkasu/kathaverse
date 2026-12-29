@@ -40,15 +40,17 @@ Status on 3 Dec 2026. Episode 8 went live on 2 Dec (it's on the website) but its
 | 32 | Hanuman's tail and proud Bhima | Bhima Couldn't Lift a Monkey's TAIL! 🐒 | Be proud of what you can do, but never look down on anyone; real strength is humble. | Hanuman Chatti, near Badrinath, Uttarakhand | Why couldn't Bhima lift ONE tail? 🐒<br>Did Bhima just shout at HANUMAN? 😱 | Rendered 24 Dec; zip in project files, ready to upload |
 | 33 | Annapurna and Shiva's empty bowl | Why Did Lord Shiva Beg for Food? | Food is never small: don't waste it, share it with someone who is hungry. | Annapurna Devi temple, Varanasi, Uttar Pradesh | Why did Lord Shiva beg for food?<br>What if all the food disappeared? | Rendered 28 Dec (first in the cinematic look); approved 29 Dec, waiting for the GitHub upload |
 | 34 | Lord Jagannath and the closed door | Why Does Lord Jagannath Have No Hands? | Be patient and keep your word; something unfinished can still be whole. | Jagannath temple, Puri, Odisha | Why does Lord Jagannath have no hands?<br>Who was the old carpenter? | Rendered 28 Dec (cinematic look); approved 29 Dec, waiting for the GitHub upload |
+| 35 | Saraswati and the first sound | Why Do We Keep Books in Front of Saraswati? | Learning starts with one try; use your voice to say something kind. | Gnana Saraswati temple, Basar, Nirmal district, Telangana | What was the first word ever spoken?<br>Why do we keep books in front of Saraswati? | Rendered 29 Dec (cinematic look); zip in project files, ready to queue |
+| 36 | Vishwamitra and Nandini, the wishing cow | He Offered His Kingdom for ONE Cow | You can't take by force what is given with love; put your anger down. | Vashishta Gufa, near Rishikesh, Uttarakhand | How did a king lose to a cow?<br>What did he hear behind the hut? | Rendered 29 Dec (cinematic look); zip in project files, ready to queue |
 
-## Planned next (Episode 35 onward)
+## Planned next (Episode 37 onward)
 
 Picked for the channel goal (subscribers, views, monetization): famous "Why...?" questions kids search for, and festival timing for search traffic.
 
 | # | Story | Why now / hook | Real place |
 |---|---|---|---|
-| 35 | Saraswati and the first sounds in the world | Vasant Panchami (Feb); "Why do we keep books in front of Saraswati?" Love learning | Gnana Saraswati temple, Basar, Telangana |
-| 36 | Vishwamitra and Nandini, the wishing cow | "A king tried to TAKE a cow!" Letting go of anger and greed | Vashishta Gufa, near Rishikesh, Uttarakhand (check the story link first) |
+| 37 | The hunter who stayed awake on Shivaratri | Maha Shivaratri (6 March 2027); "He dropped leaves all night and did not know why." Kindness to the deer | A Shiva temple with a tradition of the hunter's story (find and check one first) |
+| 38 | Manu and the little fish (Matsya) | "A tiny fish asked for help, then it GREW." Small kindness, big rescue | Manu temple, Old Manali, Himachal Pradesh (check the story link first) |
 
 Order can change with analytics: the weekly report (`python -m pipeline.analytics --channel kathaverse`) shows which hooks worked.
 

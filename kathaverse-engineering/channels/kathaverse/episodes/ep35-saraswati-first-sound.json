@@ -1,0 +1,1027 @@
+{
+  "id": "ep35-saraswati-first-sound",
+  "series": "Kathaverse",
+  "episode": 35,
+  "look": "cinematic",
+  "format": "long",
+  "aspect": "16:9",
+  "language": "en-IN",
+  "status": "draft",
+  "created_at": "2026-12-29",
+  "topic": "How Saraswati gave the world its first sound, and why books are placed at her feet (Gnana Saraswati temple, Basar)",
+  "angle": "Brahma's new world is beautiful and completely silent. A mother cannot call her lost child, because there are no words. Brahma lets one drop of water fall, and Saraswati appears with her veena. She touches one string, and the river, the wind, the birds and people all find their voices. The first word is 'Amma'. She tells the children to put their words in books, which is why books are laid at her feet on Vasant Panchami. Ends at Basar, where children write their first letter.",
+  "moral": "Learning starts with one try. And use your voice to say something kind.",
+  "voice": true,
+  "voices": {
+    "narrator": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-18%",
+      "pitch": "-4Hz"
+    },
+    "brahma": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-26%",
+      "pitch": "-18Hz"
+    },
+    "saraswati": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-24%",
+      "pitch": "-8Hz"
+    },
+    "woman": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-20%",
+      "pitch": "-2Hz"
+    },
+    "girl": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-14%",
+      "pitch": "+22Hz"
+    },
+    "boy": {
+      "engine": "edge-tts",
+      "voice": "en-IN-NeerjaNeural",
+      "rate": "-14%",
+      "pitch": "+14Hz"
+    },
+    "priest": {
+      "engine": "edge-tts",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-24%",
+      "pitch": "-6Hz"
+    }
+  },
+  "music_mood": "slow, devotional",
+  "music_file": "kathaverse-original-lamplight.mp3",
+  "music_credit": "Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)",
+  "characters": [
+    "books-flowers",
+    "c-boy",
+    "c-brahma",
+    "c-girl",
+    "c-priest",
+    "c-saraswati",
+    "c-woman",
+    "rice-letter",
+    "water-drop"
+  ],
+  "scenes": [
+    {
+      "id": "s01-empty",
+      "duration": 16,
+      "background": "first-valley",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-brahma",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "brahma",
+          "text": "I made the mountains. I made the river. I made the birds."
+        },
+        {
+          "speaker": "brahma",
+          "text": "So why does it feel so empty?"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-brahma",
+          "zoom": 1.9
+        },
+        {
+          "at": 6.2,
+          "zoom": 1.0
+        },
+        {
+          "at": 9.5,
+          "on": "c-brahma",
+          "zoom": 2.2
+        },
+        {
+          "at": 13.9,
+          "zoom": 1.0
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s02-silent",
+      "duration": 16.5,
+      "background": "first-valley",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "Because nobody had ever heard a sound.",
+        "The water fell, and it was silent. The birds opened their beaks, and nothing came out."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0,
+          "x": 0.5,
+          "y": 0.45
+        },
+        {
+          "at": 5.1,
+          "zoom": 1.36,
+          "x": 0.5,
+          "y": 0.5
+        },
+        {
+          "at": 9.4,
+          "zoom": 1.36,
+          "x": 0.36,
+          "y": 0.2
+        },
+        {
+          "at": 14,
+          "zoom": 1.0
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s03-lost",
+      "duration": 19,
+      "background": "deep-forest",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-woman",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.74,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "One evening, a little girl was lost among the trees.",
+        "Her mother opened her mouth to call her.",
+        "But there was no word for it. Not even a name."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-girl",
+          "zoom": 1.9
+        },
+        {
+          "at": 6.2,
+          "on": "c-woman",
+          "zoom": 2.0
+        },
+        {
+          "at": 10.7,
+          "on": "c-woman",
+          "zoom": 2.4
+        },
+        {
+          "at": 15.5,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": []
+    },
+    {
+      "id": "s04-reach",
+      "duration": 10.5,
+      "background": "first-valley",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-brahma",
+          "x": 0.5,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "brahma",
+          "text": "They can see each other. But they cannot reach each other."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 2,
+          "on": "c-brahma",
+          "zoom": 2.1
+        },
+        {
+          "at": 7.9,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "fireflies",
+      "sfx": []
+    },
+    {
+      "id": "s05-water",
+      "duration": 14,
+      "background": "cosmic-sky",
+      "mood": "moon",
+      "characters": [
+        {
+          "id": "c-brahma",
+          "x": 0.32,
+          "motion": "idle",
+          "eyes": "closed"
+        },
+        {
+          "id": "water-drop",
+          "x": 0.43,
+          "motion": "fade-in",
+          "y": 0.76,
+          "start": 6.0,
+          "glow": "#a8e8ff"
+        }
+      ],
+      "narration": [
+        "Brahma closed his eyes. And from his water pot, he let one drop fall."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-brahma",
+          "zoom": 1.7,
+          "aim": 0.31
+        },
+        {
+          "at": 5.6,
+          "zoom": 1.0
+        },
+        {
+          "at": 9,
+          "on": "water-drop",
+          "zoom": 3.2
+        }
+      ],
+      "particles": "sparkles",
+      "sfx": [
+        {
+          "name": "water drop",
+          "at": 9.1
+        }
+      ]
+    },
+    {
+      "id": "s06-light",
+      "duration": 14,
+      "background": "cosmic-sky",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-saraswati",
+          "x": 0.5,
+          "motion": "fade-in",
+          "start": 0.6,
+          "glow": "#fff2c0"
+        }
+      ],
+      "narration": [
+        "Where it fell, there was light.",
+        "And in the light, she stood. All in white, with a veena in her arms."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 4.5,
+          "on": "c-saraswati",
+          "zoom": 1.35,
+          "aim": 0.38
+        },
+        {
+          "at": 9.2,
+          "on": "c-saraswati",
+          "zoom": 2.2
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "water drop",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s07-ask",
+      "duration": 15,
+      "background": "cosmic-sky",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-brahma",
+          "x": 0.27,
+          "motion": "idle"
+        },
+        {
+          "id": "c-saraswati",
+          "x": 0.72,
+          "motion": "idle",
+          "glow": "#fff2c0"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "brahma",
+          "text": "Devi. Who are you?"
+        },
+        {
+          "speaker": "saraswati",
+          "text": "I am what is missing."
+        },
+        {
+          "speaker": "brahma",
+          "text": "Then play. Let them hear."
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": []
+    },
+    {
+      "id": "s08-note",
+      "duration": 14,
+      "background": "cosmic-sky",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-saraswati",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#fff2c0"
+        }
+      ],
+      "narration": [
+        "Saraswati touched one string."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-saraswati",
+          "zoom": 2.0
+        },
+        {
+          "at": 3.6,
+          "on": "c-saraswati",
+          "zoom": 1.7,
+          "aim": 0.33
+        },
+        {
+          "at": 8,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "veena",
+          "at": 4.2
+        },
+        {
+          "name": "veena phrase",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "id": "s09-awake",
+      "duration": 19,
+      "background": "first-valley",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "And the river began to sing.",
+        "The wind learned to whisper.",
+        "And every bird woke up at once."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.36,
+          "x": 0.5,
+          "y": 0.5
+        },
+        {
+          "at": 4,
+          "zoom": 1.0
+        },
+        {
+          "at": 7.5,
+          "zoom": 1.36,
+          "x": 0.36,
+          "y": 0.2
+        },
+        {
+          "at": 13,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "sea waves",
+          "at": 0.2
+        },
+        {
+          "name": "sea waves",
+          "at": 4.6
+        },
+        {
+          "name": "wind",
+          "at": 4.2
+        },
+        {
+          "name": "sea waves",
+          "at": 9.4
+        },
+        {
+          "name": "birds",
+          "at": 8
+        },
+        {
+          "name": "birds",
+          "at": 10.2
+        },
+        {
+          "name": "birds",
+          "at": 12.4
+        },
+        {
+          "name": "sea waves",
+          "at": 14
+        },
+        {
+          "name": "birds",
+          "at": 15
+        }
+      ]
+    },
+    {
+      "id": "s10-first-word",
+      "duration": 17.5,
+      "background": "deep-forest",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-woman",
+          "x": 0.34,
+          "motion": "idle"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.64,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "And in the forest, somebody said the very first word."
+      ],
+      "dialogue": [
+        {
+          "speaker": "girl",
+          "text": "Amma!"
+        },
+        {
+          "speaker": "woman",
+          "text": "I hear you. I hear you, my love."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 6.1,
+          "on": "c-girl",
+          "zoom": 2.2
+        },
+        {
+          "at": 8.4,
+          "on": "c-woman",
+          "zoom": 2.2
+        },
+        {
+          "at": 14,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "wind",
+          "at": 0.2
+        },
+        {
+          "name": "chime",
+          "at": 6.3
+        },
+        {
+          "name": "birds",
+          "at": 13
+        },
+        {
+          "name": "birds",
+          "at": 15
+        }
+      ]
+    },
+    {
+      "id": "s11-forget",
+      "duration": 22,
+      "background": "ashram-yajna",
+      "mood": "dawn",
+      "characters": [
+        {
+          "id": "c-boy",
+          "x": 0.2,
+          "motion": "idle"
+        },
+        {
+          "id": "c-saraswati",
+          "x": 0.55,
+          "motion": "idle",
+          "glow": "#fff2c0"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.86,
+          "motion": "idle"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "boy",
+          "text": "Devi, what if I forget the words?"
+        },
+        {
+          "speaker": "saraswati",
+          "text": "Then write them down. Put them in a book, and they will wait for you."
+        },
+        {
+          "speaker": "girl",
+          "text": "And what if I get it wrong?"
+        },
+        {
+          "speaker": "saraswati",
+          "text": "Then you have begun."
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "birds",
+          "at": 0.4
+        },
+        {
+          "name": "veena",
+          "at": 19
+        }
+      ]
+    },
+    {
+      "id": "s12-books",
+      "duration": 16.5,
+      "background": "puja-room",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-saraswati",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.9
+        },
+        {
+          "id": "books-flowers",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 1.0
+        }
+      ],
+      "narration": [
+        "That is why, on Vasant Panchami, children lay their books at her feet.",
+        "Not to put them away. To say thank you."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 4,
+          "on": "books-flowers",
+          "zoom": 2.6,
+          "aim": 0.55
+        },
+        {
+          "at": 7.7,
+          "on": "c-saraswati",
+          "zoom": 2.0
+        },
+        {
+          "at": 13.2,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "temple bell",
+          "at": 7.6
+        }
+      ]
+    },
+    {
+      "id": "s13-basar",
+      "duration": 19,
+      "background": "basar-temple",
+      "mood": "dawn",
+      "characters": [],
+      "narration": [
+        "In Basar, in Telangana, her temple stands beside the river Godavari.",
+        "They say the sage Vyasa first made her here, out of three handfuls of river sand."
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "zoom": 1.0
+        },
+        {
+          "at": 7.9,
+          "zoom": 1.36,
+          "x": 0.5,
+          "y": 0.4
+        },
+        {
+          "at": 12,
+          "zoom": 1.36,
+          "x": 0.42,
+          "y": 0.75
+        },
+        {
+          "at": 15.6,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "petals",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.4
+        },
+        {
+          "name": "sea waves",
+          "at": 4
+        },
+        {
+          "name": "birds",
+          "at": 9
+        },
+        {
+          "name": "sea waves",
+          "at": 12
+        }
+      ]
+    },
+    {
+      "id": "s14-letter",
+      "duration": 19,
+      "background": "temple-sanctum",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "c-priest",
+          "x": 0.3,
+          "motion": "idle"
+        },
+        {
+          "id": "c-girl",
+          "x": 0.7,
+          "motion": "idle"
+        }
+      ],
+      "narration": [
+        "Families still bring their little ones here, to write their very first letter."
+      ],
+      "dialogue": [
+        {
+          "speaker": "priest",
+          "text": "Slowly. There is no hurry."
+        },
+        {
+          "speaker": "girl",
+          "text": "Amma, look! I wrote it!"
+        }
+      ],
+      "particles": "dust",
+      "sfx": [
+        {
+          "name": "temple bell",
+          "at": 0.3
+        },
+        {
+          "name": "chime",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "id": "s15-rice",
+      "duration": 6.5,
+      "background": "temple-sanctum",
+      "mood": "lamp",
+      "characters": [
+        {
+          "id": "rice-letter",
+          "x": 0.5,
+          "motion": "idle",
+          "y": 0.52
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "rice-letter",
+          "zoom": 1.5
+        }
+      ],
+      "particles": "sparkles",
+      "sfx": [
+        {
+          "name": "veena",
+          "at": 0.5
+        },
+        {
+          "name": "sparkle",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "id": "s16-close",
+      "duration": 19,
+      "background": "cosmic-sky",
+      "mood": "divine",
+      "characters": [
+        {
+          "id": "c-saraswati",
+          "x": 0.5,
+          "motion": "idle",
+          "glow": "#fff2c0"
+        }
+      ],
+      "narration": [
+        "If this story stayed with you, stay with us. Subscribe to Kathaverse."
+      ],
+      "narration_after": true,
+      "dialogue": [
+        {
+          "speaker": "saraswati",
+          "text": "You have a voice now. Say something kind with it."
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "c-saraswati",
+          "zoom": 2.0
+        },
+        {
+          "at": 7.2,
+          "zoom": 1.0
+        }
+      ],
+      "particles": "sparkles",
+      "light": "divine",
+      "sfx": [
+        {
+          "name": "veena",
+          "at": 0.2
+        },
+        {
+          "name": "veena phrase",
+          "at": 14.6
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "scene": "s01-empty",
+      "title": "\"Why does it feel so empty?\""
+    },
+    {
+      "scene": "s03-lost",
+      "title": "The mother who could not call"
+    },
+    {
+      "scene": "s05-water",
+      "title": "One drop of water"
+    },
+    {
+      "scene": "s08-note",
+      "title": "The first note"
+    },
+    {
+      "scene": "s10-first-word",
+      "title": "The first word"
+    },
+    {
+      "scene": "s11-forget",
+      "title": "\"What if I forget?\""
+    },
+    {
+      "scene": "s12-books",
+      "title": "Books at her feet"
+    },
+    {
+      "scene": "s13-basar",
+      "title": "Basar, by the Godavari"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "ep35-short-1-first-word",
+      "parts": [
+        {
+          "scene": "s03-lost",
+          "lines": [
+            0,
+            2
+          ]
+        },
+        {
+          "scene": "s08-note",
+          "lines": [
+            0,
+            0
+          ]
+        },
+        {
+          "scene": "s10-first-word",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ],
+      "hook": "What was the first word ever spoken?",
+      "title": "A mother lost her child, and there were no words to call her",
+      "description": "The world was once completely silent. Then Saraswati touched one string.\n\n▶ Full story: Kathaverse Episode 35 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Saraswati #VasantPanchami #Amma #Shorts",
+      "tags": [
+        "saraswati story",
+        "saraswati devi",
+        "first word",
+        "vasant panchami",
+        "indian mythology",
+        "brahma",
+        "kathaverse",
+        "shorts"
+      ]
+    },
+    {
+      "id": "ep35-short-2-books",
+      "parts": [
+        {
+          "scene": "s11-forget",
+          "lines": [
+            0,
+            3
+          ]
+        },
+        {
+          "scene": "s12-books",
+          "lines": [
+            0,
+            1
+          ]
+        }
+      ],
+      "hook": "Why do we keep books in front of Saraswati?",
+      "title": "What if I forget the words? Saraswati's answer",
+      "description": "A child asks Saraswati what to do when the words are forgotten. That is why books are laid at her feet.\n\n▶ Full story: Kathaverse Episode 35 on our channel.\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n#Kathaverse #Saraswati #SaraswatiPuja #VasantPanchami #Students #Shorts",
+      "tags": [
+        "saraswati puja",
+        "why books are kept before saraswati",
+        "vasant panchami",
+        "saraswati story",
+        "students",
+        "kathaverse",
+        "shorts"
+      ]
+    }
+  ],
+  "title": "Why Do We Keep Books in Front of Saraswati? | The First Sound in the World | Kathaverse Episode 35",
+  "thumbnail_text": "THE FIRST SOUND",
+  "thumbnail": {
+    "background": "cosmic-sky",
+    "mood": "divine",
+    "text": "THE FIRST SOUND",
+    "characters": [
+      {
+        "id": "c-saraswati",
+        "x": 0.5,
+        "height": 1.5,
+        "bottom": 1.72,
+        "mouth": "closed"
+      }
+    ]
+  },
+  "description": "Why do we keep our books in front of Goddess Saraswati?\n\nBrahma made mountains, rivers and birds, but the whole world was silent. A mother could not even call her lost child. Then one drop of water fell, a goddess in white stood in the light, and she touched one string of her veena.\n\n💛 Learning starts with one try. And you have a voice, so say something kind with it.\n\n📍 Gnana Saraswati temple, Basar (Basara), Nirmal district, Telangana, on the bank of the Godavari. Children are brought here for Aksharabhyasam, the ceremony of writing the first letter. Vasant Panchami, one of its busiest days, falls on 11 February in 2027.\n\n⏱️ Chapters\n0:00 \"Why does it feel so empty?\"\n\nThis is a gentle retelling of a traditional story told on Vasant Panchami. Versions differ, and the mother, the children and the spoken lines are ours. The temple is drawn simply, not exactly.\n\n🎵 Music: original score by Kathaverse Studio (made for this channel, free of third-party rights)\n\n🔔 Subscribe for a new animated story from Kathaverse.\n💬 Which story should we tell next?\n\n#Kathaverse #Saraswati #VasantPanchami #SaraswatiPuja #Basar #IndianMythology #AnimatedStory",
+  "tags": [
+    "kathaverse",
+    "saraswati story",
+    "why books are kept before saraswati",
+    "vasant panchami story",
+    "saraswati puja",
+    "goddess saraswati",
+    "basar temple",
+    "aksharabhyasam",
+    "brahma",
+    "veena",
+    "indian mythology stories",
+    "animated mythology"
+  ],
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "sources": [
+    {
+      "claim": "Brahma finds the world silent, sprinkles water from his pot, the goddess appears with a veena and brings sound; books and pens are placed before her on Vasant Panchami",
+      "url": "https://nakshtratak.com/en/vrat/vasant-panchami"
+    },
+    {
+      "claim": "Living beings had no speech until Saraswati, who appeared from Brahma's sprinkled water, gave them voice",
+      "url": "https://obnews.co/Index/newsDetail/id/13548458.html"
+    },
+    {
+      "claim": "Vasant Panchami is on 11 February 2027; students place notebooks and pens at Saraswati's feet",
+      "url": "https://www.prokerala.com/festivals/basant-panchami.html?year=2027"
+    },
+    {
+      "claim": "Vyasa shaped the goddess from three handfuls of sand; temple on the Godavari; Akshara Abhyasam",
+      "url": "https://ecoheritage.cpreec.org/basar/"
+    },
+    {
+      "claim": "Basar as a place for children's Akshara Abhyasam; Vyasa and the river sand",
+      "url": "https://telanganatourism.gov.in/blog/21-02-2019-basara.html"
+    }
+  ],
+  "notes_for_reviewer": [
+    "The silent-world story is a popular festival tale; older texts tell Saraswati's origin in other ways, so the description calls it a traditional story and says versions differ.",
+    "The lost child, 'Amma' as the first word, and the children's questions are ours. Saraswati's lines are our wording, not scripture.",
+    "The first sound effect in the film is the falling drop in s05, on purpose; the score fades in slowly over the first minute.",
+    "Saraswati and Brahma are new drawings (four arms, veena, book, beads; three of Brahma's four faces are seen)."
+  ],
+  "extra_shorts": [
+    {
+      "id": "ep35-short-3-basar",
+      "idea": "Where do children write their very first letter?",
+      "parts": [
+        {
+          "scene": "s13-basar",
+          "lines": [
+            1,
+            1
+          ]
+        },
+        {
+          "scene": "s14-letter",
+          "lines": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "music_fade_in": 45
+}

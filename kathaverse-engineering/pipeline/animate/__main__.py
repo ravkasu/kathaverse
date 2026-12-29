@@ -147,7 +147,7 @@ def main(argv=None) -> int:
     if not a.preview and not a.scenes:
         thumbnail.make(ep, manifest, root, work / "render" / "thumbnail.jpg")
     mix = work / "render" / f"audio{suffix}.m4a"
-    p = subprocess.run(render.mix_args(total, music, all_lines, str(mix), sfx=fx, **mix_look(ep)), capture_output=True)
+    p = subprocess.run(render.mix_args(total, music, all_lines, str(mix), sfx=fx, music_fade_in=float(ep.get("music_fade_in", 1.5)), **mix_look(ep)), capture_output=True)
     if p.returncode != 0:
         print(p.stderr.decode(errors="ignore")[-800:])
         return 1

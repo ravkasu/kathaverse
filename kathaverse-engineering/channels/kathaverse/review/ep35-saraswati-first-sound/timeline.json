@@ -1,0 +1,82 @@
+[
+  {
+    "scene": "s01-empty",
+    "start": 0.0,
+    "duration": 16.0
+  },
+  {
+    "scene": "s02-silent",
+    "start": 16.0,
+    "duration": 16.5
+  },
+  {
+    "scene": "s03-lost",
+    "start": 32.5,
+    "duration": 19.0
+  },
+  {
+    "scene": "s04-reach",
+    "start": 51.5,
+    "duration": 10.5
+  },
+  {
+    "scene": "s05-water",
+    "start": 62.0,
+    "duration": 14.0
+  },
+  {
+    "scene": "s06-light",
+    "start": 76.0,
+    "duration": 14.0
+  },
+  {
+    "scene": "s07-ask",
+    "start": 90.0,
+    "duration": 15.0
+  },
+  {
+    "scene": "s08-note",
+    "start": 105.0,
+    "duration": 14.0
+  },
+  {
+    "scene": "s09-awake",
+    "start": 119.0,
+    "duration": 19.0
+  },
+  {
+    "scene": "s10-first-word",
+    "start": 138.0,
+    "duration": 17.5
+  },
+  {
+    "scene": "s11-forget",
+    "start": 155.5,
+    "duration": 22.0
+  },
+  {
+    "scene": "s12-books",
+    "start": 177.5,
+    "duration": 16.5
+  },
+  {
+    "scene": "s13-basar",
+    "start": 194.0,
+    "duration": 19.0
+  },
+  {
+    "scene": "s14-letter",
+    "start": 213.0,
+    "duration": 19.0
+  },
+  {
+    "scene": "s15-rice",
+    "start": 232.0,
+    "duration": 6.5
+  },
+  {
+    "scene": "s16-close",
+    "start": 238.5,
+    "duration": 19.0
+  }
+]
