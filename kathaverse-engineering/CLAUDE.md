@@ -62,7 +62,4 @@ and `sources` for facts. The exact schema is defined in Phase 3.
 - Titles make people curious; avoid "for kids" in new titles and tags.
 - Publishing: 1 episode a day at 9:00 IST, Shorts at 12:00 and 19:00 IST (config.yaml).
 - Plan, numbers and reasons: channels/kathaverse/GROWTH_PLAN.md.
-- **No per-video OK needed for Kathaverse** (owner, 29 Dec 2026): asked "Shall I upload new videos from now on
-  without asking, starting with Ep 33 and 34?", the owner answered "Yes". So the "watches every video before upload"
-  rule above doesn't apply to new Kathaverse videos. Claude checks each one itself (picture, sound, facts) first.
-  Quote those words as the approval in `pipeline.cloud.pack`. Itscrazyworldtour keeps the rule.
+- **No per-video OK needed for Kathaverse:** see "Review gate" under Hard rules.
