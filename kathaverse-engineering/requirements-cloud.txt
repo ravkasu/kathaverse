@@ -7,4 +7,5 @@ google-api-python-client>=2.100
 google-auth-oauthlib>=1.2
 google-auth-httplib2>=0.2
 PyNaCl>=1.5
+cryptography>=42           # locks the website (pipeline/site/lock_site.py)
 pytest>=8.0

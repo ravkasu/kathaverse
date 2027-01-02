@@ -14,10 +14,15 @@ import sys
 from pathlib import Path
 
 from .build import build
+from .lock_site import lock
 
 REPO = Path(__file__).resolve().parents[2]
 PAGES_REPO = {"kathaverse": "https://github.com/ravkasu/kathaverse.git"}
 LEGAL = ("privacy.html", "terms.html", "logo.png")
+# The whole site opens only with the owner's passcode (their choice, 2 Jan 2027). The legal pages stay open:
+# the Google sign-in project points to them. To open the site to everyone again, set LOCKED = False.
+LOCKED = True
+NOT_LOCKED = (*LEGAL, "kathaverse-engineering")
 
 
 def git(*args, cwd: Path) -> str:
@@ -27,6 +32,8 @@ def git(*args, cwd: Path) -> str:
 def install(built: Path, checkout: Path) -> None:
     """Replace the website files at the top of the repo; leave git, workflows, the pipeline and the
     owner's review page (review/) alone."""
+    locked = {p.relative_to(checkout): p.read_bytes() for p in checkout.rglob("*.enc")
+              if not {".git", "review", "kathaverse-engineering"} & set(p.relative_to(checkout).parts)}
     for item in checkout.iterdir():
         if item.name in (".git", ".github", "kathaverse-engineering", "README.md", "review"):
             continue
@@ -39,6 +46,11 @@ def install(built: Path, checkout: Path) -> None:
     if (checkout / "review" / "badge.js").exists():       # front page button to the review page
         html = front.read_text(encoding="utf-8")
         front.write_text(html.replace("</body>", '<script src="review/badge.js"></script>\n</body>', 1), encoding="utf-8")
+    if LOCKED:
+        for rel, data in locked.items():                  # unchanged files keep their locked copy
+            if (checkout / rel).with_suffix("").exists():
+                (checkout / rel).write_bytes(data)
+        lock(checkout, NOT_LOCKED)
 
 
 def publish(channel: str) -> str:

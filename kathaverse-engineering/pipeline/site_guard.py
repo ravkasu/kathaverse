@@ -20,6 +20,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 LIVE_INDEX = "https://raw.githubusercontent.com/ravkasu/kathaverse/main/index.html"
+LIVE_LOCK = "https://raw.githubusercontent.com/ravkasu/kathaverse/main/lock.json"   # only when the site is locked
 MIN_SHARE = 0.9   # the new build must have at least this share of the live site's video pages
 
 
@@ -43,6 +44,15 @@ def live_index() -> str:
     return r.text
 
 
+def live_count() -> int:
+    """Video pages on the live site. A locked site shows no links, so its lock.json holds the number."""
+    r = requests.get(LIVE_LOCK, timeout=30)
+    if r.status_code == 404:
+        return len(video_pages(live_index()))
+    r.raise_for_status()
+    return int(r.json()["watch_pages"])
+
+
 def built_index(channel: str) -> str:
     from pipeline.site import build
     return Path(build.build(channel, ROOT, public=True)).read_text(encoding="utf-8")
@@ -55,8 +65,8 @@ def main(argv=None) -> int:
     p.add_argument("--into", type=Path, help="write the site into this checkout; the caller commits it")
     a = p.parse_args(argv)
     try:
-        live = len(video_pages(live_index()))
-    except requests.RequestException as exc:
+        live = live_count()
+    except (requests.RequestException, KeyError, ValueError) as exc:
         print(f"SITE NOT PUBLISHED: could not read the live site to compare ({exc})")
         return 1
     new = len(video_pages(built_index(a.channel)))
