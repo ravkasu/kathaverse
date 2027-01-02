@@ -51,12 +51,12 @@ dialog::backdrop{background:rgba(0,0,0,.8)}
 <body>
 <div class="wrap">
   <a class="back" href="../index.html">Back to Kathaverse</a>
-  <h1 id="head">Videos to review</h1>
+  <h1 id="head">Kathaverse review</h1>
   <p class="lead" id="lead"></p>
   <form class="lock" id="lock" hidden>
     <label for="pass">Passcode</label>
     <div><input id="pass" autocomplete="current-password" autocapitalize="none" spellcheck="false" required><button class="btn">Open</button></div>
-    <p id="lockmsg">These videos are not public yet, so they are locked. You type this once on each phone or computer.</p>
+    <p id="lockmsg">This page is private. You type the passcode once on each phone or computer.</p>
   </form>
   <div id="lists"></div>
 </div>
@@ -68,7 +68,7 @@ dialog::backdrop{background:rgba(0,0,0,.8)}
 <script>
 const SAY = 'kathaverse', STORE = 'review-key-v1';
 const $ = (id) => document.getElementById(id);
-let key = null, items = [], details = {}, at = -1, url = null, turn = 0;
+let key = null, items = [], stamp = '', at = -1, url = null, turn = 0;
 
 const mmss = (s) => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
@@ -93,8 +93,8 @@ async function get(path, onProgress) {
 }
 async function unlock(raw) {
   const k = await importKey(raw);
-  details = JSON.parse(new TextDecoder().decode(await open(await get('details.bin?' + items.stamp), k)));
-  key = k; localStorage.setItem(STORE, b64(raw)); $('lock').hidden = true; draw();
+  const s = JSON.parse(new TextDecoder().decode(await open(await get('details.bin?' + stamp), k)));
+  key = k; localStorage.setItem(STORE, b64(raw)); $('lock').hidden = true; fill(s);
 }
 function draw() {
   $('lists').replaceChildren();
@@ -105,14 +105,13 @@ function draw() {
     for (const v of set) {
       const b = document.createElement('button'); b.className = 'card'; b.type = 'button';
       const pic = document.createElement('span'); pic.className = 'pic';
-      const d = details[v.id];
-      if (d) { const i = document.createElement('img'); i.src = d.poster; i.alt = ''; i.loading = 'lazy'; pic.append(i); }
+      if (v.poster) { const i = document.createElement('img'); i.src = v.poster; i.alt = ''; i.loading = 'lazy'; pic.append(i); }
       const n = document.createElement('span'); n.className = 'num'; n.textContent = v.n;
       const u = document.createElement('span'); u.className = 'dur'; u.textContent = mmss(v.duration);
       const t = document.createElement('span'); t.className = 't'; t.textContent = v.title;
       pic.append(n, u); b.append(pic, t);
       if (v.note) { const w = document.createElement('span'); w.className = 'note'; w.textContent = v.note; b.append(w); }
-      b.addEventListener('click', () => key ? show(items.indexOf(v)) : $('pass').focus());
+      b.addEventListener('click', () => show(items.indexOf(v)));
       g.append(b);
     }
     $('lists').append(h, g);
@@ -120,14 +119,14 @@ function draw() {
 }
 function stop() { turn++; $('stage').replaceChildren(); if (url) URL.revokeObjectURL(url); url = null; }
 async function show(i) {
-  stop(); const mine = turn; at = i; const v = items[i], d = details[v.id];
-  $('vt').textContent = v.n + '. ' + v.title; $('vn').textContent = v.note || ''; $('vd').textContent = d.description;
+  stop(); const mine = turn; at = i; const v = items[i];
+  $('vt').textContent = v.n + '. ' + v.title; $('vn').textContent = v.note || ''; $('vd').textContent = v.description;
   $('prev').disabled = i === 0; $('next').disabled = i === items.length - 1;
   const msg = document.createElement('p'); msg.textContent = 'Loading…'; $('stage').append(msg);
   if (!$('dlg').open) $('dlg').showModal();
   $('dlg').scrollTop = 0;
   try {
-    const buf = await open(await get(d.file, (p) => { msg.textContent = 'Loading ' + p + '%'; }), key);
+    const buf = await open(await get(v.file, (p) => { msg.textContent = 'Loading ' + p + '%'; }), key);
     if (mine !== turn) return;
     url = URL.createObjectURL(new Blob([buf], { type: 'video/mp4' }));
     const el = document.createElement('video'); el.controls = true; el.playsInline = true; el.src = url;
@@ -143,22 +142,27 @@ $('lock').addEventListener('submit', async (e) => {
   try { await unlock(await derive($('pass').value)); }
   catch (err) { $('lockmsg').textContent = err.name === 'OperationError' ? 'That passcode is not right. Try again.' : 'The page did not load fully. Check your internet and try again.'; }
 });
-(async () => {
-  const s = await (await fetch('status.json', { cache: 'no-store' })).json();
-  items = s.videos.filter((v) => v.status !== 'approved'); items.stamp = encodeURIComponent(s.updated_at);
+function fill(s) {
+  items = s.videos.filter((v) => v.status !== 'approved' || v.play);
   const when = new Date(s.updated_at).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
   if (!items.length) {
     $('head').textContent = 'Nothing to review right now'; $('lead').textContent = 'Updated ' + when;
     const p = document.createElement('p'); p.className = 'empty'; p.textContent = s.note || 'New videos will show here when they are ready.'; $('lists').append(p); return;
   }
-  $('head').textContent = items.length + ' video' + (items.length === 1 ? '' : 's') + ' to review';
+  const due = items.filter((v) => v.status !== 'approved').length;
+  $('head').textContent = due ? due + ' video' + (due === 1 ? '' : 's') + ' to review' : 'Nothing to review right now';
   const b1 = document.createElement('b'), b2 = document.createElement('b');
   b1.textContent = SAY + ' - approved'; b2.textContent = SAY + ' - no, number 3 has a problem';
-  $('lead').append('Tap a video to watch it. Then tell Claude in the chat: ', b1, ' or ', b2, '. Nothing uploads before that. Updated ' + when + '.');
+  if (!due) $('lead').textContent = (s.note ? s.note + ' ' : '') + 'You can still play the videos below. Updated ' + when + '.';
+  else $('lead').append('Tap a video to watch it. Then tell Claude in the chat: ', b1, ' or ', b2, '. Nothing uploads before that. Updated ' + when + '.');
   draw();
+}
+// Before the passcode, only the passcode box shows. Everything else comes from details.bin, which is locked.
+(async () => {
   const m = location.hash.match(/open=([^&]+)/);
   if (m) history.replaceState(null, '', location.pathname);
   try {
+    stamp = encodeURIComponent((await (await fetch('status.json', { cache: 'no-store' })).json()).updated_at);
     if (m) return await unlock(await derive(decodeURIComponent(m[1])));
     const saved = localStorage.getItem(STORE); if (saved) return await unlock(unb64(saved));
   } catch (e) {}
